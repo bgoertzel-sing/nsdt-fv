@@ -1,0 +1,57 @@
+{
+ "snapshot": "iris-lean@w2",
+ "n_modules_built": 77,
+ "n_source_files": 78,
+ "build_all": {
+  "candidates": 78,
+  "rc": 1,
+  "seconds": 0.1,
+  "per_module_seconds": 16.7,
+  "failed_modules": [
+   "DFrac"
+  ]
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "fallback"
+  },
+  "training_data": {
+   "extractor": "fallback"
+  },
+  "premises": {
+   "extractor": "fallback"
+  },
+  "declarations": {
+   "extractor": "fallback"
+  },
+  "imports": {
+   "extractor": "fallback"
+  }
+ },
+ "mode_times": {
+  "fallback": 207.4
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 207.4,
+  "modules": 77,
+  "ok": 77,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T03:35:34Z",
+   "end": "2026-12-19T03:37:12Z",
+   "seconds": 98.5,
+   "note": "c1_extract.py run"
+  },
+  {
+   "start": "2026-12-19T03:46:02Z",
+   "end": "2026-12-19T03:49:29Z",
+   "seconds": 207.5,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 306.0
+}

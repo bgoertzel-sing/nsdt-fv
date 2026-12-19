@@ -1,0 +1,11 @@
+{
+ "candidates": 85,
+ "rc": 1,
+ "seconds": 1.2,
+ "per_module_seconds": 137.0,
+ "failed_modules": [
+  "Clean.Examples.Trace",
+  "Clean.Tables.Addition8",
+  "backends.plonky3.tests.TraceGen"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "full_proof_training_data": {
+  "commit": "cc78550",
+  "sha256": "885f946ea412d18bd69e796f55ec8fd4a755a13378c3a819c9b1fd0da72c4418"
+ },
+ "imports": {
+  "commit": "cc78550",
+  "sha256": "337139e38b30d76f3e048d6c1c7ed622df7109b8236c63da925b55046a062fd4"
+ },
+ "premises": {
+  "commit": "cc78550",
+  "sha256": "d4428041728ddd80e4b56daf31337ddf35538ee5a77641daad9e0e0cd1d4804c"
+ },
+ "training_data": {
+  "commit": "cc78550",
+  "sha256": "3fb0f580dabb63662806a311afffc5787c2b5a5747ac4d69e765cc868da3c1bd"
+ }
+}

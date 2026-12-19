@@ -1,0 +1,755 @@
+[
+ {
+  "repo": "clean",
+  "window": 1,
+  "snapshot": "clean@w1",
+  "commit": "0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f",
+  "end_date": "2025-06-25T13:55:15Z",
+  "toolchain": "leanprover/lean4:v4.20.1",
+  "build_s": 441,
+  "build_attempts": [
+   "full:441s:exit0"
+  ],
+  "build_all_s": 138.2,
+  "modules_built": 82,
+  "source_files": 85,
+  "extraction_s": 859.2,
+  "extraction_s_by_mode": {
+   "full_proof_training_data": 25.6,
+   "training_data": 154.3,
+   "premises": 105.7,
+   "imports": 101.1,
+   "interrupted_run_s": 185.0,
+   "fallback": 287.5
+  },
+  "extractor": {
+   "full_proof_training_data": "toolkit:cc78550",
+   "training_data": "toolkit:cc78550",
+   "premises": "toolkit:cc78550",
+   "declarations": "fallback",
+   "imports": "toolkit:cc78550"
+  },
+  "fallback_modules_ok": "82/82",
+  "theorems_in_snapshot": 450,
+  "new": 450,
+  "benchmark_named_held_out": 31,
+  "unproved_excluded": 0,
+  "wake": 335,
+  "test": 84,
+  "benchmark_tasks": 0,
+  "materializer": {
+   "ntp-toolkit": 393,
+   "fallback": 26
+  },
+  "proof_tokens": {
+   "n": 419,
+   "median": 19,
+   "mean": 45.16,
+   "p90": 111,
+   "max": 490
+  },
+  "proof_lines": {
+   "n": 419,
+   "median": 4,
+   "mean": 6.4,
+   "p90": 14,
+   "max": 45
+  },
+  "dep_depth": {
+   "n": 419,
+   "median": 5,
+   "mean": 6.74,
+   "p90": 13,
+   "max": 44
+  },
+  "deps_transitive": {
+   "n": 419,
+   "median": 16,
+   "mean": 61.13,
+   "p90": 177,
+   "max": 682
+  },
+  "baseline_checked": 419,
+  "baseline_closed": 67,
+  "baseline_share": 0.1599,
+  "baseline_by_tactic": {
+   "rfl": 50,
+   "aesop": 8,
+   "omega": 2,
+   "simp": 2,
+   "decide": 5
+  },
+  "baseline_budget_exhausted": 9,
+  "baseline_prefix_error": 11,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [],
+  "channel_c": {
+   "n_defs": 843,
+   "has_code": 530,
+   "executable": 468,
+   "executable_with_args": 254,
+   "frac_has_code": 0.6287,
+   "frac_executable": 0.5552,
+   "frac_executable_with_args": 0.3013,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "clean",
+  "window": 2,
+  "snapshot": "clean@w2",
+  "commit": "a134f91ff48ac6d85c9c8d90c64048244cdb6bff",
+  "end_date": "2025-11-17T09:27:56Z",
+  "toolchain": "leanprover/lean4:v4.24.0",
+  "build_s": 795,
+  "build_attempts": [
+   "full:526s:exit1",
+   "resume_after_failure:69s:exit1",
+   "resume:200s:exit1"
+  ],
+  "build_all_s": 399.0,
+  "modules_built": 115,
+  "source_files": 128,
+  "extraction_s": 778.6,
+  "extraction_s_by_mode": {
+   "premises": 217.5,
+   "imports": 214.5,
+   "fallback": 346.6
+  },
+  "extractor": {
+   "full_proof_training_data": "fallback",
+   "training_data": "fallback",
+   "premises": "toolkit:64c9047",
+   "declarations": "fallback",
+   "imports": "toolkit:64c9047"
+  },
+  "fallback_modules_ok": "115/115",
+  "theorems_in_snapshot": 654,
+  "new": 320,
+  "benchmark_named_held_out": 30,
+  "unproved_excluded": 0,
+  "wake": 203,
+  "test": 56,
+  "benchmark_tasks": 59,
+  "materializer": {
+   "ntp-toolkit": 0,
+   "fallback": 259
+  },
+  "proof_tokens": {
+   "n": 259,
+   "median": 24,
+   "mean": 53.37,
+   "p90": 148,
+   "max": 856
+  },
+  "proof_lines": {
+   "n": 259,
+   "median": 5,
+   "mean": 8.53,
+   "p90": 20,
+   "max": 115
+  },
+  "dep_depth": {
+   "n": 259,
+   "median": 4,
+   "mean": 6.58,
+   "p90": 15,
+   "max": 37
+  },
+  "deps_transitive": {
+   "n": 259,
+   "median": 8,
+   "mean": 59.3,
+   "p90": 212,
+   "max": 634
+  },
+  "baseline_checked": 259,
+  "baseline_closed": 63,
+  "baseline_share": 0.2432,
+  "baseline_by_tactic": {
+   "rfl": 32,
+   "grind": 17,
+   "aesop": 2,
+   "simp": 3,
+   "simp_all": 7,
+   "omega": 2
+  },
+  "baseline_budget_exhausted": 2,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [],
+  "channel_c": {
+   "n_defs": 1151,
+   "has_code": 731,
+   "executable": 620,
+   "executable_with_args": 326,
+   "frac_has_code": 0.6351,
+   "frac_executable": 0.5387,
+   "frac_executable_with_args": 0.2832,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "iris-lean",
+  "window": 1,
+  "snapshot": "iris-lean@w1",
+  "commit": "b5ceb62e73f0d2dc55b6361556143eb048a86ef4",
+  "end_date": "2025-01-22T20:33:51Z",
+  "toolchain": "leanprover/lean4:v4.6.0-rc1",
+  "build_s": 65,
+  "build_attempts": [
+   "full:19s:exit1",
+   "retry:1s:exit1",
+   "resume:45s:exit0"
+  ],
+  "build_all_s": 22.5,
+  "modules_built": 58,
+  "source_files": 59,
+  "extraction_s": 42.0,
+  "extraction_s_by_mode": {
+   "fallback": 42.0
+  },
+  "extractor": {
+   "full_proof_training_data": "fallback",
+   "training_data": "fallback",
+   "premises": "fallback",
+   "declarations": "fallback",
+   "imports": "fallback"
+  },
+  "fallback_modules_ok": "58/58",
+  "theorems_in_snapshot": 537,
+  "new": 537,
+  "benchmark_named_held_out": 4,
+  "unproved_excluded": 0,
+  "wake": 426,
+  "test": 107,
+  "benchmark_tasks": 0,
+  "materializer": {
+   "ntp-toolkit": 0,
+   "fallback": 533
+  },
+  "proof_tokens": {
+   "n": 533,
+   "median": 7,
+   "mean": 9.51,
+   "p90": 18,
+   "max": 111
+  },
+  "proof_lines": {
+   "n": 533,
+   "median": 2,
+   "mean": 2.7,
+   "p90": 4,
+   "max": 24
+  },
+  "dep_depth": {
+   "n": 533,
+   "median": 8,
+   "mean": 7.98,
+   "p90": 13,
+   "max": 16
+  },
+  "deps_transitive": {
+   "n": 533,
+   "median": 33,
+   "mean": 50.74,
+   "p90": 131,
+   "max": 189
+  },
+  "baseline_checked": 533,
+  "baseline_closed": 27,
+  "baseline_share": 0.0507,
+  "baseline_by_tactic": {
+   "simp": 12,
+   "simp_all": 5,
+   "rfl": 10
+  },
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [
+   "aesop",
+   "grind",
+   "omega",
+   "rfl"
+  ],
+  "channel_c": {
+   "n_defs": 374,
+   "has_code": 164,
+   "executable": 144,
+   "executable_with_args": 65,
+   "frac_has_code": 0.4385,
+   "frac_executable": 0.385,
+   "frac_executable_with_args": 0.1738,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "iris-lean",
+  "window": 2,
+  "snapshot": "iris-lean@w2",
+  "commit": "36d042d249311727eb87acbef36b9d401bf44450",
+  "end_date": "2025-10-15T10:50:26Z",
+  "toolchain": "leanprover/lean4:v4.26.0",
+  "build_s": 135,
+  "build_attempts": [
+   "full:5s:exit1",
+   "resume_after_failure:130s:exit0"
+  ],
+  "build_all_s": 16.8,
+  "modules_built": 77,
+  "source_files": 78,
+  "extraction_s": 207.4,
+  "extraction_s_by_mode": {
+   "fallback": 207.4
+  },
+  "extractor": {
+   "full_proof_training_data": "fallback",
+   "training_data": "fallback",
+   "premises": "fallback",
+   "declarations": "fallback",
+   "imports": "fallback"
+  },
+  "fallback_modules_ok": "77/77",
+  "theorems_in_snapshot": 1321,
+  "new": 785,
+  "benchmark_named_held_out": 19,
+  "unproved_excluded": 0,
+  "wake": 613,
+  "test": 153,
+  "benchmark_tasks": 24,
+  "materializer": {
+   "ntp-toolkit": 0,
+   "fallback": 766
+  },
+  "proof_tokens": {
+   "n": 766,
+   "median": 9.0,
+   "mean": 17.02,
+   "p90": 40,
+   "max": 218
+  },
+  "proof_lines": {
+   "n": 766,
+   "median": 2.0,
+   "mean": 2.72,
+   "p90": 6,
+   "max": 23
+  },
+  "dep_depth": {
+   "n": 766,
+   "median": 7.0,
+   "mean": 7.47,
+   "p90": 12,
+   "max": 19
+  },
+  "deps_transitive": {
+   "n": 766,
+   "median": 28.0,
+   "mean": 39.05,
+   "p90": 82,
+   "max": 281
+  },
+  "baseline_checked": 766,
+  "baseline_closed": 25,
+  "baseline_share": 0.0326,
+  "baseline_by_tactic": {
+   "simp_all": 5,
+   "rfl": 19,
+   "simp": 1
+  },
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [
+   "aesop"
+  ],
+  "channel_c": {
+   "n_defs": 806,
+   "has_code": 457,
+   "executable": 345,
+   "executable_with_args": 120,
+   "frac_has_code": 0.567,
+   "frac_executable": 0.428,
+   "frac_executable_with_args": 0.1489,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "lean-formal-reasoning-program",
+  "window": 1,
+  "snapshot": "lean-formal-reasoning-program@w1",
+  "commit": "c28999cb3d13c25a5201e6bb97870dda77248730",
+  "end_date": "2024-07-30T06:25:36Z",
+  "toolchain": "leanprover/lean4:v4.9.0-rc2",
+  "build_s": 164,
+  "build_attempts": [
+   "full:164s:exit0"
+  ],
+  "build_all_s": 0.7,
+  "modules_built": 26,
+  "source_files": 26,
+  "extraction_s": 62.4,
+  "extraction_s_by_mode": {
+   "full_proof_training_data": 12.3,
+   "training_data": 16.3,
+   "premises": 5.9,
+   "imports": 5.8,
+   "fallback": 22.1
+  },
+  "extractor": {
+   "full_proof_training_data": "toolkit:b2bbcfc",
+   "training_data": "toolkit:b2bbcfc",
+   "premises": "toolkit:b2bbcfc",
+   "declarations": "fallback",
+   "imports": "toolkit:ca37927"
+  },
+  "fallback_modules_ok": "26/26",
+  "theorems_in_snapshot": 159,
+  "new": 159,
+  "benchmark_named_held_out": 13,
+  "unproved_excluded": 59,
+  "wake": 70,
+  "test": 17,
+  "benchmark_tasks": 0,
+  "materializer": {
+   "ntp-toolkit": 87,
+   "fallback": 0
+  },
+  "proof_tokens": {
+   "n": 87,
+   "median": 14,
+   "mean": 29.26,
+   "p90": 64,
+   "max": 210
+  },
+  "proof_lines": {
+   "n": 87,
+   "median": 5,
+   "mean": 7.44,
+   "p90": 14,
+   "max": 51
+  },
+  "dep_depth": {
+   "n": 87,
+   "median": 6,
+   "mean": 5.78,
+   "p90": 10,
+   "max": 11
+  },
+  "deps_transitive": {
+   "n": 87,
+   "median": 10,
+   "mean": 21.94,
+   "p90": 50,
+   "max": 83
+  },
+  "baseline_checked": 87,
+  "baseline_closed": 28,
+  "baseline_share": 0.3218,
+  "baseline_by_tactic": {
+   "simp": 6,
+   "simp_all": 11,
+   "rfl": 11
+  },
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [
+   "aesop",
+   "grind"
+  ],
+  "channel_c": {
+   "n_defs": 259,
+   "has_code": 103,
+   "executable": 98,
+   "executable_with_args": 38,
+   "frac_has_code": 0.3977,
+   "frac_executable": 0.3784,
+   "frac_executable_with_args": 0.1467,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "lean-formal-reasoning-program",
+  "window": 2,
+  "snapshot": "lean-formal-reasoning-program@w2",
+  "commit": "d00c7ea879e51ee664b75d062404bcc901b6936e",
+  "end_date": "2025-07-25T06:30:13Z",
+  "toolchain": "leanprover/lean4:v4.9.0-rc2",
+  "build_s": 1067,
+  "build_attempts": [
+   "full:1067s:exit0"
+  ],
+  "build_all_s": 112.4,
+  "modules_built": 49,
+  "source_files": 51,
+  "extraction_s": 94.8,
+  "extraction_s_by_mode": {
+   "full_proof_training_data": 19.6,
+   "training_data": 23.9,
+   "premises": 12.3,
+   "imports": 10.5,
+   "fallback": 28.5
+  },
+  "extractor": {
+   "full_proof_training_data": "toolkit:b2bbcfc",
+   "training_data": "toolkit:b2bbcfc",
+   "premises": "toolkit:b2bbcfc",
+   "declarations": "fallback",
+   "imports": "toolkit:ca37927"
+  },
+  "fallback_modules_ok": "49/49",
+  "theorems_in_snapshot": 313,
+  "new": 156,
+  "benchmark_named_held_out": 7,
+  "unproved_excluded": 70,
+  "wake": 61,
+  "test": 16,
+  "benchmark_tasks": 20,
+  "materializer": {
+   "ntp-toolkit": 77,
+   "fallback": 0
+  },
+  "proof_tokens": {
+   "n": 77,
+   "median": 24,
+   "mean": 39.3,
+   "p90": 81,
+   "max": 235
+  },
+  "proof_lines": {
+   "n": 77,
+   "median": 6,
+   "mean": 10.32,
+   "p90": 22,
+   "max": 48
+  },
+  "dep_depth": {
+   "n": 77,
+   "median": 5,
+   "mean": 5,
+   "p90": 10,
+   "max": 11
+  },
+  "deps_transitive": {
+   "n": 77,
+   "median": 12,
+   "mean": 20.7,
+   "p90": 52,
+   "max": 82
+  },
+  "baseline_checked": 77,
+  "baseline_closed": 0,
+  "baseline_share": 0.0,
+  "baseline_by_tactic": {},
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 0,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [
+   "aesop",
+   "grind"
+  ],
+  "channel_c": {
+   "n_defs": 432,
+   "has_code": 159,
+   "executable": 149,
+   "executable_with_args": 75,
+   "frac_has_code": 0.3681,
+   "frac_executable": 0.3449,
+   "frac_executable_with_args": 0.1736,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "capless-lean",
+  "window": 1,
+  "snapshot": "capless-lean@w1",
+  "commit": "39bdc2bce1a07c94648fd42f79c011ad6b03c9a1",
+  "end_date": "2024-07-19T14:48:48Z",
+  "toolchain": "leanprover/lean4:v4.8.0-rc2",
+  "build_s": 471,
+  "build_attempts": [
+   "full:471s:exit0"
+  ],
+  "build_all_s": 0.9,
+  "modules_built": 42,
+  "source_files": 42,
+  "extraction_s": 105.1,
+  "extraction_s_by_mode": {
+   "premises": 24.0,
+   "imports": 23.5,
+   "fallback": 57.6
+  },
+  "extractor": {
+   "full_proof_training_data": "fallback",
+   "training_data": "fallback",
+   "premises": "toolkit:b2bbcfc",
+   "declarations": "fallback",
+   "imports": "toolkit:ca37927"
+  },
+  "fallback_modules_ok": "42/42",
+  "theorems_in_snapshot": 265,
+  "new": 265,
+  "benchmark_named_held_out": 36,
+  "unproved_excluded": 4,
+  "wake": 180,
+  "test": 45,
+  "benchmark_tasks": 0,
+  "materializer": {
+   "ntp-toolkit": 0,
+   "fallback": 225
+  },
+  "proof_tokens": {
+   "n": 225,
+   "median": 15,
+   "mean": 27.18,
+   "p90": 47,
+   "max": 261
+  },
+  "proof_lines": {
+   "n": 225,
+   "median": 4,
+   "mean": 6.98,
+   "p90": 11,
+   "max": 76
+  },
+  "dep_depth": {
+   "n": 225,
+   "median": 6,
+   "mean": 7.16,
+   "p90": 13,
+   "max": 23
+  },
+  "deps_transitive": {
+   "n": 225,
+   "median": 36,
+   "mean": 58.91,
+   "p90": 130,
+   "max": 487
+  },
+  "baseline_checked": 209,
+  "baseline_closed": 14,
+  "baseline_share": 0.067,
+  "baseline_by_tactic": {
+   "rfl": 13,
+   "aesop": 1
+  },
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 16,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [
+   "aesop",
+   "grind"
+  ],
+  "channel_c": {
+   "n_defs": 253,
+   "has_code": 88,
+   "executable": 85,
+   "executable_with_args": 79,
+   "frac_has_code": 0.3478,
+   "frac_executable": 0.336,
+   "frac_executable_with_args": 0.3123,
+   "meta_errors": 0
+  }
+ },
+ {
+  "repo": "capless-lean",
+  "window": 2,
+  "snapshot": "capless-lean@w2",
+  "commit": "93ed9e194b57f084e3125ff64cbfdd27cbbd54ad",
+  "end_date": "2025-06-27T13:40:16Z",
+  "toolchain": "leanprover/lean4:v4.21.0",
+  "build_s": 376,
+  "build_attempts": [
+   "full:376s:exit0"
+  ],
+  "build_all_s": 3.5,
+  "modules_built": 63,
+  "source_files": 63,
+  "extraction_s": 952.6,
+  "extraction_s_by_mode": {
+   "full_proof_training_data": 107.7,
+   "training_data": 139.9,
+   "premises": 161.3,
+   "declarations": 142.8,
+   "imports": 111.9,
+   "fallback": 289.0
+  },
+  "extractor": {
+   "full_proof_training_data": "toolkit:22d51a8",
+   "training_data": "toolkit:22d51a8",
+   "premises": "toolkit:22d51a8",
+   "declarations": "toolkit:22d51a8",
+   "imports": "toolkit:22d51a8"
+  },
+  "fallback_modules_ok": "63/63",
+  "theorems_in_snapshot": 443,
+  "new": 266,
+  "benchmark_named_held_out": 41,
+  "unproved_excluded": 0,
+  "wake": 180,
+  "test": 45,
+  "benchmark_tasks": 60,
+  "materializer": {
+   "ntp-toolkit": 223,
+   "fallback": 2
+  },
+  "proof_tokens": {
+   "n": 225,
+   "median": 13,
+   "mean": 26.9,
+   "p90": 58,
+   "max": 302
+  },
+  "proof_lines": {
+   "n": 225,
+   "median": 3,
+   "mean": 6.76,
+   "p90": 13,
+   "max": 84
+  },
+  "dep_depth": {
+   "n": 225,
+   "median": 12,
+   "mean": 12.09,
+   "p90": 19,
+   "max": 26
+  },
+  "deps_transitive": {
+   "n": 225,
+   "median": 78,
+   "mean": 119.01,
+   "p90": 278,
+   "max": 476
+  },
+  "baseline_checked": 223,
+  "baseline_closed": 27,
+  "baseline_share": 0.1211,
+  "baseline_by_tactic": {
+   "rfl": 27
+  },
+  "baseline_budget_exhausted": 0,
+  "baseline_prefix_error": 0,
+  "baseline_in_mutual": 2,
+  "baseline_prefix_timeout": 0,
+  "tactics_unavailable": [],
+  "channel_c": {
+   "n_defs": 365,
+   "has_code": 110,
+   "executable": 110,
+   "executable_with_args": 71,
+   "frac_has_code": 0.3014,
+   "frac_executable": 0.3014,
+   "frac_executable_with_args": 0.1945,
+   "meta_errors": 0
+  }
+ }
+]

@@ -1,0 +1,378 @@
+{"mode": "full_proof_training_data", "module": "Capless.Basic", "rc": 0, "lines": 14, "seconds": 6.91, "end": "2026-12-19T03:39:08Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Basic", "rc": 0, "lines": 0, "seconds": 8.6, "end": "2026-12-19T03:39:10Z"}
+{"mode": "full_proof_training_data", "module": "Capless", "rc": 0, "lines": 0, "seconds": 8.8, "end": "2026-12-19T03:39:10Z"}
+{"mode": "full_proof_training_data", "module": "Capless.CaptureSet", "rc": 0, "lines": 37, "seconds": 11.01, "end": "2026-12-19T03:39:13Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Context", "rc": 0, "lines": 58, "seconds": 11.86, "end": "2026-12-19T03:39:13Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Dealias", "rc": 0, "lines": 1, "seconds": 5.14, "end": "2026-12-19T03:39:14Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Context", "rc": 0, "lines": 44, "seconds": 17.26, "end": "2026-12-19T03:39:19Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Narrowing", "rc": 0, "lines": 0, "seconds": 7.44, "end": "2026-12-19T03:39:21Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Narrowing.Subtyping", "rc": 0, "lines": 3, "seconds": 7.95, "end": "2026-12-19T03:39:22Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Lookup", "rc": 0, "lines": 6, "seconds": 15.75, "end": "2026-12-19T03:39:26Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Narrowing.TypedCont", "rc": 0, "lines": 1, "seconds": 7.14, "end": "2026-12-19T03:39:26Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Narrowing.Typing", "rc": 0, "lines": 3, "seconds": 6.55, "end": "2026-12-19T03:39:27Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Reduction", "rc": 0, "lines": 1, "seconds": 6.1, "end": "2026-12-19T03:39:28Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "lines": 2, "seconds": 5.66, "end": "2026-12-19T03:39:32Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "lines": 1, "seconds": 5.55, "end": "2026-12-19T03:39:33Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Basic", "rc": 0, "lines": 9, "seconds": 7.4, "end": "2026-12-19T03:39:33Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "lines": 7, "seconds": 8.16, "end": "2026-12-19T03:39:36Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "lines": 2, "seconds": 6.1, "end": "2026-12-19T03:39:38Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 5.3, "end": "2026-12-19T03:39:41Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 9.6, "end": "2026-12-19T03:39:43Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Subtyping", "rc": 0, "lines": 52, "seconds": 33.81, "end": "2026-12-19T03:39:44Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Term.Typing", "rc": 0, "lines": 1, "seconds": 11.25, "end": "2026-12-19T03:39:45Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Inversion.Typing", "rc": 0, "lines": 49, "seconds": 34.4, "end": "2026-12-19T03:39:47Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 9.84, "end": "2026-12-19T03:39:48Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Soundness.Preservation", "rc": 0, "lines": 3, "seconds": 8.65, "end": "2026-12-19T03:39:51Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Store", "rc": 0, "lines": 2, "seconds": 7.6, "end": "2026-12-19T03:39:52Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Renaming.Type.Typing", "rc": 0, "lines": 1, "seconds": 11.45, "end": "2026-12-19T03:39:52Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subcapturing", "rc": 0, "lines": 1, "seconds": 6.35, "end": "2026-12-19T03:39:53Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subcapturing.Basic", "rc": 0, "lines": 2, "seconds": 6.2, "end": "2026-12-19T03:39:54Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "lines": 1, "seconds": 10.46, "end": "2026-12-19T03:40:03Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "lines": 1, "seconds": 9.24, "end": "2026-12-19T03:40:03Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Capture.Typing", "rc": 0, "lines": 4, "seconds": 11.55, "end": "2026-12-19T03:40:05Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "lines": 8, "seconds": 14.79, "end": "2026-12-19T03:40:07Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Basic", "rc": 0, "lines": 16, "seconds": 17.14, "end": "2026-12-19T03:40:09Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 6.19, "end": "2026-12-19T03:40:11Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Term.Typing", "rc": 0, "lines": 2, "seconds": 8.5, "end": "2026-12-19T03:40:11Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Type.Typing", "rc": 0, "lines": 2, "seconds": 7.1, "end": "2026-12-19T03:40:16Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 13.14, "end": "2026-12-19T03:40:16Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subtyping", "rc": 0, "lines": 3, "seconds": 5.06, "end": "2026-12-19T03:40:16Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Tactics", "rc": 0, "lines": 4, "seconds": 2.45, "end": "2026-12-19T03:40:18Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 11.15, "end": "2026-12-19T03:40:18Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Subtyping.Basic", "rc": 0, "lines": 9, "seconds": 8.3, "end": "2026-12-19T03:40:20Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Soundness.Progress", "rc": 0, "lines": 6, "seconds": 35.8, "end": "2026-12-19T03:40:20Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type", "rc": 0, "lines": 0, "seconds": 7.74, "end": "2026-12-19T03:40:24Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type.Core", "rc": 0, "lines": 8, "seconds": 10.15, "end": "2026-12-19T03:40:28Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type.Simp", "rc": 0, "lines": 10, "seconds": 8.49, "end": "2026-12-19T03:40:28Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type.Value", "rc": 0, "lines": 0, "seconds": 4.75, "end": "2026-12-19T03:40:29Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type.Renaming", "rc": 0, "lines": 26, "seconds": 8.81, "end": "2026-12-19T03:40:29Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Term", "rc": 0, "lines": 34, "seconds": 13.94, "end": "2026-12-19T03:40:30Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Type.Basic", "rc": 0, "lines": 52, "seconds": 13.7, "end": "2026-12-19T03:40:32Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Typing", "rc": 0, "lines": 1, "seconds": 8.8, "end": "2026-12-19T03:40:37Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.Subcapturing", "rc": 0, "lines": 3, "seconds": 6.16, "end": "2026-12-19T03:40:38Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.Basic", "rc": 0, "lines": 13, "seconds": 9.5, "end": "2026-12-19T03:40:38Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.IsValue", "rc": 0, "lines": 3, "seconds": 8.42, "end": "2026-12-19T03:40:38Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Typing.Basic", "rc": 0, "lines": 7, "seconds": 12.6, "end": "2026-12-19T03:40:41Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Typing.Boundary", "rc": 0, "lines": 14, "seconds": 12.8, "end": "2026-12-19T03:40:41Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.Subtyping", "rc": 0, "lines": 15, "seconds": 5.99, "end": "2026-12-19T03:40:43Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.TypedCont", "rc": 0, "lines": 0, "seconds": 8.19, "end": "2026-12-19T03:40:46Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "lines": 9, "seconds": 8.64, "end": "2026-12-19T03:40:47Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "lines": 11, "seconds": 9.69, "end": "2026-12-19T03:40:48Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.Typing", "rc": 0, "lines": 12, "seconds": 6.95, "end": "2026-12-19T03:40:48Z"}
+{"mode": "full_proof_training_data", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "lines": 6, "seconds": 7.35, "end": "2026-12-19T03:40:48Z"}
+{"mode": "full_proof_training_data", "module": "Capless.WellScoped.Basic", "rc": 0, "lines": 7, "seconds": 6.06, "end": "2026-12-19T03:40:49Z"}
+{"mode": "training_data", "module": "Capless.Basic", "rc": 0, "lines": 57, "seconds": 8.65, "end": "2026-12-19T03:40:58Z"}
+{"mode": "training_data", "module": "Capless", "rc": 0, "lines": 0, "seconds": 10.03, "end": "2026-12-19T03:40:59Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Basic", "rc": 0, "lines": 0, "seconds": 10.1, "end": "2026-12-19T03:40:59Z"}
+{"mode": "training_data", "module": "Capless.CaptureSet", "rc": 0, "lines": 107, "seconds": 11.79, "end": "2026-12-19T03:41:01Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Dealias", "rc": 0, "lines": 18, "seconds": 4.42, "end": "2026-12-19T03:41:02Z"}
+{"mode": "training_data", "module": "Capless.Context", "rc": 0, "lines": 142, "seconds": 13.49, "end": "2026-12-19T03:41:03Z"}
+{"mode": "training_data", "module": "Capless.Narrowing", "rc": 0, "lines": 0, "seconds": 5.56, "end": "2026-12-19T03:41:08Z"}
+{"mode": "training_data", "module": "Capless.Narrowing.Subtyping", "rc": 0, "lines": 18, "seconds": 5.86, "end": "2026-12-19T03:41:09Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Context", "rc": 0, "lines": 538, "seconds": 20.65, "end": "2026-12-19T03:41:10Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Lookup", "rc": 0, "lines": 185, "seconds": 12.21, "end": "2026-12-19T03:41:11Z"}
+{"mode": "training_data", "module": "Capless.Narrowing.Typing", "rc": 0, "lines": 15, "seconds": 4.03, "end": "2026-12-19T03:41:13Z"}
+{"mode": "training_data", "module": "Capless.Narrowing.TypedCont", "rc": 0, "lines": 36, "seconds": 5.39, "end": "2026-12-19T03:41:13Z"}
+{"mode": "training_data", "module": "Capless.Reduction", "rc": 0, "lines": 0, "seconds": 3.68, "end": "2026-12-19T03:41:14Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Basic", "rc": 0, "lines": 308, "seconds": 7.3, "end": "2026-12-19T03:41:19Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "lines": 69, "seconds": 8.3, "end": "2026-12-19T03:41:21Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "lines": 69, "seconds": 5.6, "end": "2026-12-19T03:41:24Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "lines": 111, "seconds": 13.03, "end": "2026-12-19T03:41:27Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "lines": 342, "seconds": 16.1, "end": "2026-12-19T03:41:29Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "lines": 29, "seconds": 5.64, "end": "2026-12-19T03:41:32Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "lines": 335, "seconds": 12.91, "end": "2026-12-19T03:41:34Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Term.Typing", "rc": 0, "lines": 119, "seconds": 14.75, "end": "2026-12-19T03:41:39Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "lines": 338, "seconds": 12.2, "end": "2026-12-19T03:41:42Z"}
+{"mode": "training_data", "module": "Capless.Soundness.Preservation", "rc": 0, "lines": 406, "seconds": 14.36, "end": "2026-12-19T03:41:48Z"}
+{"mode": "training_data", "module": "Capless.Store", "rc": 0, "lines": 6, "seconds": 6.89, "end": "2026-12-19T03:41:48Z"}
+{"mode": "training_data", "module": "Capless.Renaming.Type.Typing", "rc": 0, "lines": 109, "seconds": 16.39, "end": "2026-12-19T03:41:49Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Typing", "rc": 0, "lines": 1851, "seconds": 56.34, "end": "2026-12-19T03:41:57Z"}
+{"mode": "training_data", "module": "Capless.Subcapturing", "rc": 0, "lines": 0, "seconds": 9.39, "end": "2026-12-19T03:41:58Z"}
+{"mode": "training_data", "module": "Capless.Subcapturing.Basic", "rc": 0, "lines": 15, "seconds": 9.26, "end": "2026-12-19T03:41:58Z"}
+{"mode": "training_data", "module": "Capless.Inversion.Subtyping", "rc": 0, "lines": 2607, "seconds": 64.49, "end": "2026-12-19T03:42:04Z"}
+{"mode": "training_data", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "lines": 32, "seconds": 9.81, "end": "2026-12-19T03:42:07Z"}
+{"mode": "training_data", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "lines": 37, "seconds": 6.95, "end": "2026-12-19T03:42:11Z"}
+{"mode": "training_data", "module": "Capless.Subst.Capture.Typing", "rc": 0, "lines": 146, "seconds": 13.54, "end": "2026-12-19T03:42:11Z"}
+{"mode": "training_data", "module": "Capless.Subst.Basic", "rc": 0, "lines": 861, "seconds": 23.48, "end": "2026-12-19T03:42:12Z"}
+{"mode": "training_data", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "lines": 346, "seconds": 17.19, "end": "2026-12-19T03:42:15Z"}
+{"mode": "training_data", "module": "Capless.Soundness.Progress", "rc": 0, "lines": 306, "seconds": 40.65, "end": "2026-12-19T03:42:20Z"}
+{"mode": "training_data", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "lines": 29, "seconds": 9.55, "end": "2026-12-19T03:42:21Z"}
+{"mode": "training_data", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "lines": 339, "seconds": 14.65, "end": "2026-12-19T03:42:22Z"}
+{"mode": "training_data", "module": "Capless.Subst.Term.Typing", "rc": 0, "lines": 137, "seconds": 14.5, "end": "2026-12-19T03:42:25Z"}
+{"mode": "training_data", "module": "Capless.Tactics", "rc": 0, "lines": 0, "seconds": 3.45, "end": "2026-12-19T03:42:25Z"}
+{"mode": "training_data", "module": "Capless.Subst.Type.Typing", "rc": 0, "lines": 125, "seconds": 12.4, "end": "2026-12-19T03:42:27Z"}
+{"mode": "training_data", "module": "Capless.Subtyping", "rc": 0, "lines": 0, "seconds": 9.09, "end": "2026-12-19T03:42:29Z"}
+{"mode": "training_data", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "lines": 341, "seconds": 18.01, "end": "2026-12-19T03:42:30Z"}
+{"mode": "training_data", "module": "Capless.Subtyping.Basic", "rc": 0, "lines": 75, "seconds": 12.49, "end": "2026-12-19T03:42:33Z"}
+{"mode": "training_data", "module": "Capless.Type", "rc": 0, "lines": 0, "seconds": 10.19, "end": "2026-12-19T03:42:35Z"}
+{"mode": "training_data", "module": "Capless.Type.Core", "rc": 0, "lines": 0, "seconds": 11.14, "end": "2026-12-19T03:42:40Z"}
+{"mode": "training_data", "module": "Capless.Type.Renaming", "rc": 0, "lines": 0, "seconds": 10.59, "end": "2026-12-19T03:42:41Z"}
+{"mode": "training_data", "module": "Capless.Type.Basic", "rc": 0, "lines": 268, "seconds": 15.1, "end": "2026-12-19T03:42:42Z"}
+{"mode": "training_data", "module": "Capless.Type.Simp", "rc": 0, "lines": 10, "seconds": 9.2, "end": "2026-12-19T03:42:43Z"}
+{"mode": "training_data", "module": "Capless.Type.Value", "rc": 0, "lines": 0, "seconds": 7.55, "end": "2026-12-19T03:42:43Z"}
+{"mode": "training_data", "module": "Capless.Term", "rc": 0, "lines": 448, "seconds": 19.4, "end": "2026-12-19T03:42:45Z"}
+{"mode": "training_data", "module": "Capless.Typing", "rc": 0, "lines": 0, "seconds": 10.11, "end": "2026-12-19T03:42:50Z"}
+{"mode": "training_data", "module": "Capless.Weakening.IsValue", "rc": 0, "lines": 27, "seconds": 10.95, "end": "2026-12-19T03:42:54Z"}
+{"mode": "training_data", "module": "Capless.Weakening.Basic", "rc": 0, "lines": 74, "seconds": 11.86, "end": "2026-12-19T03:42:54Z"}
+{"mode": "training_data", "module": "Capless.Weakening.Subcapturing", "rc": 0, "lines": 3, "seconds": 10.24, "end": "2026-12-19T03:42:55Z"}
+{"mode": "training_data", "module": "Capless.Typing.Basic", "rc": 0, "lines": 222, "seconds": 15.95, "end": "2026-12-19T03:42:57Z"}
+{"mode": "training_data", "module": "Capless.Weakening.Subtyping", "rc": 0, "lines": 67, "seconds": 7.19, "end": "2026-12-19T03:42:57Z"}
+{"mode": "training_data", "module": "Capless.Typing.Boundary", "rc": 0, "lines": 351, "seconds": 17.15, "end": "2026-12-19T03:42:59Z"}
+{"mode": "training_data", "module": "Capless.Weakening.TypedCont", "rc": 0, "lines": 0, "seconds": 8.25, "end": "2026-12-19T03:43:02Z"}
+{"mode": "training_data", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "lines": 107, "seconds": 10.05, "end": "2026-12-19T03:43:04Z"}
+{"mode": "training_data", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "lines": 223, "seconds": 12.72, "end": "2026-12-19T03:43:08Z"}
+{"mode": "training_data", "module": "Capless.Weakening.Typing", "rc": 0, "lines": 28, "seconds": 10.46, "end": "2026-12-19T03:43:08Z"}
+{"mode": "training_data", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "lines": 100, "seconds": 11.26, "end": "2026-12-19T03:43:08Z"}
+{"mode": "training_data", "module": "Capless.WellScoped.Basic", "rc": 0, "lines": 139, "seconds": 9.71, "end": "2026-12-19T03:43:09Z"}
+{"mode": "premises", "module": "Capless.Basic", "rc": 0, "lines": 14, "seconds": 10.38, "end": "2026-12-19T03:43:20Z"}
+{"mode": "premises", "module": "Capless.CaptureSet", "rc": 0, "lines": 67, "seconds": 12.22, "end": "2026-12-19T03:43:21Z"}
+{"mode": "premises", "module": "Capless.Inversion.Basic", "rc": 0, "lines": 6, "seconds": 12.23, "end": "2026-12-19T03:43:21Z"}
+{"mode": "premises", "module": "Capless.Context", "rc": 0, "lines": 145, "seconds": 12.23, "end": "2026-12-19T03:43:21Z"}
+{"mode": "premises", "module": "Capless", "rc": 0, "lines": 0, "seconds": 12.37, "end": "2026-12-19T03:43:22Z"}
+{"mode": "premises", "module": "Capless.Inversion.Context", "rc": 0, "lines": 44, "seconds": 12.58, "end": "2026-12-19T03:43:22Z"}
+{"mode": "premises", "module": "Capless.Inversion.Dealias", "rc": 0, "lines": 1, "seconds": 10.58, "end": "2026-12-19T03:43:30Z"}
+{"mode": "premises", "module": "Capless.Narrowing", "rc": 0, "lines": 0, "seconds": 12.55, "end": "2026-12-19T03:43:34Z"}
+{"mode": "premises", "module": "Capless.Inversion.Lookup", "rc": 0, "lines": 6, "seconds": 12.8, "end": "2026-12-19T03:43:34Z"}
+{"mode": "premises", "module": "Capless.Inversion.Subtyping", "rc": 0, "lines": 52, "seconds": 12.8, "end": "2026-12-19T03:43:34Z"}
+{"mode": "premises", "module": "Capless.Narrowing.Subtyping", "rc": 0, "lines": 3, "seconds": 12.55, "end": "2026-12-19T03:43:34Z"}
+{"mode": "premises", "module": "Capless.Inversion.Typing", "rc": 0, "lines": 49, "seconds": 13.2, "end": "2026-12-19T03:43:35Z"}
+{"mode": "premises", "module": "Capless.Narrowing.TypedCont", "rc": 0, "lines": 1, "seconds": 7.14, "end": "2026-12-19T03:43:37Z"}
+{"mode": "premises", "module": "Capless.Narrowing.Typing", "rc": 0, "lines": 3, "seconds": 15.8, "end": "2026-12-19T03:43:50Z"}
+{"mode": "premises", "module": "Capless.Reduction", "rc": 0, "lines": 16, "seconds": 16.25, "end": "2026-12-19T03:43:50Z"}
+{"mode": "premises", "module": "Capless.Renaming.Basic", "rc": 0, "lines": 33, "seconds": 16.35, "end": "2026-12-19T03:43:51Z"}
+{"mode": "premises", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "lines": 7, "seconds": 16.09, "end": "2026-12-19T03:43:51Z"}
+{"mode": "premises", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "lines": 2, "seconds": 16.5, "end": "2026-12-19T03:43:51Z"}
+{"mode": "premises", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "lines": 1, "seconds": 16.2, "end": "2026-12-19T03:43:53Z"}
+{"mode": "premises", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "lines": 2, "seconds": 15.89, "end": "2026-12-19T03:44:06Z"}
+{"mode": "premises", "module": "Capless.Renaming.Term.Typing", "rc": 0, "lines": 1, "seconds": 16.55, "end": "2026-12-19T03:44:07Z"}
+{"mode": "premises", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 17.15, "end": "2026-12-19T03:44:08Z"}
+{"mode": "premises", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 16.94, "end": "2026-12-19T03:44:08Z"}
+{"mode": "premises", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 17.0, "end": "2026-12-19T03:44:08Z"}
+{"mode": "premises", "module": "Capless.Renaming.Type.Typing", "rc": 0, "lines": 1, "seconds": 16.0, "end": "2026-12-19T03:44:09Z"}
+{"mode": "premises", "module": "Capless.Soundness.Preservation", "rc": 0, "lines": 9, "seconds": 15.4, "end": "2026-12-19T03:44:21Z"}
+{"mode": "premises", "module": "Capless.Soundness.Progress", "rc": 0, "lines": 10, "seconds": 16.34, "end": "2026-12-19T03:44:23Z"}
+{"mode": "premises", "module": "Capless.Subcapturing", "rc": 0, "lines": 17, "seconds": 17.15, "end": "2026-12-19T03:44:25Z"}
+{"mode": "premises", "module": "Capless.Subcapturing.Basic", "rc": 0, "lines": 2, "seconds": 17.05, "end": "2026-12-19T03:44:25Z"}
+{"mode": "premises", "module": "Capless.Store", "rc": 0, "lines": 163, "seconds": 17.4, "end": "2026-12-19T03:44:25Z"}
+{"mode": "premises", "module": "Capless.Subst.Basic", "rc": 0, "lines": 42, "seconds": 16.95, "end": "2026-12-19T03:44:26Z"}
+{"mode": "premises", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "lines": 1, "seconds": 10.55, "end": "2026-12-19T03:44:32Z"}
+{"mode": "premises", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "lines": 8, "seconds": 17.4, "end": "2026-12-19T03:44:41Z"}
+{"mode": "premises", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "lines": 1, "seconds": 17.84, "end": "2026-12-19T03:44:43Z"}
+{"mode": "premises", "module": "Capless.Subst.Capture.Typing", "rc": 0, "lines": 4, "seconds": 18.3, "end": "2026-12-19T03:44:43Z"}
+{"mode": "premises", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 18.4, "end": "2026-12-19T03:44:43Z"}
+{"mode": "premises", "module": "Capless.Subst.Term.Typing", "rc": 0, "lines": 2, "seconds": 17.4, "end": "2026-12-19T03:44:44Z"}
+{"mode": "premises", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 13.69, "end": "2026-12-19T03:44:45Z"}
+{"mode": "premises", "module": "Capless.Tactics", "rc": 0, "lines": 4, "seconds": 5.6, "end": "2026-12-19T03:44:49Z"}
+{"mode": "premises", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 15.05, "end": "2026-12-19T03:44:56Z"}
+{"mode": "premises", "module": "Capless.Subst.Type.Typing", "rc": 0, "lines": 2, "seconds": 16.75, "end": "2026-12-19T03:44:59Z"}
+{"mode": "premises", "module": "Capless.Subtyping", "rc": 0, "lines": 40, "seconds": 16.55, "end": "2026-12-19T03:45:00Z"}
+{"mode": "premises", "module": "Capless.Subtyping.Basic", "rc": 0, "lines": 9, "seconds": 17.05, "end": "2026-12-19T03:45:00Z"}
+{"mode": "premises", "module": "Capless.Term", "rc": 0, "lines": 84, "seconds": 17.4, "end": "2026-12-19T03:45:03Z"}
+{"mode": "premises", "module": "Capless.Type", "rc": 0, "lines": 0, "seconds": 15.89, "end": "2026-12-19T03:45:05Z"}
+{"mode": "premises", "module": "Capless.Type.Basic", "rc": 0, "lines": 79, "seconds": 14.6, "end": "2026-12-19T03:45:10Z"}
+{"mode": "premises", "module": "Capless.Type.Core", "rc": 0, "lines": 55, "seconds": 16.5, "end": "2026-12-19T03:45:16Z"}
+{"mode": "premises", "module": "Capless.Type.Renaming", "rc": 0, "lines": 35, "seconds": 16.65, "end": "2026-12-19T03:45:16Z"}
+{"mode": "premises", "module": "Capless.Type.Simp", "rc": 0, "lines": 10, "seconds": 16.05, "end": "2026-12-19T03:45:16Z"}
+{"mode": "premises", "module": "Capless.Type.Value", "rc": 0, "lines": 9, "seconds": 16.7, "end": "2026-12-19T03:45:20Z"}
+{"mode": "premises", "module": "Capless.Typing", "rc": 0, "lines": 36, "seconds": 16.89, "end": "2026-12-19T03:45:22Z"}
+{"mode": "premises", "module": "Capless.Typing.Basic", "rc": 0, "lines": 7, "seconds": 15.04, "end": "2026-12-19T03:45:26Z"}
+{"mode": "premises", "module": "Capless.Weakening.IsValue", "rc": 0, "lines": 3, "seconds": 17.05, "end": "2026-12-19T03:45:34Z"}
+{"mode": "premises", "module": "Capless.Weakening.Basic", "rc": 0, "lines": 13, "seconds": 17.29, "end": "2026-12-19T03:45:34Z"}
+{"mode": "premises", "module": "Capless.Typing.Boundary", "rc": 0, "lines": 14, "seconds": 18.64, "end": "2026-12-19T03:45:35Z"}
+{"mode": "premises", "module": "Capless.Weakening.Subcapturing", "rc": 0, "lines": 3, "seconds": 18.99, "end": "2026-12-19T03:45:39Z"}
+{"mode": "premises", "module": "Capless.Weakening.Subtyping", "rc": 0, "lines": 15, "seconds": 17.15, "end": "2026-12-19T03:45:39Z"}
+{"mode": "premises", "module": "Capless.Weakening.TypedCont", "rc": 0, "lines": 0, "seconds": 15.6, "end": "2026-12-19T03:45:41Z"}
+{"mode": "premises", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "lines": 11, "seconds": 14.7, "end": "2026-12-19T03:45:48Z"}
+{"mode": "premises", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "lines": 9, "seconds": 15.15, "end": "2026-12-19T03:45:49Z"}
+{"mode": "premises", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "lines": 6, "seconds": 14.45, "end": "2026-12-19T03:45:49Z"}
+{"mode": "premises", "module": "Capless.Weakening.Typing", "rc": 0, "lines": 12, "seconds": 11.79, "end": "2026-12-19T03:45:50Z"}
+{"mode": "premises", "module": "Capless.WellScoped.Basic", "rc": 0, "lines": 7, "seconds": 11.06, "end": "2026-12-19T03:45:50Z"}
+{"mode": "declarations", "module": "Capless.Basic", "rc": 0, "lines": 14, "seconds": 8.9, "end": "2026-12-19T03:45:59Z"}
+{"mode": "declarations", "module": "Capless", "rc": 0, "lines": 0, "seconds": 10.0, "end": "2026-12-19T03:46:00Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Basic", "rc": 0, "lines": 11, "seconds": 10.55, "end": "2026-12-19T03:46:01Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Context", "rc": 0, "lines": 44, "seconds": 10.55, "end": "2026-12-19T03:46:01Z"}
+{"mode": "declarations", "module": "Capless.CaptureSet", "rc": 0, "lines": 84, "seconds": 10.61, "end": "2026-12-19T03:46:01Z"}
+{"mode": "declarations", "module": "Capless.Context", "rc": 0, "lines": 192, "seconds": 10.75, "end": "2026-12-19T03:46:01Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Dealias", "rc": 0, "lines": 1, "seconds": 8.89, "end": "2026-12-19T03:46:08Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Lookup", "rc": 0, "lines": 6, "seconds": 17.39, "end": "2026-12-19T03:46:18Z"}
+{"mode": "declarations", "module": "Capless.Narrowing", "rc": 0, "lines": 0, "seconds": 17.59, "end": "2026-12-19T03:46:19Z"}
+{"mode": "declarations", "module": "Capless.Narrowing.Subtyping", "rc": 0, "lines": 3, "seconds": 17.64, "end": "2026-12-19T03:46:19Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Typing", "rc": 0, "lines": 49, "seconds": 17.98, "end": "2026-12-19T03:46:19Z"}
+{"mode": "declarations", "module": "Capless.Inversion.Subtyping", "rc": 0, "lines": 52, "seconds": 18.73, "end": "2026-12-19T03:46:20Z"}
+{"mode": "declarations", "module": "Capless.Narrowing.TypedCont", "rc": 0, "lines": 1, "seconds": 12.89, "end": "2026-12-19T03:46:21Z"}
+{"mode": "declarations", "module": "Capless.Narrowing.Typing", "rc": 0, "lines": 3, "seconds": 18.2, "end": "2026-12-19T03:46:36Z"}
+{"mode": "declarations", "module": "Capless.Reduction", "rc": 0, "lines": 19, "seconds": 19.29, "end": "2026-12-19T03:46:38Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Basic", "rc": 0, "lines": 48, "seconds": 19.1, "end": "2026-12-19T03:46:38Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "lines": 2, "seconds": 19.04, "end": "2026-12-19T03:46:38Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "lines": 7, "seconds": 18.9, "end": "2026-12-19T03:46:39Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "lines": 1, "seconds": 17.9, "end": "2026-12-19T03:46:39Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "lines": 2, "seconds": 18.6, "end": "2026-12-19T03:46:55Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 20.56, "end": "2026-12-19T03:46:59Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 21.0, "end": "2026-12-19T03:46:59Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Term.Typing", "rc": 0, "lines": 1, "seconds": 21.45, "end": "2026-12-19T03:46:59Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 21.0, "end": "2026-12-19T03:47:00Z"}
+{"mode": "declarations", "module": "Capless.Renaming.Type.Typing", "rc": 0, "lines": 1, "seconds": 20.8, "end": "2026-12-19T03:47:00Z"}
+{"mode": "declarations", "module": "Capless.Soundness.Preservation", "rc": 0, "lines": 12, "seconds": 13.66, "end": "2026-12-19T03:47:08Z"}
+{"mode": "declarations", "module": "Capless.Soundness.Progress", "rc": 0, "lines": 13, "seconds": 13.76, "end": "2026-12-19T03:47:12Z"}
+{"mode": "declarations", "module": "Capless.Subcapturing", "rc": 0, "lines": 22, "seconds": 13.21, "end": "2026-12-19T03:47:13Z"}
+{"mode": "declarations", "module": "Capless.Subcapturing.Basic", "rc": 0, "lines": 2, "seconds": 13.41, "end": "2026-12-19T03:47:13Z"}
+{"mode": "declarations", "module": "Capless.Subst.Basic", "rc": 0, "lines": 57, "seconds": 13.71, "end": "2026-12-19T03:47:14Z"}
+{"mode": "declarations", "module": "Capless.Store", "rc": 0, "lines": 242, "seconds": 15.05, "end": "2026-12-19T03:47:14Z"}
+{"mode": "declarations", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "lines": 1, "seconds": 8.08, "end": "2026-12-19T03:47:16Z"}
+{"mode": "declarations", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "lines": 8, "seconds": 12.05, "end": "2026-12-19T03:47:25Z"}
+{"mode": "declarations", "module": "Capless.Subst.Capture.Typing", "rc": 0, "lines": 4, "seconds": 11.9, "end": "2026-12-19T03:47:25Z"}
+{"mode": "declarations", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "lines": 1, "seconds": 11.81, "end": "2026-12-19T03:47:25Z"}
+{"mode": "declarations", "module": "Capless.Subst.Term.Typing", "rc": 0, "lines": 2, "seconds": 11.32, "end": "2026-12-19T03:47:25Z"}
+{"mode": "declarations", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "lines": 7, "seconds": 12.14, "end": "2026-12-19T03:47:26Z"}
+{"mode": "declarations", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "lines": 1, "seconds": 9.65, "end": "2026-12-19T03:47:26Z"}
+{"mode": "declarations", "module": "Capless.Tactics", "rc": 0, "lines": 4, "seconds": 4.2, "end": "2026-12-19T03:47:30Z"}
+{"mode": "declarations", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "lines": 7, "seconds": 10.74, "end": "2026-12-19T03:47:35Z"}
+{"mode": "declarations", "module": "Capless.Subst.Type.Typing", "rc": 0, "lines": 2, "seconds": 10.69, "end": "2026-12-19T03:47:35Z"}
+{"mode": "declarations", "module": "Capless.Subtyping.Basic", "rc": 0, "lines": 9, "seconds": 11.07, "end": "2026-12-19T03:47:36Z"}
+{"mode": "declarations", "module": "Capless.Subtyping", "rc": 0, "lines": 58, "seconds": 11.65, "end": "2026-12-19T03:47:37Z"}
+{"mode": "declarations", "module": "Capless.Term", "rc": 0, "lines": 110, "seconds": 10.84, "end": "2026-12-19T03:47:37Z"}
+{"mode": "declarations", "module": "Capless.Type", "rc": 0, "lines": 0, "seconds": 10.25, "end": "2026-12-19T03:47:40Z"}
+{"mode": "declarations", "module": "Capless.Type.Basic", "rc": 0, "lines": 79, "seconds": 11.45, "end": "2026-12-19T03:47:47Z"}
+{"mode": "declarations", "module": "Capless.Type.Core", "rc": 0, "lines": 101, "seconds": 11.95, "end": "2026-12-19T03:47:47Z"}
+{"mode": "declarations", "module": "Capless.Type.Renaming", "rc": 0, "lines": 35, "seconds": 11.3, "end": "2026-12-19T03:47:48Z"}
+{"mode": "declarations", "module": "Capless.Type.Simp", "rc": 0, "lines": 10, "seconds": 11.43, "end": "2026-12-19T03:47:48Z"}
+{"mode": "declarations", "module": "Capless.Type.Value", "rc": 0, "lines": 18, "seconds": 11.4, "end": "2026-12-19T03:47:48Z"}
+{"mode": "declarations", "module": "Capless.Typing", "rc": 0, "lines": 41, "seconds": 10.29, "end": "2026-12-19T03:47:51Z"}
+{"mode": "declarations", "module": "Capless.Typing.Basic", "rc": 0, "lines": 7, "seconds": 12.0, "end": "2026-12-19T03:47:59Z"}
+{"mode": "declarations", "module": "Capless.Typing.Boundary", "rc": 0, "lines": 14, "seconds": 12.05, "end": "2026-12-19T03:47:59Z"}
+{"mode": "declarations", "module": "Capless.Weakening.Basic", "rc": 0, "lines": 13, "seconds": 12.1, "end": "2026-12-19T03:48:00Z"}
+{"mode": "declarations", "module": "Capless.Weakening.IsValue", "rc": 0, "lines": 3, "seconds": 12.25, "end": "2026-12-19T03:48:00Z"}
+{"mode": "declarations", "module": "Capless.Weakening.Subcapturing", "rc": 0, "lines": 3, "seconds": 12.25, "end": "2026-12-19T03:48:01Z"}
+{"mode": "declarations", "module": "Capless.Weakening.Subtyping", "rc": 0, "lines": 15, "seconds": 11.15, "end": "2026-12-19T03:48:02Z"}
+{"mode": "declarations", "module": "Capless.Weakening.TypedCont", "rc": 0, "lines": 0, "seconds": 11.96, "end": "2026-12-19T03:48:11Z"}
+{"mode": "declarations", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "lines": 9, "seconds": 12.9, "end": "2026-12-19T03:48:12Z"}
+{"mode": "declarations", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "lines": 11, "seconds": 12.76, "end": "2026-12-19T03:48:13Z"}
+{"mode": "declarations", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "lines": 6, "seconds": 12.68, "end": "2026-12-19T03:48:13Z"}
+{"mode": "declarations", "module": "Capless.Weakening.Typing", "rc": 0, "lines": 12, "seconds": 12.42, "end": "2026-12-19T03:48:13Z"}
+{"mode": "declarations", "module": "Capless.WellScoped.Basic", "rc": 0, "lines": 7, "seconds": 11.58, "end": "2026-12-19T03:48:13Z"}
+{"mode": "imports", "module": "Capless.Basic", "rc": 0, "lines": 1497, "seconds": 10.74, "end": "2026-12-19T03:48:24Z"}
+{"mode": "imports", "module": "Capless.Inversion.Basic", "rc": 0, "lines": 1951, "seconds": 12.81, "end": "2026-12-19T03:48:26Z"}
+{"mode": "imports", "module": "Capless.CaptureSet", "rc": 0, "lines": 1943, "seconds": 12.91, "end": "2026-12-19T03:48:26Z"}
+{"mode": "imports", "module": "Capless.Inversion.Context", "rc": 0, "lines": 1956, "seconds": 12.91, "end": "2026-12-19T03:48:26Z"}
+{"mode": "imports", "module": "Capless.Context", "rc": 0, "lines": 1950, "seconds": 13.07, "end": "2026-12-19T03:48:26Z"}
+{"mode": "imports", "module": "Capless", "rc": 0, "lines": 2004, "seconds": 13.32, "end": "2026-12-19T03:48:27Z"}
+{"mode": "imports", "module": "Capless.Inversion.Dealias", "rc": 0, "lines": 1958, "seconds": 7.48, "end": "2026-12-19T03:48:31Z"}
+{"mode": "imports", "module": "Capless.Inversion.Lookup", "rc": 0, "lines": 1991, "seconds": 11.91, "end": "2026-12-19T03:48:38Z"}
+{"mode": "imports", "module": "Capless.Narrowing", "rc": 0, "lines": 1986, "seconds": 11.81, "end": "2026-12-19T03:48:38Z"}
+{"mode": "imports", "module": "Capless.Inversion.Typing", "rc": 0, "lines": 1990, "seconds": 12.01, "end": "2026-12-19T03:48:38Z"}
+{"mode": "imports", "module": "Capless.Narrowing.Subtyping", "rc": 0, "lines": 1980, "seconds": 11.85, "end": "2026-12-19T03:48:38Z"}
+{"mode": "imports", "module": "Capless.Inversion.Subtyping", "rc": 0, "lines": 1988, "seconds": 12.31, "end": "2026-12-19T03:48:38Z"}
+{"mode": "imports", "module": "Capless.Narrowing.TypedCont", "rc": 0, "lines": 1984, "seconds": 11.25, "end": "2026-12-19T03:48:43Z"}
+{"mode": "imports", "module": "Capless.Narrowing.Typing", "rc": 0, "lines": 1983, "seconds": 12.4, "end": "2026-12-19T03:48:50Z"}
+{"mode": "imports", "module": "Capless.Reduction", "rc": 0, "lines": 1956, "seconds": 12.71, "end": "2026-12-19T03:48:51Z"}
+{"mode": "imports", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "lines": 1957, "seconds": 12.55, "end": "2026-12-19T03:48:51Z"}
+{"mode": "imports", "module": "Capless.Renaming.Basic", "rc": 0, "lines": 1955, "seconds": 12.9, "end": "2026-12-19T03:48:51Z"}
+{"mode": "imports", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "lines": 1956, "seconds": 12.86, "end": "2026-12-19T03:48:51Z"}
+{"mode": "imports", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "lines": 1958, "seconds": 10.99, "end": "2026-12-19T03:48:54Z"}
+{"mode": "imports", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "lines": 1956, "seconds": 11.65, "end": "2026-12-19T03:49:02Z"}
+{"mode": "imports", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "lines": 1957, "seconds": 12.3, "end": "2026-12-19T03:49:03Z"}
+{"mode": "imports", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "lines": 1956, "seconds": 12.74, "end": "2026-12-19T03:49:04Z"}
+{"mode": "imports", "module": "Capless.Renaming.Term.Typing", "rc": 0, "lines": 1958, "seconds": 12.83, "end": "2026-12-19T03:49:04Z"}
+{"mode": "imports", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "lines": 1957, "seconds": 12.78, "end": "2026-12-19T03:49:04Z"}
+{"mode": "imports", "module": "Capless.Renaming.Type.Typing", "rc": 0, "lines": 1958, "seconds": 11.65, "end": "2026-12-19T03:49:05Z"}
+{"mode": "imports", "module": "Capless.Soundness.Preservation", "rc": 0, "lines": 1999, "seconds": 12.55, "end": "2026-12-19T03:49:15Z"}
+{"mode": "imports", "module": "Capless.Soundness.Progress", "rc": 0, "lines": 1997, "seconds": 13.43, "end": "2026-12-19T03:49:17Z"}
+{"mode": "imports", "module": "Capless.Store", "rc": 0, "lines": 1955, "seconds": 13.2, "end": "2026-12-19T03:49:17Z"}
+{"mode": "imports", "module": "Capless.Subcapturing", "rc": 0, "lines": 1951, "seconds": 13.15, "end": "2026-12-19T03:49:17Z"}
+{"mode": "imports", "module": "Capless.Subcapturing.Basic", "rc": 0, "lines": 1952, "seconds": 13.15, "end": "2026-12-19T03:49:17Z"}
+{"mode": "imports", "module": "Capless.Subst.Basic", "rc": 0, "lines": 1973, "seconds": 12.45, "end": "2026-12-19T03:49:18Z"}
+{"mode": "imports", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "lines": 1974, "seconds": 10.55, "end": "2026-12-19T03:49:25Z"}
+{"mode": "imports", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "lines": 1975, "seconds": 10.01, "end": "2026-12-19T03:49:27Z"}
+{"mode": "imports", "module": "Capless.Subst.Capture.Typing", "rc": 0, "lines": 1976, "seconds": 9.95, "end": "2026-12-19T03:49:27Z"}
+{"mode": "imports", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "lines": 1974, "seconds": 10.05, "end": "2026-12-19T03:49:27Z"}
+{"mode": "imports", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "lines": 1975, "seconds": 9.9, "end": "2026-12-19T03:49:27Z"}
+{"mode": "imports", "module": "Capless.Subst.Term.Typing", "rc": 0, "lines": 1976, "seconds": 9.5, "end": "2026-12-19T03:49:27Z"}
+{"mode": "imports", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "lines": 1974, "seconds": 4.45, "end": "2026-12-19T03:49:30Z"}
+{"mode": "imports", "module": "Capless.Tactics", "rc": 0, "lines": 318, "seconds": 2.59, "end": "2026-12-19T03:49:30Z"}
+{"mode": "imports", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "lines": 1975, "seconds": 6.4, "end": "2026-12-19T03:49:33Z"}
+{"mode": "imports", "module": "Capless.Subst.Type.Typing", "rc": 0, "lines": 1976, "seconds": 6.8, "end": "2026-12-19T03:49:34Z"}
+{"mode": "imports", "module": "Capless.Subtyping.Basic", "rc": 0, "lines": 1954, "seconds": 7.4, "end": "2026-12-19T03:49:35Z"}
+{"mode": "imports", "module": "Capless.Subtyping", "rc": 0, "lines": 1952, "seconds": 7.5, "end": "2026-12-19T03:49:35Z"}
+{"mode": "imports", "module": "Capless.Term", "rc": 0, "lines": 1950, "seconds": 6.6, "end": "2026-12-19T03:49:36Z"}
+{"mode": "imports", "module": "Capless.Type", "rc": 0, "lines": 1949, "seconds": 6.45, "end": "2026-12-19T03:49:36Z"}
+{"mode": "imports", "module": "Capless.Type.Basic", "rc": 0, "lines": 1946, "seconds": 5.35, "end": "2026-12-19T03:49:38Z"}
+{"mode": "imports", "module": "Capless.Type.Core", "rc": 0, "lines": 1944, "seconds": 5.49, "end": "2026-12-19T03:49:39Z"}
+{"mode": "imports", "module": "Capless.Type.Renaming", "rc": 0, "lines": 1945, "seconds": 5.05, "end": "2026-12-19T03:49:40Z"}
+{"mode": "imports", "module": "Capless.Type.Simp", "rc": 0, "lines": 1946, "seconds": 5.09, "end": "2026-12-19T03:49:40Z"}
+{"mode": "imports", "module": "Capless.Type.Value", "rc": 0, "lines": 1945, "seconds": 8.6, "end": "2026-12-19T03:49:45Z"}
+{"mode": "imports", "module": "Capless.Typing", "rc": 0, "lines": 1954, "seconds": 8.71, "end": "2026-12-19T03:49:45Z"}
+{"mode": "imports", "module": "Capless.Typing.Boundary", "rc": 0, "lines": 1984, "seconds": 6.45, "end": "2026-12-19T03:49:46Z"}
+{"mode": "imports", "module": "Capless.Weakening.IsValue", "rc": 0, "lines": 1951, "seconds": 6.53, "end": "2026-12-19T03:49:46Z"}
+{"mode": "imports", "module": "Capless.Weakening.Basic", "rc": 0, "lines": 1956, "seconds": 6.58, "end": "2026-12-19T03:49:46Z"}
+{"mode": "imports", "module": "Capless.Typing.Basic", "rc": 0, "lines": 1957, "seconds": 7.59, "end": "2026-12-19T03:49:46Z"}
+{"mode": "imports", "module": "Capless.Weakening.Subcapturing", "rc": 0, "lines": 1963, "seconds": 5.54, "end": "2026-12-19T03:49:50Z"}
+{"mode": "imports", "module": "Capless.Weakening.Subtyping", "rc": 0, "lines": 1963, "seconds": 5.64, "end": "2026-12-19T03:49:51Z"}
+{"mode": "imports", "module": "Capless.Weakening.TypedCont", "rc": 0, "lines": 1973, "seconds": 9.56, "end": "2026-12-19T03:49:56Z"}
+{"mode": "imports", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "lines": 1970, "seconds": 9.95, "end": "2026-12-19T03:49:56Z"}
+{"mode": "imports", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "lines": 1970, "seconds": 10.51, "end": "2026-12-19T03:49:57Z"}
+{"mode": "imports", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "lines": 1970, "seconds": 10.96, "end": "2026-12-19T03:49:57Z"}
+{"mode": "imports", "module": "Capless.Weakening.Typing", "rc": 0, "lines": 1966, "seconds": 13.24, "end": "2026-12-19T03:50:04Z"}
+{"mode": "imports", "module": "Capless.WellScoped.Basic", "rc": 0, "lines": 1957, "seconds": 14.39, "end": "2026-12-19T03:50:05Z"}
+{"mode": "fallback", "module": "Capless.Basic", "rc": 0, "ok": true, "seconds": 26.73}
+{"mode": "fallback", "module": "Capless.Inversion.Context", "rc": 0, "ok": true, "seconds": 27.56}
+{"mode": "fallback", "module": "Capless.Inversion.Basic", "rc": 0, "ok": true, "seconds": 28.33}
+{"mode": "fallback", "module": "Capless", "rc": 0, "ok": true, "seconds": 28.64}
+{"mode": "fallback", "module": "Capless.Context", "rc": 0, "ok": true, "seconds": 29.19}
+{"mode": "fallback", "module": "Capless.CaptureSet", "rc": 0, "ok": true, "seconds": 29.29}
+{"mode": "fallback", "module": "Capless.Inversion.Dealias", "rc": 0, "ok": true, "seconds": 20.15}
+{"mode": "fallback", "module": "Capless.Inversion.Lookup", "rc": 0, "ok": true, "seconds": 23.18}
+{"mode": "fallback", "module": "Capless.Inversion.Subtyping", "rc": 0, "ok": true, "seconds": 24.51}
+{"mode": "fallback", "module": "Capless.Narrowing.Subtyping", "rc": 0, "ok": true, "seconds": 24.8}
+{"mode": "fallback", "module": "Capless.Narrowing", "rc": 0, "ok": true, "seconds": 25.05}
+{"mode": "fallback", "module": "Capless.Inversion.Typing", "rc": 0, "ok": true, "seconds": 26.3}
+{"mode": "fallback", "module": "Capless.Narrowing.TypedCont", "rc": 0, "ok": true, "seconds": 31.66}
+{"mode": "fallback", "module": "Capless.Narrowing.Typing", "rc": 0, "ok": true, "seconds": 29.9}
+{"mode": "fallback", "module": "Capless.Reduction", "rc": 0, "ok": true, "seconds": 29.64}
+{"mode": "fallback", "module": "Capless.Renaming.Capture.Subcapturing", "rc": 0, "ok": true, "seconds": 29.1}
+{"mode": "fallback", "module": "Capless.Renaming.Capture.Subtyping", "rc": 0, "ok": true, "seconds": 28.5}
+{"mode": "fallback", "module": "Capless.Renaming.Basic", "rc": 0, "ok": true, "seconds": 29.95}
+{"mode": "fallback", "module": "Capless.Renaming.Capture.Typing", "rc": 0, "ok": true, "seconds": 19.35}
+{"mode": "fallback", "module": "Capless.Renaming.Term.Subcapturing", "rc": 0, "ok": true, "seconds": 18.59}
+{"mode": "fallback", "module": "Capless.Renaming.Term.Subtyping", "rc": 0, "ok": true, "seconds": 18.9}
+{"mode": "fallback", "module": "Capless.Renaming.Term.Typing", "rc": 0, "ok": true, "seconds": 19.89}
+{"mode": "fallback", "module": "Capless.Renaming.Type.Subcapturing", "rc": 0, "ok": true, "seconds": 20.39}
+{"mode": "fallback", "module": "Capless.Renaming.Type.Subtyping", "rc": 0, "ok": true, "seconds": 20.29}
+{"mode": "fallback", "module": "Capless.Renaming.Type.Typing", "rc": 0, "ok": true, "seconds": 27.59}
+{"mode": "fallback", "module": "Capless.Soundness.Preservation", "rc": 0, "ok": true, "seconds": 30.06}
+{"mode": "fallback", "module": "Capless.Soundness.Progress", "rc": 0, "ok": true, "seconds": 31.65}
+{"mode": "fallback", "module": "Capless.Subcapturing.Basic", "rc": 0, "ok": true, "seconds": 31.3}
+{"mode": "fallback", "module": "Capless.Subcapturing", "rc": 0, "ok": true, "seconds": 32.84}
+{"mode": "fallback", "module": "Capless.Store", "rc": 0, "ok": true, "seconds": 33.95}
+{"mode": "fallback", "module": "Capless.Subst.Basic", "rc": 0, "ok": true, "seconds": 33.43}
+{"mode": "fallback", "module": "Capless.Subst.Capture.Subcapturing", "rc": 0, "ok": true, "seconds": 32.24}
+{"mode": "fallback", "module": "Capless.Subst.Capture.Subtyping", "rc": 0, "ok": true, "seconds": 33.6}
+{"mode": "fallback", "module": "Capless.Subst.Capture.Typing", "rc": 0, "ok": true, "seconds": 35.8}
+{"mode": "fallback", "module": "Capless.Subst.Term.Subcapturing", "rc": 0, "ok": true, "seconds": 35.95}
+{"mode": "fallback", "module": "Capless.Subst.Term.Subtyping", "rc": 0, "ok": true, "seconds": 38.1}
+{"mode": "fallback", "module": "Capless.Subst.Term.Typing", "rc": 0, "ok": true, "seconds": 52.59}
+{"mode": "fallback", "module": "Capless.Subst.Type.Subcapturing", "rc": 0, "ok": true, "seconds": 53.6}
+{"mode": "fallback", "module": "Capless.Subst.Type.Subtyping", "rc": 0, "ok": true, "seconds": 51.95}
+{"mode": "fallback", "module": "Capless.Subst.Type.Typing", "rc": 0, "ok": true, "seconds": 48.11}
+{"mode": "fallback", "module": "Capless.Subtyping.Basic", "rc": 0, "ok": true, "seconds": 45.09}
+{"mode": "fallback", "module": "Capless.Subtyping", "rc": 0, "ok": true, "seconds": 48.0}
+{"mode": "fallback", "module": "Capless.Tactics", "rc": 0, "ok": true, "seconds": 14.55}
+{"mode": "fallback", "module": "Capless.Term", "rc": 0, "ok": true, "seconds": 25.01}
+{"mode": "fallback", "module": "Capless.Type", "rc": 0, "ok": true, "seconds": 22.36}
+{"mode": "fallback", "module": "Capless.Type.Basic", "rc": 0, "ok": true, "seconds": 23.8}
+{"mode": "fallback", "module": "Capless.Type.Core", "rc": 0, "ok": true, "seconds": 23.51}
+{"mode": "fallback", "module": "Capless.Type.Renaming", "rc": 0, "ok": true, "seconds": 23.76}
+{"mode": "fallback", "module": "Capless.Type.Simp", "rc": 0, "ok": true, "seconds": 24.1}
+{"mode": "fallback", "module": "Capless.Type.Value", "rc": 0, "ok": true, "seconds": 19.84}
+{"mode": "fallback", "module": "Capless.Typing", "rc": 0, "ok": true, "seconds": 20.38}
+{"mode": "fallback", "module": "Capless.Typing.Basic", "rc": 0, "ok": true, "seconds": 19.09}
+{"mode": "fallback", "module": "Capless.Typing.Boundary", "rc": 0, "ok": true, "seconds": 19.65}
+{"mode": "fallback", "module": "Capless.Weakening.Basic", "rc": 0, "ok": true, "seconds": 19.25}
+{"mode": "fallback", "module": "Capless.Weakening.IsValue", "rc": 0, "ok": true, "seconds": 16.49}
+{"mode": "fallback", "module": "Capless.Weakening.Subcapturing", "rc": 0, "ok": true, "seconds": 16.25}
+{"mode": "fallback", "module": "Capless.Weakening.Subtyping", "rc": 0, "ok": true, "seconds": 16.22}
+{"mode": "fallback", "module": "Capless.Weakening.TypedCont", "rc": 0, "ok": true, "seconds": 17.0}
+{"mode": "fallback", "module": "Capless.Weakening.TypedCont.Capture", "rc": 0, "ok": true, "seconds": 16.3}
+{"mode": "fallback", "module": "Capless.Weakening.TypedCont.Term", "rc": 0, "ok": true, "seconds": 16.25}
+{"mode": "fallback", "module": "Capless.Weakening.TypedCont.Type", "rc": 0, "ok": true, "seconds": 15.46}
+{"mode": "fallback", "module": "Capless.Weakening.Typing", "rc": 0, "ok": true, "seconds": 11.96}
+{"mode": "fallback", "module": "Capless.WellScoped.Basic", "rc": 0, "ok": true, "seconds": 11.41}

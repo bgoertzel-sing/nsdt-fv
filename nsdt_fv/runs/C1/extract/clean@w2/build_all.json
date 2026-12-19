@@ -1,0 +1,21 @@
+{
+ "candidates": 128,
+ "rc": 1,
+ "seconds": 1.1,
+ "per_module_seconds": 397.9,
+ "failed_modules": [
+  "Clean.Examples.FemtoCairo.FemtoCairo",
+  "Clean.Examples.ToJson",
+  "Clean.Examples.Trace",
+  "Clean.Gadgets.BLAKE3.ApplyRounds",
+  "Clean.Gadgets.BLAKE3.Compress",
+  "Clean.Gadgets.BLAKE3.FinalizeChunk",
+  "Clean.Gadgets.TwoPowerLookup",
+  "Clean.Tables.BLAKE3.ProcessBlocksInductive",
+  "Clean.Tables.Fibonacci32",
+  "Clean.Tables.Fibonacci8",
+  "Clean",
+  "SourceSinkPath",
+  "backends.plonky3.tests.TraceGen"
+ ]
+}

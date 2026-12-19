@@ -1,0 +1,9 @@
+{
+ "candidates": 78,
+ "rc": 1,
+ "seconds": 0.1,
+ "per_module_seconds": 16.7,
+ "failed_modules": [
+  "DFrac"
+ ]
+}

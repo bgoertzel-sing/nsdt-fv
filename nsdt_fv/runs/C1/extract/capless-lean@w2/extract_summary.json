@@ -1,0 +1,82 @@
+{
+ "snapshot": "capless-lean@w2",
+ "n_modules_built": 63,
+ "n_source_files": 63,
+ "build_all": {
+  "candidates": 63,
+  "rc": 0,
+  "seconds": 3.5
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "22d51a8",
+   "wall_s": 107.7,
+   "modules": 63,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 63
+  },
+  "training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "22d51a8",
+   "wall_s": 139.9,
+   "modules": 63,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 63
+  },
+  "premises": {
+   "extractor": "toolkit",
+   "toolkit_commit": "22d51a8",
+   "wall_s": 161.3,
+   "modules": 63,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 63
+  },
+  "declarations": {
+   "extractor": "toolkit",
+   "toolkit_commit": "22d51a8",
+   "wall_s": 142.8,
+   "modules": 63,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 63
+  },
+  "imports": {
+   "extractor": "toolkit",
+   "toolkit_commit": "22d51a8",
+   "wall_s": 111.9,
+   "modules": 63,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 63
+  }
+ },
+ "mode_times": {
+  "full_proof_training_data": 107.7,
+  "training_data": 139.9,
+  "premises": 161.3,
+  "declarations": 142.8,
+  "imports": 111.9,
+  "fallback": 289.0
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 289.0,
+  "modules": 63,
+  "ok": 63,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T03:38:54Z",
+   "end": "2026-12-19T03:54:54Z",
+   "seconds": 960.1,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 960.1
+}

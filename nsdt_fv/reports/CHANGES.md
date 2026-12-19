@@ -178,3 +178,14 @@ Fixed in configs/S4.yaml and the code before any ranking result was seen; none w
   is byte-identical to 791589b (runs/C1prep/toy_unchanged.txt). schemas: to_benchmark_names / to_internal_names /
   validate_lean_obligation (stored Lean records use the benchmark's names for the five same-meaning fields, 5.3).
 - No change to the toy, the S results, the trainer (train/) or the evaluator (eval/ files other than the new c1prep.py).
+
+## C1
+
+- New: c1/ (pod-side build, toolkit, extraction, checker, queue and collect scripts; README), data/extract.py
+  (obligations from the extraction, 5.2 membership on extracted declarations, prefix redaction, the stream on C1-prep's
+  LeanStream), data/fallback_extract.lean (plan Appendix A), eval/c1.py (stream, guard on the real stream, data card,
+  T7), tests/test_C1.py, runs/C1/ (ids, hashes, counts and times; no proof text), reports/C1.md.
+- data/stream.py, data/holdout.py, data/schemas.py and the toy code are unchanged; the stream reuses LeanStream,
+  lean_obligation, benchmark_obligation (ISSUES 60 cut), merge_stages and resolve_statement_collisions as they are, and
+  the guard is LeanHoldoutGuard as committed at C1-prep.
+- No change to the trainer (train/) or the evaluator beyond the new eval/c1.py.
