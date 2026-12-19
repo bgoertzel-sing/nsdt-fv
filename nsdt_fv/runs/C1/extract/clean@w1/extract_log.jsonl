@@ -1,0 +1,492 @@
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Expression", "rc": 0, "lines": 0, "seconds": 6.95}
+{"mode": "full_proof_training_data", "module": "Clean", "rc": 0, "lines": 0, "seconds": 9.91}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Extensions", "rc": 0, "lines": 5, "seconds": 9.96}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Constant", "rc": 0, "lines": 2, "seconds": 10.26}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Basic", "rc": 0, "lines": 32, "seconds": 10.87}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Explicit", "rc": 0, "lines": 2, "seconds": 11.16}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Foundations", "rc": 0, "lines": 4, "seconds": 4.84}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Json", "rc": 0, "lines": 0, "seconds": 8.95}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Lookup", "rc": 0, "lines": 2, "seconds": 9.0}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "lines": 4, "seconds": 9.96}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.SimpGadget", "rc": 0, "lines": 4, "seconds": 2.13}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Operations", "rc": 0, "lines": 10, "seconds": 10.35}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Provable", "rc": 0, "lines": 47, "seconds": 12.05}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Loops", "rc": 0, "lines": 61, "seconds": 13.43}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Subcircuit", "rc": 0, "lines": 14, "seconds": 5.89}
+{"mode": "full_proof_training_data", "module": "Clean.Examples.AddOperations", "rc": 0, "lines": 1, "seconds": 5.19}
+{"mode": "full_proof_training_data", "module": "Clean.Examples.Add32Explicit", "rc": 0, "lines": 1, "seconds": 9.27}
+{"mode": "full_proof_training_data", "module": "Clean.Examples.ToJson", "rc": 0, "lines": 2, "seconds": 6.66}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "lines": 5, "seconds": 8.91}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "lines": 4, "seconds": 12.15}
+{"mode": "full_proof_training_data", "module": "Clean.Circuit.Theorems", "rc": 0, "lines": 58, "seconds": 19.39}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "lines": 5, "seconds": 7.97}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "lines": 4, "seconds": 12.12}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "lines": 0, "seconds": 13.59}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "lines": 5, "seconds": 20.46}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "lines": 3, "seconds": 8.28}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.And.And8", "rc": 0, "lines": 11, "seconds": 12.6}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.And.And64", "rc": 0, "lines": 6, "seconds": 18.07}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "lines": 6, "seconds": 13.41}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Bits", "rc": 0, "lines": 1, "seconds": 12.64}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Boolean", "rc": 0, "lines": 5, "seconds": 7.97}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "lines": 6, "seconds": 21.92}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "lines": 2, "seconds": 5.63}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "lines": 6, "seconds": 13.41}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Equality", "rc": 0, "lines": 11, "seconds": 7.94}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "lines": 6, "seconds": 8.65}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "lines": 3, "seconds": 12.3}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "lines": 12, "seconds": 5.63}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "lines": 7, "seconds": 10.3}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "lines": 7, "seconds": 7.08}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "lines": 6, "seconds": 14.48}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "lines": 10, "seconds": 13.66}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "lines": 6, "seconds": 13.81}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "lines": 6, "seconds": 11.98}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "lines": 6, "seconds": 8.04}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "lines": 7, "seconds": 15.44}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "lines": 7, "seconds": 6.0}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "lines": 6, "seconds": 18.39}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "lines": 7, "seconds": 7.93}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "lines": 6, "seconds": 7.26}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "lines": 6, "seconds": 8.14}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "lines": 7, "seconds": 9.92}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "lines": 7, "seconds": 10.03}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "lines": 6, "seconds": 7.85}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "lines": 2, "seconds": 7.56}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "lines": 1, "seconds": 8.43}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "lines": 6, "seconds": 16.33}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "lines": 7, "seconds": 12.26}
+{"mode": "full_proof_training_data", "module": "Clean.Specs.BLAKE3", "rc": 0, "lines": 26, "seconds": 10.16}
+{"mode": "full_proof_training_data", "module": "Clean.Specs.Keccak256", "rc": 0, "lines": 19, "seconds": 9.25}
+{"mode": "full_proof_training_data", "module": "Clean.Table.SimpTable", "rc": 0, "lines": 2, "seconds": 2.29}
+{"mode": "full_proof_training_data", "module": "Clean.Table.Basic", "rc": 0, "lines": 40, "seconds": 11.81}
+{"mode": "full_proof_training_data", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "lines": 7, "seconds": 17.87}
+{"mode": "full_proof_training_data", "module": "Clean.Table.Json", "rc": 0, "lines": 0, "seconds": 6.99}
+{"mode": "full_proof_training_data", "module": "Clean.Table.Theorems", "rc": 0, "lines": 8, "seconds": 10.49}
+{"mode": "full_proof_training_data", "module": "Clean.Table.WitnessGeneration", "rc": 0, "lines": 3, "seconds": 8.55}
+{"mode": "full_proof_training_data", "module": "Clean.Table.Inductive", "rc": 0, "lines": 8, "seconds": 19.23}
+{"mode": "full_proof_training_data", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "lines": 2, "seconds": 12.43}
+{"mode": "full_proof_training_data", "module": "Clean.Types.Byte", "rc": 0, "lines": 2, "seconds": 8.44}
+{"mode": "full_proof_training_data", "module": "Clean.Tables.KeccakInductive", "rc": 0, "lines": 5, "seconds": 10.5}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Bitwise", "rc": 0, "lines": 15, "seconds": 5.8}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Bits", "rc": 0, "lines": 16, "seconds": 10.15}
+{"mode": "full_proof_training_data", "module": "Clean.Tables.Fibonacci8", "rc": 0, "lines": 8, "seconds": 23.2}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Misc", "rc": 0, "lines": 4, "seconds": 3.15}
+{"mode": "full_proof_training_data", "module": "Clean.Types.U32", "rc": 0, "lines": 35, "seconds": 15.36}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Primes", "rc": 0, "lines": 3, "seconds": 3.8}
+{"mode": "full_proof_training_data", "module": "Clean.Tables.Fibonacci32", "rc": 0, "lines": 11, "seconds": 31.15}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Tactics", "rc": 0, "lines": 3, "seconds": 3.32}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Field", "rc": 0, "lines": 45, "seconds": 9.51}
+{"mode": "full_proof_training_data", "module": "Clean.Types.U64", "rc": 0, "lines": 35, "seconds": 24.29}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Vector", "rc": 0, "lines": 50, "seconds": 11.65}
+{"mode": "full_proof_training_data", "module": "Clean.Utils.Rotation", "rc": 0, "lines": 33, "seconds": 25.58, "end": "2026-12-19T03:27:09Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Expression", "rc": 0, "lines": 0, "seconds": 6.33, "end": "2026-12-19T03:27:16Z"}
+{"mode": "training_data", "module": "Clean", "rc": 0, "lines": 0, "seconds": 9.19, "end": "2026-12-19T03:27:18Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Extensions", "rc": 0, "lines": 1, "seconds": 9.24, "end": "2026-12-19T03:27:18Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Constant", "rc": 0, "lines": 3, "seconds": 9.54, "end": "2026-12-19T03:27:19Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Basic", "rc": 0, "lines": 0, "seconds": 10.09, "end": "2026-12-19T03:27:19Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Explicit", "rc": 0, "lines": 14, "seconds": 10.24, "end": "2026-12-19T03:27:19Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Foundations", "rc": 0, "lines": 14, "seconds": 4.79, "end": "2026-12-19T03:27:20Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Json", "rc": 0, "lines": 0, "seconds": 7.89, "end": "2026-12-19T03:27:26Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Lookup", "rc": 0, "lines": 0, "seconds": 8.2, "end": "2026-12-19T03:27:27Z"}
+{"mode": "training_data", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "lines": 19, "seconds": 9.0, "end": "2026-12-19T03:27:28Z"}
+{"mode": "training_data", "module": "Clean.Circuit.SimpGadget", "rc": 0, "lines": 0, "seconds": 1.94, "end": "2026-12-19T03:27:28Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Operations", "rc": 0, "lines": 21, "seconds": 9.86, "end": "2026-12-19T03:27:29Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Provable", "rc": 0, "lines": 94, "seconds": 11.58, "end": "2026-12-19T03:27:32Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Subcircuit", "rc": 0, "lines": 138, "seconds": 6.0, "end": "2026-12-19T03:27:33Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Loops", "rc": 0, "lines": 213, "seconds": 13.87, "end": "2026-12-19T03:27:33Z"}
+{"mode": "training_data", "module": "Clean.Examples.AddOperations", "rc": 0, "lines": 0, "seconds": 4.22, "end": "2026-12-19T03:27:34Z"}
+{"mode": "training_data", "module": "Clean.Examples.Add32Explicit", "rc": 0, "lines": 7, "seconds": 7.89, "end": "2026-12-19T03:27:36Z"}
+{"mode": "training_data", "module": "Clean.Examples.ToJson", "rc": 0, "lines": 0, "seconds": 4.88, "end": "2026-12-19T03:27:37Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "lines": 5, "seconds": 7.43, "end": "2026-12-19T03:27:40Z"}
+{"mode": "training_data", "module": "Clean.Circuit.Theorems", "rc": 0, "lines": 414, "seconds": 16.99, "end": "2026-12-19T03:27:45Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "lines": 4, "seconds": 9.84, "end": "2026-12-19T03:27:46Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "lines": 101, "seconds": 12.7, "end": "2026-12-19T03:27:46Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "lines": 49, "seconds": 10.14, "end": "2026-12-19T03:27:47Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "lines": 162, "seconds": 7.09, "end": "2026-12-19T03:27:47Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "lines": 0, "seconds": 5.1, "end": "2026-12-19T03:27:52Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "lines": 60, "seconds": 19.27, "end": "2026-12-19T03:27:52Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.And.And8", "rc": 0, "lines": 74, "seconds": 8.84, "end": "2026-12-19T03:27:55Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "lines": 30, "seconds": 9.64, "end": "2026-12-19T03:27:57Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Boolean", "rc": 0, "lines": 4, "seconds": 4.83, "end": "2026-12-19T03:27:57Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Bits", "rc": 0, "lines": 58, "seconds": 9.39, "end": "2026-12-19T03:28:01Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "lines": 16, "seconds": 4.28, "end": "2026-12-19T03:28:02Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.And.And64", "rc": 0, "lines": 44, "seconds": 20.98, "end": "2026-12-19T03:28:06Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "lines": 82, "seconds": 11.3, "end": "2026-12-19T03:28:06Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Equality", "rc": 0, "lines": 49, "seconds": 6.33, "end": "2026-12-19T03:28:08Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "lines": 48, "seconds": 8.39, "end": "2026-12-19T03:28:10Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "lines": 106, "seconds": 13.46, "end": "2026-12-19T03:28:10Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "lines": 20, "seconds": 5.33, "end": "2026-12-19T03:28:13Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "lines": 55, "seconds": 28.65, "end": "2026-12-19T03:28:15Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "lines": 19, "seconds": 6.6, "end": "2026-12-19T03:28:17Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "lines": 43, "seconds": 7.03, "end": "2026-12-19T03:28:17Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "lines": 20, "seconds": 11.3, "end": "2026-12-19T03:28:17Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "lines": 44, "seconds": 13.58, "end": "2026-12-19T03:28:20Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "lines": 3, "seconds": 7.09, "end": "2026-12-19T03:28:20Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "lines": 50, "seconds": 10.43, "end": "2026-12-19T03:28:27Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "lines": 18, "seconds": 10.56, "end": "2026-12-19T03:28:28Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "lines": 37, "seconds": 8.79, "end": "2026-12-19T03:28:28Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "lines": 25, "seconds": 14.25, "end": "2026-12-19T03:28:29Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "lines": 48, "seconds": 10.9, "end": "2026-12-19T03:28:31Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "lines": 53, "seconds": 6.56, "end": "2026-12-19T03:28:34Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "lines": 32, "seconds": 18.65, "end": "2026-12-19T03:28:36Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "lines": 63, "seconds": 8.29, "end": "2026-12-19T03:28:36Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "lines": 37, "seconds": 8.87, "end": "2026-12-19T03:28:37Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "lines": 48, "seconds": 9.66, "end": "2026-12-19T03:28:39Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "lines": 20, "seconds": 5.09, "end": "2026-12-19T03:28:41Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "lines": 29, "seconds": 5.09, "end": "2026-12-19T03:28:41Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "lines": 99, "seconds": 7.54, "end": "2026-12-19T03:28:42Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "lines": 34, "seconds": 9.05, "end": "2026-12-19T03:28:46Z"}
+{"mode": "training_data", "module": "Clean.Specs.BLAKE3", "rc": 0, "lines": 0, "seconds": 6.53, "end": "2026-12-19T03:28:47Z"}
+{"mode": "training_data", "module": "Clean.Specs.Keccak256", "rc": 0, "lines": 0, "seconds": 6.38, "end": "2026-12-19T03:28:47Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "lines": 93, "seconds": 17.06, "end": "2026-12-19T03:28:48Z"}
+{"mode": "training_data", "module": "Clean.Table.SimpTable", "rc": 0, "lines": 0, "seconds": 2.12, "end": "2026-12-19T03:28:49Z"}
+{"mode": "training_data", "module": "Clean.Table.Basic", "rc": 0, "lines": 13, "seconds": 9.64, "end": "2026-12-19T03:28:51Z"}
+{"mode": "training_data", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "lines": 30, "seconds": 14.03, "end": "2026-12-19T03:28:53Z"}
+{"mode": "training_data", "module": "Clean.Table.Json", "rc": 0, "lines": 0, "seconds": 5.68, "end": "2026-12-19T03:28:53Z"}
+{"mode": "training_data", "module": "Clean.Table.WitnessGeneration", "rc": 0, "lines": 0, "seconds": 4.64, "end": "2026-12-19T03:28:54Z"}
+{"mode": "training_data", "module": "Clean.Table.Theorems", "rc": 0, "lines": 65, "seconds": 6.69, "end": "2026-12-19T03:28:55Z"}
+{"mode": "training_data", "module": "Clean.Types.Byte", "rc": 0, "lines": 0, "seconds": 4.44, "end": "2026-12-19T03:28:59Z"}
+{"mode": "training_data", "module": "Clean.Tables.KeccakInductive", "rc": 0, "lines": 16, "seconds": 6.78, "end": "2026-12-19T03:29:01Z"}
+{"mode": "training_data", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "lines": 7, "seconds": 10.54, "end": "2026-12-19T03:29:03Z"}
+{"mode": "training_data", "module": "Clean.Table.Inductive", "rc": 0, "lines": 138, "seconds": 22.5, "end": "2026-12-19T03:29:09Z"}
+{"mode": "training_data", "module": "Clean.Types.U32", "rc": 0, "lines": 121, "seconds": 12.67, "end": "2026-12-19T03:29:12Z"}
+{"mode": "training_data", "module": "Clean.Utils.Bits", "rc": 0, "lines": 142, "seconds": 8.89, "end": "2026-12-19T03:29:12Z"}
+{"mode": "training_data", "module": "Clean.Utils.Bitwise", "rc": 0, "lines": 51, "seconds": 4.88, "end": "2026-12-19T03:29:14Z"}
+{"mode": "training_data", "module": "Clean.Tables.Fibonacci8", "rc": 0, "lines": 76, "seconds": 22.13, "end": "2026-12-19T03:29:15Z"}
+{"mode": "training_data", "module": "Clean.Utils.Misc", "rc": 0, "lines": 18, "seconds": 3.22, "end": "2026-12-19T03:29:15Z"}
+{"mode": "training_data", "module": "Clean.Utils.Primes", "rc": 0, "lines": 8, "seconds": 3.57, "end": "2026-12-19T03:29:17Z"}
+{"mode": "training_data", "module": "Clean.Utils.Tactics", "rc": 0, "lines": 0, "seconds": 2.47, "end": "2026-12-19T03:29:18Z"}
+{"mode": "training_data", "module": "Clean.Tables.Fibonacci32", "rc": 0, "lines": 60, "seconds": 27.36, "end": "2026-12-19T03:29:19Z"}
+{"mode": "training_data", "module": "Clean.Utils.Field", "rc": 0, "lines": 168, "seconds": 8.94, "end": "2026-12-19T03:29:21Z"}
+{"mode": "training_data", "module": "Clean.Types.U64", "rc": 0, "lines": 141, "seconds": 23.82, "end": "2026-12-19T03:29:25Z"}
+{"mode": "training_data", "module": "Clean.Utils.Vector", "rc": 0, "lines": 166, "seconds": 11.0, "end": "2026-12-19T03:29:28Z"}
+{"mode": "training_data", "module": "Clean.Utils.Rotation", "rc": 0, "lines": 470, "seconds": 28.53, "end": "2026-12-19T03:29:43Z"}
+{"mode": "premises", "module": "Clean.Circuit.Expression", "rc": 0, "lines": 42, "seconds": 6.47, "end": "2026-12-19T03:29:50Z"}
+{"mode": "premises", "module": "Clean.Circuit.Extensions", "rc": 0, "lines": 7, "seconds": 9.69, "end": "2026-12-19T03:29:53Z"}
+{"mode": "premises", "module": "Clean.Circuit.Basic", "rc": 0, "lines": 65, "seconds": 9.73, "end": "2026-12-19T03:29:53Z"}
+{"mode": "premises", "module": "Clean.Circuit.Constant", "rc": 0, "lines": 23, "seconds": 9.73, "end": "2026-12-19T03:29:53Z"}
+{"mode": "premises", "module": "Clean.Circuit.Explicit", "rc": 0, "lines": 33, "seconds": 9.73, "end": "2026-12-19T03:29:53Z"}
+{"mode": "premises", "module": "Clean", "rc": 0, "lines": 0, "seconds": 9.78, "end": "2026-12-19T03:29:53Z"}
+{"mode": "premises", "module": "Clean.Circuit.Foundations", "rc": 0, "lines": 4, "seconds": 4.99, "end": "2026-12-19T03:29:55Z"}
+{"mode": "premises", "module": "Clean.Circuit.Json", "rc": 0, "lines": 7, "seconds": 8.59, "end": "2026-12-19T03:30:02Z"}
+{"mode": "premises", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "lines": 13, "seconds": 9.15, "end": "2026-12-19T03:30:02Z"}
+{"mode": "premises", "module": "Clean.Circuit.Lookup", "rc": 0, "lines": 42, "seconds": 9.24, "end": "2026-12-19T03:30:02Z"}
+{"mode": "premises", "module": "Clean.Circuit.Operations", "rc": 0, "lines": 71, "seconds": 9.2, "end": "2026-12-19T03:30:02Z"}
+{"mode": "premises", "module": "Clean.Circuit.Loops", "rc": 0, "lines": 60, "seconds": 9.45, "end": "2026-12-19T03:30:03Z"}
+{"mode": "premises", "module": "Clean.Circuit.Provable", "rc": 0, "lines": 102, "seconds": 7.86, "end": "2026-12-19T03:30:03Z"}
+{"mode": "premises", "module": "Clean.Circuit.SimpGadget", "rc": 0, "lines": 8, "seconds": 2.18, "end": "2026-12-19T03:30:04Z"}
+{"mode": "premises", "module": "Clean.Circuit.Subcircuit", "rc": 0, "lines": 14, "seconds": 8.48, "end": "2026-12-19T03:30:11Z"}
+{"mode": "premises", "module": "Clean.Circuit.Theorems", "rc": 0, "lines": 60, "seconds": 9.0, "end": "2026-12-19T03:30:11Z"}
+{"mode": "premises", "module": "Clean.Examples.Add32Explicit", "rc": 0, "lines": 2, "seconds": 9.05, "end": "2026-12-19T03:30:12Z"}
+{"mode": "premises", "module": "Clean.Examples.AddOperations", "rc": 0, "lines": 1, "seconds": 9.1, "end": "2026-12-19T03:30:12Z"}
+{"mode": "premises", "module": "Clean.Examples.ToJson", "rc": 0, "lines": 2, "seconds": 9.0, "end": "2026-12-19T03:30:12Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "lines": 14, "seconds": 8.2, "end": "2026-12-19T03:30:12Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "lines": 23, "seconds": 7.38, "end": "2026-12-19T03:30:18Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "lines": 9, "seconds": 8.88, "end": "2026-12-19T03:30:20Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "lines": 4, "seconds": 9.05, "end": "2026-12-19T03:30:21Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "lines": 5, "seconds": 8.78, "end": "2026-12-19T03:30:21Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "lines": 20, "seconds": 8.88, "end": "2026-12-19T03:30:21Z"}
+{"mode": "premises", "module": "Clean.Gadgets.And.And64", "rc": 0, "lines": 15, "seconds": 10.72, "end": "2026-12-19T03:30:23Z"}
+{"mode": "premises", "module": "Clean.Gadgets.And.And8", "rc": 0, "lines": 19, "seconds": 4.73, "end": "2026-12-19T03:30:23Z"}
+{"mode": "premises", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "lines": 4, "seconds": 8.08, "end": "2026-12-19T03:30:29Z"}
+{"mode": "premises", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "lines": 7, "seconds": 8.08, "end": "2026-12-19T03:30:29Z"}
+{"mode": "premises", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "lines": 16, "seconds": 8.58, "end": "2026-12-19T03:30:29Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Bits", "rc": 0, "lines": 3, "seconds": 8.38, "end": "2026-12-19T03:30:29Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Boolean", "rc": 0, "lines": 8, "seconds": 6.99, "end": "2026-12-19T03:30:30Z"}
+{"mode": "premises", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "lines": 15, "seconds": 6.95, "end": "2026-12-19T03:30:30Z"}
+{"mode": "premises", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "lines": 4, "seconds": 8.16, "end": "2026-12-19T03:30:37Z"}
+{"mode": "premises", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "lines": 2, "seconds": 8.59, "end": "2026-12-19T03:30:37Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Equality", "rc": 0, "lines": 18, "seconds": 8.94, "end": "2026-12-19T03:30:38Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "lines": 8, "seconds": 8.45, "end": "2026-12-19T03:30:38Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "lines": 14, "seconds": 9.43, "end": "2026-12-19T03:30:38Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "lines": 7, "seconds": 8.8, "end": "2026-12-19T03:30:39Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "lines": 13, "seconds": 4.99, "end": "2026-12-19T03:30:42Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "lines": 8, "seconds": 7.14, "end": "2026-12-19T03:30:44Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "lines": 12, "seconds": 8.04, "end": "2026-12-19T03:30:46Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "lines": 8, "seconds": 8.45, "end": "2026-12-19T03:30:47Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "lines": 8, "seconds": 8.19, "end": "2026-12-19T03:30:47Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "lines": 8, "seconds": 8.44, "end": "2026-12-19T03:30:47Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "lines": 7, "seconds": 4.64, "end": "2026-12-19T03:30:49Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "lines": 9, "seconds": 6.14, "end": "2026-12-19T03:30:52Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "lines": 7, "seconds": 7.36, "end": "2026-12-19T03:30:54Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "lines": 7, "seconds": 7.4, "end": "2026-12-19T03:30:54Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "lines": 9, "seconds": 7.69, "end": "2026-12-19T03:30:54Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "lines": 15, "seconds": 13.31, "end": "2026-12-19T03:30:55Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "lines": 9, "seconds": 6.9, "end": "2026-12-19T03:30:56Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "lines": 9, "seconds": 5.09, "end": "2026-12-19T03:30:57Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "lines": 7, "seconds": 7.24, "end": "2026-12-19T03:31:02Z"}
+{"mode": "premises", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "lines": 2, "seconds": 7.7, "end": "2026-12-19T03:31:02Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "lines": 7, "seconds": 7.89, "end": "2026-12-19T03:31:02Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "lines": 1, "seconds": 7.84, "end": "2026-12-19T03:31:03Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "lines": 16, "seconds": 7.78, "end": "2026-12-19T03:31:04Z"}
+{"mode": "premises", "module": "Clean.Specs.BLAKE3", "rc": 0, "lines": 26, "seconds": 4.98, "end": "2026-12-19T03:31:06Z"}
+{"mode": "premises", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "lines": 16, "seconds": 10.15, "end": "2026-12-19T03:31:07Z"}
+{"mode": "premises", "module": "Clean.Table.SimpTable", "rc": 0, "lines": 4, "seconds": 2.07, "end": "2026-12-19T03:31:09Z"}
+{"mode": "premises", "module": "Clean.Specs.Keccak256", "rc": 0, "lines": 19, "seconds": 6.83, "end": "2026-12-19T03:31:09Z"}
+{"mode": "premises", "module": "Clean.Table.Basic", "rc": 0, "lines": 129, "seconds": 6.88, "end": "2026-12-19T03:31:09Z"}
+{"mode": "premises", "module": "Clean.Table.Json", "rc": 0, "lines": 6, "seconds": 6.03, "end": "2026-12-19T03:31:10Z"}
+{"mode": "premises", "module": "Clean.Table.Inductive", "rc": 0, "lines": 19, "seconds": 7.2, "end": "2026-12-19T03:31:10Z"}
+{"mode": "premises", "module": "Clean.Table.Theorems", "rc": 0, "lines": 11, "seconds": 4.68, "end": "2026-12-19T03:31:12Z"}
+{"mode": "premises", "module": "Clean.Table.WitnessGeneration", "rc": 0, "lines": 3, "seconds": 7.0, "end": "2026-12-19T03:31:16Z"}
+{"mode": "premises", "module": "Clean.Tables.Fibonacci32", "rc": 0, "lines": 19, "seconds": 8.26, "end": "2026-12-19T03:31:17Z"}
+{"mode": "premises", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "lines": 11, "seconds": 8.22, "end": "2026-12-19T03:31:17Z"}
+{"mode": "premises", "module": "Clean.Tables.Fibonacci8", "rc": 0, "lines": 17, "seconds": 8.29, "end": "2026-12-19T03:31:18Z"}
+{"mode": "premises", "module": "Clean.Tables.KeccakInductive", "rc": 0, "lines": 6, "seconds": 8.05, "end": "2026-12-19T03:31:18Z"}
+{"mode": "premises", "module": "Clean.Types.Byte", "rc": 0, "lines": 4, "seconds": 6.48, "end": "2026-12-19T03:31:19Z"}
+{"mode": "premises", "module": "Clean.Types.U32", "rc": 0, "lines": 50, "seconds": 4.7, "end": "2026-12-19T03:31:20Z"}
+{"mode": "premises", "module": "Clean.Types.U64", "rc": 0, "lines": 53, "seconds": 6.48, "end": "2026-12-19T03:31:24Z"}
+{"mode": "premises", "module": "Clean.Utils.Misc", "rc": 0, "lines": 4, "seconds": 5.3, "end": "2026-12-19T03:31:24Z"}
+{"mode": "premises", "module": "Clean.Utils.Bits", "rc": 0, "lines": 16, "seconds": 6.6, "end": "2026-12-19T03:31:24Z"}
+{"mode": "premises", "module": "Clean.Utils.Primes", "rc": 0, "lines": 11, "seconds": 5.18, "end": "2026-12-19T03:31:25Z"}
+{"mode": "premises", "module": "Clean.Utils.Bitwise", "rc": 0, "lines": 15, "seconds": 7.4, "end": "2026-12-19T03:31:25Z"}
+{"mode": "premises", "module": "Clean.Utils.Field", "rc": 0, "lines": 50, "seconds": 7.51, "end": "2026-12-19T03:31:26Z"}
+{"mode": "premises", "module": "Clean.Utils.Tactics", "rc": 0, "lines": 3, "seconds": 2.97, "end": "2026-12-19T03:31:27Z"}
+{"mode": "premises", "module": "Clean.Utils.Rotation", "rc": 0, "lines": 33, "seconds": 5.38, "end": "2026-12-19T03:31:29Z"}
+{"mode": "premises", "module": "Clean.Utils.Vector", "rc": 0, "lines": 62, "seconds": 5.28, "end": "2026-12-19T03:31:29Z"}
+{"mode": "imports", "module": "Clean.Circuit.Expression", "rc": 0, "lines": 1626, "seconds": 5.66, "end": "2026-12-19T03:31:35Z"}
+{"mode": "imports", "module": "Clean.Circuit.Explicit", "rc": 0, "lines": 2820, "seconds": 8.32, "end": "2026-12-19T03:31:38Z"}
+{"mode": "imports", "module": "Clean.Circuit.Constant", "rc": 0, "lines": 2819, "seconds": 8.32, "end": "2026-12-19T03:31:38Z"}
+{"mode": "imports", "module": "Clean.Circuit.Basic", "rc": 0, "lines": 2816, "seconds": 8.37, "end": "2026-12-19T03:31:38Z"}
+{"mode": "imports", "module": "Clean.Circuit.Extensions", "rc": 0, "lines": 2820, "seconds": 8.42, "end": "2026-12-19T03:31:38Z"}
+{"mode": "imports", "module": "Clean", "rc": 0, "lines": 2901, "seconds": 8.47, "end": "2026-12-19T03:31:38Z"}
+{"mode": "imports", "module": "Clean.Circuit.Foundations", "rc": 0, "lines": 2818, "seconds": 3.94, "end": "2026-12-19T03:31:39Z"}
+{"mode": "imports", "module": "Clean.Circuit.Json", "rc": 0, "lines": 2829, "seconds": 7.75, "end": "2026-12-19T03:31:45Z"}
+{"mode": "imports", "module": "Clean.Circuit.Lookup", "rc": 0, "lines": 2813, "seconds": 7.8, "end": "2026-12-19T03:31:45Z"}
+{"mode": "imports", "module": "Clean.Circuit.Loops", "rc": 0, "lines": 2821, "seconds": 7.9, "end": "2026-12-19T03:31:46Z"}
+{"mode": "imports", "module": "Clean.Circuit.Operations", "rc": 0, "lines": 2814, "seconds": 7.85, "end": "2026-12-19T03:31:46Z"}
+{"mode": "imports", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "lines": 2820, "seconds": 8.0, "end": "2026-12-19T03:31:46Z"}
+{"mode": "imports", "module": "Clean.Circuit.Provable", "rc": 0, "lines": 2812, "seconds": 7.03, "end": "2026-12-19T03:31:46Z"}
+{"mode": "imports", "module": "Clean.Circuit.SimpGadget", "rc": 0, "lines": 646, "seconds": 2.43, "end": "2026-12-19T03:31:48Z"}
+{"mode": "imports", "module": "Clean.Circuit.Subcircuit", "rc": 0, "lines": 2818, "seconds": 7.23, "end": "2026-12-19T03:31:53Z"}
+{"mode": "imports", "module": "Clean.Circuit.Theorems", "rc": 0, "lines": 2817, "seconds": 7.8, "end": "2026-12-19T03:31:53Z"}
+{"mode": "imports", "module": "Clean.Examples.Add32Explicit", "rc": 0, "lines": 2850, "seconds": 7.84, "end": "2026-12-19T03:31:53Z"}
+{"mode": "imports", "module": "Clean.Examples.AddOperations", "rc": 0, "lines": 2848, "seconds": 7.8, "end": "2026-12-19T03:31:53Z"}
+{"mode": "imports", "module": "Clean.Examples.ToJson", "rc": 0, "lines": 2858, "seconds": 7.58, "end": "2026-12-19T03:31:53Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "lines": 2847, "seconds": 6.13, "end": "2026-12-19T03:31:54Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "lines": 2846, "seconds": 5.65, "end": "2026-12-19T03:31:58Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "lines": 2845, "seconds": 7.49, "end": "2026-12-19T03:32:01Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "lines": 2836, "seconds": 7.9, "end": "2026-12-19T03:32:01Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "lines": 2813, "seconds": 7.9, "end": "2026-12-19T03:32:01Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "lines": 2837, "seconds": 7.95, "end": "2026-12-19T03:32:01Z"}
+{"mode": "imports", "module": "Clean.Gadgets.And.And64", "rc": 0, "lines": 2841, "seconds": 7.68, "end": "2026-12-19T03:32:02Z"}
+{"mode": "imports", "module": "Clean.Gadgets.And.And8", "rc": 0, "lines": 2831, "seconds": 4.34, "end": "2026-12-19T03:32:03Z"}
+{"mode": "imports", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "lines": 2863, "seconds": 6.89, "end": "2026-12-19T03:32:08Z"}
+{"mode": "imports", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "lines": 2841, "seconds": 8.33, "end": "2026-12-19T03:32:10Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Boolean", "rc": 0, "lines": 2829, "seconds": 8.63, "end": "2026-12-19T03:32:10Z"}
+{"mode": "imports", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "lines": 2842, "seconds": 8.94, "end": "2026-12-19T03:32:10Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Bits", "rc": 0, "lines": 2837, "seconds": 8.95, "end": "2026-12-19T03:32:10Z"}
+{"mode": "imports", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "lines": 2842, "seconds": 8.3, "end": "2026-12-19T03:32:11Z"}
+{"mode": "imports", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "lines": 2841, "seconds": 4.55, "end": "2026-12-19T03:32:12Z"}
+{"mode": "imports", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "lines": 2829, "seconds": 5.56, "end": "2026-12-19T03:32:15Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Equality", "rc": 0, "lines": 2822, "seconds": 7.96, "end": "2026-12-19T03:32:18Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "lines": 2846, "seconds": 8.05, "end": "2026-12-19T03:32:18Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "lines": 2873, "seconds": 8.16, "end": "2026-12-19T03:32:18Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "lines": 2870, "seconds": 8.06, "end": "2026-12-19T03:32:19Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "lines": 2840, "seconds": 7.11, "end": "2026-12-19T03:32:19Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "lines": 2871, "seconds": 5.04, "end": "2026-12-19T03:32:20Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "lines": 2853, "seconds": 7.5, "end": "2026-12-19T03:32:26Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "lines": 2864, "seconds": 7.95, "end": "2026-12-19T03:32:26Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "lines": 2851, "seconds": 8.0, "end": "2026-12-19T03:32:26Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "lines": 2855, "seconds": 7.75, "end": "2026-12-19T03:32:27Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "lines": 2843, "seconds": 7.45, "end": "2026-12-19T03:32:27Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "lines": 2839, "seconds": 6.86, "end": "2026-12-19T03:32:27Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "lines": 2850, "seconds": 5.74, "end": "2026-12-19T03:32:31Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "lines": 2849, "seconds": 7.79, "end": "2026-12-19T03:32:34Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "lines": 2848, "seconds": 8.03, "end": "2026-12-19T03:32:34Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "lines": 2847, "seconds": 8.49, "end": "2026-12-19T03:32:35Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "lines": 2848, "seconds": 8.19, "end": "2026-12-19T03:32:35Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "lines": 2850, "seconds": 8.45, "end": "2026-12-19T03:32:35Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "lines": 2844, "seconds": 4.84, "end": "2026-12-19T03:32:36Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "lines": 2843, "seconds": 5.76, "end": "2026-12-19T03:32:40Z"}
+{"mode": "imports", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "lines": 2829, "seconds": 7.1, "end": "2026-12-19T03:32:42Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "lines": 2841, "seconds": 8.15, "end": "2026-12-19T03:32:43Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "lines": 2840, "seconds": 8.14, "end": "2026-12-19T03:32:43Z"}
+{"mode": "imports", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "lines": 2829, "seconds": 8.4, "end": "2026-12-19T03:32:44Z"}
+{"mode": "imports", "module": "Clean.Specs.BLAKE3", "rc": 0, "lines": 2814, "seconds": 7.55, "end": "2026-12-19T03:32:44Z"}
+{"mode": "imports", "module": "Clean.Specs.Keccak256", "rc": 0, "lines": 2839, "seconds": 6.79, "end": "2026-12-19T03:32:47Z"}
+{"mode": "imports", "module": "Clean.Table.SimpTable", "rc": 0, "lines": 646, "seconds": 3.7, "end": "2026-12-19T03:32:47Z"}
+{"mode": "imports", "module": "Clean.Table.Basic", "rc": 0, "lines": 2833, "seconds": 8.4, "end": "2026-12-19T03:32:50Z"}
+{"mode": "imports", "module": "Clean.Table.Json", "rc": 0, "lines": 2836, "seconds": 9.29, "end": "2026-12-19T03:32:53Z"}
+{"mode": "imports", "module": "Clean.Table.Inductive", "rc": 0, "lines": 2839, "seconds": 9.4, "end": "2026-12-19T03:32:53Z"}
+{"mode": "imports", "module": "Clean.Table.Theorems", "rc": 0, "lines": 2834, "seconds": 9.55, "end": "2026-12-19T03:32:53Z"}
+{"mode": "imports", "module": "Clean.Table.WitnessGeneration", "rc": 0, "lines": 2834, "seconds": 8.7, "end": "2026-12-19T03:32:55Z"}
+{"mode": "imports", "module": "Clean.Tables.Fibonacci32", "rc": 0, "lines": 2851, "seconds": 8.45, "end": "2026-12-19T03:32:56Z"}
+{"mode": "imports", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "lines": 2852, "seconds": 7.7, "end": "2026-12-19T03:32:58Z"}
+{"mode": "imports", "module": "Clean.Tables.Fibonacci8", "rc": 0, "lines": 2844, "seconds": 8.65, "end": "2026-12-19T03:33:01Z"}
+{"mode": "imports", "module": "Clean.Tables.KeccakInductive", "rc": 0, "lines": 2878, "seconds": 8.8, "end": "2026-12-19T03:33:02Z"}
+{"mode": "imports", "module": "Clean.Types.Byte", "rc": 0, "lines": 2830, "seconds": 8.5, "end": "2026-12-19T03:33:02Z"}
+{"mode": "imports", "module": "Clean.Types.U32", "rc": 0, "lines": 2839, "seconds": 8.95, "end": "2026-12-19T03:33:04Z"}
+{"mode": "imports", "module": "Clean.Types.U64", "rc": 0, "lines": 2838, "seconds": 8.9, "end": "2026-12-19T03:33:05Z"}
+{"mode": "imports", "module": "Clean.Utils.Bits", "rc": 0, "lines": 2824, "seconds": 8.15, "end": "2026-12-19T03:33:06Z"}
+{"mode": "imports", "module": "Clean.Utils.Misc", "rc": 0, "lines": 1758, "seconds": 4.54, "end": "2026-12-19T03:33:06Z"}
+{"mode": "imports", "module": "Clean.Utils.Bitwise", "rc": 0, "lines": 2813, "seconds": 6.34, "end": "2026-12-19T03:33:08Z"}
+{"mode": "imports", "module": "Clean.Utils.Field", "rc": 0, "lines": 2812, "seconds": 6.14, "end": "2026-12-19T03:33:08Z"}
+{"mode": "imports", "module": "Clean.Utils.Tactics", "rc": 0, "lines": 1077, "seconds": 3.15, "end": "2026-12-19T03:33:09Z"}
+{"mode": "imports", "module": "Clean.Utils.Primes", "rc": 0, "lines": 2316, "seconds": 4.85, "end": "2026-12-19T03:33:09Z"}
+{"mode": "imports", "module": "Clean.Utils.Rotation", "rc": 0, "lines": 2828, "seconds": 5.2, "end": "2026-12-19T03:33:10Z"}
+{"mode": "imports", "module": "Clean.Utils.Vector", "rc": 0, "lines": 2805, "seconds": 3.95, "end": "2026-12-19T03:33:10Z"}
+{"mode": "fallback", "module": "Clean.Circuit.Expression", "rc": 0, "ok": true, "seconds": 11.71}
+{"mode": "fallback", "module": "Clean.Circuit.Extensions", "rc": 0, "ok": true, "seconds": 14.29}
+{"mode": "fallback", "module": "Clean", "rc": 0, "ok": true, "seconds": 14.37}
+{"mode": "fallback", "module": "Clean.Circuit.Constant", "rc": 0, "ok": true, "seconds": 14.39}
+{"mode": "fallback", "module": "Clean.Circuit.Explicit", "rc": 0, "ok": true, "seconds": 14.62}
+{"mode": "fallback", "module": "Clean.Circuit.Basic", "rc": 0, "ok": true, "seconds": 14.77}
+{"mode": "fallback", "module": "Clean.Circuit.Foundations", "rc": 0, "ok": true, "seconds": 9.99}
+{"mode": "fallback", "module": "Clean.Circuit.Json", "rc": 0, "ok": true, "seconds": 13.26}
+{"mode": "fallback", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "ok": true, "seconds": 14.26}
+{"mode": "fallback", "module": "Clean.Circuit.Lookup", "rc": 0, "ok": true, "seconds": 14.45}
+{"mode": "fallback", "module": "Clean.Circuit.Loops", "rc": 0, "ok": true, "seconds": 14.7}
+{"mode": "fallback", "module": "Clean.Circuit.Operations", "rc": 0, "ok": true, "seconds": 14.59}
+{"mode": "fallback", "module": "Clean.Circuit.SimpGadget", "rc": 0, "ok": true, "seconds": 5.7}
+{"mode": "fallback", "module": "Clean.Circuit.Provable", "rc": 0, "ok": true, "seconds": 13.69}
+{"mode": "fallback", "module": "Clean.Circuit.Subcircuit", "rc": 0, "ok": true, "seconds": 9.41}
+{"mode": "fallback", "module": "Clean.Circuit.Theorems", "rc": 0, "ok": true, "seconds": 10.2}
+{"mode": "fallback", "module": "Clean.Examples.AddOperations", "rc": 0, "ok": true, "seconds": 10.65}
+{"mode": "fallback", "module": "Clean.Examples.Add32Explicit", "rc": 0, "ok": true, "seconds": 10.69}
+{"mode": "fallback", "module": "Clean.Examples.ToJson", "rc": 0, "ok": true, "seconds": 9.29}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "ok": true, "seconds": 9.74}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "ok": true, "seconds": 9.44}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "ok": true, "seconds": 8.54}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "ok": true, "seconds": 10.13}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "ok": true, "seconds": 10.37}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "ok": true, "seconds": 8.35}
+{"mode": "fallback", "module": "Clean.Gadgets.And.And64", "rc": 0, "ok": true, "seconds": 10.01}
+{"mode": "fallback", "module": "Clean.Gadgets.And.And8", "rc": 0, "ok": true, "seconds": 9.51}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "ok": true, "seconds": 9.7}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "ok": true, "seconds": 9.34}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "ok": true, "seconds": 9.69}
+{"mode": "fallback", "module": "Clean.Gadgets.Bits", "rc": 0, "ok": true, "seconds": 9.74}
+{"mode": "fallback", "module": "Clean.Gadgets.Boolean", "rc": 0, "ok": true, "seconds": 8.69}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "ok": true, "seconds": 9.54}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "ok": true, "seconds": 10.19}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "ok": true, "seconds": 8.94}
+{"mode": "fallback", "module": "Clean.Gadgets.Equality", "rc": 0, "ok": true, "seconds": 9.29}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "ok": true, "seconds": 9.19}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "ok": true, "seconds": 8.9}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "ok": true, "seconds": 9.9}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "ok": true, "seconds": 9.59}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "ok": true, "seconds": 9.09}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "ok": true, "seconds": 9.19}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "ok": true, "seconds": 9.01}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "ok": true, "seconds": 10.21}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "ok": true, "seconds": 9.96}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "ok": true, "seconds": 10.34}
+{"mode": "fallback", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "ok": true, "seconds": 10.0}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "ok": true, "seconds": 9.89}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "ok": true, "seconds": 9.87}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "ok": true, "seconds": 9.8}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "ok": true, "seconds": 8.75}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "ok": true, "seconds": 9.64}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "ok": true, "seconds": 10.26}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "ok": true, "seconds": 9.59}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "ok": true, "seconds": 10.01}
+{"mode": "fallback", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "ok": true, "seconds": 10.79}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "ok": true, "seconds": 8.99}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "ok": true, "seconds": 9.04}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "ok": true, "seconds": 9.14}
+{"mode": "fallback", "module": "Clean.Specs.BLAKE3", "rc": 0, "ok": true, "seconds": 9.89}
+{"mode": "fallback", "module": "Clean.Specs.Keccak256", "rc": 0, "ok": true, "seconds": 10.04}
+{"mode": "fallback", "module": "Clean.Table.SimpTable", "rc": 0, "ok": true, "seconds": 5.38}
+{"mode": "fallback", "module": "Clean.Table.Basic", "rc": 0, "ok": true, "seconds": 10.16}
+{"mode": "fallback", "module": "Clean.Table.Inductive", "rc": 0, "ok": true, "seconds": 9.7}
+{"mode": "fallback", "module": "Clean.Table.Json", "rc": 0, "ok": true, "seconds": 8.79}
+{"mode": "fallback", "module": "Clean.Table.Theorems", "rc": 0, "ok": true, "seconds": 10.0}
+{"mode": "fallback", "module": "Clean.Table.WitnessGeneration", "rc": 0, "ok": true, "seconds": 10.84}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci32", "rc": 0, "ok": true, "seconds": 9.04}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "ok": true, "seconds": 10.75}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci8", "rc": 0, "ok": true, "seconds": 11.04}
+{"mode": "fallback", "module": "Clean.Tables.KeccakInductive", "rc": 0, "ok": true, "seconds": 11.31}
+{"mode": "fallback", "module": "Clean.Types.Byte", "rc": 0, "ok": true, "seconds": 8.55}
+{"mode": "fallback", "module": "Clean.Types.U32", "rc": 0, "ok": true, "seconds": 8.73}
+{"mode": "fallback", "module": "Clean.Types.U64", "rc": 0, "ok": true, "seconds": 9.69}
+{"mode": "fallback", "module": "Clean.Utils.Bits", "rc": 0, "ok": true, "seconds": 8.88}
+{"mode": "fallback", "module": "Clean.Utils.Bitwise", "rc": 0, "ok": true, "seconds": 8.54}
+{"mode": "fallback", "module": "Clean.Utils.Misc", "rc": 0, "ok": true, "seconds": 7.73}
+{"mode": "fallback", "module": "Clean.Utils.Field", "rc": 0, "ok": true, "seconds": 9.14}
+{"mode": "fallback", "module": "Clean.Utils.Primes", "rc": 0, "ok": true, "seconds": 7.58}
+{"mode": "fallback", "module": "Clean.Utils.Tactics", "rc": 0, "ok": true, "seconds": 5.43}
+{"mode": "fallback", "module": "Clean.Utils.Rotation", "rc": 0, "ok": true, "seconds": 8.1}
+{"mode": "fallback", "module": "Clean.Utils.Vector", "rc": 0, "ok": true, "seconds": 7.38}
+{"mode": "fallback", "module": "Clean.Circuit.Expression", "rc": 0, "ok": true, "seconds": 14.88}
+{"mode": "fallback", "module": "Clean.Circuit.Constant", "rc": 0, "ok": true, "seconds": 17.59}
+{"mode": "fallback", "module": "Clean", "rc": 0, "ok": true, "seconds": 17.68}
+{"mode": "fallback", "module": "Clean.Circuit.Extensions", "rc": 0, "ok": true, "seconds": 17.69}
+{"mode": "fallback", "module": "Clean.Circuit.Explicit", "rc": 0, "ok": true, "seconds": 18.04}
+{"mode": "fallback", "module": "Clean.Circuit.Basic", "rc": 0, "ok": true, "seconds": 18.2}
+{"mode": "fallback", "module": "Clean.Circuit.Foundations", "rc": 0, "ok": true, "seconds": 11.71}
+{"mode": "fallback", "module": "Clean.Circuit.Lookup", "rc": 0, "ok": true, "seconds": 13.3}
+{"mode": "fallback", "module": "Clean.Circuit.LookupCircuit", "rc": 0, "ok": true, "seconds": 14.04}
+{"mode": "fallback", "module": "Clean.Circuit.Json", "rc": 0, "ok": true, "seconds": 14.75}
+{"mode": "fallback", "module": "Clean.Circuit.Loops", "rc": 0, "ok": true, "seconds": 15.65}
+{"mode": "fallback", "module": "Clean.Circuit.Operations", "rc": 0, "ok": true, "seconds": 15.54}
+{"mode": "fallback", "module": "Clean.Circuit.SimpGadget", "rc": 0, "ok": true, "seconds": 8.41}
+{"mode": "fallback", "module": "Clean.Circuit.Provable", "rc": 0, "ok": true, "seconds": 16.84}
+{"mode": "fallback", "module": "Clean.Circuit.Subcircuit", "rc": 0, "ok": true, "seconds": 15.04}
+{"mode": "fallback", "module": "Clean.Circuit.Theorems", "rc": 0, "ok": true, "seconds": 15.1}
+{"mode": "fallback", "module": "Clean.Examples.Add32Explicit", "rc": 0, "ok": true, "seconds": 14.99}
+{"mode": "fallback", "module": "Clean.Examples.AddOperations", "rc": 0, "ok": true, "seconds": 15.34}
+{"mode": "fallback", "module": "Clean.Examples.ToJson", "rc": 0, "ok": true, "seconds": 16.49}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Addition32", "rc": 0, "ok": true, "seconds": 14.99}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Addition32Full", "rc": 0, "ok": true, "seconds": 15.2}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition32.Theorems", "rc": 0, "ok": true, "seconds": 16.69}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Addition8", "rc": 0, "ok": true, "seconds": 17.3}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Addition8FullCarry", "rc": 0, "ok": true, "seconds": 17.31}
+{"mode": "fallback", "module": "Clean.Gadgets.Addition8.Theorems", "rc": 0, "ok": true, "seconds": 15.2}
+{"mode": "fallback", "module": "Clean.Gadgets.And.And64", "rc": 0, "ok": true, "seconds": 18.7}
+{"mode": "fallback", "module": "Clean.Gadgets.And.And8", "rc": 0, "ok": true, "seconds": 17.65}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.BLAKE3G", "rc": 0, "ok": true, "seconds": 17.35}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.BLAKE3State", "rc": 0, "ok": true, "seconds": 18.9}
+{"mode": "fallback", "module": "Clean.Gadgets.BLAKE3.Permute", "rc": 0, "ok": true, "seconds": 18.55}
+{"mode": "fallback", "module": "Clean.Gadgets.Bits", "rc": 0, "ok": true, "seconds": 17.94}
+{"mode": "fallback", "module": "Clean.Gadgets.Boolean", "rc": 0, "ok": true, "seconds": 18.51}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteDecomposition.ByteDecomposition", "rc": 0, "ok": true, "seconds": 18.7}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteDecomposition.Theorems", "rc": 0, "ok": true, "seconds": 18.35}
+{"mode": "fallback", "module": "Clean.Gadgets.ByteLookup", "rc": 0, "ok": true, "seconds": 17.54}
+{"mode": "fallback", "module": "Clean.Gadgets.Equality", "rc": 0, "ok": true, "seconds": 18.05}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.AbsorbBlock", "rc": 0, "ok": true, "seconds": 17.75}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Chi", "rc": 0, "ok": true, "seconds": 18.15}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.KeccakRound", "rc": 0, "ok": true, "seconds": 16.26}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.KeccakState", "rc": 0, "ok": true, "seconds": 14.91}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Permutation", "rc": 0, "ok": true, "seconds": 13.7}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.RhoPi", "rc": 0, "ok": true, "seconds": 14.24}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.Theta", "rc": 0, "ok": true, "seconds": 16.1}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaC", "rc": 0, "ok": true, "seconds": 16.28}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaD", "rc": 0, "ok": true, "seconds": 17.59}
+{"mode": "fallback", "module": "Clean.Gadgets.Keccak.ThetaXor", "rc": 0, "ok": true, "seconds": 17.79}
+{"mode": "fallback", "module": "Clean.Gadgets.Not.Not64", "rc": 0, "ok": true, "seconds": 19.4}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32", "rc": 0, "ok": true, "seconds": 20.0}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32Bits", "rc": 0, "ok": true, "seconds": 19.04}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Rotation32Bytes", "rc": 0, "ok": true, "seconds": 18.4}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation32.Theorems", "rc": 0, "ok": true, "seconds": 23.2}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64", "rc": 0, "ok": true, "seconds": 25.04}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64Bits", "rc": 0, "ok": true, "seconds": 23.84}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Rotation64Bytes", "rc": 0, "ok": true, "seconds": 22.7}
+{"mode": "fallback", "module": "Clean.Gadgets.Rotation64.Theorems", "rc": 0, "ok": true, "seconds": 21.55}
+{"mode": "fallback", "module": "Clean.Gadgets.TwoPowerLookup", "rc": 0, "ok": true, "seconds": 26.8}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.ByteXorTable", "rc": 0, "ok": true, "seconds": 21.65}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.Xor32", "rc": 0, "ok": true, "seconds": 24.21}
+{"mode": "fallback", "module": "Clean.Specs.BLAKE3", "rc": 0, "ok": true, "seconds": 30.15}
+{"mode": "fallback", "module": "Clean.Gadgets.Xor.Xor64", "rc": 0, "ok": true, "seconds": 31.31}
+{"mode": "fallback", "module": "Clean.Specs.Keccak256", "rc": 0, "ok": true, "seconds": 29.2}
+{"mode": "fallback", "module": "Clean.Table.Basic", "rc": 0, "ok": true, "seconds": 28.5}
+{"mode": "fallback", "module": "Clean.Table.SimpTable", "rc": 0, "ok": true, "seconds": 16.65}
+{"mode": "fallback", "module": "Clean.Table.Inductive", "rc": 0, "ok": true, "seconds": 31.45}
+{"mode": "fallback", "module": "Clean.Table.Json", "rc": 0, "ok": true, "seconds": 28.49}
+{"mode": "fallback", "module": "Clean.Table.Theorems", "rc": 0, "ok": true, "seconds": 25.49}
+{"mode": "fallback", "module": "Clean.Table.WitnessGeneration", "rc": 0, "ok": true, "seconds": 27.86}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci32", "rc": 0, "ok": true, "seconds": 26.49}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci32Inductive", "rc": 0, "ok": true, "seconds": 26.65}
+{"mode": "fallback", "module": "Clean.Tables.Fibonacci8", "rc": 0, "ok": true, "seconds": 28.5}
+{"mode": "fallback", "module": "Clean.Tables.KeccakInductive", "rc": 0, "ok": true, "seconds": 29.3}
+{"mode": "fallback", "module": "Clean.Types.Byte", "rc": 0, "ok": true, "seconds": 29.2}
+{"mode": "fallback", "module": "Clean.Types.U32", "rc": 0, "ok": true, "seconds": 28.89}
+{"mode": "fallback", "module": "Clean.Types.U64", "rc": 0, "ok": true, "seconds": 32.75}
+{"mode": "fallback", "module": "Clean.Utils.Bits", "rc": 0, "ok": true, "seconds": 31.34}
+{"mode": "fallback", "module": "Clean.Utils.Bitwise", "rc": 0, "ok": true, "seconds": 30.1}
+{"mode": "fallback", "module": "Clean.Utils.Field", "rc": 0, "ok": true, "seconds": 28.0}
+{"mode": "fallback", "module": "Clean.Utils.Misc", "rc": 0, "ok": true, "seconds": 23.05}
+{"mode": "fallback", "module": "Clean.Utils.Primes", "rc": 0, "ok": true, "seconds": 25.9}
+{"mode": "fallback", "module": "Clean.Utils.Tactics", "rc": 0, "ok": true, "seconds": 15.54}
+{"mode": "fallback", "module": "Clean.Utils.Rotation", "rc": 0, "ok": true, "seconds": 18.95}
+{"mode": "fallback", "module": "Clean.Utils.Vector", "rc": 0, "ok": true, "seconds": 20.42}

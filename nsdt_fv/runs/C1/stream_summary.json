@@ -1,0 +1,641 @@
+{
+ "by_split": {
+  "benchmark": 163,
+  "forward": 0,
+  "test": 523,
+  "wake": 2068
+ },
+ "config": {
+  "W": 2,
+  "benchmark": {
+   "capless-lean": {
+    "found_in_extraction": 60,
+    "names": 60,
+    "tasks": 60
+   },
+   "clean": {
+    "found_in_extraction": 48,
+    "names": 59,
+    "tasks": 59
+   },
+   "iris-lean": {
+    "found_in_extraction": 23,
+    "names": 24,
+    "tasks": 24
+   },
+   "lean-formal-reasoning-program": {
+    "found_in_extraction": 20,
+    "names": 20,
+    "tasks": 20
+   }
+  },
+  "collisions": {
+   "forward_dropped": 0,
+   "groups": 8,
+   "test_to_wake": 2,
+   "wake_dropped": 33
+  },
+  "materializer": "extraction (ntp-toolkit / fallback)",
+  "repos": [
+   "clean",
+   "iris-lean",
+   "lean-formal-reasoning-program",
+   "capless-lean"
+  ],
+  "test_fraction": 0.2,
+  "test_to_wake_prefixes_redacted": 2,
+  "wake_dropped_by_guard": 0,
+  "wake_prefix_text_redactions": 311
+ },
+ "data_version": "b3335c72e512f400",
+ "extraction_stats": {
+  "capless-lean@w1": {
+   "empty_proof": 0,
+   "fallback": 265,
+   "fullproof_records": 0,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 611,
+   "toolkit": 0,
+   "unsplit": 19,
+   "user_written": 284
+  },
+  "capless-lean@w2": {
+   "empty_proof": 0,
+   "fallback": 27,
+   "fullproof_records": 617,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 897,
+   "toolkit": 416,
+   "unsplit": 26,
+   "user_written": 469
+  },
+  "clean@w1": {
+   "empty_proof": 0,
+   "fallback": 26,
+   "fullproof_records": 853,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 2262,
+   "toolkit": 424,
+   "unsplit": 41,
+   "user_written": 491
+  },
+  "clean@w2": {
+   "empty_proof": 0,
+   "fallback": 654,
+   "fullproof_records": 0,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 3374,
+   "toolkit": 0,
+   "unsplit": 50,
+   "user_written": 704
+  },
+  "iris-lean@w1": {
+   "empty_proof": 0,
+   "fallback": 537,
+   "fullproof_records": 0,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 743,
+   "toolkit": 0,
+   "unsplit": 0,
+   "user_written": 537
+  },
+  "iris-lean@w2": {
+   "empty_proof": 0,
+   "fallback": 1321,
+   "fullproof_records": 0,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 2339,
+   "toolkit": 0,
+   "unsplit": 210,
+   "user_written": 1531
+  },
+  "lean-formal-reasoning-program@w1": {
+   "empty_proof": 0,
+   "fallback": 0,
+   "fullproof_records": 259,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 516,
+   "toolkit": 159,
+   "unsplit": 0,
+   "user_written": 159
+  },
+  "lean-formal-reasoning-program@w2": {
+   "empty_proof": 0,
+   "fallback": 0,
+   "fullproof_records": 516,
+   "no_source": 0,
+   "prefix_mismatch": 0,
+   "theorem_consts": 900,
+   "toolkit": 313,
+   "unsplit": 0,
+   "user_written": 313
+  }
+ },
+ "n_edges": 45219,
+ "n_obligations": 2754,
+ "obligations_file_sha256": "5354798a1257e136035df74e8cf0501f46330971f4c75160173deb588eef1caf",
+ "pod_paths": {
+  "obligations": "/home/jovyan/c1/stream/obligations.jsonl",
+  "stream": "/home/jovyan/c1/stream/stream.json"
+ },
+ "snapshots": {
+  "capless-lean@w1": {
+   "commit": "39bdc2bce1a07c94648fd42f79c011ad6b03c9a1",
+   "end_date": "2024-07-19T14:48:48Z",
+   "end_index": 39,
+   "repo": "capless-lean",
+   "window": 1
+  },
+  "capless-lean@w2": {
+   "commit": "93ed9e194b57f084e3125ff64cbfdd27cbbd54ad",
+   "end_date": "2025-06-27T13:40:16Z",
+   "end_index": 98,
+   "repo": "capless-lean",
+   "window": 2
+  },
+  "clean@w1": {
+   "commit": "0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f",
+   "end_date": "2025-06-25T13:55:15Z",
+   "end_index": 99,
+   "repo": "clean",
+   "window": 1
+  },
+  "clean@w2": {
+   "commit": "a134f91ff48ac6d85c9c8d90c64048244cdb6bff",
+   "end_date": "2025-11-17T09:27:56Z",
+   "end_index": 214,
+   "repo": "clean",
+   "window": 2
+  },
+  "iris-lean@w1": {
+   "commit": "b5ceb62e73f0d2dc55b6361556143eb048a86ef4",
+   "end_date": "2025-01-22T20:33:51Z",
+   "end_index": 128,
+   "repo": "iris-lean",
+   "window": 1
+  },
+  "iris-lean@w2": {
+   "commit": "36d042d249311727eb87acbef36b9d401bf44450",
+   "end_date": "2025-10-15T10:50:26Z",
+   "end_index": 169,
+   "repo": "iris-lean",
+   "window": 2
+  },
+  "lean-formal-reasoning-program@w1": {
+   "commit": "c28999cb3d13c25a5201e6bb97870dda77248730",
+   "end_date": "2024-07-30T06:25:36Z",
+   "end_index": 38,
+   "repo": "lean-formal-reasoning-program",
+   "window": 1
+  },
+  "lean-formal-reasoning-program@w2": {
+   "commit": "d00c7ea879e51ee664b75d062404bcc901b6936e",
+   "end_date": "2025-07-25T06:30:13Z",
+   "end_index": 76,
+   "repo": "lean-formal-reasoning-program",
+   "window": 2
+  }
+ },
+ "stages": [
+  {
+   "end_date": "2024-07-19T14:48:48Z",
+   "snapshot": "capless-lean@w1",
+   "stage": 1
+  },
+  {
+   "end_date": "2024-07-30T06:25:36Z",
+   "snapshot": "lean-formal-reasoning-program@w1",
+   "stage": 2
+  },
+  {
+   "end_date": "2025-01-22T20:33:51Z",
+   "snapshot": "iris-lean@w1",
+   "stage": 3
+  },
+  {
+   "end_date": "2025-06-25T13:55:15Z",
+   "snapshot": "clean@w1",
+   "stage": 4
+  },
+  {
+   "end_date": "2025-06-27T13:40:16Z",
+   "snapshot": "capless-lean@w2",
+   "stage": 5
+  },
+  {
+   "end_date": "2025-07-25T06:30:13Z",
+   "snapshot": "lean-formal-reasoning-program@w2",
+   "stage": 6
+  },
+  {
+   "end_date": "2025-10-15T10:50:26Z",
+   "snapshot": "iris-lean@w2",
+   "stage": 7
+  },
+  {
+   "end_date": "2025-11-17T09:27:56Z",
+   "snapshot": "clean@w2",
+   "stage": 8
+  }
+ ],
+ "window_details": {
+  "capless-lean@w1": {
+   "bench_named": [
+    "Capless.Context.cvar_bound_cvar_inst_inv'",
+    "Capless.Context.tight_bound_tvar_absurd",
+    "Capless.SSubtyp.crename",
+    "Capless.SSubtyp.csubst",
+    "Capless.SSubtyp.rename",
+    "Capless.SSubtyp.sub_dealias_cforall_inv",
+    "Capless.SSubtyp.sub_dealias_forall_inv",
+    "Capless.SSubtyp.sub_dealias_tforall_inv",
+    "Capless.SSubtyp.subst",
+    "Capless.SSubtyp.trename",
+    "Capless.SSubtyp.tsubst",
+    "Capless.SType.crename_crename",
+    "Capless.SType.crename_rename_comm",
+    "Capless.SType.crename_trename_comm",
+    "Capless.SType.rename_id",
+    "Capless.SType.rename_rename",
+    "Capless.SType.trename_id",
+    "Capless.SType.trename_rename_comm",
+    "Capless.SType.trename_trename",
+    "Capless.Subcapt.crename",
+    "Capless.Subcapt.rename",
+    "Capless.Typed.app_inv'",
+    "Capless.Typed.canonical_form_clam'",
+    "Capless.Typed.canonical_form_lam'",
+    "Capless.Typed.canonical_form_tlam'",
+    "Capless.Typed.capp_inv'",
+    "Capless.Typed.crename",
+    "Capless.Typed.csubst",
+    "Capless.Typed.rename",
+    "Capless.Typed.subst",
+    "Capless.Typed.tapp_inv'",
+    "Capless.Typed.trename",
+    "Capless.Typed.tsubst",
+    "Capless.Typed.var_inv'",
+    "Capless.Typing.inv_subcapt'",
+    "Capless.preservation"
+   ],
+   "entry_sources": {
+    "git": 0,
+    "history": 225,
+    "window_end": 0
+   },
+   "new": 265,
+   "reentered_test_names": 0
+  },
+  "capless-lean@w2": {
+   "bench_named": [
+    "Capless.Context.bound_lbound_absurd",
+    "Capless.Context.cvar_bound_cvar_inst_inv'",
+    "Capless.SSubtyp.sub_dealias_boxed_inv",
+    "Capless.SSubtyp.sub_dealias_cforall_inv",
+    "Capless.SSubtyp.sub_dealias_label_inv",
+    "Capless.SType.crename_id",
+    "Capless.Store.val_lookup_exists",
+    "Capless.Typed.app_inv'",
+    "Capless.Typed.boundary_body_typing",
+    "Capless.Typed.boundary_inv'",
+    "Capless.Typed.canonical_form_clam'",
+    "Capless.Typed.canonical_form_lam'",
+    "Capless.Typed.canonical_form_pack'",
+    "Capless.Typed.canonical_form_tlam'",
+    "Capless.Typed.capp_inv'",
+    "Capless.Typed.cforall_inv'",
+    "Capless.Typed.crename",
+    "Capless.Typed.csubst",
+    "Capless.Typed.forall_inv'",
+    "Capless.Typed.label_inv'",
+    "Capless.Typed.letex_inv'",
+    "Capless.Typed.letin_inv'",
+    "Capless.Typed.rename",
+    "Capless.Typed.subst",
+    "Capless.Typed.tapp_inv'",
+    "Capless.Typed.tforall_inv'",
+    "Capless.Typed.trename",
+    "Capless.Typed.tsubst",
+    "Capless.Typed.var_inv'",
+    "Capless.TypedCont.cweaken",
+    "Capless.TypedCont.lweaken",
+    "Capless.TypedCont.tweaken",
+    "Capless.TypedCont.weaken",
+    "Capless.Typing.inv_subcapt'",
+    "Capless.WellScoped.cweaken",
+    "Capless.WellScoped.lweaken",
+    "Capless.WellScoped.subcapt",
+    "Capless.WellScoped.tweaken",
+    "Capless.WellScoped.weaken",
+    "Capless.preservation",
+    "Capless.progress"
+   ],
+   "entry_sources": {
+    "git": 0,
+    "history": 225,
+    "window_end": 0
+   },
+   "new": 266,
+   "reentered_test_names": 15
+  },
+  "clean@w1": {
+   "bench_named": [
+    "Circuit.FoldlM.forAll_iff_const",
+    "Circuit.FoldlM.operations_eq",
+    "Circuit.FoldlM.operations_eq_const",
+    "Circuit.FoldlM.output_eq",
+    "Circuit.ForM.operations_eq",
+    "Circuit.MapM.operations_eq",
+    "Circuit.constraintsHold_toFlat_iff",
+    "Circuit.ext",
+    "Circuit.subcircuit_computableWitnesses",
+    "Environment.usesLocalWitnessesFlat_iff_extends",
+    "FlatOperation.localLength_toFlat",
+    "FlatOperation.localWitnesses_toFlat",
+    "FlatOperation.onlyAccessedBelow_all",
+    "FlatOperation.proverEnvironment_usesLocalWitnesses",
+    "Gadgets.Addition32.Theorems.add32_soundness",
+    "Gadgets.Addition8.Theorems.soundness",
+    "Gadgets.And.And8.completeness",
+    "Gadgets.And.And8.soundness",
+    "Gadgets.ByteDecomposition.Theorems.soundness",
+    "Gadgets.ByteDecomposition.soundness",
+    "Gadgets.Not.not_bytewise_value_spec",
+    "Gadgets.Rotation32.Theorems.rotation32_bits_soundness",
+    "Gadgets.Rotation64.Theorems.rotation64_bits_soundness",
+    "Gadgets.Xor32.completeness",
+    "Gadgets.Xor64.completeness",
+    "Gadgets.Xor64.soundness",
+    "InductiveTable.table_soundness_aux",
+    "Operations.forAll_toFlat_iff",
+    "Tables.Fibonacci32.fib_constraints",
+    "Tables.KeccakInductive.tableStatement",
+    "Vector.flatten_toChunks"
+   ],
+   "entry_sources": {
+    "git": 5,
+    "history": 397,
+    "window_end": 17
+   },
+   "new": 450,
+   "reentered_test_names": 0
+  },
+  "clean@w2": {
+   "bench_named": [
+    "Circomlib.MultiAND.completeness_two",
+    "Circomlib.MultiAND.localLength_eq",
+    "Circomlib.MultiAND.main_output_binary_from_completeness",
+    "Circomlib.MultiAND.soundness",
+    "Circomlib.MultiAND.soundness_two",
+    "Circomlib.MultiAND.subcircuitsConsistent",
+    "Circuit.FoldlM.forAll_iff_const",
+    "Circuit.FoldlM.operations_eq_const",
+    "Gadgets.Addition32.Theorems.add32_soundness",
+    "Gadgets.Addition8.Theorems.soundness",
+    "Gadgets.And.And8.completeness",
+    "Gadgets.And.And8.soundness",
+    "Gadgets.ByteDecomposition.soundness",
+    "Gadgets.Or.Or8.completeness",
+    "Gadgets.Or.Or8.soundness",
+    "Gadgets.Xor32.completeness",
+    "Gadgets.Xor64.completeness",
+    "Gadgets.Xor64.soundness",
+    "InductiveTable.table_soundness_aux",
+    "MemoryAccessList.eq_of_perm_of_sorted",
+    "MemoryAccessList.filterAddress_sorted_from_addressTimestampSorted",
+    "MemoryAccessList.isConsistentOffline_iff_all_single_addresses",
+    "MemoryAccessList.isConsistentOffline_implies_single_address",
+    "MemoryAccessList.isConsistentOnline_filter_of_consistentOnline",
+    "MemoryAccessList.isConsistentOnline_iff_isConsistentOffline",
+    "MemoryAccessList.isConsistentOnline_iff_sorted_isConsistentOffline",
+    "MemoryAccessList.isConsistentSingleAddress_cons_forall",
+    "MemoryAccessList.isConsistent_iff_all_single_address",
+    "Tables.KeccakInductive.tableStatement",
+    "U32.value_injective_on_normalized"
+   ],
+   "entry_sources": {
+    "git": 1,
+    "history": 281,
+    "window_end": 8
+   },
+   "new": 320,
+   "reentered_test_names": 3
+  },
+  "iris-lean@w1": {
+   "bench_named": [
+    "Iris.BI.imp_iff_exists_persistently",
+    "Iris.BI.persistently_and_sep_assoc",
+    "Iris.BI.persistently_sep",
+    "Iris.BI.wand_iff_exists_persistently"
+   ],
+   "entry_sources": {
+    "git": 5,
+    "history": 528,
+    "window_end": 0
+   },
+   "new": 537,
+   "reentered_test_names": 0
+  },
+  "iris-lean@w2": {
+   "bench_named": [
+    "Iris.Agree.op_inv",
+    "Iris.Agree.toAgree_uninj",
+    "Iris.BI.later_and",
+    "Iris.BI.later_exists_false",
+    "Iris.BI.loeb",
+    "Iris.BI.loeb_wand_intuitionistically",
+    "Iris.BI.plainly_and_sep",
+    "Iris.BI.plainly_persistently_elim",
+    "Iris.BI.plainly_sep",
+    "Iris.BI.plainly_sep_dup",
+    "Iris.COFE.OFunctor.Fix.Impl.Tower.embed_up",
+    "Iris.COFE.OFunctor.Fix.Impl.downN_upN",
+    "Iris.OFE.ContractiveHom.fixpoint_ind",
+    "Iris.OFE.equiv_eqv",
+    "Iris.UpdateP.iso",
+    "Iris.fixpoint_unfold",
+    "Iris.fixpoint_unique",
+    "Iris.local_update_unital_discrete",
+    "Iris.not_add_le_self"
+   ],
+   "entry_sources": {
+    "git": 23,
+    "history": 504,
+    "window_end": 239
+   },
+   "new": 785,
+   "reentered_test_names": 0
+  },
+  "lean-formal-reasoning-program@w1": {
+   "bench_named": [
+    "Hidden.List.Palindrome.Palindrome_app_rev",
+    "Hidden.List.Palindrome.Palindrome_rev",
+    "Hidden.List.reverse_append",
+    "Hidden.Nat.add_comm",
+    "Hidden.Nat.mul_assoc",
+    "Imp.Hoare.hoare_if",
+    "Imp.Hoare.hoare_while",
+    "Imp.fold_constants_bexp_sound",
+    "Imp.fold_constants_com_sound",
+    "Imp.optimize_0plus_com_sound",
+    "Tree.balance_BST",
+    "Tree.bst_insert_of_bst",
+    "and_associative"
+   ],
+   "entry_sources": {
+    "git": 8,
+    "history": 79,
+    "window_end": 0
+   },
+   "new": 159,
+   "reentered_test_names": 0
+  },
+  "lean-formal-reasoning-program@w2": {
+   "bench_named": [
+    "CImp.par_body_n",
+    "CImp.par_loop_any_x",
+    "TM.progress",
+    "TM.soundness",
+    "permutation_app_comm",
+    "permutation_cons_app",
+    "step_normalizing"
+   ],
+   "entry_sources": {
+    "git": 0,
+    "history": 79,
+    "window_end": 0
+   },
+   "new": 156,
+   "reentered_test_names": 0
+  }
+ },
+ "windows": [
+  {
+   "W": 2,
+   "repo": "clean",
+   "windows": [
+    {
+     "end_commit": "0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f",
+     "end_date": "2025-06-25T13:55:15Z",
+     "end_index": 99,
+     "n_benchmark": 31,
+     "n_new": 450,
+     "n_test": 84,
+     "n_theorems_snapshot": 450,
+     "n_unproved_excluded": 0,
+     "n_wake": 335,
+     "window": 1
+    },
+    {
+     "end_commit": "a134f91ff48ac6d85c9c8d90c64048244cdb6bff",
+     "end_date": "2025-11-17T09:27:56Z",
+     "end_index": 214,
+     "n_benchmark": 30,
+     "n_new": 320,
+     "n_test": 58,
+     "n_theorems_snapshot": 654,
+     "n_unproved_excluded": 0,
+     "n_wake": 232,
+     "window": 2
+    }
+   ]
+  },
+  {
+   "W": 2,
+   "repo": "iris-lean",
+   "windows": [
+    {
+     "end_commit": "b5ceb62e73f0d2dc55b6361556143eb048a86ef4",
+     "end_date": "2025-01-22T20:33:51Z",
+     "end_index": 128,
+     "n_benchmark": 4,
+     "n_new": 537,
+     "n_test": 107,
+     "n_theorems_snapshot": 537,
+     "n_unproved_excluded": 0,
+     "n_wake": 426,
+     "window": 1
+    },
+    {
+     "end_commit": "36d042d249311727eb87acbef36b9d401bf44450",
+     "end_date": "2025-10-15T10:50:26Z",
+     "end_index": 169,
+     "n_benchmark": 19,
+     "n_new": 785,
+     "n_test": 153,
+     "n_theorems_snapshot": 1321,
+     "n_unproved_excluded": 0,
+     "n_wake": 613,
+     "window": 2
+    }
+   ]
+  },
+  {
+   "W": 2,
+   "repo": "lean-formal-reasoning-program",
+   "windows": [
+    {
+     "end_commit": "c28999cb3d13c25a5201e6bb97870dda77248730",
+     "end_date": "2024-07-30T06:25:36Z",
+     "end_index": 38,
+     "n_benchmark": 13,
+     "n_new": 159,
+     "n_test": 17,
+     "n_theorems_snapshot": 159,
+     "n_unproved_excluded": 59,
+     "n_wake": 70,
+     "window": 1
+    },
+    {
+     "end_commit": "d00c7ea879e51ee664b75d062404bcc901b6936e",
+     "end_date": "2025-07-25T06:30:13Z",
+     "end_index": 76,
+     "n_benchmark": 7,
+     "n_new": 156,
+     "n_test": 16,
+     "n_theorems_snapshot": 313,
+     "n_unproved_excluded": 70,
+     "n_wake": 63,
+     "window": 2
+    }
+   ]
+  },
+  {
+   "W": 2,
+   "repo": "capless-lean",
+   "windows": [
+    {
+     "end_commit": "39bdc2bce1a07c94648fd42f79c011ad6b03c9a1",
+     "end_date": "2024-07-19T14:48:48Z",
+     "end_index": 39,
+     "n_benchmark": 36,
+     "n_new": 265,
+     "n_test": 45,
+     "n_theorems_snapshot": 265,
+     "n_unproved_excluded": 4,
+     "n_wake": 180,
+     "window": 1
+    },
+    {
+     "end_commit": "93ed9e194b57f084e3125ff64cbfdd27cbbd54ad",
+     "end_date": "2025-06-27T13:40:16Z",
+     "end_index": 98,
+     "n_benchmark": 41,
+     "n_new": 266,
+     "n_test": 45,
+     "n_theorems_snapshot": 443,
+     "n_unproved_excluded": 0,
+     "n_wake": 180,
+     "window": 2
+    }
+   ]
+  }
+ ]
+}

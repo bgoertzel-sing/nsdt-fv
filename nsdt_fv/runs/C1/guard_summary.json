@@ -1,0 +1,159 @@
+{
+ "t3_on_real_stream": {
+  "leaks": {
+   "proof_text": {
+    "n": 1372,
+    "raised": 1372,
+    "by_split": {
+     "test": {
+      "n": 1046,
+      "raised": 1046
+     },
+     "benchmark": {
+      "n": 326,
+      "raised": 326
+     }
+    }
+   },
+   "premise_list": {
+    "n": 1372,
+    "raised": 1372,
+    "by_split": {
+     "test": {
+      "n": 1046,
+      "raised": 1046
+     },
+     "benchmark": {
+      "n": 326,
+      "raised": 326
+     }
+    }
+   },
+   "dream_equals_test": {
+    "n": 1372,
+    "raised": 1372,
+    "by_split": {
+     "test": {
+      "n": 1046,
+      "raised": 1046
+     },
+     "benchmark": {
+      "n": 326,
+      "raised": 326
+     }
+    }
+   },
+   "repair_pair": {
+    "n": 1372,
+    "raised": 1372,
+    "by_split": {
+     "test": {
+      "n": 1046,
+      "raised": 1046
+     },
+     "benchmark": {
+      "n": 326,
+      "raised": 326
+     }
+    }
+   },
+   "annotation_with_proof": {
+    "n": 1372,
+    "raised": 1372,
+    "by_split": {
+     "test": {
+      "n": 1046,
+      "raised": 1046
+     },
+     "benchmark": {
+      "n": 326,
+      "raised": 326
+     }
+    }
+   }
+  },
+  "controls": {
+   "n": 13416,
+   "raised": 0
+  },
+  "decoys": {
+   "n": 494,
+   "raised": 489
+  },
+  "L2": {
+   "edges_in": 45219,
+   "edges_removed": 5385,
+   "removed_exactly_held_out": true
+  }
+ },
+ "controls_raised": [],
+ "raised_wake_obligations": [],
+ "drop_wake_for_next_stream": [],
+ "stream_config": {
+  "W": 2,
+  "test_fraction": 0.2,
+  "materializer": "extraction (ntp-toolkit / fallback)",
+  "repos": [
+   "clean",
+   "iris-lean",
+   "lean-formal-reasoning-program",
+   "capless-lean"
+  ],
+  "benchmark": {
+   "clean": {
+    "tasks": 59,
+    "names": 59,
+    "found_in_extraction": 48
+   },
+   "iris-lean": {
+    "tasks": 24,
+    "names": 24,
+    "found_in_extraction": 23
+   },
+   "lean-formal-reasoning-program": {
+    "tasks": 20,
+    "names": 20,
+    "found_in_extraction": 20
+   },
+   "capless-lean": {
+    "tasks": 60,
+    "names": 60,
+    "found_in_extraction": 60
+   }
+  },
+  "collisions": {
+   "wake_dropped": 33,
+   "test_to_wake": 2,
+   "forward_dropped": 0,
+   "groups": 8
+  },
+  "wake_prefix_text_redactions": 311,
+  "wake_dropped_by_guard": 0,
+  "test_to_wake_prefixes_redacted": 2
+ },
+ "n_controls_raised": 0,
+ "nextstate": {
+  "n": 1387,
+  "raised": 0,
+  "raised_items": []
+ },
+ "L2": {
+  "edges": 45219,
+  "proof_uses": 32809,
+  "statement_uses": 12410,
+  "removed": 5385,
+  "expected_removed": 5385,
+  "removed_exactly_held_out_proof_uses": true,
+  "held_out_statement_uses_kept": 2483
+ },
+ "n_distinctive_held_out_proofs": 492,
+ "n_held_out_states": 353,
+ "benchmark": {
+  "tasks_in_dev_repos": 163,
+  "thm_stmt_carries_proof_all_500": 36,
+  "thm_stmt_carries_proof_dev_repos": 12,
+  "benchmark_statements_with_proof_after_cut": 0,
+  "wake_obligations_containing_a_benchmark_proof": [],
+  "wake_obligations_with_benchmark_name": []
+ }
+}

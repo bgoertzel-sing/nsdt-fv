@@ -1,0 +1,14 @@
+snapshot,attempt_kind,start_utc,end_utc,seconds,exit
+lean-formal-reasoning-program@w1,full,2026-12-19T03:01:08Z,2026-12-19T03:03:52Z,164,0
+capless-lean@w1,full,2026-12-19T03:03:52Z,2026-12-19T03:11:43Z,471,0
+iris-lean@w1,full,2026-12-19T03:11:43Z,2026-12-19T03:12:02Z,19,1
+iris-lean@w1,retry,2026-12-19T03:12:02Z,2026-12-19T03:12:03Z,1,1
+iris-lean@w1,resume,2026-12-19T03:13:17Z,2026-12-19T03:14:02Z,45,0
+clean@w1,full,2026-12-19T03:12:03Z,2026-12-19T03:19:24Z,441,0
+iris-lean@w2,full,2026-12-19T03:19:24Z,2026-12-19T03:19:29Z,5,1
+iris-lean@w2,resume_after_failure,2026-12-19T03:19:29Z,2026-12-19T03:21:39Z,130,0
+capless-lean@w2,full,2026-12-19T03:21:39Z,2026-12-19T03:27:55Z,376,0
+lean-formal-reasoning-program@w2,full,2026-12-19T03:27:55Z,2026-12-19T03:45:42Z,1067,0
+clean@w2,full,2026-12-19T03:45:42Z,2026-12-19T03:54:28Z,526,1
+clean@w2,resume_after_failure,2026-12-19T03:54:28Z,2026-12-19T03:55:37Z,69,1
+clean@w2,resume,2026-12-19T04:26:45Z,2026-12-19T04:30:05Z,200,1

@@ -1,0 +1,77 @@
+{
+ "snapshot": "clean@w2",
+ "n_modules_built": 115,
+ "n_source_files": 128,
+ "build_all": {
+  "candidates": 128,
+  "rc": 1,
+  "seconds": 1.1,
+  "per_module_seconds": 397.9,
+  "failed_modules": [
+   "Clean.Examples.FemtoCairo.FemtoCairo",
+   "Clean.Examples.ToJson",
+   "Clean.Examples.Trace",
+   "Clean.Gadgets.BLAKE3.ApplyRounds",
+   "Clean.Gadgets.BLAKE3.Compress",
+   "Clean.Gadgets.BLAKE3.FinalizeChunk",
+   "Clean.Gadgets.TwoPowerLookup",
+   "Clean.Tables.BLAKE3.ProcessBlocksInductive",
+   "Clean.Tables.Fibonacci32",
+   "Clean.Tables.Fibonacci8",
+   "Clean",
+   "SourceSinkPath",
+   "backends.plonky3.tests.TraceGen"
+  ]
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "fallback"
+  },
+  "training_data": {
+   "extractor": "fallback"
+  },
+  "premises": {
+   "extractor": "toolkit",
+   "toolkit_commit": "64c9047",
+   "wall_s": 217.5,
+   "modules": 115,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 115
+  },
+  "declarations": {
+   "extractor": "fallback"
+  },
+  "imports": {
+   "extractor": "toolkit",
+   "toolkit_commit": "64c9047",
+   "wall_s": 214.5,
+   "modules": 115,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 115
+  }
+ },
+ "mode_times": {
+  "premises": 217.5,
+  "imports": 214.5,
+  "fallback": 346.6
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 346.6,
+  "modules": 115,
+  "ok": 115,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T04:30:05Z",
+   "end": "2026-12-19T04:49:45Z",
+   "seconds": 1180.2,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 1180.2
+}

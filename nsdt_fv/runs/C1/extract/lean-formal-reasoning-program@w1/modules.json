@@ -1,0 +1,31 @@
+{
+ "built": [
+  "Frap",
+  "Frap.ADT",
+  "Frap.Basic",
+  "Frap.Equiv",
+  "Frap.Exercises.ADT",
+  "Frap.Exercises.Equiv",
+  "Frap.Exercises.FirstOrder",
+  "Frap.Exercises.Hoare",
+  "Frap.Exercises.Hoare2",
+  "Frap.Exercises.Imp",
+  "Frap.Exercises.IndProp",
+  "Frap.Exercises.Inductive",
+  "Frap.Exercises.Intro",
+  "Frap.Exercises.Propositional",
+  "Frap.Exercises.RedBlack",
+  "Frap.Exercises.Trans",
+  "Frap.FirstOrder",
+  "Frap.Hoare",
+  "Frap.Hoare2",
+  "Frap.Imp",
+  "Frap.IndProp",
+  "Frap.Inductive",
+  "Frap.Intro",
+  "Frap.Propositional",
+  "Frap.RedBlack",
+  "Frap.Trans"
+ ],
+ "n_source_files": 26
+}

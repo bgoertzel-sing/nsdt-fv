@@ -302,3 +302,53 @@ choices are in CHANGES.md ("S3").
     example is dropped). On the placeholder texts that the tests use, all 327,290 injections raise and none of the
     203,494 controls do. Both residuals come from source-level text; at C1 the extractor's statements, proof terms
     and goal states replace them.
+
+## C1
+
+67. **Window-2 snapshots are the benchmark's environment.** c* is built with VeriSoftBench's build_repo.sh (its
+    build_config overlay of lakefile, manifest and toolchain), as at C0. Of the benchmark's post-build patches only the
+    one clean needs to compile at all is applied (Equality.lean's simps! attribute, c1/patch.clean@w2.sh); its other
+    patches add files that are not part of commit c* (clean SourceSinkPath.lean, iris-lean DFrac.lean), so benchmark
+    tasks on those theorems are not found in the extraction (they stay benchmark obligations from the task file).
+68. **ntp-toolkit does not build everywhere.** The toolkit imports Mathlib (iris-lean has none), its versions before
+    v4.9.1 import Std (capless-lean@w1 uses Batteries), later ones use Lean API newer than v4.8, and from about v4.23
+    full_proof_training_data/training_data import doc-gen4, which clean does not depend on; declarations needs doc-gen4
+    in every version. Each snapshot/mode records the toolkit commit that built or 'fallback' (runs/C1/toolkit_builds.csv,
+    data card). Where full_proof_training_data falls back, obligations are cut from the source by declaration ranges
+    and have no proof states (training_data has no fallback equivalent).
+69. **Obligations are source-level theorems** (constants of kind theorem with a declaration range, not auxiliary). A
+    theorem whose range text has no body (generated declarations whose range is a name) is skipped and counted
+    ('unsplit' in runs/C1/stream_summary.json).
+70. **5.2's key uses the whole statement with whitespace removed.** A first run normalised only whitespace runs, so a
+    reformatted signature ('{n: ℕ}' -> '{n : ℕ}') made an old declaration 'new' in window 2 and let a window-1 test proof
+    stand unredacted in window-2 wake prefixes; the guard raised on them (reports/C1.md, A2).
+71. **Held-out proofs are redacted from wake prefixes twice**: by declaration span (this window's test set, earlier
+    windows' test sets, benchmark-named declarations) and then by text (any held-out proof of the repository whose
+    declaration name occurs in the prefix). Wake obligations on which the guard still raises are listed and dropped.
+72. **Re-entered test declarations** (ISSUES 62): a declaration held out in window 1 whose statement changes in window 2
+    is an obligation of window 2 again, and if it falls in window 2's wake set its proof (often unchanged) is trained
+    after window 1 was scored. L4 holds, but backward-transfer scores on window 1 would then be optimistic; counts per
+    snapshot are in stream_summary.json (reentered_test_names). A decision for C3 (drop them, or keep and report).
+73. **Baseline tactic list**: each of rfl, simp, simp_all, omega, decide, grind, aesop is tried alone as the whole proof,
+    in that order, until one closes the goal, within a 30 s budget for the list; a tactic missing from the toolchain or
+    the file's imports fails like any other. Obligations inside a mutual block cannot be checked alone and are counted
+    separately.
+74. **Channel C reach is a static measure**: a user-written definition (not an instance or projection) counts as
+    executable if the compiler produced code for it and its explicit arguments and result are data (not propositions,
+    types or functions). Nothing was evaluated; a definition can pass and still lack a random generator for its
+    argument types.
+75. **Build and extraction times were measured under concurrent load** (builds, extractions and the checker overlapped
+    on the 12-CPU quota); they are wall times, not isolated measurements.
+76. **Forward sets are not extracted** (no snapshot after c* is in this order); the stream has no forward obligations.
+77. **Theorems proved by sorry/admit are not obligations.** lean-formal-reasoning-program is course material whose
+    exercises are stated with 'sorry' proofs (and capless-lean has a few). 5.3 needs a ground-truth proof, so they
+    stay declarations of their snapshot (their keys count for 5.2) but enter no wake or test set; counts per window are
+    in the data card ('sorry/admit proofs (excluded)'). This lowers lean-formal-reasoning-program's obligation count,
+    which was borderline for 5.1's 300 (ISSUES 57).
+78. **Entry commits are not resolved for every obligation.** The wake/test order uses the commit that introduced a
+    declaration: C1-prep's history (regex scan, by name), else 'git log -S <short name>' over the window's commits,
+    else the window's last commit. iris-lean@w2 has 239 of its 785 new theorems in the last case (files moved and
+    reformatted in that window, so neither the scan nor -S finds them), and they sort to the end of the window, so
+    its test set is drawn mostly from them; clean@w1 has 17 and clean@w2 8 (runs/C1/stream_summary.json,
+    window_details.entry_sources). Before C2 uses iris-lean@w2's test set, a better entry rule is needed (follow file
+    renames, or use the first commit whose snapshot elaborates the declaration).

@@ -1,0 +1,9 @@
+repo,window,commit,toolchain,build_s,build_all_s,extraction_s,modules_built,source_files,theorems_in_snapshot,new,benchmark_named_held_out,unproved_excluded,wake,test,benchmark_tasks,proof_tokens_median,proof_tokens_p90,proof_lines_median,dep_depth_median,dep_depth_p90,dep_depth_max,deps_transitive_median,baseline_checked,baseline_closed,baseline_share,defs,defs_has_code,defs_executable,frac_executable
+clean,1,0bc7ed779a,v4.20.1,441,138.2,859.2,82,85,450,450,31,0,335,84,0,19,111,4,5,13,44,16,419,67,0.1599,843,530,468,0.5552
+clean,2,a134f91ff4,v4.24.0,795,399.0,778.6,115,128,654,320,30,0,203,56,59,24,148,5,4,15,37,8,259,63,0.2432,1151,731,620,0.5387
+iris-lean,1,b5ceb62e73,v4.6.0-rc1,65,22.5,42.0,58,59,537,537,4,0,426,107,0,7,18,2,8,13,16,33,533,27,0.0507,374,164,144,0.385
+iris-lean,2,36d042d249,v4.26.0,135,16.8,207.4,77,78,1321,785,19,0,613,153,24,9.0,40,2.0,7.0,12,19,28.0,766,25,0.0326,806,457,345,0.428
+lean-formal-reasoning-program,1,c28999cb3d,v4.9.0-rc2,164,0.7,62.4,26,26,159,159,13,59,70,17,0,14,64,5,6,10,11,10,87,28,0.3218,259,103,98,0.3784
+lean-formal-reasoning-program,2,d00c7ea879,v4.9.0-rc2,1067,112.4,94.8,49,51,313,156,7,70,61,16,20,24,81,6,5,10,11,12,77,0,0.0,432,159,149,0.3449
+capless-lean,1,39bdc2bce1,v4.8.0-rc2,471,0.9,105.1,42,42,265,265,36,4,180,45,0,15,47,4,6,13,23,36,209,14,0.067,253,88,85,0.336
+capless-lean,2,93ed9e194b,v4.21.0,376,3.5,952.6,63,63,443,266,41,0,180,45,60,13,58,3,12,19,26,78,223,27,0.1211,365,110,110,0.3014

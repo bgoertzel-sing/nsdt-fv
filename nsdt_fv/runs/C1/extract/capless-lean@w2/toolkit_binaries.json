@@ -1,0 +1,22 @@
+{
+ "declarations": {
+  "commit": "22d51a8",
+  "sha256": "38d0a24384396b6e58879760f9e8b9828a804a47007682e38e8bbdfa76fb1169"
+ },
+ "full_proof_training_data": {
+  "commit": "22d51a8",
+  "sha256": "015957d48d6c319962eeb6dd694fe7d86fab2614b786df6a262966588642c811"
+ },
+ "imports": {
+  "commit": "22d51a8",
+  "sha256": "df5a1e4239a3c548195ea08d03350b5fa6ade57659cfcf509e80b20dc58a0790"
+ },
+ "premises": {
+  "commit": "22d51a8",
+  "sha256": "aa3f5f8ca42cf7c9ab1469f4ffa4d70a870741636ec030c530b4735e54ec9a14"
+ },
+ "training_data": {
+  "commit": "22d51a8",
+  "sha256": "60c115b801870ad47b81cf3f7319902570142924ad07e34aedccfcd51d636d48"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "candidates": 59,
+ "rc": 1,
+ "seconds": 1.2,
+ "per_module_seconds": 21.3,
+ "failed_modules": [
+  "Iris.Tests.Notation"
+ ]
+}

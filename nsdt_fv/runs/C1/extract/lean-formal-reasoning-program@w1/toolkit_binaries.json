@@ -1,0 +1,18 @@
+{
+ "full_proof_training_data": {
+  "commit": "b2bbcfc",
+  "sha256": "2e9616385805b916b87963d4846813a9635cca794a51627b0cf3b2b6ee2c79c3"
+ },
+ "imports": {
+  "commit": "ca37927",
+  "sha256": "c5dc5feb000a2e9a8931fb71c4729e2bd0b207fc37fb4806c19e762e3ce6e720"
+ },
+ "premises": {
+  "commit": "b2bbcfc",
+  "sha256": "70c91e31c2242174e04cb44c0713b2cc745e070c0a9d7ce24cc7b6703d7ba247"
+ },
+ "training_data": {
+  "commit": "b2bbcfc",
+  "sha256": "ce2eff9ad8aa91e1224faead298de252b319799985d1ae97f5777826abde8380"
+ }
+}

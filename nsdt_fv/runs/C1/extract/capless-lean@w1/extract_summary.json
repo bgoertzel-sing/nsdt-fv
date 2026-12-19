@@ -1,0 +1,61 @@
+{
+ "snapshot": "capless-lean@w1",
+ "n_modules_built": 42,
+ "n_source_files": 42,
+ "build_all": {
+  "candidates": 42,
+  "rc": 0,
+  "seconds": 0.9
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "fallback"
+  },
+  "training_data": {
+   "extractor": "fallback"
+  },
+  "premises": {
+   "extractor": "toolkit",
+   "toolkit_commit": "b2bbcfc",
+   "wall_s": 24.0,
+   "modules": 42,
+   "rc_nonzero": 0,
+   "skipped_done": 42,
+   "modules_done": 42
+  },
+  "declarations": {
+   "extractor": "fallback"
+  },
+  "imports": {
+   "extractor": "toolkit",
+   "toolkit_commit": "ca37927",
+   "wall_s": 23.5,
+   "modules": 42,
+   "rc_nonzero": 0,
+   "skipped_done": 42,
+   "modules_done": 42
+  }
+ },
+ "mode_times": {
+  "premises": 24.0,
+  "imports": 23.5,
+  "fallback": 57.6
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 57.6,
+  "modules": 42,
+  "ok": 42,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T03:39:31Z",
+   "end": "2026-12-19T03:40:29Z",
+   "seconds": 58.8,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 58.8
+}

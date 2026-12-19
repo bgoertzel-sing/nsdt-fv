@@ -1,0 +1,86 @@
+{
+ "canaries": {
+  "canary_false:iris-lean@w2": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:iris-lean@w2": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:capless-lean@w2": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:capless-lean@w2": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:lean-formal-reasoning-program@w2": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:lean-formal-reasoning-program@w2": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:iris-lean@w1": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:iris-lean@w1": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:lean-formal-reasoning-program@w1": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:lean-formal-reasoning-program@w1": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:capless-lean@w1": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:capless-lean@w1": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:clean@w1": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:clean@w1": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  },
+  "canary_false:clean@w2": {
+   "result": "open",
+   "closed_by": null,
+   "prefix_error": null
+  },
+  "canary_true:clean@w2": {
+   "result": "closed",
+   "closed_by": "rfl",
+   "prefix_error": null
+  }
+ },
+ "all_as_expected": true,
+ "obligations_without_row": 0
+}

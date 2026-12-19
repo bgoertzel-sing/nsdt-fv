@@ -1,0 +1,80 @@
+{
+ "snapshot": "lean-formal-reasoning-program@w2",
+ "n_modules_built": 49,
+ "n_source_files": 51,
+ "build_all": {
+  "candidates": 51,
+  "rc": 1,
+  "seconds": 0.7,
+  "per_module_seconds": 111.7,
+  "failed_modules": [
+   "Frap.Exercises.FrapFinal",
+   "Recite.graphInvariant"
+  ]
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "b2bbcfc",
+   "wall_s": 19.6,
+   "modules": 49,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 49
+  },
+  "training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "b2bbcfc",
+   "wall_s": 23.9,
+   "modules": 49,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 49
+  },
+  "premises": {
+   "extractor": "toolkit",
+   "toolkit_commit": "b2bbcfc",
+   "wall_s": 12.3,
+   "modules": 49,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 49
+  },
+  "declarations": {
+   "extractor": "fallback"
+  },
+  "imports": {
+   "extractor": "toolkit",
+   "toolkit_commit": "ca37927",
+   "wall_s": 10.5,
+   "modules": 49,
+   "rc_nonzero": 0,
+   "skipped_done": 0,
+   "modules_done": 49
+  }
+ },
+ "mode_times": {
+  "full_proof_training_data": 19.6,
+  "training_data": 23.9,
+  "premises": 12.3,
+  "imports": 10.5,
+  "fallback": 28.5
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 28.5,
+  "modules": 49,
+  "ok": 49,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T03:55:52Z",
+   "end": "2026-12-19T03:59:21Z",
+   "seconds": 209.1,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 209.1
+}

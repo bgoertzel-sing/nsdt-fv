@@ -1,0 +1,94 @@
+{
+ "snapshot": "clean@w1",
+ "n_modules_built": 82,
+ "n_source_files": 85,
+ "build_all": {
+  "candidates": 85,
+  "rc": 1,
+  "seconds": 1.2,
+  "per_module_seconds": 137.0,
+  "failed_modules": [
+   "Clean.Examples.Trace",
+   "Clean.Tables.Addition8",
+   "backends.plonky3.tests.TraceGen"
+  ]
+ },
+ "modes": {
+  "full_proof_training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "cc78550",
+   "wall_s": 25.6,
+   "modules": 82,
+   "rc_nonzero": 0,
+   "skipped_done": 82,
+   "modules_done": 82
+  },
+  "training_data": {
+   "extractor": "toolkit",
+   "toolkit_commit": "cc78550",
+   "wall_s": 154.3,
+   "modules": 82,
+   "rc_nonzero": 0,
+   "skipped_done": 82,
+   "modules_done": 82
+  },
+  "premises": {
+   "extractor": "toolkit",
+   "toolkit_commit": "cc78550",
+   "wall_s": 105.7,
+   "modules": 82,
+   "rc_nonzero": 0,
+   "skipped_done": 82,
+   "modules_done": 82
+  },
+  "declarations": {
+   "extractor": "fallback"
+  },
+  "imports": {
+   "extractor": "toolkit",
+   "toolkit_commit": "cc78550",
+   "wall_s": 101.1,
+   "modules": 82,
+   "rc_nonzero": 0,
+   "skipped_done": 82,
+   "modules_done": 82
+  }
+ },
+ "mode_times": {
+  "full_proof_training_data": 25.6,
+  "training_data": 154.3,
+  "premises": 105.7,
+  "imports": 101.1,
+  "interrupted_run_s": 185.0,
+  "fallback": 287.5
+ },
+ "fallback": {
+  "extractor": "fallback_extract.lean",
+  "wall_s": 287.5,
+  "modules": 82,
+  "ok": 82,
+  "failed": []
+ },
+ "complete": true,
+ "invocations": [
+  {
+   "start": "2026-12-19T03:23:37Z",
+   "end": "2026-12-19T03:26:42Z",
+   "seconds": 185.0,
+   "note": "first run, stopped to replace the memory guard (memory.current counted the page cache); start = modules.json mtime, end = when the restart was prepared"
+  },
+  {
+   "start": "2026-12-19T03:26:42Z",
+   "end": "2026-12-19T03:35:31Z",
+   "seconds": 529.5,
+   "note": "c1_extract.py run"
+  },
+  {
+   "start": "2026-12-19T03:41:12Z",
+   "end": "2026-12-19T03:46:01Z",
+   "seconds": 289.5,
+   "note": "c1_extract.py run"
+  }
+ ],
+ "extraction_wall_s_total": 1004.0
+}

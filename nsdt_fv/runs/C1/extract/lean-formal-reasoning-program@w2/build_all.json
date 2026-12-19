@@ -1,0 +1,10 @@
+{
+ "candidates": 51,
+ "rc": 1,
+ "seconds": 0.7,
+ "per_module_seconds": 111.7,
+ "failed_modules": [
+  "Frap.Exercises.FrapFinal",
+  "Recite.graphInvariant"
+ ]
+}
