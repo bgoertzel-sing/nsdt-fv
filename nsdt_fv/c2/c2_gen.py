@@ -3,7 +3,11 @@ port: with C2_REQUIRE_VLLM=1 a vLLM start-up failure exits instead of falling ba
 C2 generation: n samples per prompt, written as resumable chunks. Run as a subprocess so GPU memory is released
 when it exits.  python c2_gen.py <config.json>
 Config: model, lora (path or null), lora_rank, prompts (jsonl.gz of {id, thm_name, messages}), out_dir, n, temperature,
-top_p, max_tokens, max_prompt_tokens, gpu_mem_util, max_num_seqs, dtype, chunk, seed, raw_every, lib_dir."""
+top_p, max_tokens, max_prompt_tokens, gpu_mem_util, max_num_seqs, dtype, chunk, seed, raw_every, lib_dir.
+Per-sample token budget (pod port, re-scope of 2026-12-19): with think_budget and answer_budget set, each sample reasons
+for at most think_budget tokens (stopping at '</think>'); a sample still reasoning at the budget gets FORCE appended
+(closing the reasoning, budget forcing as in s1), then every sample that closed its reasoning writes its answer in at
+most answer_budget more tokens. max_tokens is then unused. Without the two keys the behaviour is unchanged."""
 import gzip
 import json
 import os
@@ -72,11 +76,14 @@ def fit(messages, limit):
     return render(msgs), n
 
 
+FORCE = '\n\nI have used up my thinking budget, so I will now write the final Lean 4 proof.\n</think>\n'
+budget = bool(cfg.get('think_budget'))
+max_new = cfg['think_budget'] + cfg['answer_budget'] + 32 if budget else cfg['max_tokens']
 backend = 'vllm'
 try:
     from vllm import LLM, SamplingParams
     llm_kwargs = dict(model=cfg['model'], dtype=cfg.get('dtype', 'auto'), seed=cfg.get('seed', 0),
-                      max_model_len=cfg['max_prompt_tokens'] + cfg['max_tokens'],
+                      max_model_len=cfg['max_prompt_tokens'] + max_new,
                       gpu_memory_utilization=cfg.get('gpu_mem_util', 0.85), max_num_seqs=cfg.get('max_num_seqs', 128),
                       trust_remote_code=True)
     if cfg.get('lora'):
@@ -84,11 +91,20 @@ try:
     llm = LLM(**llm_kwargs)
     sp = SamplingParams(n=cfg['n'], temperature=cfg['temperature'], top_p=cfg['top_p'], max_tokens=cfg['max_tokens'],
                         seed=cfg.get('seed', 0))
+    if budget:
+        sp1 = SamplingParams(n=cfg['n'], temperature=cfg['temperature'], top_p=cfg['top_p'],
+                             max_tokens=cfg['think_budget'], seed=cfg.get('seed', 0), stop=['</think>'],
+                             include_stop_str_in_output=True)
+        sp2 = SamplingParams(n=1, temperature=cfg['temperature'], top_p=cfg['top_p'],
+                             max_tokens=cfg['answer_budget'], seed=cfg.get('seed', 0))
     lora_req = None
     if cfg.get('lora'):
         from vllm.lora.request import LoRARequest
         lora_req = LoRARequest('adapter', 1, cfg['lora'])
 except Exception as e:  # pragma: no cover - fallback for environments without vLLM
+    if budget:
+        print(f'vLLM failed ({type(e).__name__}: {e}); the token-budget mode needs vLLM', flush=True)
+        sys.exit(3)
     if os.environ.get('C2_REQUIRE_VLLM') == '1':      # pod port: vLLM installs on the pod, so a failure is a fault
         print(f'vLLM failed ({type(e).__name__}: {e}); C2_REQUIRE_VLLM=1, so no transformers fallback', flush=True)
         sys.exit(3)
@@ -120,10 +136,36 @@ for k in todo:
     texts, ntoks = zip(*[fit(r['messages'], cfg['max_prompt_tokens']) for r in batch])
     t0 = time.time()
     outs = []
-    if backend == 'vllm':
+    if backend == 'vllm' and budget:
+        res = llm.generate(list(texts), sp1, lora_request=lora_req, use_tqdm=False)
+        conts = []
+        for j, r in enumerate(res):
+            row = []
+            for o in r.outputs:
+                t, nt = o.text, len(o.token_ids)
+                if '</think>' not in t and o.finish_reason != 'length':   # ended without reasoning markup: keep
+                    row.append([t, nt, o.finish_reason, {'think_tokens': nt, 'forced': False, 'answer_tokens': 0}])
+                    continue
+                forced = '</think>' not in t
+                if forced:
+                    t += FORCE
+                row.append([t, nt, None, {'think_tokens': nt, 'forced': forced, 'answer_tokens': 0}])
+                conts.append((j, len(row) - 1, texts[j] + t))
+            outs.append(row)
+        if conts:
+            res2 = llm.generate([c[2] for c in conts], sp2, lora_request=lora_req, use_tqdm=False)
+            for (j, s, _), r2 in zip(conts, res2):
+                o = r2.outputs[0]
+                e = outs[j][s]
+                e[0] += o.text
+                e[1] += len(o.token_ids)
+                e[2] = o.finish_reason
+                e[3]['answer_tokens'] = len(o.token_ids)
+        outs = [[tuple(e) for e in row] for row in outs]
+    elif backend == 'vllm':
         res = llm.generate(list(texts), sp, lora_request=lora_req, use_tqdm=False)
         for r in res:
-            outs.append([(o.text, len(o.token_ids), o.finish_reason) for o in r.outputs])
+            outs.append([(o.text, len(o.token_ids), o.finish_reason, {}) for o in r.outputs])
     else:
         import torch
         for t in texts:
@@ -136,16 +178,16 @@ for k in todo:
             for s in g:
                 new = s[ids['input_ids'].shape[1]:]
                 txt = tok.decode(new, skip_special_tokens=True)
-                row.append((txt, int((new != (tok.pad_token_id or -1)).sum()), 'length' if len(new) >= cfg['max_tokens'] else 'stop'))
+                row.append((txt, int((new != (tok.pad_token_id or -1)).sum()), 'length' if len(new) >= cfg['max_tokens'] else 'stop', {}))
             outs.append(row)
     lines = []
     for j, (r, samples) in enumerate(zip(batch, outs)):
-        for s, (text, n_tok, fin) in enumerate(samples):
+        for s, (text, n_tok, fin, extra) in enumerate(samples):
             cand, why = L2.extract_candidate(text, {'thm_name': r['thm_name']})
             answer = text.split('</think>')[-1]
             rec = {'id': r['id'], 'k': s, 'n_tokens': n_tok, 'prompt_tokens': ntoks[j], 'finish': fin,
                    'cand': cand, 'extract': why, 'answer': answer[-8000:],
-                   'reasoning_chars': len(text) - len(answer)}
+                   'reasoning_chars': len(text) - len(answer), **extra}
             if s == 0 and (k + j) % cfg.get('raw_every', 16) == 0:
                 rec['raw'] = text
             lines.append(json.dumps(rec))

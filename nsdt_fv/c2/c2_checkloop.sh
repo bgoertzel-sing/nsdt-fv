@@ -4,8 +4,9 @@
 # its generation was done before the jobs were built and the checker reports the run complete.
 # Stops when ~/c2/checkloop.stop exists, or when the queue is done and every unit's checks are done.
 set -u
-C2=$HOME/c2; B=$C2/bin; PY=$C2/venv/bin/python
-export C1=$HOME/c1 C0=$HOME/c0
+# C2 may name another root (the re-scoped ~/c2s); scripts and venv stay in ~/c2.
+C2=${C2:-$HOME/c2}; B=$HOME/c2/bin; PY=$HOME/c2/venv/bin/python
+export C1=$HOME/c1 C0=$HOME/c0 C2
 cd $C2; mkdir -p check done logs gens
 log() { echo "$(date -u +%FT%TZ) $*"; }
 P=${C2_CHECK_WORKERS:-8}
