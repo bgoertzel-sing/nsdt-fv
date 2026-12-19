@@ -7,11 +7,17 @@ pop-os side:
 - `jhssh.sh`: runs ssh to the pod (alias `jh`) over one multiplexed connection and retries a failed connect.
   The gateway's TCP connect sometimes times out.
 - `podup.sh`: the pod-up check. The pod must answer and `nvidia-smi` must run. Exit 2 means the pod is gone (block
-  for andy). Called before each step; `podwatch.sh` calls it every 15 minutes during long jobs.
+  for andy). Run by hand as a `pre-step` check once in rev 1 (20:19Z, after the builds had started) and before each
+  rev-2 run; during long jobs `podwatch.sh` calls it every 15 minutes, and that watch is what covered rev 1.
 - `keepalive.sh`: keep-alive method (b). Once a minute it runs `ka_jupyter.py` inside the pod.
 
 pod side (copied to `~/c0/bin`):
-- `last_activity.py`: reads the hub's `last_activity` with the server's own token, which is never printed.
+- `last_activity.py`: reads the hub's `last_activity` (user and named server) with the server's own token, which is
+  never printed. The token is `JUPYTERHUB_API_TOKEN` (or `JPY_API_TOKEN`) from the environment, or else from the
+  single-user server's process environment (`/proc/<pid>/environ`); the request is GET `<JUPYTERHUB_API_URL>/users/<user>`.
+  Used by `ka_jupyter.py` (`token`, `get`) and run on its own for the method (a) readings. (Committed in rev 2; rev 1
+  omitted it.)
+- `sweepstat.sh`: prints one status line per fast-checker run (progress or summary). Monitoring only.
 - `ka_jupyter.py`: makes one authenticated GET `api/contents` on the pod's own Jupyter server, then reads the
   server's and the hub's `last_activity`.
 - `launch.sh`, `killmatch.sh`: start a job detached (setsid, its own log) and kill by pattern without matching the
@@ -30,7 +36,11 @@ pod side (copied to `~/c0/bin`):
   are mapped to the local filesystem.
 - `c0_t5.py`: T5 through `verify_ground_truth.verify_one`. It is resumable and writes one line per task.
 - `c0_fast.py`: the fast checker with cached prefix environments, used for T6 and throughput. See its docstring for
-  the verdict categories.
+  the verdict categories. Rev 2 adds `--tasks`/`--kinds` (pilot runs), the `prefix_error` and `axioms_unresolved`
+  flags, and a done marker only for complete runs.
+- `c0_split.py`: the prefix/tail split used by `c0_fast.py` (rev 2): attributes, comments, `... in` command
+  modifiers and an unclosed `mutual` block go into the tail. Unit test: `nsdt_fv/tests/test_C0_split.py`.
+- `c0_queue_r2.sh`: the rev-2 rerun (pilot, `final8_r2`, `t6a_r2`, `t6b_r2`, collect).
 - `c0_collect.py`: gathers the numbers (no proof or error text) for `nsdt_fv/runs/C0/`.
 
 Credit: VeriSoftBench (utopia-group/VeriSoftBench @ 8f5e8b36, MIT) for the checker, build scripts and patches that

@@ -50,26 +50,32 @@ for d in sorted(fast.glob('*')) if fast.exists() else []:
     if not (d / 'checks.jsonl').exists():
         continue
     rows = [json.loads(x) for x in (d / 'checks.jsonl').read_text().splitlines() if x.strip()]
+    # rev-2 runs (summary has 'complete') get three more columns; rev-1 files stay byte-identical
+    rev2 = (d / 'summary.json').exists() and 'complete' in json.loads((d / 'summary.json').read_text())
     with open(OUT / f'fast_{d.name}.csv', 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['task', 'repo', 'kind', 'category', 'prefix_cached', 'check_s', 'elapsed_s', 'worker',
-                    'axioms', 'msg_sha12'])
+                    'axioms', 'msg_sha12'] + (['prefix_error', 'axioms_unresolved', 'split_how'] if rev2 else []))
         for r in rows:
             w.writerow([r['task'], r['repo'], r['kind'], r['category'], r.get('prefix_cached'), r.get('check_s', ''),
                         r.get('elapsed_s', ''), r.get('worker'), '|'.join(r['axioms']) if r.get('axioms') else
-                        ('' if r.get('axioms') is None else 'none'), h(r.get('msg') or r.get('note') or '')])
+                        ('' if r.get('axioms') is None else 'none'), h(r.get('msg') or r.get('note') or '')]
+                       + ([int(bool(r.get('prefix_error'))), int(bool(r.get('axioms_unresolved'))),
+                           r.get('split_how', '')] if rev2 else []))
     cats[d.name] = {(r['task'], r['kind']): r['category'] for r in rows}
     if (d / 'summary.json').exists():
         shutil.copy(d / 'summary.json', OUT / f'fast_{d.name}_summary.json')
 
-if 't6a' in cats and 't6b' in cats:
-    a, b = cats['t6a'], cats['t6b']
+for ra, rb, name in [('t6a', 't6b', 't6_compare.json'), ('t6a_r2b', 't6b_r2b', 't6_compare_r2b.json')]:
+    if ra not in cats or rb not in cats:
+        continue
+    a, b = cats[ra], cats[rb]
     keys = sorted(set(a) | set(b))
     diffs = [{'task': k[0], 'kind': k[1], 'run1': a.get(k), 'run2': b.get(k)} for k in keys if a.get(k) != b.get(k)]
     dist = {}
     for k in keys:
         dist[a.get(k)] = dist.get(a.get(k), 0) + 1
-    (OUT / 't6_compare.json').write_text(json.dumps(
+    (OUT / name).write_text(json.dumps(
         {'n_run1': len(a), 'n_run2': len(b), 'n_common': len(set(a) & set(b)), 'identical': not diffs,
          'n_differences': len(diffs), 'differences': diffs, 'categories_run1': dist}, indent=1))
 print('\n'.join(sorted(p.name for p in OUT.iterdir())))

@@ -6,14 +6,20 @@ Each candidate is turned into the exact Lean file VeriSoftBench's checker would 
 captured). The file is split at the theorem statement: the prefix (imports + local context) is elaborated once per
 REPL process by leanprover-community/repl ('lake env repl' in the built repository) and its environment is cached;
 each candidate's tail (statement + proof + rest) is then checked in that environment, followed by '#print axioms'.
+The split (c0_split.py) moves attributes, comments, '... in' command modifiers and an unclosed 'mutual' block into the
+tail. The check compiles the same text as the benchmark's file, but as two REPL commands; rows whose prefix itself
+fails are marked prefix_error=True, because such a verdict does not depend on the candidate.
 Verdict categories (nsdt_fv/backends/base.py): ok, error, timeout, sorry, axiom. 'sorry' = VSB's syntactic
 sorry/admit check or sorryAx among the theorem's axioms; 'axiom' = any axiom other than propext, Classical.choice,
 Quot.sound; 'error' = an error message in the prefix or the tail; 'timeout' = no answer within --timeout seconds
 (the REPL process is killed and restarted, its cache is lost and rebuilt on demand).
+An 'ok' whose '#print axioms' could not resolve the theorem name keeps category 'ok' and is flagged
+axioms_unresolved=True (counted in the summary), so it can be separated from an axiom-checked 'ok'.
 
 Output: $C0/fast/<run_id>/checks.jsonl (one line per check) and summary.json (wall time, checks/hour, prefix
 builds, peak memory). Resumable per (task, candidate); a resumed run is flagged and is not used as a measurement.
 Usage: c0_fast.py --run-id R --workers P --repos a,b [--tasks-per-repo N] [--sample N --seed S] [--timeout 60]
+                  [--tasks id,id] [--kinds gt,sorry,...]
 """
 import argparse
 import hashlib
@@ -31,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import vsb_local as L   # noqa: E402
+from c0_split import split_file   # noqa: E402
 
 ALLOWED_AXIOMS = {'propext', 'Classical.choice', 'Quot.sound'}
 KINDS = ['gt', 'sorry', 'simp', 'rfl', 'omega', 'trivial']
@@ -74,17 +81,12 @@ def prepare(cap_repl, entry, kind):
     if 'content' not in cap_repl.cap:
         return {'error': r.get('error') or 'no file produced'}
     content, stmt = cap_repl.cap['content'], cap_repl.cap['stmt']
-    idx = content.rfind(stmt)
-    split_ok = idx > 0
-    if not split_ok:
-        prefix, tail = '', content
-    else:
-        prefix, tail = content[:idx], content[idx:]
-        lines = prefix.rstrip().split('\n')
-        if lines and lines[-1].strip().startswith('@[') and lines[-1].strip().endswith(']'):
-            prefix = '\n'.join(lines[:-1]) + '\n'
-            tail = lines[-1] + '\n' + tail
-    return {'prefix': prefix, 'tail': tail, 'syntactic_sorry': not r['success'], 'split_ok': split_ok}
+    # rev 2 (review 1, finding 2): attributes, comments, '... in' modifiers and an unclosed 'mutual' block before the
+    # statement go into the tail (c0_split.py). Rev 1 moved only a single '@[...]' line, so the prefix of 11 tasks
+    # ended mid-command and every candidate of those tasks was 'error'.
+    prefix, tail, split_ok, how = split_file(content, stmt)
+    return {'prefix': prefix, 'tail': tail, 'syntactic_sorry': not r['success'], 'split_ok': split_ok,
+            'split_how': how}
 
 
 # ---------------------------------------------------------------- REPL process
@@ -214,7 +216,10 @@ def main():
     ap.add_argument('--sample', type=int, default=0)
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--timeout', type=int, default=60)
+    ap.add_argument('--tasks', default='', help='comma-separated task ids (pilot runs)')
+    ap.add_argument('--kinds', default=','.join(KINDS), help='candidate kinds to check')
     a = ap.parse_args()
+    kinds = a.kinds.split(',')
     repos = a.repos.split(',')
     out = L.C0 / 'fast' / a.run_id
     out.mkdir(parents=True, exist_ok=True)
@@ -227,7 +232,10 @@ def main():
             if seen[e['lean_root']] <= a.tasks_per_repo:
                 keep.append(e)
         entries = keep
-    cands = [(e, k) for e in entries for k in KINDS]
+    if a.tasks:
+        ids = {int(x) for x in a.tasks.split(',')}
+        entries = [e for e in entries if e['id'] in ids]
+    cands = [(e, k) for e in entries for k in kinds]
     if a.sample:
         cands = random.Random(a.seed).sample(cands, a.sample)
         cands.sort(key=lambda c: (repos.index(c[0]['lean_root']), c[0]['id'], KINDS.index(c[1])))
@@ -263,7 +271,16 @@ def main():
             fout.write(json.dumps(row) + '\n')
             fout.flush()
 
+    worker_errors = []
+
     def worker(wid):
+        try:
+            _worker(wid)
+        except Exception as exc:     # recorded; the run is then not marked done
+            with lock:
+                worker_errors.append(f'worker {wid}: {type(exc).__name__}')
+
+    def _worker(wid):
         repl = None
         while True:
             try:
@@ -315,9 +332,13 @@ def main():
                     if penv is not None:
                         cmd['env'] = penv
                     resp = repl.send(cmd, a.timeout)
+                    if prep.get('split_how'):
+                        row['split_how'] = '+'.join(prep['split_how'])
                     if perr or has_error(resp):
                         cat = 'error'
                         row['msg'] = ('prefix: ' + perr) if perr else first_error(resp)
+                        if perr:
+                            row['prefix_error'] = True
                     elif prep['syntactic_sorry']:
                         cat = 'sorry'
                     else:
@@ -325,7 +346,8 @@ def main():
                                                  a.timeout))
                         row['axioms'] = ax
                         if ax is None:
-                            cat = 'ok'           # name not resolvable from the tail's scope; recorded as axioms=None
+                            cat = 'ok'           # name not resolvable from the tail's scope; flagged below
+                            row['axioms_unresolved'] = True
                         elif 'sorryAx' in ax:
                             cat = 'sorry'
                         elif set(ax) - ALLOWED_AXIOMS:
@@ -371,11 +393,19 @@ def main():
             'categories': cats, 'cpu_max': Path('/sys/fs/cgroup/cpu.max').read_text().strip(),
             'mem_max_bytes': cg('memory.max'), 'peak_cgroup_mem_bytes': mon.peak_cg,
             'peak_cgroup_mem_kernel_bytes': cg('memory.peak'), 'peak_repl_rss_bytes': mon.peak_rss,
-            'timeout_s': a.timeout, 'kinds': KINDS, 'restart_after_tasks': RESTART_AFTER_TASKS,
-            'mem_guard': MEM_GUARD, **stats}
+            'timeout_s': a.timeout, 'kinds': kinds, 'restart_after_tasks': RESTART_AFTER_TASKS,
+            'mem_guard': MEM_GUARD, **stats,
+            'prefix_error_rows': sum(1 for r in rows if r.get('prefix_error')),
+            'axioms_unresolved_rows': sum(1 for r in rows if r.get('axioms_unresolved')),
+            'split_peel_rows': sum(1 for r in rows if 'peel' in r.get('split_how', '')),
+            'split_mutual_rows': sum(1 for r in rows if 'mutual' in r.get('split_how', '')),
+            'worker_errors': worker_errors}
+    complete = not worker_errors and {(c[0]['id'], c[1]) for c in cands} <= {(r['task'], r['kind']) for r in rows}
+    summ['complete'] = complete
     (out / 'summary.json').write_text(json.dumps(summ, indent=1))
     print(json.dumps(summ), flush=True)
-    (L.C0 / 'done' / ('fast.' + a.run_id)).touch()
+    if complete:                     # rev 2: the done marker only for a run whose every candidate has a row
+        (L.C0 / 'done' / ('fast.' + a.run_id)).touch()
 
 
 if __name__ == '__main__':
