@@ -1,0 +1,22 @@
+{
+ "capless-lean": {
+  "passed": 60,
+  "time_s_sum": 650.9,
+  "total": 60
+ },
+ "clean": {
+  "passed": 59,
+  "time_s_sum": 879.0,
+  "total": 59
+ },
+ "iris-lean": {
+  "passed": 24,
+  "time_s_sum": 71.4,
+  "total": 24
+ },
+ "lean-formal-reasoning-program": {
+  "passed": 20,
+  "time_s_sum": 37.7,
+  "total": 20
+ }
+}

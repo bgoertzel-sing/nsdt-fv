@@ -1,0 +1,41 @@
+{
+ "run_id": "warm",
+ "workers": 4,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 48,
+ "n_checks_this_invocation": 48,
+ "resumed": false,
+ "wall_s": 29.1,
+ "prep_s": 0.8,
+ "checks_per_hour": 5932.2,
+ "categories": {
+  "ok": 7,
+  "sorry": 9,
+  "error": 32
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 30922588160,
+ "peak_cgroup_mem_kernel_bytes": 33004527616,
+ "peak_repl_rss_bytes": 6257582080,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "prefix_builds": 8,
+ "prefix_s": 52.88898730278015,
+ "timeouts": 0,
+ "restarts": 7,
+ "split_fail": 0
+}

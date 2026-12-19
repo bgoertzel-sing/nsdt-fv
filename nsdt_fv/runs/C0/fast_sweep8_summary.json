@@ -1,0 +1,42 @@
+{
+ "run_id": "sweep8",
+ "workers": 8,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 192,
+ "n_checks_this_invocation": 192,
+ "resumed": false,
+ "wall_s": 48.3,
+ "prep_s": 3.1,
+ "checks_per_hour": 14317.4,
+ "categories": {
+  "ok": 27,
+  "sorry": 35,
+  "error": 128,
+  "axiom": 2
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 32626597888,
+ "peak_cgroup_mem_kernel_bytes": 40973893632,
+ "peak_repl_rss_bytes": 13293367296,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "prefix_builds": 32,
+ "prefix_s": 280.922301530838,
+ "timeouts": 0,
+ "restarts": 24,
+ "split_fail": 0
+}

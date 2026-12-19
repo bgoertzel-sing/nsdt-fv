@@ -1,0 +1,43 @@
+{
+ "run_id": "t6a",
+ "workers": 8,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 200,
+ "n_checks_this_invocation": 200,
+ "resumed": false,
+ "wall_s": 150.3,
+ "prep_s": 3.6,
+ "checks_per_hour": 4790.7,
+ "categories": {
+  "sorry": 34,
+  "error": 139,
+  "ok": 27
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 46347026432,
+ "peak_cgroup_mem_kernel_bytes": 47880450048,
+ "peak_repl_rss_bytes": 48459329536,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "mem_guard": 0.6,
+ "prefix_builds": 118,
+ "prefix_s": 1080.0702464580536,
+ "timeouts": 0,
+ "restarts": 42,
+ "split_fail": 0,
+ "mem_restarts": 11
+}

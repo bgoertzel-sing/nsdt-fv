@@ -1,0 +1,49 @@
+{
+ "run_id": "t6b_r2b",
+ "workers": 8,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 200,
+ "n_checks_this_invocation": 200,
+ "resumed": false,
+ "wall_s": 148.5,
+ "prep_s": 3.7,
+ "checks_per_hour": 4847.5,
+ "categories": {
+  "sorry": 39,
+  "error": 133,
+  "ok": 28
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 49599975424,
+ "peak_cgroup_mem_kernel_bytes": 50508341248,
+ "peak_repl_rss_bytes": 51948339200,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "mem_guard": 0.6,
+ "prefix_builds": 118,
+ "prefix_s": 1069.736802816391,
+ "timeouts": 0,
+ "restarts": 39,
+ "split_fail": 0,
+ "mem_restarts": 9,
+ "prefix_error_rows": 0,
+ "axioms_unresolved_rows": 0,
+ "split_peel_rows": 53,
+ "split_mutual_rows": 14,
+ "worker_errors": [],
+ "complete": true
+}

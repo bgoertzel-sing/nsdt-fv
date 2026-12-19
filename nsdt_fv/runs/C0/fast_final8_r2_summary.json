@@ -1,0 +1,50 @@
+{
+ "run_id": "final8_r2",
+ "workers": 8,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 978,
+ "n_checks_this_invocation": 978,
+ "resumed": false,
+ "wall_s": 237.3,
+ "prep_s": 18.6,
+ "checks_per_hour": 14837.6,
+ "categories": {
+  "ok": 150,
+  "sorry": 165,
+  "error": 655,
+  "axiom": 8
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 47311069184,
+ "peak_cgroup_mem_kernel_bytes": 48212770816,
+ "peak_repl_rss_bytes": 49902321664,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "mem_guard": 0.6,
+ "prefix_builds": 163,
+ "prefix_s": 1612.8892488479614,
+ "timeouts": 0,
+ "restarts": 54,
+ "split_fail": 0,
+ "mem_restarts": 20,
+ "prefix_error_rows": 6,
+ "axioms_unresolved_rows": 1,
+ "split_peel_rows": 240,
+ "split_mutual_rows": 54,
+ "worker_errors": [],
+ "complete": true
+}

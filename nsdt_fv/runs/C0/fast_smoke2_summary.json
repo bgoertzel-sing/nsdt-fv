@@ -1,0 +1,39 @@
+{
+ "run_id": "smoke2",
+ "workers": 2,
+ "repos": [
+  "clean",
+  "iris-lean"
+ ],
+ "n_checks_total": 24,
+ "n_checks_this_invocation": 24,
+ "resumed": false,
+ "wall_s": 26.8,
+ "prep_s": 0.5,
+ "checks_per_hour": 3229.3,
+ "categories": {
+  "ok": 4,
+  "sorry": 4,
+  "error": 16
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 22778114048,
+ "peak_cgroup_mem_kernel_bytes": 23967141888,
+ "peak_repl_rss_bytes": 3222749184,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry",
+  "simp",
+  "rfl",
+  "omega",
+  "trivial"
+ ],
+ "restart_after_tasks": 8,
+ "prefix_builds": 4,
+ "prefix_s": 34.225563526153564,
+ "timeouts": 0,
+ "restarts": 3,
+ "split_fail": 0
+}

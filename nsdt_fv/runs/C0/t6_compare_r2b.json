@@ -1,0 +1,13 @@
+{
+ "n_run1": 200,
+ "n_run2": 200,
+ "n_common": 200,
+ "identical": true,
+ "n_differences": 0,
+ "differences": [],
+ "categories_run1": {
+  "error": 133,
+  "sorry": 39,
+  "ok": 28
+ }
+}

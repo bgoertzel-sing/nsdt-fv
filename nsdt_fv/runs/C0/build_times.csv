@@ -1,0 +1,16 @@
+repo,attempt_kind,start_utc,end_utc,seconds,exit
+lean-mlir,full,2026-12-18T20:13:36Z,2026-12-18T20:14:38Z,62,1
+clean,aborted_cache_get_git128_building_mathlib_from_source,2026-12-18T20:16:00Z,2026-12-18T20:19:47Z,,killed
+lean-mlir,resume,2026-12-18T20:20:22Z,2026-12-18T20:23:05Z,163,1
+clean,resume,2026-12-18T20:23:05Z,2026-12-18T20:24:17Z,72,1
+iris-lean,aborted_by_operator_proxy_fix,,2026-12-18T20:25:26Z,,killed
+lean-mlir,resume,2026-12-18T20:25:35Z,2026-12-18T20:32:10Z,395,143
+clean,resume,2026-12-18T20:32:10Z,2026-12-18T20:35:33Z,203,1
+iris-lean,full,2026-12-18T20:35:33Z,2026-12-18T20:35:37Z,4,1
+iris-lean,resume_after_failure,2026-12-18T20:35:37Z,2026-12-18T20:36:46Z,69,0
+iris-lean,patches,2026-12-18T20:45:23Z,2026-12-18T20:45:26Z,3,0
+clean,patches,2026-12-18T20:45:26Z,2026-12-18T20:47:04Z,98,0
+lean-formal-reasoning-program,full,2026-12-18T20:36:46Z,2026-12-18T20:55:22Z,1116,0
+capless-lean,full,2026-12-18T20:55:22Z,2026-12-18T21:02:24Z,422,0
+lean-formal-reasoning-program,patches,2026-12-18T21:02:29Z,2026-12-18T21:02:36Z,7,0
+lean-mlir,capped_1180s,2026-12-18T21:02:36Z,2026-12-18T21:22:16Z,1180,124

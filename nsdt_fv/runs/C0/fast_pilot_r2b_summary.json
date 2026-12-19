@@ -1,0 +1,45 @@
+{
+ "run_id": "pilot_r2b",
+ "workers": 4,
+ "repos": [
+  "clean",
+  "iris-lean",
+  "lean-formal-reasoning-program",
+  "capless-lean"
+ ],
+ "n_checks_total": 32,
+ "n_checks_this_invocation": 32,
+ "resumed": false,
+ "wall_s": 37.7,
+ "prep_s": 0.7,
+ "checks_per_hour": 3052.8,
+ "categories": {
+  "ok": 14,
+  "sorry": 17,
+  "axiom": 1
+ },
+ "cpu_max": "1200000 100000",
+ "mem_max_bytes": 68719476736,
+ "peak_cgroup_mem_bytes": 15251066880,
+ "peak_cgroup_mem_kernel_bytes": 48212770816,
+ "peak_repl_rss_bytes": 11668574208,
+ "timeout_s": 60,
+ "kinds": [
+  "gt",
+  "sorry"
+ ],
+ "restart_after_tasks": 8,
+ "mem_guard": 0.6,
+ "prefix_builds": 16,
+ "prefix_s": 126.92082333564758,
+ "timeouts": 0,
+ "restarts": 9,
+ "split_fail": 0,
+ "mem_restarts": 0,
+ "prefix_error_rows": 0,
+ "axioms_unresolved_rows": 1,
+ "split_peel_rows": 10,
+ "split_mutual_rows": 18,
+ "worker_errors": [],
+ "complete": true
+}

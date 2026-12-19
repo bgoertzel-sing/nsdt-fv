@@ -1,0 +1,27 @@
+2026-12-18T20:19:12Z manual-after-timeout SSH_OK_GPU_FAIL rc=255 ssh: connect to host jupyterhub.k8s.naint.tech port 2222: Connection timed out
+2026-12-18T20:19:29Z pre-step UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090   4% 
+2026-12-18T20:21:36Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090   4% 
+2026-12-18T20:36:37Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  10% 
+2026-12-18T20:51:38Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  10% 
+2026-12-18T21:06:38Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  13% 
+2026-12-18T21:21:39Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% 
+2026-12-18T21:36:40Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% 
+2026-12-18T21:47:21Z pod-loss-check RESTARTED container start 2026-12-18T19:30:00Z -> 2026-12-18T21:40:55Z (processes lost; resume jobs from markers)
+2026-12-18T21:47:21Z pod-loss-check UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T21:51:41Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T22:06:41Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T22:21:42Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T22:36:43Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T22:51:43Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T23:06:44Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T23:21:45Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T23:36:45Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-18T23:51:46Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T00:06:47Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T00:21:47Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T00:36:48Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T00:51:49Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T01:06:49Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T01:21:50Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T01:36:51Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
+2026-12-19T01:51:51Z watch15 UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  14% started=2026-12-18T21:40:55Z 
