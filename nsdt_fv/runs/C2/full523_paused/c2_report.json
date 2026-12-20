@@ -46,11 +46,41 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 1,
+   "budget": {
+    "mode": "single",
+    "samples": 4184,
+    "reasoning_forced": null,
+    "answer_cut": null,
+    "generation_cut": 0.9111,
+    "by_cell": {
+     "complete": {
+      "ok": 152,
+      "no theorem in block": 144,
+      "helper kind not allowed": 68,
+      "reasoning not finished": 7,
+      "empty proof": 1
+     },
+     "cut": {
+      "reasoning not finished": 3768,
+      "ok": 11,
+      "no theorem in block": 24,
+      "helper kind not allowed": 5,
+      "empty proof": 4
+     }
+    },
+    "candidates_by_cell": {
+     "complete": 152,
+     "cut": 11
+    },
+    "passing_samples_by_cut": {
+     "complete": 12
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.018973214285714284,
    "pass8_pooled": 0.01338432122370937,
-   "pass8_nontrivial": 0.01338432122370937,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.00808080808080808,
+   "pass8_trivial": 0.10714285714285714,
    "solved": 7,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -97,11 +127,35 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 0,
+   "budget": {
+    "mode": "single",
+    "samples": 512,
+    "reasoning_forced": null,
+    "answer_cut": null,
+    "generation_cut": 0.9355,
+    "by_cell": {
+     "complete": {
+      "ok": 25,
+      "empty proof": 1,
+      "helper kind not allowed": 5,
+      "reasoning not finished": 2
+     },
+     "cut": {
+      "reasoning not finished": 474,
+      "no theorem in block": 5
+     }
+    },
+    "candidates_by_cell": {
+     "complete": 25,
+     "cut": 0
+    },
+    "passing_samples_by_cut": {}
+   },
    "complete": false,
    "pass8_stage_avg": 0.0,
    "pass8_pooled": 0.0,
    "pass8_nontrivial": 0.0,
-   "pass8_trivial": null,
+   "pass8_trivial": 0.0,
    "solved": 0,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -175,6 +229,47 @@
   "qwen3-1.7b__B6__retrieved",
   "qwen3-1.7b__B6-train"
  ],
+ "baseline_trivial": {
+  "source": "C1 check/baseline/rows.jsonl (result closed)",
+  "n_trivial": 28,
+  "n_nontrivial": 495,
+  "test_results": {
+   "open": 487,
+   "in_mutual": 4,
+   "closed": 28,
+   "budget": 4
+  },
+  "trivial_ids": [
+   "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.FinFun.open_comp_weaken",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_def",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CType.rename_capt",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CaptureSet.cweaken_def",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CaptureSet.weaken_csingleton",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.FinFun.ext_zero",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.rename_label",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.pushRow_offset",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation32.Theorems.rotRight32_bytes_u32_eq",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation64.Theorems.rotRight64_bytes_u64_eq",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TableConstraint.assignVar_circuit",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat_1",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneHAddHPowOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneOfNat",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:MemoryAccessList.isAddressTimestampSorted_of_cons",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.eval_of_literal",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.normalized_componentwise",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.normalized_componentwise'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_zero",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:eval_mul",
+   "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_false'",
+   "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionistically_def"
+  ]
+ },
  "sampling": {
   "n": 8,
   "temperature": 0.6,
@@ -399,6 +494,6 @@
   "prefix_error_rows": 0
  },
  "g1_passes": null,
- "final": false,
- "generated_at": "2026-12-20T02:32:27Z"
+ "final": true,
+ "generated_at": "2026-12-20T03:14:09Z"
 }

@@ -2,15 +2,17 @@
 
 160 test obligations, 8 stages; pass@8 without repair, temperature 0.6, top-p 0.95, at most 2048 reasoning tokens (reasoning still open at the budget is closed by a fixed sentence) and 1024 answer tokens per sample.
 
+Trivial = closed by C1's baseline tactic list (C1 baseline checker rows): 7 of 160; non-trivial = the rest. Reasoning forced: share of samples whose reasoning was still open at the reasoning budget (closed by the forcing sentence). Answer cut: share whose answer ended at the answer budget. Whole output cut: share ending at max_tokens (runs without a budget). '–' = not applicable.
+
 ## pass@8 per stage, base and arm
 
-| base | arm | context | capless-lean@w1 | lfrp@w1 | iris-lean@w1 | clean@w1 | capless-lean@w2 | lfrp@w2 | iris-lean@w2 | clean@w2 | stage avg | pooled | non-trivial | candidates checked | hit token limit | mean tokens | GPU min |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| kimina-prover-rl-1.7b | B0 | curated | 0.000 | 0.000 | 0.030 | 0.000 | 0.071 | 0.000 | 0.000 | 0.059 | 0.020 | 0.019 | 0.019 | 280 | 69.7% | 2821 | None |
-| kimina-prover-rl-1.7b | B1 | retrieved | 0.000 | 0.000 | 0.030 | 0.000 | 0.000 | 0.200 | 0.000 | 0.118 | 0.043 | 0.025 | 0.025 | 375 | 61.6% | 2741 | None |
-| kimina-prover-rl-0.6b | B0 | curated | 0.000 | 0.000 | 0.000 | 0.040 | 0.000 | 0.000 | 0.000 | 0.059 | 0.012 | 0.013 | 0.013 | 531 | 43.2% | 2434 | None |
-| kimina-prover-rl-0.6b | B1 | retrieved | 0.000 | 0.000 | 0.000 | 0.120 | 0.000 | 0.000 | 0.000 | 0.118 | 0.030 | 0.031 | 0.031 | 632 | 42.1% | 2396 | None |
-| qwen3-1.7b | B0 | curated | 0.000 | 0.000 | 0.182 | 0.080 | 0.071 | 0.000 | 0.000 | 0.176 | 0.064 | 0.075 | 0.075 | 614 | 27.5% | 2764 | None |
+| base | arm | context | capless-lean@w1 | lfrp@w1 | iris-lean@w1 | clean@w1 | capless-lean@w2 | lfrp@w2 | iris-lean@w2 | clean@w2 | stage avg | pooled | non-trivial | trivial | candidates checked | reasoning forced | answer cut | whole output cut | mean tokens | GPU min |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| kimina-prover-rl-1.7b | B0 | curated | 0.000 | 0.000 | 0.030 | 0.000 | 0.071 | 0.000 | 0.000 | 0.059 | 0.020 | 0.019 | 0.013 | 0.143 | 280 | 94.6% | 69.7% | – | 2821 | None |
+| kimina-prover-rl-1.7b | B1 | retrieved | 0.000 | 0.000 | 0.030 | 0.000 | 0.000 | 0.200 | 0.000 | 0.118 | 0.043 | 0.025 | 0.013 | 0.286 | 375 | 94.1% | 61.6% | – | 2741 | None |
+| kimina-prover-rl-0.6b | B0 | curated | 0.000 | 0.000 | 0.000 | 0.040 | 0.000 | 0.000 | 0.000 | 0.059 | 0.012 | 0.013 | 0.000 | 0.286 | 531 | 75.1% | 43.2% | – | 2434 | None |
+| kimina-prover-rl-0.6b | B1 | retrieved | 0.000 | 0.000 | 0.000 | 0.120 | 0.000 | 0.000 | 0.000 | 0.118 | 0.030 | 0.031 | 0.007 | 0.571 | 632 | 74.2% | 42.1% | – | 2396 | None |
+| qwen3-1.7b | B0 | curated | 0.000 | 0.000 | 0.182 | 0.080 | 0.071 | 0.000 | 0.000 | 0.176 | 0.064 | 0.075 | 0.039 | 0.857 | 614 | 89.5% | 27.5% | – | 2764 | None |
 
 ## Gate G1
 

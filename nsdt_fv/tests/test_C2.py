@@ -78,3 +78,33 @@ def test_bootstrap_known_answer():
     assert abs(U.boot(a2, b, tb, n=50)[0] - 0.25) < 1e-12
     assert abs(U.boot(a2, b, tb, n=50, stage_average=False)[0] - 2 / 6) < 1e-12
     assert abs(U.stage_avg(a2, tb) - 0.25) < 1e-12 and abs(U.pooled(a2, list('abcdef')) - 2 / 6) < 1e-12
+
+
+def test_baseline_closed_from_c1_rows(tmp_path):
+    """The trivial set comes from C1's baseline checker rows (last row per job), not the stream's always-False field."""
+    import json
+    import pytest
+    f = tmp_path / 'rows.jsonl'
+    rows = [{'job': 'b:a', 'result': 'open'}, {'job': 'b:a', 'result': 'closed'}, {'job': 'b:b', 'result': 'closed'},
+            {'job': 'b:b', 'result': 'open'}, {'job': 'b:c', 'result': 'in_mutual'}, {'job': 'gt|d', 'result': 'pass'}]
+    f.write_text('\n'.join(json.dumps(r) for r in rows) + '\n')
+    closed, last = U.baseline_closed(f)
+    assert closed == {'a'}
+    assert last == {'a': 'closed', 'b': 'open', 'c': 'in_mutual'}
+    with pytest.raises(SystemExit):
+        U.baseline_closed(tmp_path / 'missing.jsonl')
+
+
+def test_budget_stats_cells():
+    recs = [{'forced': True, 'finish': 'length', 'extract': 'no theorem in block'},
+            {'forced': True, 'finish': 'stop', 'extract': 'ok'},
+            {'forced': False, 'finish': 'length', 'extract': 'empty proof'},
+            {'forced': False, 'finish': 'stop', 'extract': 'proof only'}]
+    b = U.budget_stats(recs)
+    assert b['mode'] == 'budget' and b['reasoning_forced'] == 0.5 and b['answer_cut'] == 0.5
+    assert b['generation_cut'] is None
+    assert b['by_cell']['forced/cut'] == {'no theorem in block': 1}
+    assert b['candidates_by_cell'] == {'closed/complete': 1, 'closed/cut': 0, 'forced/complete': 1, 'forced/cut': 0}
+    s = U.budget_stats([{'finish': 'length', 'extract': 'reasoning not finished'}, {'finish': 'stop', 'extract': 'ok'}])
+    assert s['mode'] == 'single' and s['reasoning_forced'] is None and s['answer_cut'] is None
+    assert s['generation_cut'] == 0.5

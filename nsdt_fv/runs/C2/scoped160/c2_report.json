@@ -46,11 +46,52 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 1,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.9461,
+    "answer_cut": 0.6969,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 21,
+      "helper kind not allowed": 3,
+      "no theorem in block": 29
+     },
+     "closed/cut": {
+      "empty proof": 2,
+      "no theorem in block": 10,
+      "helper kind not allowed": 4
+     },
+     "forced/complete": {
+      "helper kind not allowed": 68,
+      "ok": 187,
+      "no theorem in block": 79,
+      "empty proof": 1
+     },
+     "forced/cut": {
+      "helper kind not allowed": 160,
+      "no theorem in block": 486,
+      "ok": 147,
+      "empty proof": 82,
+      "no Lean block": 1
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 21,
+     "closed/cut": 0,
+     "forced/complete": 187,
+     "forced/cut": 147
+    },
+    "passing_samples_by_cut": {
+     "complete": 6
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.020069391392920806,
    "pass8_pooled": 0.01875,
-   "pass8_nontrivial": 0.01875,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.013071895424836602,
+   "pass8_trivial": 0.14285714285714285,
    "solved": 3,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -99,11 +140,54 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 2,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.9414,
+    "answer_cut": 0.6164,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 32,
+      "helper kind not allowed": 4,
+      "no theorem in block": 24,
+      "reasoning not finished": 1
+     },
+     "closed/cut": {
+      "no theorem in block": 7,
+      "helper kind not allowed": 4,
+      "empty proof": 1,
+      "ok": 2
+     },
+     "forced/complete": {
+      "ok": 263,
+      "no theorem in block": 99,
+      "helper kind not allowed": 67,
+      "sorry or axiom": 1
+     },
+     "forced/cut": {
+      "ok": 149,
+      "no theorem in block": 379,
+      "empty proof": 125,
+      "helper kind not allowed": 121,
+      "sorry or axiom": 1
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 32,
+     "closed/cut": 2,
+     "forced/complete": 263,
+     "forced/cut": 149
+    },
+    "passing_samples_by_cut": {
+     "complete": 11
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.043493761140819966,
    "pass8_pooled": 0.025,
-   "pass8_nontrivial": 0.025,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.013071895424836602,
+   "pass8_trivial": 0.2857142857142857,
    "solved": 4,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -156,11 +240,55 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 14,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.7508,
+    "answer_cut": 0.432,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 187,
+      "helper kind not allowed": 20,
+      "no theorem in block": 59,
+      "empty proof": 12
+     },
+     "closed/cut": {
+      "helper kind not allowed": 2,
+      "no theorem in block": 26,
+      "empty proof": 6,
+      "ok": 7
+     },
+     "forced/complete": {
+      "ok": 259,
+      "empty proof": 33,
+      "no theorem in block": 89,
+      "helper kind not allowed": 67,
+      "sorry or axiom": 1
+     },
+     "forced/cut": {
+      "empty proof": 61,
+      "ok": 119,
+      "no theorem in block": 280,
+      "helper kind not allowed": 50,
+      "sorry or axiom": 2
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 187,
+     "closed/cut": 7,
+     "forced/complete": 259,
+     "forced/cut": 119
+    },
+    "passing_samples_by_cut": {
+     "complete": 6
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.012352941176470587,
    "pass8_pooled": 0.0125,
-   "pass8_nontrivial": 0.0125,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.0,
+   "pass8_trivial": 0.2857142857142857,
    "solved": 2,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -209,11 +337,55 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 7,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.7422,
+    "answer_cut": 0.4211,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "empty proof": 14,
+      "ok": 222,
+      "no theorem in block": 35,
+      "helper kind not allowed": 16
+     },
+     "closed/cut": {
+      "no theorem in block": 19,
+      "empty proof": 11,
+      "helper kind not allowed": 3,
+      "ok": 10
+     },
+     "forced/complete": {
+      "ok": 304,
+      "helper kind not allowed": 47,
+      "empty proof": 37,
+      "no theorem in block": 66
+     },
+     "forced/cut": {
+      "ok": 125,
+      "empty proof": 98,
+      "sorry or axiom": 1,
+      "no theorem in block": 233,
+      "helper kind not allowed": 39
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 222,
+     "closed/cut": 10,
+     "forced/complete": 304,
+     "forced/cut": 125
+    },
+    "passing_samples_by_cut": {
+     "complete": 15,
+     "cut": 1
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.029705882352941176,
    "pass8_pooled": 0.03125,
-   "pass8_nontrivial": 0.03125,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.006535947712418301,
+   "pass8_trivial": 0.5714285714285714,
    "solved": 5,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -267,11 +439,51 @@
    "prefix_error_rows": 0,
    "prefix_timeout_rows": 0,
    "sorry_rows": 0,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.8945,
+    "answer_cut": 0.275,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 83,
+      "no theorem in block": 40
+     },
+     "closed/cut": {
+      "no theorem in block": 4,
+      "ok": 8
+     },
+     "forced/complete": {
+      "ok": 469,
+      "no Lean block": 2,
+      "sorry or axiom": 17,
+      "no theorem in block": 317
+     },
+     "forced/cut": {
+      "ok": 106,
+      "no theorem in block": 150,
+      "no Lean block": 75,
+      "empty proof": 5,
+      "helper kind not allowed": 2,
+      "sorry or axiom": 2
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 83,
+     "closed/cut": 8,
+     "forced/complete": 469,
+     "forced/cut": 106
+    },
+    "passing_samples_by_cut": {
+     "complete": 37
+    }
+   },
    "complete": true,
    "pass8_stage_avg": 0.06371466768525592,
    "pass8_pooled": 0.075,
-   "pass8_nontrivial": 0.075,
-   "pass8_trivial": null,
+   "pass8_nontrivial": 0.0392156862745098,
+   "pass8_trivial": 0.8571428571428571,
    "solved": 12,
    "per_stage": {
     "capless-lean@w1": 0.0,
@@ -338,6 +550,26 @@
   "qwen3-1.7b__B6__retrieved",
   "qwen3-1.7b__B6-train"
  ],
+ "baseline_trivial": {
+  "source": "C1 check/baseline/rows.jsonl (result closed)",
+  "n_trivial": 7,
+  "n_nontrivial": 153,
+  "test_results": {
+   "open": 151,
+   "in_mutual": 1,
+   "closed": 7,
+   "budget": 1
+  },
+  "trivial_ids": [
+   "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.FinFun.open_comp_weaken",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.rename_label",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.pushRow_offset",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation32.Theorems.rotRight32_bytes_u32_eq",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:eval_mul"
+  ]
+ },
  "sampling": {
   "n": 8,
   "temperature": 0.6,
@@ -570,5 +802,5 @@
  },
  "g1_passes": null,
  "final": true,
- "generated_at": "2026-12-20T02:32:17Z"
+ "generated_at": "2026-12-20T03:14:00Z"
 }

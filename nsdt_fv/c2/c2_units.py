@@ -52,6 +52,53 @@ def load_obs():
     return obs
 
 
+def baseline_closed(path=None):
+    """Ids of the obligations C1's baseline tactic list closed, from C1's baseline checker rows (job 'b:<id>', last
+    row per job, result 'closed'). The stream's own 'closed_by_baseline_tactics' field is not used: data/stream.py
+    writes it as False for Lean obligations and no C1 step writes the baseline verdict back (review 1 of C2).
+    Returns (closed ids, Counter of results over all rows). A missing file is an error, not an empty set."""
+    p = Path(path) if path else Path(os.environ.get('C1_BASELINE_ROWS', C1 / 'check' / 'baseline' / 'rows.jsonl'))
+    if not p.exists():
+        raise SystemExit(f'C1 baseline rows not found: {p} (set C1_BASELINE_ROWS)')
+    last = {}
+    for l in p.read_text().splitlines():
+        if l.strip():
+            r = json.loads(l)
+            if r.get('job', '').startswith('b:'):
+                last[r['job'][2:]] = r.get('result')
+    return {i for i, v in last.items() if v == 'closed'}, last
+
+
+def budget_stats(records):
+    """Where the token limits bit, over a unit's generation records.
+
+    Budget mode (records carry 'forced', c2_gen.py with think_budget/answer_budget): 'reasoning_forced' is the share
+    of samples whose reasoning was still open at think_budget and was closed by the forcing sentence; 'answer_cut'
+    is the share whose answer phase ended at answer_budget (finish 'length'). Without a budget (one phase of
+    max_tokens): 'reasoning_forced' None, 'generation_cut' the share ending at max_tokens.
+    Also the extraction outcome per (forced, cut) cell and checkable candidates per cell."""
+    n, forced, cut, budget_mode = 0, 0, 0, False
+    cells = defaultdict(Counter)
+    for r in records:
+        n += 1
+        f = r.get('forced')
+        if f is not None:
+            budget_mode = True
+        c = r.get('finish') == 'length'
+        forced += bool(f)
+        cut += c
+        key = f"{'forced' if f else 'closed'}/{'cut' if c else 'complete'}" if f is not None else ('cut' if c else 'complete')
+        cells[key][r['extract']] += 1
+    sh = lambda x: round(x / n, 4) if n else None
+    out = {'mode': 'budget' if budget_mode else 'single', 'samples': n,
+           'reasoning_forced': sh(forced) if budget_mode else None,
+           'answer_cut': sh(cut) if budget_mode else None,
+           'generation_cut': None if budget_mode else sh(cut),
+           'by_cell': {k: dict(v) for k, v in sorted(cells.items())},
+           'candidates_by_cell': {k: v.get('ok', 0) + v.get('proof only', 0) for k, v in sorted(cells.items())}}
+    return out
+
+
 def gen_records(unit):
     for f in sorted((C2 / 'gens' / unit).glob('chunk_*.jsonl.gz')):
         for line in gzip.open(f, 'rt'):
@@ -102,9 +149,12 @@ def unit_results(unit, test_ids):
     rows = verdicts(unit)
     per = defaultdict(list)
     st = Counter()
+    recs = []
+    solved_cell = Counter()
     toks, fins = [], Counter()
     pending = 0
     for r in gen_records(unit):
+        recs.append({k: r.get(k) for k in ('forced', 'finish', 'extract')})
         st[r['extract']] += 1
         toks.append(r['n_tokens'])
         fins[r['finish']] += 1
@@ -115,6 +165,8 @@ def unit_results(unit, test_ids):
                 pending += 1
             else:
                 ok = row.get('result') == 'pass' and not row.get('sorry')
+        if ok:
+            solved_cell['cut' if r.get('finish') == 'length' else 'complete'] += 1
         per[r['id']].append(ok)
     solved = {i: any(v) for i, v in per.items() if i in test_ids}
     samples_per_ob = Counter(len(v) for v in per.values())
@@ -127,7 +179,8 @@ def unit_results(unit, test_ids):
             'prefix_error_rows': sum(1 for r in rows.values() if r.get('prefix_error')),
             'prefix_error_jobs': sorted(j for j, r in rows.items() if r.get('prefix_error')),
             'prefix_timeout_rows': sum(1 for r in rows.values() if r.get('result') == 'prefix_timeout'),
-            'sorry_rows': sum(1 for r in rows.values() if r.get('sorry'))}
+            'sorry_rows': sum(1 for r in rows.values() if r.get('sorry')),
+            'budget': dict(budget_stats(recs), passing_samples_by_cut=dict(solved_cell))}
     return solved, info
 
 
@@ -212,10 +265,15 @@ def cmd_report(final=False):
     tb = ts['test_by_stage']
     test_ids = [i for s in ts['stages'] for i in tb[s]]
     tset = set(test_ids)
-    triv = {i: obs[i].get('closed_by_baseline_tactics') in (True, 'True') for i in test_ids}
+    closed, base_rows = baseline_closed()
+    triv = {i: i in closed for i in test_ids}
     times = json.loads((C2 / 'unit_times.json').read_text()) if (C2 / 'unit_times.json').exists() else {}
     rep = {'test_obligations': len(test_ids), 'stages': ts['stages'], 'test_set_sha256': ts['test_set_sha256'],
            'per_stage_n': {s: len(tb[s]) for s in ts['stages']}, 'units': {}, 'g1': {}, 'not_run': [],
+           'baseline_trivial': {'source': 'C1 check/baseline/rows.jsonl (result closed)', 'n_trivial': sum(triv.values()),
+                                'n_nontrivial': len(test_ids) - sum(triv.values()),
+                                'test_results': dict(Counter(base_rows.get(i, 'missing') for i in test_ids)),
+                                'trivial_ids': sorted(i for i in test_ids if triv[i])},
            'sampling': {'n': N_SAMPLES, 'temperature': 0.6, 'top_p': 0.95, 'max_tokens': 8192,
                         'max_prompt_tokens': 4096}, 'unit_times': times}
     bud = json.loads((C2 / 'budget.json').read_text()) if (C2 / 'budget.json').exists() else None
@@ -252,8 +310,9 @@ def cmd_report(final=False):
             'prefix_error_rows': sum(1 for r in rows.values() if r.get('prefix_error'))}
     solved_by = {}
     lines = ['| base | arm | context | ' + ' | '.join(s.replace('lean-formal-reasoning-program', 'lfrp') for s in ts['stages'])
-             + ' | stage avg | pooled | non-trivial | candidates checked | hit token limit | mean tokens | GPU min |',
-             '|---' * (len(ts['stages']) + 10) + '|']
+             + ' | stage avg | pooled | non-trivial | trivial | candidates checked | reasoning forced | answer cut | '
+             'whole output cut | mean tokens | GPU min |',
+             '|---' * (len(ts['stages']) + 13) + '|']
     for b in BASES:
         for arm, mode in FROZEN + [('B6', m) for m in B6_MODES]:
             u = unit_name(b, arm, mode)
@@ -276,9 +335,12 @@ def cmd_report(final=False):
             rec.pop('prefix_error_jobs', None)
             rep['units'][u] = rec
             f3 = lambda x: '–' if x is None else f'{x:.3f}'
+            pc = lambda x: '–' if x is None else f'{x:.1%}'
+            bs = info['budget']
             lines.append(f"| {SHORT[b]} | {arm} | {mode} | " + ' | '.join(f3(rec['per_stage'][s]) for s in ts['stages'])
                          + f" | {f3(rec['pass8_stage_avg'])} | {f3(rec['pass8_pooled'])} | {f3(rec['pass8_nontrivial'])} | "
-                         f"{info['distinct_candidates_checked']} | {info['hit_token_limit']:.1%} | {info['mean_tokens']} | "
+                         f"{f3(rec['pass8_trivial'])} | {info['distinct_candidates_checked']} | {pc(bs['reasoning_forced'])} | "
+                         f"{pc(bs['answer_cut'])} | {pc(bs['generation_cut'])} | {info['mean_tokens']} | "
                          f"{rec['gpu_minutes']} |" + ('' if ok else ' (INCOMPLETE)'))
         tu = unit_name(b, 'B6-train')
         p = C2 / 'adapters' / SHORT[b] / 'done.json'
@@ -323,6 +385,11 @@ def cmd_report(final=False):
     md = ['# C2 results table (generated by c2_units.py report)', '',
           f"{len(test_ids)} test obligations, {len(ts['stages'])} stages; pass@{N_SAMPLES} without repair, temperature "
           f"0.6, top-p 0.95, {limit_txt}.", '',
+          f"Trivial = closed by C1's baseline tactic list (C1 baseline checker rows): "
+          f"{rep['baseline_trivial']['n_trivial']} of {len(test_ids)}; non-trivial = the rest. Reasoning forced: share of "
+          f"samples whose reasoning was still open at the reasoning budget (closed by the forcing sentence). Answer cut: "
+          f"share whose answer ended at the answer budget. Whole output cut: share ending at max_tokens (runs without a "
+          f"budget). '–' = not applicable.", '',
           '## pass@8 per stage, base and arm', ''] + lines + ['', '## Gate G1', ''] + g1lines + [
           '', f"Gate G1: {'passed' if any_pass else ('not passed' if decided else 'not decided')}",
           '', 'Not run: ' + (', '.join(rep['not_run']) or 'none')]
