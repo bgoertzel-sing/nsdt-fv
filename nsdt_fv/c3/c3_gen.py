@@ -84,10 +84,11 @@ def fit(messages, limit):
 
 
 MODEL_PATH = cfg['model']
-if cfg.get('lora') and cfg.get('merge_dir'):
-    # C3 notebook: merge the adapter into the base on the CPU (CUDA untouched before vLLM starts), serve the merged model
-    merged = Path(cfg['merge_dir'])
-    if not (merged / 'config.json').exists():
+
+
+def merge_adapter(merged):
+    """C3 notebook: merge the adapter into the base on the CPU and save the merged model to `merged`."""
+    if True:
         import torch
         from transformers import AutoModelForCausalLM
         try:
@@ -111,6 +112,21 @@ if cfg.get('lora') and cfg.get('merge_dir'):
         os.replace(tmpd, merged)
         del mm, base_m
         print(f'merged adapter into the base in {time.time() - t0:.0f}s', flush=True)
+
+
+if '--merge-only' in sys.argv[2:]:
+    merge_adapter(Path(cfg['merge_dir']))
+    sys.exit(0)
+if cfg.get('lora') and cfg.get('merge_dir'):
+    merged = Path(cfg['merge_dir'])
+    if not (merged / 'config.json').exists():
+        # The merge runs in a child process. C3 run, 10:18Z: merging in this process initialised CUDA, so vLLM had to
+        # spawn its engine process, and the spawned child re-ran this module-level script (RuntimeError: "start a new
+        # process before the current process has finished its bootstrapping phase"). The child leaves CUDA here untouched.
+        import subprocess
+        rc = subprocess.call([sys.executable, os.path.abspath(__file__), sys.argv[1], '--merge-only'])
+        if rc != 0 or not (merged / 'config.json').exists():
+            sys.exit(f'adapter merge failed (rc={rc})')
     MODEL_PATH, cfg['lora'] = str(merged), None
 
 FORCE = '\n\nI have used up my thinking budget, so I will now write the final Lean 4 proof.\n</think>\n'
