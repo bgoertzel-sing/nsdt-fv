@@ -1,0 +1,11 @@
+2026-12-19T06:57:56Z prep start
+2026-12-19T07:10:47Z prep done
+2026-12-19T07:12:41Z downloaded AI-MO/Kimina-Prover-RL-1.7B
+2026-12-19T07:13:23Z downloaded AI-MO/Kimina-Prover-RL-0.6B
+2026-12-19T07:15:13Z downloaded Qwen/Qwen3-1.7B
+2026-12-19T07:15:13Z UNIT kimina-prover-rl-1.7b__B0__curated start
+2026-12-19T07:24:08Z relaunch: attempt 1 of kimina-prover-rl-1.7b__B0__curated stopped (vLLM start-up failed on FlashInfer sampler JIT, curand.h missing; it had fallen back to transformers); no chunk written; queue relaunched with VLLM_USE_FLASHINFER_SAMPLER=0 C2_REQUIRE_VLLM=1
+2026-12-19T07:24:08Z UNIT kimina-prover-rl-1.7b__B0__curated start
+2026-12-19T19:57:17Z UNIT kimina-prover-rl-1.7b__B0__curated end rc=0 prompts,samples=523 4184
+2026-12-19T19:57:17Z UNIT kimina-prover-rl-1.7b__B1__retrieved start
+2026-12-19T22:32:05Z PAUSED by owner on cos note (re-scope to 160-obligation sample): queue, c2_gen and EngineCore killed during kimina-prover-rl-1.7b__B1__retrieved (chunk_00000 written)

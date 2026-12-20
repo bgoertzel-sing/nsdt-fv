@@ -1,0 +1,114 @@
+{
+ "examples": 4136,
+ "raised": 0,
+ "raised_items": [],
+ "by_variant": {
+  "curated": 2068,
+  "retrieved": 2068
+ },
+ "positive_controls": {
+  "n": 200,
+  "raised": 137,
+  "distinctive_n": 200,
+  "distinctive_raised": 198
+ },
+ "held_out_proof_containments": [
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CBinding.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CType.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CaptureSet.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.cvar_bound_cvar_inst_inv",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_bound_cvar_inst_inv",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.ex_inv_subcapt",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.ESubtyp.ex_inv_subcapt",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.EType.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.TBinding.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep_2",
+   "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_persistently",
+   "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_idem",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.MapM.ext_map_toList",
+   "held_id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circuit.MapM.ext_map_toList",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_lt_of_normalized",
+   "held_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U64.value_lt_of_normalized",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.cweaken_crename",
+   "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.open",
+   "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.open",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.tnarrow",
+   "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.tnarrow",
+   "where": "target",
+   "own_proof_contains_it": true
+  },
+  {
+   "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.topen",
+   "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.topen",
+   "where": "target",
+   "own_proof_contains_it": true
+  }
+ ],
+ "containments_in_prompts": 0,
+ "containments_in_targets": 15,
+ "containments_in_targets_own_proof": 15,
+ "held_out_proofs_searched": 565,
+ "train_ids_in_test": 0,
+ "train_statements_equal_to_test": 0,
+ "distinctive_held_out_proofs": 492
+}

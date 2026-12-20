@@ -1,0 +1,14 @@
+2026-12-19T22:35:36Z UNIT kimina-prover-rl-1.7b__B0__curated start 1797719736
+2026-12-19T23:24:55Z UNIT kimina-prover-rl-1.7b__B0__curated end 1797722695 rc=0 prompts,samples=160 1280
+2026-12-19T23:24:55Z UNIT kimina-prover-rl-0.6b__B0__curated start 1797722695
+2026-12-20T00:00:59Z UNIT kimina-prover-rl-0.6b__B0__curated end 1797724859 rc=0 prompts,samples=160 1280
+2026-12-20T00:00:59Z UNIT qwen3-1.7b__B0__curated start 1797724859
+2026-12-20T00:48:48Z UNIT qwen3-1.7b__B0__curated end 1797727728 rc=0 prompts,samples=160 1280
+2026-12-20T00:48:48Z UNIT kimina-prover-rl-1.7b__B1__retrieved start 1797727728
+2026-12-20T01:42:05Z UNIT kimina-prover-rl-1.7b__B1__retrieved end 1797730925 rc=0 prompts,samples=160 1280
+2026-12-20T01:42:05Z UNIT kimina-prover-rl-0.6b__B1__retrieved start 1797730925
+2026-12-20T02:22:07Z UNIT kimina-prover-rl-0.6b__B1__retrieved end 1797733327 rc=0 prompts,samples=160 1280
+2026-12-20T02:22:07Z UNIT qwen3-1.7b__B1__retrieved start 1797733327
+Terminated                 $PY $B/c2_gen.py $S/cfg/$u.json >> $S/logs/$u.log 2>&1
+2026-12-20T02:27:18Z UNIT qwen3-1.7b__B1__retrieved end 1797733638 rc=143 prompts,samples=0 0
+2026-12-20T02:27:18Z UNIT qwen3-1.7b__B1__retrieved INCOMPLETE

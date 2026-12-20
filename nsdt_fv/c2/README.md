@@ -20,6 +20,12 @@ and times (`nsdt_fv/runs/C2/`); prompts, generations, check rows and adapters st
 | `c2_checkloop.sh` | background checker | canary first, then every unit's candidates as chunks arrive |
 | `c2_final.sh` | report writer | final report and checksums into `~/c2/commit` |
 
+Re-scoped run (chief of staff, 2026-12-19): `c2_scope.py` draws a stratified 160-obligation sample of the 523 (seed 0)
+into `/home/jovyan/c2s`, `c2_scoped_queue.sh` runs the frozen arms there with a per-sample budget (`c2s/budget.json`:
+2,048 reasoning + 1,024 answer tokens, budget forcing in `c2_gen.py`), and the check loop, report and final step take
+`C2=/home/jovyan/c2s`. Results: `runs/C2/scoped160/`; the paused full run: `runs/C2/full523_paused/`; report
+`nsdt_fv/reports/C2.md`.
+
 pop-os side: C0's `jhssh.sh`, `podup.sh`, `podwatch.sh` and `keepalive.sh` (`nsdt_fv/c0/`).
 
 Credit: the C2 design and most of the code are Ben Goertzel's notebook `C2_colab_v2.ipynb` (Section 8.2 of plan v0.1).

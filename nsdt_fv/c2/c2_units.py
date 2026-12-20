@@ -141,7 +141,8 @@ def stage_avg(solved, test_by_stage):
 
 
 def pooled(solved, ids):
-    return sum(solved.get(i, False) for i in ids) / len(ids)
+    """Pooled pass rate over ids; None when ids is empty (e.g. a stratified sample with no trivial obligations)."""
+    return sum(solved.get(i, False) for i in ids) / len(ids) if ids else None
 
 
 def boot(a, b, test_by_stage, n=10000, seed=0, stage_average=True):
@@ -260,11 +261,14 @@ def cmd_report(final=False):
                 rep['not_run'].append(u)
                 continue
             solved, info = unit_results(u, tset)
+            if info['obligations_generated'] == 0:   # stopped before its first chunk: no row, listed as not run
+                rep['not_run'].append(u + ' (started, stopped before any output)')
+                continue
             ok = complete(u) and info['obligations_generated'] == len(test_ids) and info['checks_pending'] == 0
             solved_by[u] = solved if ok else None
             nt = [i for i in test_ids if not triv[i]]
             rec = dict(info, complete=ok, pass8_stage_avg=stage_avg(solved, tb), pass8_pooled=pooled(solved, test_ids),
-                       pass8_nontrivial=pooled(solved, nt) if nt else None,
+                       pass8_nontrivial=pooled(solved, nt),
                        pass8_trivial=pooled(solved, [i for i in test_ids if triv[i]]),
                        solved=sum(solved.values()), per_stage=stage_rates(solved, tb),
                        per_stage_solved={s: sum(solved.get(i, False) for i in tb[s]) for s in ts['stages']},

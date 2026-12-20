@@ -1,0 +1,15 @@
+{
+ "curated": {
+  "mean_context_decls": 10.19,
+  "no_context": 20,
+  "n": 523
+ },
+ "retrieved": {
+  "mean_context_decls": 28.36,
+  "no_context": 0,
+  "n": 523
+ },
+ "train": {
+  "n": 2068
+ }
+}
