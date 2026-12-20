@@ -1,0 +1,499 @@
+{
+ "test_obligations": 523,
+ "stages": [
+  "capless-lean@w1",
+  "lean-formal-reasoning-program@w1",
+  "iris-lean@w1",
+  "clean@w1",
+  "capless-lean@w2",
+  "lean-formal-reasoning-program@w2",
+  "iris-lean@w2",
+  "clean@w2"
+ ],
+ "test_set_sha256": "bba2962c47ad8a17c85fd293a2933059d62f38783c8ed11609b7979354c30104",
+ "per_stage_n": {
+  "capless-lean@w1": 45,
+  "lean-formal-reasoning-program@w1": 17,
+  "iris-lean@w1": 107,
+  "clean@w1": 84,
+  "capless-lean@w2": 45,
+  "lean-formal-reasoning-program@w2": 16,
+  "iris-lean@w2": 153,
+  "clean@w2": 56
+ },
+ "units": {
+  "kimina-prover-rl-1.7b__B0__curated": {
+   "samples": 4184,
+   "obligations_generated": 523,
+   "samples_per_obligation": {
+    "8": 523
+   },
+   "extraction": {
+    "reasoning not finished": 3775,
+    "ok": 163,
+    "no theorem in block": 168,
+    "helper kind not allowed": 73,
+    "empty proof": 5
+   },
+   "mean_tokens": 7721,
+   "hit_token_limit": 0.9111,
+   "distinct_candidates_checked": 151,
+   "check_results": {
+    "fail": 140,
+    "pass": 11
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 1,
+   "budget": {
+    "mode": "single",
+    "samples": 4184,
+    "reasoning_forced": null,
+    "answer_cut": null,
+    "generation_cut": 0.9111,
+    "by_cell": {
+     "complete": {
+      "ok": 152,
+      "no theorem in block": 144,
+      "helper kind not allowed": 68,
+      "reasoning not finished": 7,
+      "empty proof": 1
+     },
+     "cut": {
+      "reasoning not finished": 3768,
+      "ok": 11,
+      "no theorem in block": 24,
+      "helper kind not allowed": 5,
+      "empty proof": 4
+     }
+    },
+    "candidates_by_cell": {
+     "complete": 152,
+     "cut": 11
+    },
+    "passing_samples_by_cut": {
+     "complete": 12
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.018973214285714284,
+   "pass8_pooled": 0.01338432122370937,
+   "pass8_nontrivial": 0.00808080808080808,
+   "pass8_trivial": 0.10714285714285714,
+   "solved": 7,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.0,
+    "clean@w1": 0.03571428571428571,
+    "capless-lean@w2": 0.0,
+    "lean-formal-reasoning-program@w2": 0.0625,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.05357142857142857
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 0,
+    "clean@w1": 3,
+    "capless-lean@w2": 0,
+    "lean-formal-reasoning-program@w2": 1,
+    "iris-lean@w2": 0,
+    "clean@w2": 3
+   },
+   "gpu_minutes": 753.16
+  },
+  "kimina-prover-rl-1.7b__B1__retrieved": {
+   "samples": 512,
+   "obligations_generated": 64,
+   "samples_per_obligation": {
+    "8": 64
+   },
+   "extraction": {
+    "reasoning not finished": 476,
+    "ok": 25,
+    "empty proof": 1,
+    "helper kind not allowed": 5,
+    "no theorem in block": 5
+   },
+   "mean_tokens": 7885,
+   "hit_token_limit": 0.9355,
+   "distinct_candidates_checked": 23,
+   "check_results": {
+    "fail": 23
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 0,
+   "budget": {
+    "mode": "single",
+    "samples": 512,
+    "reasoning_forced": null,
+    "answer_cut": null,
+    "generation_cut": 0.9355,
+    "by_cell": {
+     "complete": {
+      "ok": 25,
+      "empty proof": 1,
+      "helper kind not allowed": 5,
+      "reasoning not finished": 2
+     },
+     "cut": {
+      "reasoning not finished": 474,
+      "no theorem in block": 5
+     }
+    },
+    "candidates_by_cell": {
+     "complete": 25,
+     "cut": 0
+    },
+    "passing_samples_by_cut": {}
+   },
+   "complete": false,
+   "pass8_stage_avg": 0.0,
+   "pass8_pooled": 0.0,
+   "pass8_nontrivial": 0.0,
+   "pass8_trivial": 0.0,
+   "solved": 0,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.0,
+    "clean@w1": 0.0,
+    "capless-lean@w2": 0.0,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.0
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 0,
+    "clean@w1": 0,
+    "capless-lean@w2": 0,
+    "lean-formal-reasoning-program@w2": 0,
+    "iris-lean@w2": 0,
+    "clean@w2": 0
+   },
+   "gpu_minutes": 0.0
+  },
+  "kimina-prover-rl-1.7b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-0.6b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  },
+  "qwen3-1.7b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  }
+ },
+ "g1": {
+  "kimina-prover-rl-1.7b": {
+   "decided": false,
+   "frozen_arms": [
+    "B0:curated"
+   ],
+   "b6_modes": []
+  },
+  "kimina-prover-rl-0.6b": {
+   "decided": false,
+   "frozen_arms": [],
+   "b6_modes": []
+  },
+  "qwen3-1.7b": {
+   "decided": false,
+   "frozen_arms": [],
+   "b6_modes": []
+  }
+ },
+ "not_run": [
+  "kimina-prover-rl-1.7b__B6__curated",
+  "kimina-prover-rl-1.7b__B6__retrieved",
+  "kimina-prover-rl-1.7b__B6-train",
+  "kimina-prover-rl-0.6b__B0__curated",
+  "kimina-prover-rl-0.6b__B1__retrieved",
+  "kimina-prover-rl-0.6b__B6__curated",
+  "kimina-prover-rl-0.6b__B6__retrieved",
+  "kimina-prover-rl-0.6b__B6-train",
+  "qwen3-1.7b__B0__curated",
+  "qwen3-1.7b__B1__retrieved",
+  "qwen3-1.7b__B6__curated",
+  "qwen3-1.7b__B6__retrieved",
+  "qwen3-1.7b__B6-train"
+ ],
+ "baseline_trivial": {
+  "source": "C1 check/baseline/rows.jsonl (result closed)",
+  "n_trivial": 28,
+  "n_nontrivial": 495,
+  "test_results": {
+   "open": 487,
+   "in_mutual": 4,
+   "closed": 28,
+   "budget": 4
+  },
+  "trivial_ids": [
+   "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.FinFun.open_comp_weaken",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_def",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CType.rename_capt",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CaptureSet.cweaken_def",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CaptureSet.weaken_csingleton",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.FinFun.ext_zero",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.rename_label",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.pushRow_offset",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation32.Theorems.rotRight32_bytes_u32_eq",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation64.Theorems.rotRight64_bytes_u64_eq",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TableConstraint.assignVar_circuit",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat_1",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneHAddHPowOfNat",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneOfNat",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:MemoryAccessList.isAddressTimestampSorted_of_cons",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.eval_of_literal",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.normalized_componentwise",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.normalized_componentwise'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_zero",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:eval_mul",
+   "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_false'",
+   "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionistically_def"
+  ]
+ },
+ "sampling": {
+  "n": 8,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 8192,
+  "max_prompt_tokens": 4096
+ },
+ "unit_times": {
+  "prep": {
+   "minutes": 12.84,
+   "sessions": 1
+  },
+  "kimina-prover-rl-1.7b__B0__curated": {
+   "minutes": 753.16,
+   "sessions": 1
+  },
+  "kimina-prover-rl-1.7b__B1__retrieved": {
+   "minutes": 0.0,
+   "sessions": 1,
+   "open": 1797710238.004698
+  }
+ },
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.84",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "vllm": "0.35.0",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "python": "3.12.16",
+  "backend": "vllm",
+  "cpu_quota": [
+   "1200000",
+   "100000"
+  ],
+  "mem_max_gib": 64.0
+ },
+ "prompt_stats": {
+  "curated": {
+   "mean_context_decls": 10.19,
+   "no_context": 20,
+   "n": 523
+  },
+  "retrieved": {
+   "mean_context_decls": 28.36,
+   "no_context": 0,
+   "n": 523
+  },
+  "train": {
+   "n": 2068
+  }
+ },
+ "prompt_hashes": {
+  "test_curated.jsonl.gz": "cb4ced8a4afb6600338b3496bc00027e011f4efe71bec718d2354f0189811ae3",
+  "test_curated.jsonl.gz:content": "546b4faaf348b3f502391db66457081099990496d7061ef60f92e7200f0a713f",
+  "test_retrieved.jsonl.gz": "7f34b46c8c37763ab85242c7b6d7043c9136dafe93bc9b9c4aa1cf25c3669b96",
+  "test_retrieved.jsonl.gz:content": "7160422cc2c415c664483be6f88e11aaea3dd6d237c1c24e8165f339b1f6ea11",
+  "train.jsonl.gz": "6da7856f450019bc996f2349ab244b293adb6ca7152147a64485939d07150e1c",
+  "train.jsonl.gz:content": "545b6d9e30620725b76ea930493dc02201765d742ee6c35bf55499be90b6aa96"
+ },
+ "guard": {
+  "examples": 4136,
+  "raised": 0,
+  "raised_items": [],
+  "by_variant": {
+   "curated": 2068,
+   "retrieved": 2068
+  },
+  "positive_controls": {
+   "n": 200,
+   "raised": 137,
+   "distinctive_n": 200,
+   "distinctive_raised": 198
+  },
+  "held_out_proof_containments": [
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CBinding.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CaptureSet.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.cvar_bound_cvar_inst_inv",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_bound_cvar_inst_inv",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.ex_inv_subcapt",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.ESubtyp.ex_inv_subcapt",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.EType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.TBinding.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep_2",
+    "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_persistently",
+    "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_idem",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.MapM.ext_map_toList",
+    "held_id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circuit.MapM.ext_map_toList",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_lt_of_normalized",
+    "held_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U64.value_lt_of_normalized",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.open",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.open",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.tnarrow",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.tnarrow",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.topen",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.topen",
+    "where": "target",
+    "own_proof_contains_it": true
+   }
+  ],
+  "containments_in_prompts": 0,
+  "containments_in_targets": 15,
+  "containments_in_targets_own_proof": 15,
+  "held_out_proofs_searched": 565,
+  "train_ids_in_test": 0,
+  "train_statements_equal_to_test": 0,
+  "distinctive_held_out_proofs": 492
+ },
+ "canary": {
+  "summary": {
+   "jobs": 646,
+   "rows": 646,
+   "results": {
+    "gt": {
+     "pass": 523
+    },
+    "cand": {
+     "pass": 82,
+     "fail": 41
+    }
+   },
+   "wall_s": 206.0,
+   "workers": 8,
+   "resumed": false,
+   "worker_errors": [],
+   "complete": true,
+   "repl_starts": 101,
+   "timeouts": 0,
+   "full_mode_files": 0,
+   "mem_restarts": 0,
+   "chunk_s": 1133.7109837532043,
+   "prefix_error_rows": 0,
+   "full_mode_rows": 0,
+   "tactics": [
+    "rfl",
+    "simp",
+    "simp_all",
+    "omega",
+    "decide",
+    "grind",
+    "aesop"
+   ],
+   "budget_s": 30.0,
+   "t7_timeout_s": 120,
+   "cand_timeout_s": 300
+  },
+  "gt_pass": 523,
+  "gt_total": 523,
+  "gt_not_pass": [],
+  "neg_sorry_passed": 0,
+  "neg_sorry_total": 41,
+  "neg_done_passed": 0,
+  "neg_done_total": 41,
+  "aux_gt_pass": 41,
+  "aux_gt_total": 41,
+  "prefix_error_rows": 0
+ },
+ "g1_passes": null,
+ "final": true,
+ "generated_at": "2026-12-20T03:14:09Z"
+}

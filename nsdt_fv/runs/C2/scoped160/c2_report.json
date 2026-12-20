@@ -1,0 +1,806 @@
+{
+ "test_obligations": 160,
+ "stages": [
+  "capless-lean@w1",
+  "lean-formal-reasoning-program@w1",
+  "iris-lean@w1",
+  "clean@w1",
+  "capless-lean@w2",
+  "lean-formal-reasoning-program@w2",
+  "iris-lean@w2",
+  "clean@w2"
+ ],
+ "test_set_sha256": "54aaad3027046d5713b41f0cfdfe75a45b6e7ec5fb7ecbdb0d4dc956d1543ce8",
+ "per_stage_n": {
+  "capless-lean@w1": 14,
+  "lean-formal-reasoning-program@w1": 5,
+  "iris-lean@w1": 33,
+  "clean@w1": 25,
+  "capless-lean@w2": 14,
+  "lean-formal-reasoning-program@w2": 5,
+  "iris-lean@w2": 47,
+  "clean@w2": 17
+ },
+ "units": {
+  "kimina-prover-rl-1.7b__B0__curated": {
+   "samples": 1280,
+   "obligations_generated": 160,
+   "samples_per_obligation": {
+    "8": 160
+   },
+   "extraction": {
+    "helper kind not allowed": 235,
+    "no theorem in block": 604,
+    "ok": 355,
+    "empty proof": 85,
+    "no Lean block": 1
+   },
+   "mean_tokens": 2821,
+   "hit_token_limit": 0.6969,
+   "distinct_candidates_checked": 280,
+   "check_results": {
+    "fail": 277,
+    "pass": 3
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 1,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.9461,
+    "answer_cut": 0.6969,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 21,
+      "helper kind not allowed": 3,
+      "no theorem in block": 29
+     },
+     "closed/cut": {
+      "empty proof": 2,
+      "no theorem in block": 10,
+      "helper kind not allowed": 4
+     },
+     "forced/complete": {
+      "helper kind not allowed": 68,
+      "ok": 187,
+      "no theorem in block": 79,
+      "empty proof": 1
+     },
+     "forced/cut": {
+      "helper kind not allowed": 160,
+      "no theorem in block": 486,
+      "ok": 147,
+      "empty proof": 82,
+      "no Lean block": 1
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 21,
+     "closed/cut": 0,
+     "forced/complete": 187,
+     "forced/cut": 147
+    },
+    "passing_samples_by_cut": {
+     "complete": 6
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.020069391392920806,
+   "pass8_pooled": 0.01875,
+   "pass8_nontrivial": 0.013071895424836602,
+   "pass8_trivial": 0.14285714285714285,
+   "solved": 3,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.030303030303030304,
+    "clean@w1": 0.0,
+    "capless-lean@w2": 0.07142857142857142,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.058823529411764705
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 1,
+    "clean@w1": 0,
+    "capless-lean@w2": 1,
+    "lean-formal-reasoning-program@w2": 0,
+    "iris-lean@w2": 0,
+    "clean@w2": 1
+   },
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-1.7b__B1__retrieved": {
+   "samples": 1280,
+   "obligations_generated": 160,
+   "samples_per_obligation": {
+    "8": 160
+   },
+   "extraction": {
+    "ok": 446,
+    "no theorem in block": 509,
+    "empty proof": 126,
+    "helper kind not allowed": 196,
+    "reasoning not finished": 1,
+    "sorry or axiom": 2
+   },
+   "mean_tokens": 2741,
+   "hit_token_limit": 0.6164,
+   "distinct_candidates_checked": 375,
+   "check_results": {
+    "fail": 366,
+    "pass": 9
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 2,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.9414,
+    "answer_cut": 0.6164,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 32,
+      "helper kind not allowed": 4,
+      "no theorem in block": 24,
+      "reasoning not finished": 1
+     },
+     "closed/cut": {
+      "no theorem in block": 7,
+      "helper kind not allowed": 4,
+      "empty proof": 1,
+      "ok": 2
+     },
+     "forced/complete": {
+      "ok": 263,
+      "no theorem in block": 99,
+      "helper kind not allowed": 67,
+      "sorry or axiom": 1
+     },
+     "forced/cut": {
+      "ok": 149,
+      "no theorem in block": 379,
+      "empty proof": 125,
+      "helper kind not allowed": 121,
+      "sorry or axiom": 1
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 32,
+     "closed/cut": 2,
+     "forced/complete": 263,
+     "forced/cut": 149
+    },
+    "passing_samples_by_cut": {
+     "complete": 11
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.043493761140819966,
+   "pass8_pooled": 0.025,
+   "pass8_nontrivial": 0.013071895424836602,
+   "pass8_trivial": 0.2857142857142857,
+   "solved": 4,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.030303030303030304,
+    "clean@w1": 0.0,
+    "capless-lean@w2": 0.0,
+    "lean-formal-reasoning-program@w2": 0.2,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.11764705882352941
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 1,
+    "clean@w1": 0,
+    "capless-lean@w2": 0,
+    "lean-formal-reasoning-program@w2": 1,
+    "iris-lean@w2": 0,
+    "clean@w2": 2
+   },
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-1.7b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-0.6b__B0__curated": {
+   "samples": 1280,
+   "obligations_generated": 160,
+   "samples_per_obligation": {
+    "8": 160
+   },
+   "extraction": {
+    "empty proof": 112,
+    "ok": 572,
+    "helper kind not allowed": 139,
+    "no theorem in block": 454,
+    "sorry or axiom": 3
+   },
+   "mean_tokens": 2434,
+   "hit_token_limit": 0.432,
+   "distinct_candidates_checked": 531,
+   "check_results": {
+    "fail": 525,
+    "pass": 6
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 14,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.7508,
+    "answer_cut": 0.432,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 187,
+      "helper kind not allowed": 20,
+      "no theorem in block": 59,
+      "empty proof": 12
+     },
+     "closed/cut": {
+      "helper kind not allowed": 2,
+      "no theorem in block": 26,
+      "empty proof": 6,
+      "ok": 7
+     },
+     "forced/complete": {
+      "ok": 259,
+      "empty proof": 33,
+      "no theorem in block": 89,
+      "helper kind not allowed": 67,
+      "sorry or axiom": 1
+     },
+     "forced/cut": {
+      "empty proof": 61,
+      "ok": 119,
+      "no theorem in block": 280,
+      "helper kind not allowed": 50,
+      "sorry or axiom": 2
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 187,
+     "closed/cut": 7,
+     "forced/complete": 259,
+     "forced/cut": 119
+    },
+    "passing_samples_by_cut": {
+     "complete": 6
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.012352941176470587,
+   "pass8_pooled": 0.0125,
+   "pass8_nontrivial": 0.0,
+   "pass8_trivial": 0.2857142857142857,
+   "solved": 2,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.0,
+    "clean@w1": 0.04,
+    "capless-lean@w2": 0.0,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.058823529411764705
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 0,
+    "clean@w1": 1,
+    "capless-lean@w2": 0,
+    "lean-formal-reasoning-program@w2": 0,
+    "iris-lean@w2": 0,
+    "clean@w2": 1
+   },
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-0.6b__B1__retrieved": {
+   "samples": 1280,
+   "obligations_generated": 160,
+   "samples_per_obligation": {
+    "8": 160
+   },
+   "extraction": {
+    "ok": 661,
+    "empty proof": 160,
+    "sorry or axiom": 1,
+    "no theorem in block": 353,
+    "helper kind not allowed": 105
+   },
+   "mean_tokens": 2396,
+   "hit_token_limit": 0.4211,
+   "distinct_candidates_checked": 632,
+   "check_results": {
+    "fail": 615,
+    "pass": 15,
+    "timeout": 2
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 7,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.7422,
+    "answer_cut": 0.4211,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "empty proof": 14,
+      "ok": 222,
+      "no theorem in block": 35,
+      "helper kind not allowed": 16
+     },
+     "closed/cut": {
+      "no theorem in block": 19,
+      "empty proof": 11,
+      "helper kind not allowed": 3,
+      "ok": 10
+     },
+     "forced/complete": {
+      "ok": 304,
+      "helper kind not allowed": 47,
+      "empty proof": 37,
+      "no theorem in block": 66
+     },
+     "forced/cut": {
+      "ok": 125,
+      "empty proof": 98,
+      "sorry or axiom": 1,
+      "no theorem in block": 233,
+      "helper kind not allowed": 39
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 222,
+     "closed/cut": 10,
+     "forced/complete": 304,
+     "forced/cut": 125
+    },
+    "passing_samples_by_cut": {
+     "complete": 15,
+     "cut": 1
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.029705882352941176,
+   "pass8_pooled": 0.03125,
+   "pass8_nontrivial": 0.006535947712418301,
+   "pass8_trivial": 0.5714285714285714,
+   "solved": 5,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.0,
+    "clean@w1": 0.12,
+    "capless-lean@w2": 0.0,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.11764705882352941
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 0,
+    "clean@w1": 3,
+    "capless-lean@w2": 0,
+    "lean-formal-reasoning-program@w2": 0,
+    "iris-lean@w2": 0,
+    "clean@w2": 2
+   },
+   "gpu_minutes": null
+  },
+  "kimina-prover-rl-0.6b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  },
+  "qwen3-1.7b__B0__curated": {
+   "samples": 1280,
+   "obligations_generated": 160,
+   "samples_per_obligation": {
+    "8": 160
+   },
+   "extraction": {
+    "ok": 666,
+    "no theorem in block": 511,
+    "no Lean block": 77,
+    "sorry or axiom": 19,
+    "empty proof": 5,
+    "helper kind not allowed": 2
+   },
+   "mean_tokens": 2764,
+   "hit_token_limit": 0.275,
+   "distinct_candidates_checked": 614,
+   "check_results": {
+    "fail": 592,
+    "pass": 22
+   },
+   "checks_pending": 0,
+   "prefix_error_rows": 0,
+   "prefix_timeout_rows": 0,
+   "sorry_rows": 0,
+   "budget": {
+    "mode": "budget",
+    "samples": 1280,
+    "reasoning_forced": 0.8945,
+    "answer_cut": 0.275,
+    "generation_cut": null,
+    "by_cell": {
+     "closed/complete": {
+      "ok": 83,
+      "no theorem in block": 40
+     },
+     "closed/cut": {
+      "no theorem in block": 4,
+      "ok": 8
+     },
+     "forced/complete": {
+      "ok": 469,
+      "no Lean block": 2,
+      "sorry or axiom": 17,
+      "no theorem in block": 317
+     },
+     "forced/cut": {
+      "ok": 106,
+      "no theorem in block": 150,
+      "no Lean block": 75,
+      "empty proof": 5,
+      "helper kind not allowed": 2,
+      "sorry or axiom": 2
+     }
+    },
+    "candidates_by_cell": {
+     "closed/complete": 83,
+     "closed/cut": 8,
+     "forced/complete": 469,
+     "forced/cut": 106
+    },
+    "passing_samples_by_cut": {
+     "complete": 37
+    }
+   },
+   "complete": true,
+   "pass8_stage_avg": 0.06371466768525592,
+   "pass8_pooled": 0.075,
+   "pass8_nontrivial": 0.0392156862745098,
+   "pass8_trivial": 0.8571428571428571,
+   "solved": 12,
+   "per_stage": {
+    "capless-lean@w1": 0.0,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.18181818181818182,
+    "clean@w1": 0.08,
+    "capless-lean@w2": 0.07142857142857142,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.17647058823529413
+   },
+   "per_stage_solved": {
+    "capless-lean@w1": 0,
+    "lean-formal-reasoning-program@w1": 0,
+    "iris-lean@w1": 6,
+    "clean@w1": 2,
+    "capless-lean@w2": 1,
+    "lean-formal-reasoning-program@w2": 0,
+    "iris-lean@w2": 0,
+    "clean@w2": 3
+   },
+   "gpu_minutes": null
+  },
+  "qwen3-1.7b__B6-train": {
+   "trained": false,
+   "train": null,
+   "gpu_minutes": null
+  }
+ },
+ "g1": {
+  "kimina-prover-rl-1.7b": {
+   "decided": false,
+   "frozen_arms": [
+    "B0:curated",
+    "B1:retrieved"
+   ],
+   "b6_modes": []
+  },
+  "kimina-prover-rl-0.6b": {
+   "decided": false,
+   "frozen_arms": [
+    "B0:curated",
+    "B1:retrieved"
+   ],
+   "b6_modes": []
+  },
+  "qwen3-1.7b": {
+   "decided": false,
+   "frozen_arms": [
+    "B0:curated"
+   ],
+   "b6_modes": []
+  }
+ },
+ "not_run": [
+  "kimina-prover-rl-1.7b__B6__curated",
+  "kimina-prover-rl-1.7b__B6__retrieved",
+  "kimina-prover-rl-1.7b__B6-train",
+  "kimina-prover-rl-0.6b__B6__curated",
+  "kimina-prover-rl-0.6b__B6__retrieved",
+  "kimina-prover-rl-0.6b__B6-train",
+  "qwen3-1.7b__B1__retrieved (started, stopped before any output)",
+  "qwen3-1.7b__B6__curated",
+  "qwen3-1.7b__B6__retrieved",
+  "qwen3-1.7b__B6-train"
+ ],
+ "baseline_trivial": {
+  "source": "C1 check/baseline/rows.jsonl (result closed)",
+  "n_trivial": 7,
+  "n_nontrivial": 153,
+  "test_results": {
+   "open": 151,
+   "in_mutual": 1,
+   "closed": 7,
+   "budget": 1
+  },
+  "trivial_ids": [
+   "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.FinFun.open_comp_weaken",
+   "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.rename_label",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.pushRow_offset",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Rotation32.Theorems.rotRight32_bytes_u32_eq",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.reorganize_value'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:U32.value_of_literal'",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:eval_mul"
+  ]
+ },
+ "sampling": {
+  "n": 8,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": null,
+  "max_prompt_tokens": 4096,
+  "think_budget": 2048,
+  "answer_budget": 1024
+ },
+ "unit_times": {},
+ "sample": {
+  "sample": {
+   "n": 160,
+   "seed": 0,
+   "allocation": {
+    "capless-lean@w1": 14,
+    "lean-formal-reasoning-program@w1": 5,
+    "iris-lean@w1": 33,
+    "clean@w1": 25,
+    "capless-lean@w2": 14,
+    "lean-formal-reasoning-program@w2": 5,
+    "iris-lean@w2": 47,
+    "clean@w2": 17
+   },
+   "method": "proportional, largest remainder"
+  },
+  "parent_test_set_sha256": "bba2962c47ad8a17c85fd293a2933059d62f38783c8ed11609b7979354c30104",
+  "parent_n_test": 523
+ },
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.84",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "vllm": "0.35.0",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "python": "3.12.16",
+  "backend": "vllm",
+  "cpu_quota": [
+   "1200000",
+   "100000"
+  ],
+  "mem_max_gib": 64.0
+ },
+ "prompt_stats": {
+  "curated": {
+   "mean_context_decls": 10.19,
+   "no_context": 20,
+   "n": 523
+  },
+  "retrieved": {
+   "mean_context_decls": 28.36,
+   "no_context": 0,
+   "n": 523
+  },
+  "train": {
+   "n": 2068
+  }
+ },
+ "prompt_hashes": {
+  "test_curated.jsonl.gz": "cb4ced8a4afb6600338b3496bc00027e011f4efe71bec718d2354f0189811ae3",
+  "test_curated.jsonl.gz:content": "546b4faaf348b3f502391db66457081099990496d7061ef60f92e7200f0a713f",
+  "test_retrieved.jsonl.gz": "7f34b46c8c37763ab85242c7b6d7043c9136dafe93bc9b9c4aa1cf25c3669b96",
+  "test_retrieved.jsonl.gz:content": "7160422cc2c415c664483be6f88e11aaea3dd6d237c1c24e8165f339b1f6ea11",
+  "train.jsonl.gz": "6da7856f450019bc996f2349ab244b293adb6ca7152147a64485939d07150e1c",
+  "train.jsonl.gz:content": "545b6d9e30620725b76ea930493dc02201765d742ee6c35bf55499be90b6aa96"
+ },
+ "guard": {
+  "examples": 4136,
+  "raised": 0,
+  "raised_items": [],
+  "by_variant": {
+   "curated": 2068,
+   "retrieved": 2068
+  },
+  "positive_controls": {
+   "n": 200,
+   "raised": 137,
+   "distinctive_n": 200,
+   "distinctive_raised": 198
+  },
+  "held_out_proof_containments": [
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CBinding.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CaptureSet.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.cvar_bound_cvar_inst_inv",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_bound_cvar_inst_inv",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.ex_inv_subcapt",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.ESubtyp.ex_inv_subcapt",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.EType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.TBinding.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep_2",
+    "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_persistently",
+    "held_id": "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_idem",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.MapM.ext_map_toList",
+    "held_id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circuit.MapM.ext_map_toList",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_lt_of_normalized",
+    "held_id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U64.value_lt_of_normalized",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.cweaken_crename",
+    "held_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.cweaken_crename",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.open",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.open",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.tnarrow",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.tnarrow",
+    "where": "target",
+    "own_proof_contains_it": true
+   },
+   {
+    "train_id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.topen",
+    "held_id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.topen",
+    "where": "target",
+    "own_proof_contains_it": true
+   }
+  ],
+  "containments_in_prompts": 0,
+  "containments_in_targets": 15,
+  "containments_in_targets_own_proof": 15,
+  "held_out_proofs_searched": 565,
+  "train_ids_in_test": 0,
+  "train_statements_equal_to_test": 0,
+  "distinctive_held_out_proofs": 492
+ },
+ "canary": {
+  "summary": {
+   "jobs": 646,
+   "rows": 646,
+   "results": {
+    "gt": {
+     "pass": 523
+    },
+    "cand": {
+     "pass": 82,
+     "fail": 41
+    }
+   },
+   "wall_s": 206.0,
+   "workers": 8,
+   "resumed": false,
+   "worker_errors": [],
+   "complete": true,
+   "repl_starts": 101,
+   "timeouts": 0,
+   "full_mode_files": 0,
+   "mem_restarts": 0,
+   "chunk_s": 1133.7109837532043,
+   "prefix_error_rows": 0,
+   "full_mode_rows": 0,
+   "tactics": [
+    "rfl",
+    "simp",
+    "simp_all",
+    "omega",
+    "decide",
+    "grind",
+    "aesop"
+   ],
+   "budget_s": 30.0,
+   "t7_timeout_s": 120,
+   "cand_timeout_s": 300
+  },
+  "gt_pass": 523,
+  "gt_total": 523,
+  "gt_not_pass": [],
+  "neg_sorry_passed": 0,
+  "neg_sorry_total": 41,
+  "neg_done_passed": 0,
+  "neg_done_total": 41,
+  "aux_gt_pass": 41,
+  "aux_gt_total": 41,
+  "prefix_error_rows": 0
+ },
+ "g1_passes": null,
+ "final": true,
+ "generated_at": "2026-12-20T03:14:00Z"
+}
