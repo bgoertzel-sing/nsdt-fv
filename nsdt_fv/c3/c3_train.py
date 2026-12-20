@@ -15,6 +15,14 @@ import sys
 import time
 from pathlib import Path
 
+import os
+
+# C3 run of 20 Dec 2026: with the 'kernels' package installed (vLLM env), transformers 5.x defaults to use_kernels=True
+# and on model.train() fetches 'kernels-community/rotary' (training mode) from the Hugging Face Hub; the C3 queue runs
+# with HF_HUB_OFFLINE=1 (Hub 429s), so the first B6 training died there. Train with the plain PyTorch layers instead
+# (no unpinned downloaded code, same maths) through transformers' own switch, read at from_pretrained.
+os.environ['USE_HUB_KERNELS'] = 'NO'
+
 import torch
 from peft import LoraConfig, PeftModel, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
