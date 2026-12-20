@@ -14,6 +14,8 @@ set -u
 H=$HOME; C3=$H/c3; B=$C3/bin; PY=$H/c2/venv/bin/python; G=$C3/g1; R=$C3/run
 export HF_HOME=$H/c2/hf MPLBACKEND=Agg TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1 VLLM_NO_USAGE_STATS=1
 export VLLM_USE_FLASHINFER_SAMPLER=0 C2_REQUIRE_VLLM=1 C1=$H/c1 C0=$H/c0
+# weights from C2's cache, no Hub calls (the Hub answered 429 during the cap check)
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 BASE=Qwen/Qwen3-1.7B; S=qwen3-1.7b
 CAP=$($PY -c "import json;print(json.load(open('$C3/cap.json'))['answer_cap'])") || exit 1
 log() { echo "$(date -u +%FT%TZ) $*"; }

@@ -10,6 +10,8 @@ CAP=$1
 C3=$HOME/c3; B=$C3/bin; PY=$HOME/c2/venv/bin/python
 export HF_HOME=$HOME/c2/hf MPLBACKEND=Agg TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1 VLLM_NO_USAGE_STATS=1
 export VLLM_USE_FLASHINFER_SAMPLER=0 C2_REQUIRE_VLLM=1
+# the weights are in C2's cache; offline mode avoids the Hub's 429 rate limit (first 6,144 attempt failed on it)
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 mkdir -p $C3/capcheck && cd $C3/capcheck
 $PY - <<'EOF'
 import gzip, json, random, os
