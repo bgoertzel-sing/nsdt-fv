@@ -6,7 +6,8 @@ jobs and C3's repl_crash handling) with two N2 changes, everything else unchange
      parent's attributes/modifiers and without the parent's mutual block; helper lemmas of the model before it.
   2. axiom audit (N_PLAN 2a amendment 5): after a 'pass' without a sorry warning, '#print axioms <name>' runs in the
      resulting environment; the row records 'axioms' (list) or 'axioms_error'. The job field 'thm_name' names the
-     theorem (full name first, then the name as written in the statement).
+     theorem (full name first, then the name as written in the statement); if neither resolves, the axioms of every
+     constant the check added (result environment minus the environment before it) are collected.
 
 C2 checker docstring (unchanged):
 C2 checker: C1's fast checker (c1/c1_check.py, copied unchanged except for the 'cand' and 'gt' job kinds and the
@@ -173,7 +174,18 @@ def uses_sorry(resp):
 AX_RE = re.compile(r"depends on axioms: \[(.*?)\]", re.S)
 
 
-def audit_axioms(repl, resp, j):
+NAMES_CMD = ('open Lean Elab Command in\n#eval show CommandElabM Unit from do\n  let env ← getEnv\n'
+             '  logInfo (String.intercalate "\\n" (env.constants.map₂.toList.map (fun p => toString p.1)))')
+
+
+def env_names(repl, env):
+    r = repl.send({'cmd': NAMES_CMD, 'env': env}, 120)
+    if any(x.get('severity') == 'error' for x in r.get('messages', [])):
+        return None
+    return {n for x in r.get('messages', []) for n in x.get('data', '').split('\n') if n}
+
+
+def audit_axioms(repl, resp, j, prefix_env=None):
     """N2: '#print axioms' on the checked theorem in the environment the check produced.
     -> {'axioms': [...]} or {'axioms_error': text}. Names tried: the job's thm_name, then the name in the statement."""
     env = resp.get('env')
@@ -204,7 +216,31 @@ def audit_axioms(repl, resp, j):
         if 'does not depend on any axioms' in data:
             return {'axioms': [], 'axioms_name': nm}
         last = data[:200]
-    return {'axioms_error': (last or 'no name')[:300]}
+    # the name does not resolve (e.g. an instance whose generated name differs): the constants the check added are the
+    # names of the result environment that the environment before it lacks; the union of their axioms is used
+    try:
+        before, after = env_names(repl, prefix_env), env_names(repl, env)
+    except Exception as e:
+        return {'axioms_error': (last or 'no name')[:200] + ' | diff ' + type(e).__name__}
+    if before is None or after is None:
+        return {'axioms_error': (last or 'no name')[:200] + ' | diff failed'}
+    new = sorted(after - before)
+    if not new or len(new) > 200:
+        return {'axioms_error': (last or 'no name')[:200] + f' | diff {len(new)} names'}
+    axs = set()
+    for nm in new:
+        try:
+            r = repl.send({'cmd': f'#print axioms {nm}', 'env': env}, 60)
+        except Exception as e:
+            return {'axioms_error': 'diff print ' + type(e).__name__}
+        msgs = r.get('messages', [])
+        data = ' '.join(x.get('data', '') for x in msgs)
+        mm = AX_RE.search(data)
+        if mm:
+            axs |= {a.strip() for a in mm.group(1).split(',') if a.strip()}
+        elif 'does not depend on any axioms' not in data:
+            return {'axioms_error': f'diff print failed for {nm}: ' + data[:150]}
+    return {'axioms': sorted(axs), 'axioms_name': 'env-diff:' + ','.join(new)[:300]}
 
 
 def cg(name):
@@ -377,7 +413,7 @@ def main():
                         row.update(result='fail' if errs else 'pass', sorry=uses_sorry(r),
                                    error=errs[0] if errs else None, check_s=round(time.time() - tc, 3))
                         if not errs and not row['sorry']:
-                            row.update(audit_axioms(repl, r, j))
+                            row.update(audit_axioms(repl, r, j, env))
                     except ReplTimeout:
                         row.update(result='timeout', check_s=tmo)
                         with lock:
