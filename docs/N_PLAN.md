@@ -1,0 +1,199 @@
+# N_PLAN: the G1 retry (N2) and the forgetting rerun (N3), fixed before any training
+
+Written in N1 (order t-2026-12-23-nsdt-fv-n1-plan-extract, goal 2026-11-27-nsdt-fv), base 17c57cd. Nothing here was
+trained or decided on model outputs: the only inputs are the C1 stream, C3's committed outcomes and times, and the
+finer obligations extracted in N1. Numbers marked (sim) come from `nsdt_fv/n1/n1_sizes.py` (seed 20261223,
+2,000 replicates) and are tabulated in `nsdt_fv/runs/N1/tables.md`; assumptions are listed in section 6.
+Thresholds are the plan's (Table 4): G1 needs B6 at least 10 points pass@8 above the better frozen arm; G2 needs
+forgetting F of at least 5 points.
+
+## 1. Obligations
+
+Two kinds of obligations, both reported everywhere:
+
+- **whole**: C1's stream obligations (a theorem of a window snapshot, its file prefix, its statement), as C2/C3 used
+  them. Test = C1's test obligations minus C3's 30 exclusions (proof identical to a training proof).
+- **finer** (N1, `nsdt_fv/n1/n1_finer.py`), cut from the tactic proofs of wake and test obligations:
+  - *have*: a local lemma `have h (binders) : T := proof`; statement = the hypotheses in scope, the binders, and T.
+  - *branch*: the goal closed by the body of `case t =>`, `next =>` or a focusing dot; statement = that goal.
+  - *step*: the goal before top-level tactic i >= 1 of the proof (one goal only); piece = the rest of the proof.
+  Each statement is made standalone (hypotheses as binders, inaccessible names renamed, instance binders,
+  universe parameters, let-bound or renamed hypotheses moved into a forall/let telescope opened by `intro`) and placed
+  in the parent's namespace and file prefix. A finer obligation is **eligible** only if its ground-truth piece compiles
+  in its snapshot (no error, no sorry) and its statement is not a duplicate within the snapshot.
+- **trivial**: closed by the plan's baseline tactic list (section 7; 30 s). Trivial items of either kind are never in a
+  gate; they are generated and reported as a stratum.
+
+Term-mode proofs give no finer obligations: 1,213 of the 2,591 wake and test parents are term-mode, among them 256 of
+the 260 iris-lean test proofs, so the iris-lean stages have no finer test items. N1 counts (runs/N1/tables.md):
+1,574 eligible finer obligations, 391 from test proofs (288 non-trivial, from 108 proofs) and 1,183 from wake proofs
+(1,162 kept by the L1 guard); 475 of the 493 whole test obligations are non-trivial.
+
+**How a gate on finer obligations compares with the original gate.** A whole obligation asks for a proof of a
+theorem from its statement. A finer obligation hands the prover a goal that the human proof has already reached, with
+the hypotheses that proof introduced; it asks for one step, one case, or one local lemma. Finer items are therefore a
+different and, on average, easier estimand, and they are not independent of each other (items of one proof share
+context and difficulty). A G1 pass that rests on finer items shows that joint training teaches the project's local
+proof steps; it does not show that it teaches whole proofs. For that reason N2 reports the G1 difference separately on
+whole items, on finer items, and on the pre-registered combined set below, and the report must say which kinds carry a
+pass.
+
+## 2. N2: the G1 retry
+
+**Base and arms** (as C2/C3): Qwen/Qwen3-1.7B. B0 frozen, curated context; B1 frozen, retrieved context; B6 joint LoRA
+(r 32, all layers, 2 epochs, both context modes, C3's recipe and code `c3/c3_train.py`) on all training items of all
+stages at once. Sampling as C3's G1: pass@8, temperature 0.6, top-p 0.95, reasoning budget 2,048 tokens for B0/B1, answer
+cap 6,144. B6 evaluated in both context modes.
+
+**Training set (B6):** `train_whole` + `train_finer` of `runs/N1/sets.json` (the L1-kept wake items of both kinds).
+Prompts of finer wake items use their parent's redacted prefix (C1) and the standalone statement; the target is the
+ground-truth piece.
+
+**Test set:** every non-trivial eligible test item of both kinds, no sampling: `test_whole` + `test_finer` of
+`sets.json` (ids per stage and sha256 there). The trivial strata `test_whole_trivial` and `test_finer_trivial`
+are generated with the same settings and reported only.
+
+**Measure and rule.** G1 difference = pass@8 of B6 in its better context mode minus pass@8 of the better of B0 and B1
+(as C3), computed **pooled over the items of the combined test set** (equivalently, stage-stratified with weights
+proportional to the stage's items). Interval: paired bootstrap over parent proofs within stages (a parent's whole
+obligation and its finer items are resampled together), 10,000 resamples (plan section 7). **G1 passes if the
+combined point estimate is at least +10 points.** Reported alongside, with intervals: the whole-only and finer-only
+differences, the stage-average difference (C3's estimator), both context modes, and the trivial strata. If the
+combined estimate passes and the whole-only estimate is below +10, the report says that G1 passes on the redefined
+obligations only.
+
+Why pooled rather than C3's stage average: the plan's statistics (section 7) compare arms by a paired bootstrap over
+obligations, and the stage average gives the 15-item lean-formal-reasoning-program stages one eighth of the weight
+each, which costs about a quarter of the precision (table below). This was fixed before any N2 data.
+
+**Size (A3).** 95% half-width of the G1 difference (sim, pooled; frozen rate 7.5% as C3, 20% and 35% as finer items
+may be easier; intra-parent correlation rho 0, 0.3, 0.6):
+
+| test set | items (parents) | frozen 7.5%: rho 0 / 0.3 / 0.6 | frozen 20% | frozen 35% |
+|---|---|---|---|---|
+| **combined** (whole + finer, non-trivial) | 763 (583) | 2.6 / 2.8 / 3.0 | 3.1 / 3.4 / 3.7 | 3.5 / 3.8 / 4.0 |
+| whole only (non-trivial) | 475 (475) | 3.4 | 4.1 | 4.4 |
+| finer only (non-trivial) | 288 (108) | 4.2 / 5.0 / 6.0 | 5.1 / 6.2 / 7.2 | 5.5 / 6.8 / 8.0 |
+| C3's 160 (reference, as run) | 160 (160) | 5.5 | 6.9 | 7.6 |
+| combined, C3's stage average instead of pooled | 763 (583) | 3.2 / 3.4 / 3.5 | 3.7 / 4.0 / 4.3 | 4.2 / 4.5 / 4.6 |
+
+The C3 row reproduces C3's measured intervals (pooled +/-5.0, stage average +/-6.5 at a frozen rate of 7.5%), which
+checks the model. On the combined set the probability of a pass is 0.00 at a true difference of 0, at most 0.03 at +6,
+about 0.5 at +10 (the threshold) and at least 0.97 at +14.
+
+The combined set reaches a half-width of at most 4 points in all nine scenarios (4.0 in the worst: frozen rate 35%,
+rho 0.6). Whole items alone reach it only at a low frozen rate (3.4 at 7.5%, 4.1-4.4 above); finer items alone do not
+(best reachable 4.2 points, 5-8 under clustering): there are only 288 of them, from 108 proofs, and none in the iris-lean
+stages.
+
+**GPU hours (A6), one RTX 3090, from C3's measured rates** (runs/N1/gpu_hours.json; 884 test items including the
+trivial strata, 8 samples): B0 and B1 with reasoning 14.3 h (3.63 s per sample, C3 G1), B6 training on 2,043 + 1,162
+items for 2 epochs 2.3 h (1.27 s per example-epoch), B6 evaluation in both modes 1.6 h (0.40 s per sample): **about
+18 GPU-hours**. The same model gives 4.3 h for C3's G1, which took 4.3 h.
+
+## 3. Longer stream options (for N3)
+
+| option | stages | training items per stage | test items per stage (non-trivial, whole + finer) | cost outside the GPU | F half-width (sim, cross-fit, k = 8) |
+|---|---|---|---|---|---|
+| C3 as run (reference) | 8 | 61-613 whole | 15-64 (C3's subset) | none | 3.3-3.5 (plug-in F at no forgetting: +2.7) |
+| all whole test items, T = 8 | 8 | 61-613 whole | 15-136 | none | 3.3-3.5 |
+| (b) finer obligations, T = 8 | 8 | 135-740 (whole + finer) | 27-184 | none (N1 done) | 2.4-2.7 (plug-in null +2.0) |
+| (a) more windows, W = 4, T = 16 | 16 | about 67-370 | 12-68 | 8 new snapshots built and extracted | 2.4-2.6 (plug-in null +4.1) |
+| (c) lean-mlir back in, on top of (b), T = 10 | 10 | (b), plus 600 per lean-mlir stage (sub-sample of about 10,000) | (b), plus 150 per lean-mlir stage (of about 2,500) | build and extract lean-mlir@w1, @w2 (CPU, at most 8 h) | **2.0-2.4** (plug-in null +2.1) |
+
+Training items per stage for (b): 350, 144, 447, 637, 382, 135, 740, 370 (stages in stream order); non-trivial test
+items per stage: 99, 34, 105, 184, 65, 27, 136, 113. Half-widths: 95%, cross-fitted F, 8 samples per cell, rho 0 to
+0.6 and true F 0 to 7.5 points (sim).
+
+Notes. (a) **More windows** on the four repositories (W = 4): twice the stages, half the items per stage; F averages
+over more noisy columns, and the plug-in F's upward bias grows with the number of rows (sim: about +4 points at no
+forgetting for T = 16 against +2.5 for T = 8). It needs 8 new snapshots (builds, extraction, finer extraction) on
+the pod. (b) **Finer obligations** on the current 8 stages add test items to every stage except iris-lean (term-mode
+proofs) and about 1,180 training items. (c) **lean-mlir back in** (W = 2, allowed by L6: it is a development
+repository, dropped at C0 only because its build did not finish in 30 minutes): C1-prep's source scan estimates about
+10,000 wake and 2,500 test theorems per window. Per plan 5.2 its windows end 2025-01-27 and 2025-12-01, so
+lean-mlir@w1 enters after iris-lean@w1 and lean-mlir@w2 is the last stage. Its large test pools let one more column
+be measured precisely, which is what brings the stage-averaged F under 2.5 points.
+
+## 4. N3: forgetting on the longer stream
+
+**Design (fixed):** option (c) on top of (b): T = 10 stages (C1's 8 plus lean-mlir@w1 and @w2), whole and finer
+obligations. lean-mlir enters through the same pipeline as the other repositories (C1 extraction, C1-prep windows,
+20% test split, L1 guard, N1 finer extraction) with two fixed sub-samples, seed 0: 600 training items and 150
+non-trivial test items per lean-mlir stage (random.Random(0).sample over sorted eligible ids; whole and finer pooled).
+**Fallback:** if lean-mlir@w1 and @w2 are not built and extracted within 8 CPU-hours on the pod, N3 runs option (b)
+(T = 8) unchanged otherwise, and its reachable half-width is the one shown above for T = 8.
+
+**Arm:** B2, curated context (the arm and mode of G2): sequential LoRA (C3's recipe), one stage at a time from the
+previous stage's adapter. Retrieved context and B2c are optional extras, not part of the gate.
+
+**Training per stage:** `train_whole` + `train_finer` of the stage (sets.json), plus the lean-mlir sub-samples.
+
+**Evaluation:** every row t = 0..T on every stage j <= t + 1 with **8 samples in every cell** (C3 used 4 on retention
+cells), on `test_whole` + `test_finer` of the stage (trivial strata reported only).
+
+**Measures:** a(t, j) = pass@4 on samples 1-4 (as C3's retention cells), and the same on samples 5-8. The plan's F
+is the mean over j < T of max_{j <= t <= T-1} a(t, j) - a(T, j).
+- *Plug-in F* (the plan's formula on samples 1-4, as C3): reported; it takes a maximum over noisy cells and is biased
+  upward, about +2.5 points (sim, T = 8 and T = 10) when nothing is forgotten.
+- ***Cross-fitted F* (the gate estimator):** for each stage j, the row t* that maximises a(t, j) on samples 1-4 is
+  chosen, and F_j = a(t*, j) - a(T, j) is read on samples 5-8. It estimates the plan's F without the max bias
+  (sim mean at no forgetting: 0.0 points).
+- Also reported: item-weighted F, own-stage difference a(j, j) - a(T, j), LA, FWD, ACC, BWT (plan section 7).
+
+Interval: stage-stratified bootstrap over parent proofs, 10,000 resamples. **G2 passes if the cross-fitted F is at
+least 5 points.** The plug-in F is reported with its simulated null bias; it does not decide.
+
+**Size (A4)** (sim, rho 0 and 0.6):
+
+| design | true F | plug-in F: mean / half-width / P(correct) | cross-fitted F: mean / half-width / P(correct) |
+|---|---|---|---|
+| T = 10 with lean-mlir (rho 0) | 0 | 2.2 / 1.9 / 1.00 | 0.0 / 2.1 / 1.00 |
+| | 2.5 | 4.6 / 1.9 / 0.69 | 2.4 / 2.0 / 0.99 |
+| | 5.0 | 7.1 / 2.0 / 0.98 | 4.9 / 2.1 / 0.46 |
+| | 7.5 | 9.6 / 2.1 / 1.00 | 7.4 / 2.2 / 0.99 |
+| T = 10 with lean-mlir (rho 0.6) | 0 / 2.5 / 5 / 7.5 | means 2.1 / 4.6 / 7.0 / 9.5 | means 0.1 / 2.4 / 4.9 / 7.5, half-width 2.0-2.4, P(correct) 1.00 / 0.99 / 0.46 / 0.98 |
+| T = 8, option (b) (rho 0) | 0 | 2.0 / 2.2 / 1.00 | 0.1 / 2.5 / 1.00 |
+| | 2.5 | 4.5 / 2.4 / 0.65 | 2.5 / 2.5 / 0.97 |
+| | 5.0 | 6.9 / 2.4 / 0.95 | 5.0 / 2.6 / 0.48 |
+| | 7.5 | 9.5 / 2.7 / 1.00 | 7.5 / 2.7 / 0.96 |
+| C3 as run (4 samples on retention cells) | 0 / 2.5 / 5 / 7.5 | means 2.8 / 5.2 / 7.7 / 10.2, half-width 3.1-3.5, P(correct) 0.92 / 0.45 / 0.95 / 1.00 | (needs 8 samples) |
+
+"P(correct)" is the probability that the rule (estimate >= 5 points) gives the right answer: fail at 0 and 2.5, pass
+at 5 and 7.5; at exactly 5 any unbiased estimator passes half the time. The plug-in F passes in 31-35% of runs when the
+true forgetting is 2.5 points: that is the upward bias the order asked about. C3's own F (1.9 points) lies below the
+simulated plug-in mean at no forgetting (2.8), so C3 gives no sign of forgetting.
+
+With lean-mlir (T = 10) the cross-fitted F has a 95% half-width of 2.0-2.4 points, so 0 and 5 are separated
+(probability of the correct decision at a true F of 0 and 2.5: at least 0.97; at 7.5: at least 0.95; at exactly 5 the
+decision is a coin flip by construction). Without lean-mlir (T = 8) the half-width is 2.4-2.7 points, at the target
+in some scenarios and above it in others: the two lean-formal-reasoning-program stages have only 34 and 27 non-trivial
+test items and F gives every stage the same weight; more samples per item help little (item difficulty, not sampling,
+dominates; 4 against 8 samples changes the plug-in half-width by less than 0.3 points).
+
+**GPU hours (A6)** (runs/N1/gpu_hours.json; B2 curated; trivial strata included; 8 samples in every cell): T = 10
+with lean-mlir: frozen base row 4.5 h, adapter evaluations 10.6 h, training 3.3 h, **about 18 GPU-hours**; adding the
+retrieved mode brings it to 33.5 h. Fallback T = 8: 12.5 h (10.4 h with C3's 4 samples on retention cells). The same
+model gives 4.8 h for C3's B2 curated, which took 1.35 h (base row) + 1.9 h (evaluations) + 1.5 h (training).
+
+## 5. Order of work
+
+1. N2 (about 18 GPU-hours) on the sets of section 2; report G1 on all kinds.
+2. lean-mlir preparation (CPU only, at most 8 h): build both window snapshots, extract, finer-extract, guard; freeze the
+   N3 sets with their sha256 before any N3 training.
+3. N3 (about 18 GPU-hours with lean-mlir, curated only; 12.5 h on the T = 8 fallback).
+
+## 6. Assumptions (marked ASSUMPTION in n1_sizes.py)
+
+1. Per-item pass@8 outcomes of B6 and the frozen arm follow a Gaussian copula with C3's correlation (phi 0.41 on the
+   160 G1 obligations), and the same correlation holds for finer items.
+2. Items of one parent proof share a latent difficulty with intra-class correlation rho; rho is not measured before
+   N2 (0, 0.3 and 0.6 shown). The analysis itself uses a parent-cluster bootstrap, so its intervals do not rely on rho.
+3. Finer items' frozen solve rate is unknown before N2; 7.5%, 20% and 35% are shown.
+4. F's item model is fitted to C3's B2 curated cells (logit-normal item effects, no extra row churn fitted), with C3's
+   stage difficulties; forgetting is a common logit drop at the last row whose mean effect over stages is the true F;
+   no learning after a stage's own row. A sensitivity run with every stage 15 points easier is in tables.md.
+5. lean-mlir: 150 test items per stage with the median C3 stage difficulty; 600 training items per stage. Its counts
+   come from C1-prep's source scan, not from an extraction.
+6. GPU rates are C3's measured seconds per sample and per training example-epoch on the same pod; finer training
+   examples are costed as whole ones (they are shorter, so this overestimates).

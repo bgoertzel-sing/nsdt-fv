@@ -1,0 +1,11 @@
+2026-12-23T18:29:13Z start extract
+2026-12-23T18:46:21Z relaunch after IndexError fix (macro positions); previous queue and extract killed
+2026-12-23T18:46:21Z start extract
+2026-12-23T18:54:07Z relaunch with per-parent cap 900 s (4 heavy clean@w1 parents looping on REPL restarts)
+2026-12-23T18:54:19Z start extract
+2026-12-23T18:58:25Z relaunch with per-parent cap 120 s for the last 4 parents
+2026-12-23T18:58:25Z start extract
+2026-12-23T19:02:47Z start manifest
+2026-12-23T19:02:49Z start recheck
+2026-12-23T19:04:20Z start recheck_summary
+2026-12-23T19:04:20Z queue finished

@@ -1,0 +1,13 @@
+{
+ "mode": "extract",
+ "units": 2591,
+ "rows": 6815,
+ "wall_s": 261.2,
+ "workers": 8,
+ "worker_errors": [],
+ "complete": true,
+ "repl_starts": 7,
+ "timeouts": 5,
+ "repl_exits": 0,
+ "mem_waits": 0
+}
