@@ -1,0 +1,9 @@
+2026-12-23T00:20:23Z memguard start pid 1787 limit_kb 16777216
+2026-12-23T00:20:23Z killed repl pid 1509 rss_kb 30539116 etimes 204 /home/jovyan/c1/repl/v4.6.0-rc1/.lake/build/bin/repl cg_current 36999888896 checking check/qwen3-1.7b__B2__s05__retrieved/jobs.jsonl 
+2026-12-23T00:23:52Z killed repl pid 2002 rss_kb 16812884 etimes 182 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 22717329408 checking check/qwen3-1.7b__B2__s07__curated/jobs.jsonl 
+2026-12-23T00:26:55Z killed repl pid 2806 rss_kb 17454452 etimes 144 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 24385597440 checking check/qwen3-1.7b__B2c__s03__curated/jobs.jsonl 
+2026-12-23T00:28:24Z killed repl pid 4107 rss_kb 17244380 etimes 47 /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl cg_current 26622812160 checking check/qwen3-1.7b__B2c__s05__curated/jobs.jsonl 
+2026-12-23T00:29:10Z killed repl pid 5417 rss_kb 16799132 etimes 34 /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl cg_current 23496175616 checking check/qwen3-1.7b__B2c__s05__retrieved/jobs.jsonl 
+2026-12-23T00:32:17Z killed repl pid 6457 rss_kb 17486588 etimes 75 /home/jovyan/c0/repl/clean/.lake/build/bin/repl cg_current 26941644800 checking check/qwen3-1.7b__B2c__s07__curated/jobs.jsonl 
+2026-12-23T00:34:12Z killed repl pid 7004 rss_kb 17896576 etimes 62 /home/jovyan/c0/repl/clean/.lake/build/bin/repl cg_current 27311243264 checking check/qwen3-1.7b__B2c__s08__retrieved/jobs.jsonl 
+2026-12-23T04:32:09Z memguard stopped

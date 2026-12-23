@@ -26,6 +26,9 @@ HOME = Path(os.path.expanduser('~'))
 C1 = Path(os.environ.get('C1', HOME / 'c1'))
 C2 = Path(os.environ.get('C2', HOME / 'c2'))
 BASES = ['AI-MO/Kimina-Prover-RL-1.7B', 'AI-MO/Kimina-Prover-RL-0.6B', 'Qwen/Qwen3-1.7B']
+# C3 order (C2b): C2_BASES (space-separated) restricts the bases, e.g. the G1 rerun on Qwen3-1.7B only
+if os.environ.get('C2_BASES'):
+    BASES = os.environ['C2_BASES'].split()
 SHORT = {b: b.split('/')[-1].lower() for b in BASES}
 FROZEN = [('B0', 'curated'), ('B1', 'retrieved')]
 B6_MODES = ['curated', 'retrieved']

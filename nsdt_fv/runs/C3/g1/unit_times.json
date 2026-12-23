@@ -1,0 +1,23 @@
+{
+ "qwen3-1.7b__B0__curated": {
+  "minutes": 76.96,
+  "sessions": 1,
+  "note": "duplicate launch at 05:00:52Z (second capdecide) failed at vLLM start-up after 35 s with no output; its start/end were removed, open = the live session start"
+ },
+ "qwen3-1.7b__B1__retrieved": {
+  "minutes": 78.07,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B6-train": {
+  "minutes": 86.74,
+  "sessions": 3
+ },
+ "qwen3-1.7b__B6__curated": {
+  "minutes": 8.72,
+  "sessions": 2
+ },
+ "qwen3-1.7b__B6__retrieved": {
+  "minutes": 8.47,
+  "sessions": 1
+ }
+}

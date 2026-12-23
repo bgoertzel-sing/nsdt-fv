@@ -1,0 +1,45 @@
+== adapters/qwen3-1.7b/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.40885561771106843,
+   "examples": 2053,
+   "skipped_too_long": 0,
+   "tokens": 5981572,
+   "minutes": 42.9
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2842878735946295,
+   "examples": 2053,
+   "skipped_too_long": 0,
+   "tokens": 6002272,
+   "minutes": 42.4
+  }
+ ],
+ "minutes": 85.5
+}
+== adapters/qwen3-1.7b/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.40885561771106843,
+   "examples": 2053,
+   "skipped_too_long": 0,
+   "tokens": 5981572,
+   "minutes": 42.9
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2842878735946295,
+   "examples": 2053,
+   "skipped_too_long": 0,
+   "tokens": 6002272,
+   "minutes": 42.4
+  }
+ ]
+}

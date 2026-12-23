@@ -1,0 +1,124 @@
+2026-12-20T05:00:45Z UNIT qwen3-1.7b__B0__curated start
+2026-12-20T05:00:52Z UNIT qwen3-1.7b__B0__curated start
+2026-12-20T05:01:27Z UNIT qwen3-1.7b__B0__curated end rc=3 ids,samples=0 0 want=160 1280
+2026-12-20T05:01:27Z UNIT qwen3-1.7b__B0__curated INCOMPLETE
+2026-12-20T06:17:42Z UNIT qwen3-1.7b__B0__curated end rc=0 ids,samples=160 1280 want=160 1280
+2026-12-20T06:17:42Z UNIT qwen3-1.7b__B1__retrieved start
+2026-12-20T07:35:46Z UNIT qwen3-1.7b__B1__retrieved end rc=0 ids,samples=160 1280 want=160 1280
+2026-12-20T07:35:46Z UNIT qwen3-1.7b__B6-train start
+2026-12-20T07:36:12Z UNIT qwen3-1.7b__B6-train end rc=1
+2026-12-20T07:36:12Z UNIT qwen3-1.7b__B6-train INCOMPLETE
+2026-12-20T08:49:35Z UNIT qwen3-1.7b__B6-train start
+2026-12-20T08:50:10Z UNIT qwen3-1.7b__B6-train end rc=1
+2026-12-20T08:50:10Z UNIT qwen3-1.7b__B6-train INCOMPLETE
+2026-12-20T08:51:46Z UNIT qwen3-1.7b__B6-train start
+2026-12-20T10:17:30Z UNIT qwen3-1.7b__B6-train end rc=0
+2026-12-20T10:17:30Z UNIT qwen3-1.7b__B6__curated start
+2026-12-20T10:18:49Z UNIT qwen3-1.7b__B6__curated end rc=3 ids,samples=0 0 want=160 1280
+2026-12-20T10:18:49Z UNIT qwen3-1.7b__B6__curated INCOMPLETE
+2026-12-20T11:07:37Z UNIT qwen3-1.7b__B6__curated start
+2026-12-20T11:15:02Z UNIT qwen3-1.7b__B6__curated end rc=0 ids,samples=160 1280 want=160 1280
+2026-12-20T11:15:03Z UNIT qwen3-1.7b__B6__retrieved start
+2026-12-20T11:23:31Z UNIT qwen3-1.7b__B6__retrieved end rc=0 ids,samples=160 1280 want=160 1280
+2026-12-20T11:24:35Z G1 report written rc=0 checks_done=4/4
+2026-12-20T11:24:35Z UNIT qwen3-1.7b__base__s00__curated start
+2026-12-20T12:45:20Z UNIT qwen3-1.7b__base__s00__curated end rc=0 ids,samples=363 2904 want=363 2904
+2026-12-20T12:45:20Z UNIT qwen3-1.7b__base__s00__retrieved start
+2026-12-20T14:10:43Z UNIT qwen3-1.7b__base__s00__retrieved end rc=0 ids,samples=363 2904 want=363 2904
+2026-12-20T14:10:43Z UNIT qwen3-1.7b__B2__s01__train start
+2026-12-20T14:17:22Z UNIT qwen3-1.7b__B2__s01__train end rc=0
+2026-12-20T14:17:22Z UNIT qwen3-1.7b__B2__s01__curated start
+2026-12-20T14:23:48Z UNIT qwen3-1.7b__B2__s01__curated end rc=0 ids,samples=59 472 want=59 472
+2026-12-20T14:23:48Z UNIT qwen3-1.7b__B2__s01__retrieved start
+2026-12-20T14:31:17Z UNIT qwen3-1.7b__B2__s01__retrieved end rc=0 ids,samples=59 472 want=59 472
+2026-12-20T14:31:18Z UNIT qwen3-1.7b__B2__s02__train start
+2026-12-20T14:34:00Z UNIT qwen3-1.7b__B2__s02__train end rc=0
+2026-12-20T14:34:00Z UNIT qwen3-1.7b__B2__s02__curated start
+2026-12-20T14:41:32Z UNIT qwen3-1.7b__B2__s02__curated end rc=0 ids,samples=123 808 want=123 808
+2026-12-20T14:41:33Z UNIT qwen3-1.7b__B2__s02__retrieved start
+2026-12-20T14:49:19Z UNIT qwen3-1.7b__B2__s02__retrieved end rc=0 ids,samples=123 808 want=123 808
+2026-12-20T14:49:20Z UNIT qwen3-1.7b__B2__s03__train start
+2026-12-20T15:09:47Z UNIT qwen3-1.7b__B2__s03__train end rc=0
+2026-12-20T15:09:47Z UNIT qwen3-1.7b__B2__s03__curated start
+2026-12-20T15:24:42Z UNIT qwen3-1.7b__B2__s03__curated end rc=0 ids,samples=187 1260 want=187 1260
+2026-12-20T15:24:43Z UNIT qwen3-1.7b__B2__s03__retrieved start
+2026-12-20T15:38:07Z UNIT qwen3-1.7b__B2__s03__retrieved end rc=0 ids,samples=187 1260 want=187 1260
+2026-12-20T15:38:07Z UNIT qwen3-1.7b__B2__s04__train start
+2026-12-20T15:52:39Z UNIT qwen3-1.7b__B2__s04__train end rc=0
+2026-12-20T15:52:39Z UNIT qwen3-1.7b__B2__s04__curated start
+2026-12-20T16:07:25Z UNIT qwen3-1.7b__B2__s04__curated end rc=0 ids,samples=230 1348 want=230 1348
+2026-12-20T16:07:26Z UNIT qwen3-1.7b__B2__s04__retrieved start
+2026-12-20T16:21:26Z UNIT qwen3-1.7b__B2__s04__retrieved end rc=0 ids,samples=230 1348 want=230 1348
+2026-12-20T16:21:27Z UNIT qwen3-1.7b__B2__s05__train start
+2026-12-20T16:30:24Z UNIT qwen3-1.7b__B2__s05__train end rc=0
+2026-12-20T16:30:25Z UNIT qwen3-1.7b__B2__s05__curated start
+2026-12-20T16:46:53Z UNIT qwen3-1.7b__B2__s05__curated end rc=0 ids,samples=246 1220 want=246 1220
+2026-12-20T16:46:54Z UNIT qwen3-1.7b__B2__s05__retrieved start
+2026-12-20T17:05:46Z UNIT qwen3-1.7b__B2__s05__retrieved end rc=0 ids,samples=246 1220 want=246 1220
+2026-12-20T17:05:47Z UNIT qwen3-1.7b__B2__s06__train start
+2026-12-20T17:08:18Z UNIT qwen3-1.7b__B2__s06__train end rc=0
+2026-12-20T17:08:18Z UNIT qwen3-1.7b__B2__s06__curated start
+2026-12-20T17:25:08Z UNIT qwen3-1.7b__B2__s06__curated end rc=0 ids,samples=310 1560 want=310 1560
+2026-12-20T17:25:08Z UNIT qwen3-1.7b__B2__s06__retrieved start
+2026-12-20T17:41:46Z UNIT qwen3-1.7b__B2__s06__retrieved end rc=0 ids,samples=310 1560 want=310 1560
+2026-12-20T17:41:47Z UNIT qwen3-1.7b__B2__s07__train start
+2026-12-20T18:12:10Z UNIT qwen3-1.7b__B2__s07__train end rc=0
+2026-12-20T18:12:11Z UNIT qwen3-1.7b__B2__s07__curated start
+2026-12-20T18:30:22Z UNIT qwen3-1.7b__B2__s07__curated end rc=0 ids,samples=363 1920 want=363 1920
+2026-12-20T18:30:23Z UNIT qwen3-1.7b__B2__s07__retrieved start
+2026-12-20T18:49:01Z UNIT qwen3-1.7b__B2__s07__retrieved end rc=0 ids,samples=363 1920 want=363 1920
+2026-12-20T18:49:01Z UNIT qwen3-1.7b__B2__s08__train start
+2026-12-20T18:56:57Z UNIT qwen3-1.7b__B2__s08__train end rc=0
+2026-12-20T18:56:57Z UNIT qwen3-1.7b__B2__s08__curated start
+2026-12-20T19:15:20Z UNIT qwen3-1.7b__B2__s08__curated end rc=0 ids,samples=363 1664 want=363 1664
+2026-12-20T19:15:21Z UNIT qwen3-1.7b__B2__s08__retrieved start
+2026-12-20T19:33:24Z UNIT qwen3-1.7b__B2__s08__retrieved end rc=0 ids,samples=363 1664 want=363 1664
+2026-12-20T19:33:24Z UNIT qwen3-1.7b__B2c__s01__train start
+2026-12-20T19:39:08Z UNIT qwen3-1.7b__B2c__s01__train end rc=0
+2026-12-20T19:39:08Z UNIT qwen3-1.7b__B2c__s01__curated start
+2026-12-20T19:49:11Z UNIT qwen3-1.7b__B2c__s01__curated end rc=0 ids,samples=59 472 want=59 472
+2026-12-20T19:49:12Z UNIT qwen3-1.7b__B2c__s01__retrieved start
+2026-12-20T20:00:18Z UNIT qwen3-1.7b__B2c__s01__retrieved end rc=0 ids,samples=59 472 want=59 472
+2026-12-20T20:00:19Z UNIT qwen3-1.7b__B2c__s02__train start
+2026-12-20T20:02:39Z UNIT qwen3-1.7b__B2c__s02__train end rc=0
+2026-12-20T20:02:40Z UNIT qwen3-1.7b__B2c__s02__curated start
+2026-12-20T20:10:39Z UNIT qwen3-1.7b__B2c__s02__curated end rc=0 ids,samples=123 808 want=123 808
+2026-12-20T20:10:40Z UNIT qwen3-1.7b__B2c__s02__retrieved start
+2026-12-20T20:18:18Z UNIT qwen3-1.7b__B2c__s02__retrieved end rc=0 ids,samples=123 808 want=123 808
+2026-12-20T20:18:18Z UNIT qwen3-1.7b__B2c__s03__train start
+2026-12-20T20:36:10Z UNIT qwen3-1.7b__B2c__s03__train end rc=0
+2026-12-20T20:36:10Z UNIT qwen3-1.7b__B2c__s03__curated start
+2026-12-20T20:49:19Z UNIT qwen3-1.7b__B2c__s03__curated end rc=0 ids,samples=187 1260 want=187 1260
+2026-12-20T20:49:20Z UNIT qwen3-1.7b__B2c__s03__retrieved start
+2026-12-20T21:03:47Z UNIT qwen3-1.7b__B2c__s03__retrieved end rc=0 ids,samples=187 1260 want=187 1260
+2026-12-20T21:03:48Z UNIT qwen3-1.7b__B2c__s04__train start
+2026-12-20T21:16:27Z UNIT qwen3-1.7b__B2c__s04__train end rc=0
+2026-12-20T21:16:27Z UNIT qwen3-1.7b__B2c__s04__curated start
+2026-12-20T21:31:23Z UNIT qwen3-1.7b__B2c__s04__curated end rc=0 ids,samples=230 1348 want=230 1348
+2026-12-20T21:31:23Z UNIT qwen3-1.7b__B2c__s04__retrieved start
+2026-12-20T21:47:57Z UNIT qwen3-1.7b__B2c__s04__retrieved end rc=0 ids,samples=230 1348 want=230 1348
+2026-12-20T21:47:57Z UNIT qwen3-1.7b__B2c__s05__train start
+2026-12-20T21:55:50Z UNIT qwen3-1.7b__B2c__s05__train end rc=0
+2026-12-20T21:55:50Z UNIT qwen3-1.7b__B2c__s05__curated start
+2026-12-20T22:22:20Z UNIT qwen3-1.7b__B2c__s05__curated end rc=0 ids,samples=246 1220 want=246 1220
+2026-12-20T22:22:21Z UNIT qwen3-1.7b__B2c__s05__retrieved start
+2026-12-20T22:51:43Z UNIT qwen3-1.7b__B2c__s05__retrieved end rc=0 ids,samples=246 1220 want=246 1220
+2026-12-20T22:51:44Z UNIT qwen3-1.7b__B2c__s06__train start
+2026-12-20T22:53:57Z UNIT qwen3-1.7b__B2c__s06__train end rc=0
+2026-12-20T22:53:57Z UNIT qwen3-1.7b__B2c__s06__curated start
+2026-12-20T23:11:30Z UNIT qwen3-1.7b__B2c__s06__curated end rc=0 ids,samples=310 1560 want=310 1560
+2026-12-20T23:11:31Z UNIT qwen3-1.7b__B2c__s06__retrieved start
+2026-12-20T23:29:54Z UNIT qwen3-1.7b__B2c__s06__retrieved end rc=0 ids,samples=310 1560 want=310 1560
+2026-12-20T23:29:55Z UNIT qwen3-1.7b__B2c__s07__train start
+2026-12-20T23:56:30Z UNIT qwen3-1.7b__B2c__s07__train end rc=0
+2026-12-20T23:56:30Z UNIT qwen3-1.7b__B2c__s07__curated start
+2026-12-21T00:17:30Z UNIT qwen3-1.7b__B2c__s07__curated end rc=0 ids,samples=363 1920 want=363 1920
+2026-12-21T00:17:31Z UNIT qwen3-1.7b__B2c__s07__retrieved start
+2026-12-21T00:40:54Z UNIT qwen3-1.7b__B2c__s07__retrieved end rc=0 ids,samples=363 1920 want=363 1920
+2026-12-21T00:40:54Z UNIT qwen3-1.7b__B2c__s08__train start
+2026-12-21T00:47:48Z UNIT qwen3-1.7b__B2c__s08__train end rc=0
+2026-12-21T00:47:48Z UNIT qwen3-1.7b__B2c__s08__curated start
+2026-12-21T01:06:48Z UNIT qwen3-1.7b__B2c__s08__curated end rc=0 ids,samples=363 1664 want=363 1664
+2026-12-21T01:06:49Z UNIT qwen3-1.7b__B2c__s08__retrieved start
+2026-12-21T01:28:01Z UNIT qwen3-1.7b__B2c__s08__retrieved end rc=0 ids,samples=363 1664 want=363 1664
+2026-12-21T01:28:02Z queue done

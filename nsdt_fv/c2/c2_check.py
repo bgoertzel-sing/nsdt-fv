@@ -98,6 +98,10 @@ class ReplTimeout(Exception):
     pass
 
 
+class ReplExited(RuntimeError):
+    pass
+
+
 class Repl:
     def __init__(self, snap):
         self.snap = snap
@@ -125,7 +129,7 @@ class Repl:
             except queue.Empty:
                 raise ReplTimeout()
             if line is None:
-                raise RuntimeError('repl exited')
+                raise ReplExited('repl exited')
             if line.strip() == '' and buf:
                 try:
                     return json.loads(''.join(buf))
@@ -207,7 +211,7 @@ def main():
         gq.put((k, sorted(groups[k], key=lambda j: (j['prefix_len'], j['job']))))
     lock = threading.Lock()
     fout = open(rows_path, 'a')
-    stats = {'repl_starts': 0, 'timeouts': 0, 'full_mode_files': 0, 'mem_restarts': 0, 'chunk_s': 0.0}
+    stats = {'repl_starts': 0, 'timeouts': 0, 'repl_crashes': 0, 'full_mode_files': 0, 'mem_restarts': 0, 'chunk_s': 0.0}
     mem_limit = cg('memory.max') or 64 * 2 ** 30
     werr = []
 
@@ -290,6 +294,14 @@ def main():
                         stats['timeouts'] += 1
                     dead = f'prefix_len {plen}'
                     continue
+                except ReplExited:
+                    # C3: the REPL process died while elaborating the prefix; the rest of the file is not tried
+                    row.update(result='prefix_crash')
+                    write(row)
+                    with lock:
+                        stats['repl_crashes'] += 1
+                    dead = f'prefix_len {plen} (repl exited)'
+                    continue
                 row['mode'] = mode
                 if env_err:
                     row['prefix_error'] = env_err[:200]
@@ -319,6 +331,15 @@ def main():
                         row.update(result='timeout', check_s=tmo)
                         with lock:
                             stats['timeouts'] += 1
+                        repl.kill()
+                        repl = new_repl(snap)
+                        mode, env, pos = 'full', None, 0
+                    except ReplExited:
+                        # C3: the REPL process died on this proof (deterministically, retried for 46 h on the pod);
+                        # recorded as a non-pass like a timeout, the REPL restarted and the next job re-elaborated
+                        row.update(result='repl_crash', check_s=round(time.time() - tc, 3))
+                        with lock:
+                            stats['repl_crashes'] += 1
                         repl.kill()
                         repl = new_repl(snap)
                         mode, env, pos = 'full', None, 0

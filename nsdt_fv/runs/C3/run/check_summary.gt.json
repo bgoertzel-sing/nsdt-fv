@@ -1,0 +1,37 @@
+{
+ "jobs": 447,
+ "rows": 447,
+ "results": {
+  "gt": {
+   "pass": 363
+  },
+  "cand": {
+   "pass": 56,
+   "fail": 28
+  }
+ },
+ "wall_s": 175.4,
+ "workers": 8,
+ "resumed": false,
+ "worker_errors": [],
+ "complete": true,
+ "repl_starts": 95,
+ "timeouts": 0,
+ "full_mode_files": 0,
+ "mem_restarts": 0,
+ "chunk_s": 818.0181939601898,
+ "prefix_error_rows": 0,
+ "full_mode_rows": 0,
+ "tactics": [
+  "rfl",
+  "simp",
+  "simp_all",
+  "omega",
+  "decide",
+  "grind",
+  "aesop"
+ ],
+ "budget_s": 30.0,
+ "t7_timeout_s": 120,
+ "cand_timeout_s": 300
+}

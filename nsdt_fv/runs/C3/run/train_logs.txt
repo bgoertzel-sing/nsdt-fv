@@ -1,0 +1,720 @@
+== adapters/qwen3-1.7b/B2/s01/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4071929334159726,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 441194,
+   "minutes": 3.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2515366711418262,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 434321,
+   "minutes": 3.2
+  }
+ ],
+ "minutes": 6.4
+}
+== adapters/qwen3-1.7b/B2/s01/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4071929334159726,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 441194,
+   "minutes": 3.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2515366711418262,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 434321,
+   "minutes": 3.2
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s02/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.43129719139209816,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 151439,
+   "minutes": 1.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.31943483388583577,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 163775,
+   "minutes": 1.3
+  }
+ ],
+ "minutes": 2.5
+}
+== adapters/qwen3-1.7b/B2/s02/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.43129719139209816,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 151439,
+   "minutes": 1.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.31943483388583577,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 163775,
+   "minutes": 1.3
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s03/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.27598984321614484,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1311285,
+   "minutes": 10.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.1988316558890115,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1305001,
+   "minutes": 10.0
+  }
+ ],
+ "minutes": 20.3
+}
+== adapters/qwen3-1.7b/B2/s03/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.27598984321614484,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1311285,
+   "minutes": 10.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.1988316558890115,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1305001,
+   "minutes": 10.0
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s04/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5403130677958091,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 924440,
+   "minutes": 7.1
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.44125454676299897,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 920499,
+   "minutes": 7.1
+  }
+ ],
+ "minutes": 14.3
+}
+== adapters/qwen3-1.7b/B2/s04/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5403130677958091,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 924440,
+   "minutes": 7.1
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.44125454676299897,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 920499,
+   "minutes": 7.1
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s05/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.23872084247837352,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 540745,
+   "minutes": 4.4
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.17053283266696698,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 539968,
+   "minutes": 4.4
+  }
+ ],
+ "minutes": 8.8
+}
+== adapters/qwen3-1.7b/B2/s05/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.23872084247837352,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 540745,
+   "minutes": 4.4
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.17053283266696698,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 539968,
+   "minutes": 4.4
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s06/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5791434203424761,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151869,
+   "minutes": 1.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.44269165829304724,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151057,
+   "minutes": 1.2
+  }
+ ],
+ "minutes": 2.3
+}
+== adapters/qwen3-1.7b/B2/s06/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5791434203424761,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151869,
+   "minutes": 1.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.44269165829304724,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151057,
+   "minutes": 1.2
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s07/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.3997946268263051,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1981663,
+   "minutes": 15.1
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.30267403115130087,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1966687,
+   "minutes": 15.0
+  }
+ ],
+ "minutes": 30.2
+}
+== adapters/qwen3-1.7b/B2/s07/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.3997946268263051,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1981663,
+   "minutes": 15.1
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.30267403115130087,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1966687,
+   "minutes": 15.0
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2/s08/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4539657829086269,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 499970,
+   "minutes": 3.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3900121225246146,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 502215,
+   "minutes": 3.9
+  }
+ ],
+ "minutes": 7.7
+}
+== adapters/qwen3-1.7b/B2/s08/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4539657829086269,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 499970,
+   "minutes": 3.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3900121225246146,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 502215,
+   "minutes": 3.9
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s01/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.477044516510662,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 441194,
+   "minutes": 2.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3034982760062163,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 434321,
+   "minutes": 2.8
+  }
+ ],
+ "minutes": 5.6
+}
+== adapters/qwen3-1.7b/B2c/s01/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.477044516510662,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 441194,
+   "minutes": 2.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3034982760062163,
+   "examples": 173,
+   "skipped_too_long": 0,
+   "tokens": 434321,
+   "minutes": 2.8
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s02/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.47544617152639795,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 151439,
+   "minutes": 1.0
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3967775777514492,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 163775,
+   "minutes": 1.2
+  }
+ ],
+ "minutes": 2.2
+}
+== adapters/qwen3-1.7b/B2c/s02/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.47544617152639795,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 151439,
+   "minutes": 1.0
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3967775777514492,
+   "examples": 70,
+   "skipped_too_long": 0,
+   "tokens": 163775,
+   "minutes": 1.2
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s03/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.31336898913712435,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1311285,
+   "minutes": 8.9
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.25876832135759714,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1305001,
+   "minutes": 8.7
+  }
+ ],
+ "minutes": 17.7
+}
+== adapters/qwen3-1.7b/B2c/s03/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.31336898913712435,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1311285,
+   "minutes": 8.9
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.25876832135759714,
+   "examples": 424,
+   "skipped_too_long": 0,
+   "tokens": 1305001,
+   "minutes": 8.7
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s04/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5810124114055387,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 924440,
+   "minutes": 6.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.5108201339852042,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 920499,
+   "minutes": 6.2
+  }
+ ],
+ "minutes": 12.5
+}
+== adapters/qwen3-1.7b/B2c/s04/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.5810124114055387,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 924440,
+   "minutes": 6.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.5108201339852042,
+   "examples": 333,
+   "skipped_too_long": 0,
+   "tokens": 920499,
+   "minutes": 6.2
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s05/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.2725114117863334,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 540745,
+   "minutes": 3.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2182141067909966,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 539968,
+   "minutes": 3.8
+  }
+ ],
+ "minutes": 7.7
+}
+== adapters/qwen3-1.7b/B2c/s05/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.2725114117863334,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 540745,
+   "minutes": 3.8
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.2182141067909966,
+   "examples": 176,
+   "skipped_too_long": 0,
+   "tokens": 539968,
+   "minutes": 3.8
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s06/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.6374484411170406,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151869,
+   "minutes": 1.0
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.5385154788532565,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151057,
+   "minutes": 1.0
+  }
+ ],
+ "minutes": 2.0
+}
+== adapters/qwen3-1.7b/B2c/s06/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.6374484411170406,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151869,
+   "minutes": 1.0
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.5385154788532565,
+   "examples": 61,
+   "skipped_too_long": 0,
+   "tokens": 151057,
+   "minutes": 1.0
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s07/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4561668974908633,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1981663,
+   "minutes": 13.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3910579345877668,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1966687,
+   "minutes": 13.1
+  }
+ ],
+ "minutes": 26.4
+}
+== adapters/qwen3-1.7b/B2c/s07/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4561668974908633,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1981663,
+   "minutes": 13.2
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.3910579345877668,
+   "examples": 613,
+   "skipped_too_long": 0,
+   "tokens": 1966687,
+   "minutes": 13.1
+  }
+ ]
+}
+== adapters/qwen3-1.7b/B2c/s08/done.json
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4933593696960266,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 499970,
+   "minutes": 3.3
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.456997447474814,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 502215,
+   "minutes": 3.4
+  }
+ ],
+ "minutes": 6.7
+}
+== adapters/qwen3-1.7b/B2c/s08/state.json
+{
+ "epochs_done": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.4933593696960266,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 499970,
+   "minutes": 3.3
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.456997447474814,
+   "examples": 203,
+   "skipped_too_long": 0,
+   "tokens": 502215,
+   "minutes": 3.4
+  }
+ ]
+}
