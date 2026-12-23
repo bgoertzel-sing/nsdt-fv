@@ -87,7 +87,8 @@ def test_sets_amendment():
     tf = [i for v in n2['sets']['train_finer']['ids'].values() for i in v]
     assert all(i.split('#')[0] in tw for i in tf)
     assert 'clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_lt_of_normalized#step1' in n2['excluded_train_finer']['ids']
-    assert len(tf) + n2['excluded_train_finer']['n'] == n1['sets']['train_finer']['n']
+    assert len(tf) + n2['excluded_train_finer']['n'] + n2['guard_dropped_train']['n'] == n1['sets']['train_finer']['n']
+    assert not set(tf) & set(n2['guard_dropped_train']['ids'])
     order = n2['generation_order']['ids']
     assert len(order) == len(set(order)) == sum(n2['sets'][k]['n'] for k in ('test_whole', 'test_finer',
                                                                             'test_whole_trivial', 'test_finer_trivial'))

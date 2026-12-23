@@ -40,6 +40,30 @@
    "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:xor_eq_add#have7"
   ]
  },
+ "guard_dropped_train": {
+  "rule": "L1 guard (LeanHoldoutGuard) raised on the item in n2_prep.py run 1 (runs/N2/guard_drops.json)",
+  "n": 18,
+  "ids": [
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+   "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+   "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9"
+  ]
+ },
  "sets": {
   "test_finer": {
    "n": 288,
@@ -1050,19 +1074,19 @@
    }
   },
   "train_finer": {
-   "n": 1146,
+   "n": 1128,
    "per_stage_n": {
     "capless-lean@w1": 177,
     "lean-formal-reasoning-program@w1": 74,
     "iris-lean@w1": 23,
-    "clean@w1": 303,
+    "clean@w1": 298,
     "capless-lean@w2": 206,
     "lean-formal-reasoning-program@w2": 74,
     "iris-lean@w2": 127,
-    "clean@w2": 162
+    "clean@w2": 149
    },
-   "parents": 469,
-   "sha256": "756e0570ecb5f7db35de29f5e4a5e437e143488bc177537c77695eeddb630746",
+   "parents": 467,
+   "sha256": "7e620a79e3a9e7660a0cc0913f5d27f00dd68a89276fec6aaee2fa1147bb0f92",
    "ids": {
     "capless-lean@w1": [
      "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CBinding.crename_crename#branch4",
@@ -1382,7 +1406,6 @@
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.bind_forAll'#step1",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.bind_forAll'#step2",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.bind_localLength_eq#step1",
-     "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.ext_iff#step1",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.ext_iff#step2",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.ext_iff#step3",
@@ -1464,7 +1487,6 @@
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.completeness_bool#step3",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#have11",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#have9",
-     "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step10",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step11",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step12",
@@ -1472,9 +1494,6 @@
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step14",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step15",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step16",
-     "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
-     "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
-     "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step5",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step6",
      "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step7",
@@ -2067,19 +2086,6 @@
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:BinaryOps.List.foldl_and_IsBool#step2",
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Circuit.subcircuitsConsistent_bind#step1",
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Circuit.subcircuitsConsistent_bind#step2",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
-     "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9",
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_empty'#step1",
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.completeness#have46",
      "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.completeness#have56",

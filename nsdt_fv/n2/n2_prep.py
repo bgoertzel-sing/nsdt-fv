@@ -261,10 +261,11 @@ def main():
 
 def guard(obs, by_id, fr, trecs, test_ids):
     """Rule L1 on every training example (both prompt variants and the target).
-    (a) N1's rule (n1_collect): statement key equal to a held-out key (test/benchmark whole, every test finer
-        candidate), or the whole example text containing a held-out proof or a distinctive held-out test piece
-        (>= MIN_PIECE characters, whitespace-normalised). Prompts carry held-out statements legitimately (C2's L1
-        shows held-out declarations by statement), so statement keys are tested on the item's own statement only.
+    (a) N1's rule (n1_collect), on the item's own text as N1 defined it: statement key equal to a held-out key
+        (test/benchmark whole, every test finer candidate), or the target (statement + proof) containing a held-out
+        proof or a distinctive held-out test piece (>= MIN_PIECE characters, whitespace-normalised). (Run 1 also ran
+        it over the prompts: 106 matches, all distinctive test pieces in non-held-out prefix/context text; see
+        docs/N_PLAN.md 2a amendment 2b.) Held-out whole proofs are searched in prompts and targets separately below.
     (b) the LeanHoldoutGuard (C1-prep/C1, as C3 ran it) on each example.
     Each with injected leaks into real training examples (seed 20261223): held-out proofs, distinctive test pieces,
     and (a) a test statement as the item's own statement."""
@@ -282,7 +283,7 @@ def guard(obs, by_id, fr, trecs, test_ids):
         return fr[o['id']]['stmt_key_sha'] if kind == 'finer' else N1C.stmt_key_whole(o['thm_stmt'])
 
     def text_of(r):
-        return '\n'.join(m['content'] for v in r['variants'] for m in v) + '\n' + r['target']
+        return r['target']          # N1's rule on the item's own text: the target is its statement and proof
 
     def raises_a(text, key):
         if key in held_keys:

@@ -107,6 +107,15 @@ output existed; nothing below was chosen with knowledge of an N2 outcome.
    N1's guard, i.e. train_whole) are excluded (N1 review note 3: clean U32.value_lt_of_normalized#step1 and 15
    others, listed in runs/N2/sets.json). train_finer: 1,146 items (N1: 1,162). New sets and sha256 in
    runs/N2/sets.json (nsdt_fv/n2/n2_sets.py); the test sets are N1's, unchanged (same sha256).
+2b. **Training set, L1 guard** (added after n2_prep.py's first run and before any training or generation): the
+   LeanHoldoutGuard (C1/C3) raised on 18 finer training items (36 examples, both context variants): their pieces
+   overlap the proof of a held-out obligation of the other window (e.g. clean@w1 Addition8 soundness_one_carry steps
+   against clean@w2 Addition8 soundness). They are excluded (runs/N2/guard_drops.json; train_finer 1,128); the guard
+   is re-run on the final set. N1's text rule is applied as N1 defined it, to the item's own text (statement and
+   target): in run 1 it was also run over the prompts and matched 106 prompts, all of them distinctive test pieces
+   (>= 40 characters, e.g. 'Nat.pow_le_pow_of_le (a:=2) (by norm_num) this') occurring in non-held-out text of the
+   file prefix or context; no held-out whole proof occurs in any prompt or target (exact search). Run 1 is kept as
+   runs/N2/guard_run1.json.
 3. **Which arms are compared.** For each estimator (pooled, stage average), "B6 in its better context mode" and "the
    better of B0 and B1" are the arms with the higher value of that estimator on the combined set; the choice is held
    fixed inside the bootstrap. The breakdowns (whole only, finer only, each stage, trivial strata) use the arms chosen

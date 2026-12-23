@@ -8,7 +8,8 @@ finer training items whose parent proof is not in the whole training pool (C3's 
 train_whole) are excluded; review note 3 of N1 named clean U32.value_lt_of_normalized#step1. Test sets are unchanged.
 Also fixes the seeded generation order (amendment 4): all test items of both kinds, trivial strata included, shuffled
 with random.Random(ORDER_SEED) over the sorted ids, so any prefix of a generation unit covers every stage.
-Each list's sha256 is over its ids (sorted) joined by newlines, as in N1.
+Amendment 2b: training items on which the L1 guard raised in n2_prep.py's first run (runs/N2/guard_drops.json) are
+excluded too. Each list's sha256 is over its ids (sorted) joined by newlines, as in N1.
 """
 import hashlib
 import json
@@ -36,10 +37,19 @@ def main():
     excluded = sorted(i for v in sets['train_finer'].values() for i in v if parent(i) not in whole_pool)
     ex = set(excluded)
     sets['train_finer'] = {s: [i for i in v if i not in ex] for s, v in sets['train_finer'].items()}
+    # amendment 2b: training items on which the L1 guard (LeanHoldoutGuard, as C3 ran it) raised in n2_prep.py's first
+    # run (runs/N2/guard_drops.json, before any training)
+    gp = RUNS / 'N2' / 'guard_drops.json'
+    gdrop = sorted(json.loads(gp.read_text())['ids']) if gp.exists() else []
+    gd = set(gdrop)
+    for k in ('train_whole', 'train_finer'):
+        sets[k] = {s: [i for i in v if i not in gd] for s, v in sets[k].items()}
     out = {'stages': stages, 'source': 'runs/N1/sets.json (N1 sets) with N_PLAN section 2a amendment 2',
            'n1_sets_sha256': {k: d['sha256'] for k, d in n1['sets'].items()},
            'excluded_train_finer': {'rule': 'finer training item whose parent proof is not in train_whole '
                                             '(C3 pool after N1 guard drops)', 'n': len(excluded), 'ids': excluded},
+           'guard_dropped_train': {'rule': 'L1 guard (LeanHoldoutGuard) raised on the item in n2_prep.py run 1 '
+                                           '(runs/N2/guard_drops.json)', 'n': len(gdrop), 'ids': gdrop},
            'sets': {}}
     for name in sorted(sets):
         per = {s: sorted(sets[name].get(s, [])) for s in stages}
@@ -52,7 +62,7 @@ def main():
     out['generation_order'] = {'seed': ORDER_SEED, 'n': len(order), 'sha256': h(order), 'ids': order}
     (RUNS / 'N2').mkdir(exist_ok=True)
     (RUNS / 'N2' / 'sets.json').write_text(json.dumps(out, indent=1))
-    print(json.dumps({'excluded_train_finer': len(excluded),
+    print(json.dumps({'excluded_train_finer': len(excluded), 'guard_dropped_train': len(gdrop),
                       'sets': {k: {kk: vv for kk, vv in v.items() if kk != 'ids'} for k, v in out['sets'].items()},
                       'order_sha256': out['generation_order']['sha256']}, indent=1))
 
