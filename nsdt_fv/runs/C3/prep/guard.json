@@ -1,0 +1,27 @@
+{
+ "examples": 4106,
+ "raised": 0,
+ "raised_items": [],
+ "examples_per_stage": {
+  "capless-lean@w1": 346,
+  "lean-formal-reasoning-program@w1": 140,
+  "iris-lean@w1": 848,
+  "clean@w1": 666,
+  "capless-lean@w2": 352,
+  "lean-formal-reasoning-program@w2": 122,
+  "iris-lean@w2": 1226,
+  "clean@w2": 406
+ },
+ "raised_per_stage": {},
+ "positive_controls": {
+  "n": 200,
+  "raised": 137
+ },
+ "held_out_proofs_searched": 565,
+ "held_out_proof_containments": [],
+ "train_ids_in_test": 0,
+ "train_ids_in_benchmark": 0,
+ "train_statement_bodies_equal_to_held_out": 0,
+ "eval_ids_in_any_training_stage": 0,
+ "eval_proofs_identical_to_a_training_proof": 0
+}

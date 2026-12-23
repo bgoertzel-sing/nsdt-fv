@@ -1,0 +1,77 @@
+{
+ "wake_total": 2068,
+ "kept": 2053,
+ "dropped": 15,
+ "drop_reasons": {
+  "held_out_proof_contained": 15
+ },
+ "dropped_ids": {
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CBinding.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CType.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CaptureSet.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.cvar_bound_cvar_inst_inv": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.ex_inv_subcapt": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.EType.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.TBinding.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.intuitionisticallyIf_sep_2": [
+   "held_out_proof_contained"
+  ],
+  "iris-lean@b5ceb62e73f0d2dc55b6361556143eb048a86ef4:Iris.BI.persistentlyIf_persistently": [
+   "held_out_proof_contained"
+  ],
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.MapM.ext_map_toList": [
+   "held_out_proof_contained"
+  ],
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_lt_of_normalized": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.cweaken_crename": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.open": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.tnarrow": [
+   "held_out_proof_contained"
+  ],
+  "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Typed.topen": [
+   "held_out_proof_contained"
+  ]
+ },
+ "kept_per_stage": {
+  "capless-lean@w1": 173,
+  "lean-formal-reasoning-program@w1": 70,
+  "iris-lean@w1": 424,
+  "clean@w1": 333,
+  "capless-lean@w2": 176,
+  "lean-formal-reasoning-program@w2": 61,
+  "iris-lean@w2": 613,
+  "clean@w2": 203
+ },
+ "wake_per_stage": {
+  "capless-lean@w1": 180,
+  "lean-formal-reasoning-program@w1": 70,
+  "iris-lean@w1": 426,
+  "clean@w1": 335,
+  "capless-lean@w2": 180,
+  "lean-formal-reasoning-program@w2": 61,
+  "iris-lean@w2": 613,
+  "clean@w2": 203
+ },
+ "kept_sha256": "e1c7a5a132c5f418f2db7ca60b12a0bd1dc18699f014342bb4caa50412fef5ea",
+ "contain_min_chars": 40
+}

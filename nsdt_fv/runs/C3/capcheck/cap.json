@@ -1,0 +1,15 @@
+{
+ "answer_cap": 6144,
+ "rule": "smallest of 4096/6144/8192 with answer_cut_share < 0.10 in both forms on the 16-prompt check",
+ "checked": {
+  "4096": {
+   "think": 0.1016,
+   "nothink": 0.1172
+  },
+  "6144": {
+   "think": 0.0781,
+   "nothink": 0.0938
+  }
+ },
+ "decided_at": "2026-12-20T05:00:52Z"
+}

@@ -1,0 +1,8 @@
+2026-12-20T05:00:45Z cap 4096: under 10% in both forms = 0
+2026-12-20T05:00:45Z cap 6144: under 10% in both forms = 1
+2026-12-20T05:00:45Z cap.json written: 6144
+2026-12-20T05:00:50Z queue and check loop launched
+2026-12-20T05:00:52Z cap 4096: under 10% in both forms = 0
+2026-12-20T05:00:52Z cap 6144: under 10% in both forms = 1
+2026-12-20T05:00:52Z cap.json written: 6144
+2026-12-20T05:00:57Z queue and check loop launched

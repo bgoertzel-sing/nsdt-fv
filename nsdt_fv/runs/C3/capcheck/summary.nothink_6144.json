@@ -1,0 +1,19 @@
+{
+ "unit": "nothink_6144",
+ "samples": 128,
+ "prompts": 16,
+ "answer_cut": 12,
+ "answer_cut_share": 0.0938,
+ "forced": 0,
+ "answer_tokens_p50": 1088,
+ "answer_tokens_p90": 3765,
+ "answer_tokens_max": 6144,
+ "candidates": 80,
+ "extract": {
+  "ok": 80,
+  "no theorem in block": 34,
+  "sorry or axiom": 8,
+  "empty proof": 4,
+  "helper kind not allowed": 2
+ }
+}

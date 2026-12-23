@@ -1,0 +1,20 @@
+{
+ "unit": "think_6144",
+ "samples": 128,
+ "prompts": 16,
+ "answer_cut": 10,
+ "answer_cut_share": 0.0781,
+ "forced": 115,
+ "answer_tokens_p50": 837,
+ "answer_tokens_p90": 2275,
+ "answer_tokens_max": 6144,
+ "candidates": 79,
+ "extract": {
+  "ok": 79,
+  "no theorem in block": 29,
+  "sorry or axiom": 12,
+  "no Lean block": 4,
+  "helper kind not allowed": 3,
+  "empty proof": 1
+ }
+}
