@@ -1,0 +1,101 @@
+{
+ "rates": {
+  "base_nothink_s_per_sample": 1.7162190082644626,
+  "adapter_nothink_s_per_sample": 0.6681232930159967,
+  "frozen_think_s_per_sample": 3.633515625,
+  "b6_eval_s_per_sample": 0.40289062500000006,
+  "b6_train_s_per_example_epoch": 1.267510959571359,
+  "b2_train_s_per_example_epoch": 1.351680467608378,
+  "source": "runs/C3/run/c3_report.json units/train, runs/C3/g1/c2_report.json unit_times"
+ },
+ "N2": {
+  "frozen_B0_B1_h": 14.275679166666666,
+  "B6_train_h": 2.2639154083455106,
+  "B6_eval_two_modes_h": 1.5829125000000002,
+  "total_h": 18.122507075012177
+ },
+ "C2_G1_replay_160": {
+  "frozen_B0_B1_h": 2.583833333333333,
+  "B6_train_h": 1.4456666666666667,
+  "B6_eval_two_modes_h": 0.28650000000000003,
+  "total_h": 4.316
+ },
+ "N3_T8_k8": {
+  "base_row_h": 3.3714168962350777,
+  "eval_h": 6.688656522304588,
+  "train_h": 2.406742165936029,
+  "total_h": 12.466815584475695
+ },
+ "N3_T8_k4": {
+  "base_row_h": 3.3714168962350777,
+  "eval_h": 4.578129275588501,
+  "train_h": 2.406742165936029,
+  "total_h": 10.356288337759608
+ },
+ "N3_T10_leanmlir_k8": {
+  "base_row_h": 4.51556290174472,
+  "eval_h": 10.599404864091557,
+  "train_h": 3.3078624776749472,
+  "total_h": 18.42283024351122
+ },
+ "N3_T10_leanmlir_k8_both_modes": {
+  "base_row_h": 9.03112580348944,
+  "eval_h": 21.198809728183114,
+  "train_h": 3.3078624776749472,
+  "total_h": 33.5377980093475
+ },
+ "C3_replay_B2_curated": {
+  "base_row_h": 1.3844166666666666,
+  "eval_h": 1.9026666666666658,
+  "train_h": 1.5416666666666667,
+  "total_h": 4.828749999999999
+ },
+ "inputs": {
+  "N2_test_items": 884,
+  "N2_extra_train": 1162,
+  "N3_T8_eval_per_stage": [
+   106,
+   39,
+   105,
+   233,
+   70,
+   32,
+   136,
+   163
+  ],
+  "N3_T8_train_per_stage": [
+   350,
+   144,
+   447,
+   637,
+   382,
+   135,
+   740,
+   370
+  ],
+  "N3_T10_eval_per_stage": [
+   106,
+   39,
+   105,
+   150,
+   233,
+   70,
+   32,
+   136,
+   163,
+   150
+  ],
+  "N3_T10_train_per_stage": [
+   350,
+   144,
+   447,
+   600,
+   637,
+   382,
+   135,
+   740,
+   370,
+   600
+  ]
+ }
+}

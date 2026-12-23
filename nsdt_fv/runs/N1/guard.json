@@ -1,0 +1,27 @@
+{
+ "min_piece_chars": 40,
+ "training_items_checked": 3236,
+ "dropped": {
+  "finer:contains_held_out": 15,
+  "finer:statement": 6,
+  "whole:contains_held_out": 10
+ },
+ "kept": 3205,
+ "kept_by_kind": {
+  "whole": 2043,
+  "finer": 1162
+ },
+ "rerun_on_kept_raised": 0,
+ "held_out_proofs": 543,
+ "held_out_distinctive_pieces": 403,
+ "held_out_short_pieces_statement_check_only": 97,
+ "held_out_statement_keys": 1251,
+ "injected": {
+  "distinctive_test_piece:raised": 200,
+  "held_out_proof:raised": 200,
+  "test_statement:raised": 200
+ },
+ "train_ids_in_test": 0,
+ "train_finer_from_test_parent": 0,
+ "benchmark_obligations": 163
+}

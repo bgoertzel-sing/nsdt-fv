@@ -1,0 +1,4 @@
+2026-12-23T18:29:13Z memguard start pid 62867 limit_kb 16777216
+2026-12-23T18:31:01Z killed repl pid 63567 rss_kb 17282616 etimes 59 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 32135331840 checking 
+2026-12-23T18:32:06Z killed repl pid 64254 rss_kb 16952688 etimes 61 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 31981895680 checking 
+2026-12-23T18:45:41Z killed repl pid 75475 rss_kb 16785752 etimes 204 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 29426479104 checking 
