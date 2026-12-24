@@ -1,0 +1,6 @@
+snapshot,toolchain,mode,toolkit_commit,toolkit_toolchain,result,seconds
+lean-mlir@w1,leanprover/lean4:nightly-2025-01-26,full_proof_training_data,64c9047,leanprover/lean4:v4.24.0,failed,3
+lean-mlir@w1,leanprover/lean4:nightly-2025-01-26,training_data,64c9047,leanprover/lean4:v4.24.0,failed,2
+lean-mlir@w1,leanprover/lean4:nightly-2025-01-26,premises,64c9047,leanprover/lean4:v4.24.0,failed,2
+lean-mlir@w1,leanprover/lean4:nightly-2025-01-26,declarations,64c9047,leanprover/lean4:v4.24.0,failed,2
+lean-mlir@w1,leanprover/lean4:nightly-2025-01-26,imports,64c9047,leanprover/lean4:v4.24.0,failed,2

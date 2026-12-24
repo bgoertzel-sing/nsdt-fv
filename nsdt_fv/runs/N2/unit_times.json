@@ -1,0 +1,46 @@
+{
+ "qwen3-1.7b__B6-train": {
+  "minutes": 130.09,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B6__curated": {
+  "minutes": 48.99,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B6__retrieved": {
+  "minutes": 56.0,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B0__curated.q1": {
+  "minutes": 109.73,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B1__retrieved.q1": {
+  "minutes": 128.79,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B0__curated.q2": {
+  "minutes": 110.91,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B1__retrieved.q2": {
+  "minutes": 120.29,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B0__curated.q3": {
+  "minutes": 109.86,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B1__retrieved.q3": {
+  "minutes": 124.65,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B0__curated.q4": {
+  "minutes": 106.65,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B1__retrieved.q4": {
+  "minutes": 126.71,
+  "sessions": 1
+ }
+}

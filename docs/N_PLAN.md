@@ -91,6 +91,58 @@ trivial strata, 8 samples): B0 and B1 with reasoning 14.3 h (3.63 s per sample, 
 items for 2 epochs 2.3 h (1.27 s per example-epoch), B6 evaluation in both modes 1.6 h (0.40 s per sample): **about
 18 GPU-hours**. The same model gives 4.3 h for C3's G1, which took 4.3 h.
 
+## 2a. N2 amendments (order t-2026-12-23-nsdt-fv-n2-g1-retry), committed before any N2 training or generation
+
+These amend section 2. They were written and committed before the first N2 training step and before any N2 model
+output existed; nothing below was chosen with knowledge of an N2 outcome.
+
+1. **Gate and the stage average.** The gate stays as written: the pooled difference on the combined test set
+   (test_whole + test_finer), at least +10 points pass@8. C3's estimator, the stage average (mean over the stages
+   that have items of the per-stage differences), is computed on the same combined set and reported beside it in the
+   first lines of the report, with its interval. Decision by the point estimates:
+   - both at or above +10: **pass**;
+   - both below +10: **fail**;
+   - one at or above +10 and the other below: **mixed**, not a pass; the humans decide.
+2. **Training set.** Finer training items whose parent proof is not in the whole training pool (C3's pool after
+   N1's guard, i.e. train_whole) are excluded (N1 review note 3: clean U32.value_lt_of_normalized#step1 and 15
+   others, listed in runs/N2/sets.json). train_finer: 1,146 items (N1: 1,162). New sets and sha256 in
+   runs/N2/sets.json (nsdt_fv/n2/n2_sets.py); the test sets are N1's, unchanged (same sha256).
+2b. **Training set, L1 guard** (added after n2_prep.py's first run and before any training or generation): the
+   LeanHoldoutGuard (C1/C3) raised on 18 finer training items (36 examples, both context variants): their pieces
+   overlap the proof of a held-out obligation of the other window (e.g. clean@w1 Addition8 soundness_one_carry steps
+   against clean@w2 Addition8 soundness). They are excluded (runs/N2/guard_drops.json; train_finer 1,128); the guard
+   is re-run on the final set. N1's text rule is applied as N1 defined it, to the item's own text (statement and
+   target): in run 1 it was also run over the prompts and matched 106 prompts, all of them distinctive test pieces
+   (>= 40 characters, e.g. 'Nat.pow_le_pow_of_le (a:=2) (by norm_num) this') occurring in non-held-out text of the
+   file prefix or context; no held-out whole proof occurs in any prompt or target (exact search). Run 1 is kept as
+   runs/N2/guard_run1.json.
+3. **Which arms are compared.** For each estimator (pooled, stage average), "B6 in its better context mode" and "the
+   better of B0 and B1" are the arms with the higher value of that estimator on the combined set; the choice is held
+   fixed inside the bootstrap. The breakdowns (whole only, finer only, each stage, trivial strata) use the arms chosen
+   for the pooled gate, and every arm and mode is also reported on its own.
+4. **Order of the work.** B6 training, then B6 evaluation in both context modes, then B0 and B1. Every generation
+   unit visits the test items (both kinds and the trivial strata) in one seeded order (random.Random(20261223) over
+   the sorted ids; runs/N2/sets.json generation_order), so any prefix covers every stage. B0 and B1 run in four
+   interleaved quarters of that order (B0 q1, B1 q1, B0 q2, ...). No decision is taken on partial data.
+5. **What counts as solved** (as C2/C3, made explicit): a sample's candidate passes the checker (no error, no
+   'declaration uses sorry' warning) with the obligation's own statement (never the model's), and the axioms of the
+   checked theorem (`#print axioms`) are among propext, Classical.choice and Quot.sound. A candidate whose theorem
+   depends on any other axiom (sorryAx, an axiom the model declares, Lean.ofReduceBool from native_decide, ...) does
+   not count; the number of passes dropped by this rule is reported. Finer obligations are checked as N1 checked
+   them: the standalone statement in the environment just before the parent declaration (the parent's proof is not
+   in that environment), helper lemmas of the model placed before it. A sample with no extractable candidate counts as
+   a failure. Contexts never contain the held-out proof: curated and retrieved context exclude the parent
+   declaration itself (c2_lib), and the file prefix ends before it.
+6. **Interval.** Paired bootstrap over parent proofs within stages (a parent's whole obligation and its finer items
+   resampled together; for the trivial strata, over their own parents), 10,000 resamples, seed 20261223; percentile
+   95% interval. Missing cells (fewer than 8 samples, or a check that did not finish) are listed with their cause and
+   count as failures; the report shows the effect of dropping them instead.
+7. **A5 measurements.** The intra-proof correlation is the one-way ANOVA intraclass correlation of per-item solved
+   indicators over parents with at least two combined-set items, for the better frozen arm, for B6 and for the
+   difference; the finer frozen solve rate is the better frozen arm's pass@8 on test_finer. Note on the cluster
+   count: every finer test item's parent is a test_whole item, so the combined set has 475 parent clusters (section
+   2's table said 583, the sum of the two kinds' parent counts).
+
 ## 3. Longer stream options (for N3)
 
 | option | stages | training items per stage | test items per stage (non-trivial, whole + finer) | cost outside the GPU | F half-width (sim, cross-fit, k = 8) |

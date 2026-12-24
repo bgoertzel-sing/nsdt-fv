@@ -1,0 +1,9 @@
+017c6109b24826e282aab1661b9637b5d06c0ff438acd513a8ae351f9a16db1e  ~/n2/lm/build_times.csv
+acf6b4c6fd74e639d016d2360abb3b70e7fb30f2c67cbd705ab9875935e3783f  ~/n2/lm/cpu_steps.csv
+cd82959131bb33f6f3eb83c5d0ac93f2aca7e9cae7ddf8cd7a95bf8ed20b51b9  ~/n2/lm/toolkit_builds.csv
+d9258b372a36b2c8eaada87585744ee2e7801c7b4e9069787b874d093ac9d469  ~/n2/lm/snapshots.tsv
+3a44c2a99ec7bb545594b1b1705ac464b252e724287170222316bb7b2f70a5ce  ~/n2/lm/run/cpu_live.json
+2484c619325f1ebe37a4cc51d4c9ca1de0ae5be4084b92995db7c78665c7575a  ~/n2/lm/logs/measure.lean-mlir@w1.json
+ea149e5dec63a6678191e527ea9fe1c4f08a97a037a11ea1cb1363334b771a27  ~/n2/lm/logs/guard.log
+c0a07c0e428004548829e1de47d9013bb78d9e950575e1a7eab7a4081794e110  ~/n2/lm/logs/queue.log
+56a3100eafa0ecf62a27a355a1ae1242ed806045f235f668035e30a126dd52a6  ~/n2/lm/out/lean-mlir@w1/pilot_build_all.json

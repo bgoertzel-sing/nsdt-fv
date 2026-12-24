@@ -1,0 +1,648 @@
+{
+ "counts": {
+  "aux_gt:not_solved_rule": 5,
+  "aux_gt:pass": 68,
+  "aux_gt:solved_rule": 63,
+  "gt:not_solved_rule": 50,
+  "gt:pass": 884,
+  "gt:solved_rule": 834,
+  "neg_axiom:not_solved_rule": 68,
+  "neg_axiom:pass": 68,
+  "neg_done:not_pass": 68,
+  "neg_done:not_solved_rule": 68,
+  "neg_sorry:not_pass": 68,
+  "neg_sorry:not_solved_rule": 68
+ },
+ "gt_not_solved_by_rule": [
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_def",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_lt",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_ge",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|lean-formal-reasoning-program@d00c7ea879e51ee664b75d062404bcc901b6936e:pos2nat_injective'",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|lean-formal-reasoning-program@d00c7ea879e51ee664b75d062404bcc901b6936e:pos2nat_injective'#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|lean-formal-reasoning-program@d00c7ea879e51ee664b75d062404bcc901b6936e:nat2pos_injective'",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|lean-formal-reasoning-program@d00c7ea879e51ee664b75d062404bcc901b6936e:nat2pos_injective'#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_toBits",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_toBits#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_lt",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition#have0",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition#have6",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition#step2",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition#step3",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_def",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_lt",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_ge",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:prime1009",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:primeBabybear",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:primeMersenne",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearOfNat",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Lean.ofReduceBool",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Lean.ofReduceBool",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneOfNat",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Lean.ofReduceBool",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPBabybearHAddHPowOfNat_1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Lean.ofReduceBool",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:instFactGtNatPMersenneHAddHPowOfNat",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Lean.ofReduceBool",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CSubtyp.tsubst",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.CSubtyp.tsubst#branch1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.tnarrow",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.ESubtyp.tnarrow#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_toBits",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.tnarrow",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.tnarrow#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_toBits#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.topen",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_lt",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition#have0",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition#have6",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition#step1",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition#step2",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition#step3",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|lean-formal-reasoning-program@d00c7ea879e51ee664b75d062404bcc901b6936e:same_contents_iff_perm",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Typed.canonical_form_tlam",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Or32.soundness",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Or32.completeness",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  },
+  {
+   "job": "gt|clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Or.Or8.two_or_ge_add",
+   "result": "pass",
+   "sorry": false,
+   "axioms": [
+    "Classical.choice",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler",
+    "Quot.sound",
+    "propext"
+   ],
+   "axioms_error": null,
+   "error": ""
+  }
+ ]
+}

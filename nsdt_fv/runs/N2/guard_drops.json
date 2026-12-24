@@ -1,0 +1,242 @@
+{
+ "source": "runs/N2/guard_run1.json (n2_prep.py first run, before any training): training items on which the LeanHoldoutGuard (C1/C3) raised",
+ "rule": "L1: a training example whose text overlaps the proof of a held-out obligation",
+ "ids": [
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+  "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+  "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9"
+ ],
+ "details": [
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:FlatOperation.localWitnesses_toFlat"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:FlatOperation.localWitnesses_toFlat"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   8%|▊         | 25/311 [00:00<00:02, 105.55it/s]Loading weights:  13%|█▎        | 39/311 [00:00<00:05, 52.71it/s] Loading weights:  15%|█▌        | 47/311 [00:01<00:06, 38.93it/s]Loading weights:  18%|█▊        | 57/311 [00:01<00:08, 29.57it/s]Loading weights:  24%|██▍       | 76/311 [00:01<00:05, 44.59it/s]Loading weights:  27%|██▋       | 83/311 [00:01<00:05, 43.03it/s]Loading weights:  29%|██▊       | 89/311 [00:02<00:05, 38.07it/s]Loading weights:  30%|███       | 94/311 [00:02<00:06, 31.22it/s]Loading weights:  33%|███▎      | 104/311 [00:02<00:05, 36.85it/s]Loading weights:  35%|███▌      | 109/311 [00:02<00:05, 33.75it/s]Loading weights:  36%|███▋      | 113/311 [00:02<00:05, 33.58it/s]Loading weights:  41%|████      | 127/311 [00:03<00:04, 38.76it/s]Loading weights:  45%|████▍     | 139/311 [00:03<00:04, 39.27it/s]Loading weights:  50%|████▉     | 154/311 [00:03<00:03, 43.62it/s]Loading weights:  51%|█████     | 159/311 [00:04<00:04, 35.42it/s]Loading weights:  55%|█████▍    | 170/311 [00:04<00:04, 29.89it/s]Loading weights:  60%|██████    | 188/311 [00:04<00:03, 38.97it/s]Loading weights:  63%|██████▎   | 197/311 [00:05<00:02, 40.96it/s]Loading weights:  65%|██████▍   | 202/311 [00:05<00:02, 37.37it/s]Loading weights:  66%|██████▌   | 206/311 [00:05<00:03, 31.91it/s]Loading weights:  69%|██████▉   | 214/311 [00:05<00:03, 29.90it/s]Loading weights:  74%|███████▍  | 231/311 [00:06<00:01, 40.15it/s]Loading weights:  78%|███████▊  | 242/311 [00:06<00:01, 45.96it/s]Loading weights:  79%|███████▉  | 247/311 [00:06<00:01, 38.99it/s]Loading weights:  81%|████████  | 252/311 [00:06<00:01, 34.83it/s]Loading weights:  82%|████████▏ | 256/311 [00:06<00:01, 30.93it/s]Loading weights:  85%|████████▍ | 264/311 [00:06<00:01, 36.57it/s]Loading weights:  87%|████████▋ | 270/311 [00:07<00:01, 40.46it/s]Loading weights:  88%|████████▊ | 275/311 [00:07<00:01, 32.66it/s]Loading weights:  90%|████████▉ | 279/311 [00:07<00:01, 24.76it/s]Loading weights:  95%|█████████▍| 295/311 [00:07<00:00, 36.52it/s]Loading weights: 100%|██████████| 311/311 [00:07<00:00, 38.99it/s]
+/home/jovyan/c2/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 34,865,152 || all params: 1,755,440,128 || trainable%: 1.9861
+  epoch 1 step 20/398 loss 0.5257 2299 tok/s
+  epoch 1 step 40/398 loss 0.3756 2324 tok/s
+[W1223 20:49:16.323717829 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2168455168 bytes (free: 1823539200, total: 25298141184).
+  epoch 1 step 60/398 loss 0.3251 2319 tok/s
+  epoch 1 step 80/398 loss 0.2819 2342 tok/s
+  epoch 1 step 100/398 loss 0.2974 2346 tok/s
+  epoch 1 step 120/398 loss 0.2762 2349 tok/s
+  epoch 1 step 140/398 loss 0.2838 2337 tok/s
+  epoch 1 step 160/398 loss 0.2595 2340 tok/s
+  epoch 1 step 180/398 loss 0.2602 2335 tok/s
+/home/jovyan/c2/venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen3-1.7B - will assume that the vocabulary was not modified.
+  warnings.warn(
+epoch 1: mean loss 0.3154, 3170 examples (1 too long), 64.9 min
+  epoch 2 step 200/398 loss 0.1082 2844 tok/s
+  epoch 2 step 220/398 loss 0.2130 2438 tok/s
+  epoch 2 step 240/398 loss 0.1943 2400 tok/s
+  epoch 2 step 260/398 loss 0.2177 2404 tok/s
+  epoch 2 step 280/398 loss 0.1635 2388 tok/s
+  epoch 2 step 300/398 loss 0.2095 2401 tok/s
+  epoch 2 step 320/398 loss 0.2268 2385 tok/s
+  epoch 2 step 340/398 loss 0.2140 2380 tok/s
+  epoch 2 step 360/398 loss 0.1907 2377 tok/s
+  epoch 2 step 380/398 loss 0.1787 2374 tok/s
+epoch 2: mean loss 0.1996, 3170 examples (1 too long), 64.0 min
+training done

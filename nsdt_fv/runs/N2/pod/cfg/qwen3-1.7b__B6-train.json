@@ -1,0 +1,15 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "train": "/home/jovyan/n2/prep/train_b6.jsonl.gz",
+ "out_dir": "/home/jovyan/n2/g1/adapters/qwen3-1.7b",
+ "r": 32,
+ "alpha": 64,
+ "dropout": 0.05,
+ "lr": 0.0001,
+ "epochs": 2,
+ "max_seq": 5120,
+ "batch": 2,
+ "grad_accum": 8,
+ "dtype": "bfloat16",
+ "seed": 0
+}

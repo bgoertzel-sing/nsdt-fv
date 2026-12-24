@@ -1,0 +1,13 @@
+2026-12-23T19:54:29Z queue start pid 90890
+2026-12-23T19:59:10Z queue stopped by hand (exact pids 90890 90977 90978 90991 91583 91700 91784): mathlib cache for lean-mlir@w1 rev b36f8b22 is empty (0 of 379 attempted; Azure 404); switching to a timed measurement build
+2026-12-23T19:59:34Z measure lean-mlir@w1 for 1200 s (pid 92385)
+{"snapshot": "lean-mlir@w1", "last_progress": null, "max_k": 0, "N": 0, "built_lines": 0, "built_by_package": {}, "module_wall_s_by_package": {}}
+2026-12-23T20:08:00Z measure lean-mlir@w1 done
+2026-12-23T20:08:11Z queue start pid 102095 snaps lean-mlir@w1 lean-mlir@w2
+c1_build finished 2026-12-23T21:05:22Z
+2026-12-23T21:05:22Z build lean-mlir@w1: lean-mlir@w1,resume,2026-12-23T20:08:11Z,2026-12-23T21:05:22Z,3431,0
+c1_toolkit finished 2026-12-23T21:05:34Z
+2026-12-23T21:05:34Z toolkit lean-mlir@w1 done
+2026-12-23T21:12:33Z pilot lean-mlir@w1: {"snapshot": "lean-mlir@w1", "source_modules": 1244, "built_before": 94, "unbuilt_before": 1150, "sample_n": 24, "sample_built": 7, "newly_built_total": 7, "rc": 1, "wall_s": 417.1, "cpu_s": 1513.8, "cpu_per_new_module_s": 216.25, "projected_cpu_s_rest": 247177.0}
+2026-12-23T21:13:44Z xpilot lean-mlir@w1: {"snapshot": "lean-mlir@w1", "built_modules": 101, "mean_cpu_per_module_all_modes_s": 5.85, "projected_extract_cpu_s": 591}
+2026-12-23T21:13:44Z stop after pilots of lean-mlir@w1 (run/STOP_AFTER_PILOT)

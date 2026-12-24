@@ -1,0 +1,675 @@
+{
+ "examples": 3189,
+ "by_kind": {
+  "whole": 2043,
+  "finer": 1146
+ },
+ "min_piece_chars": 40,
+ "held_out_proofs": 534,
+ "held_out_distinctive_pieces": 403,
+ "held_out_statement_keys": 1251,
+ "n1_rule_raised": 106,
+ "n1_rule_raised_items": [
+  {
+   "id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.cvar_tbound_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.tinst_tbound_bound_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_mul_two_pow",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.xor_mul_two_pow",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.ByteVector.fromLimbs_toLimbs",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.ByteVector.toLimbs_fromLimbs",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromByte_normalized",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromByte_value",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromUInt32_normalized",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.vals_valueNat",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.value_fromUInt32",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_cbound_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_cbound_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_cbound_succ_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_tbound_tvar_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_tbound_tvar_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_bound_succ_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_bound_succ_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_lbound_succ_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_lbound_succ_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv_bound",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.tvar_tbound_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.tvar_tbound_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_cbound_inv_inst",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_cbound_inv_inst'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_lbound_succ_inv",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_lbound_succ_inv'",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SSubtyp.dealias_right_label",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.dealias_boxed_inj",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.dealias_label_inj",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_mul_two_pow",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_one_id_binary",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_zero_absorb",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:xor_mul_two_pow",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_mul_two_pow#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#have1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#have4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#step3",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#step4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.and_xor_sum#step5",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub#have1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub#step4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.not64_eq_sub#step5",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Bitwise.xor_mul_two_pow#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromByte_value#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromUInt32_normalized#have1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U32.fromUInt32_normalized#have2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective#branch10",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective#branch13",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective#branch4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.bound_injective#branch7",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective#branch14",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective#branch18",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective#branch4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cbound_injective#branch9",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_cbound_inv'#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_cbound_inv'#branch18",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.cvar_tbound_tvar_inv'#branch16",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_bound_succ_inv'#branch17",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_lbound_succ_inv'#branch18",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv'#branch16",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv_bound#branch2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv_bound#branch5",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.label_tbound_inv_bound#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj#branch13",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj#branch18",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj#branch4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.lbound_inj#branch8",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.tvar_tbound_inv'#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.tvar_tbound_inv'#branch18",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_cbound_inv_inst'#branch1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.Context.var_lbound_succ_inv'#branch17",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SSubtyp.dealias_right_label#branch215",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SSubtyp.dealias_right_label#branch94",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_mul_two_pow#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#have1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#have4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#step3",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#step4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_xor_sum#step5",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_zero_absorb#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:and_zero_absorb#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub#have1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub#step1",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub#step2",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub#step4",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:not64_eq_sub#step5",
+   "why": "contains_held_out"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:xor_mul_two_pow#step1",
+   "why": "contains_held_out"
+  }
+ ],
+ "n1_rule_injected": {
+  "distinctive_test_piece:raised": 200,
+  "held_out_proof:raised": 200,
+  "test_statement:raised": 200
+ },
+ "lean_guard_examples": 6378,
+ "lean_guard_raised": 36,
+ "lean_guard_raised_items": [
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:FlatOperation.localWitnesses_toFlat"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:FlatOperation.localWitnesses_toFlat"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step2",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step3",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_carry#step4",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Gadgets.Addition8.Theorems.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have11",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#have7",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step1",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step10",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step11",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step2",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step3",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step4",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step5",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step6",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step7",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step8",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9",
+   "mode": "curated",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  },
+  {
+   "id": "clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.Vector.foldl_and_split#step9",
+   "mode": "retrieved",
+   "rule": "L1",
+   "detail": "text overlaps the proof of held-out obligation clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Circomlib.MultiAND.soundness_two"
+  }
+ ],
+ "lean_guard_injected": {
+  "any_held_out_proof:n": 200,
+  "distinctive_held_out_proof:n": 200,
+  "distinctive_held_out_proof:raised": 200,
+  "any_held_out_proof:raised": 161
+ },
+ "held_out_proof_containments": [],
+ "n_containments": 0,
+ "train_ids_in_test": 0,
+ "train_statements_equal_to_test": 0,
+ "train_finer_parent_not_wake": 0,
+ "passes": false
+}
