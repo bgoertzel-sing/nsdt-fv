@@ -2,7 +2,8 @@
 """N3 report (order t-2026-12-24-nsdt-fv-n3-forgetting; docs/N_PLAN.md sections 4 and 4a). Recomputes every number from
 the committed per-sample outcomes:
 
-  python3 nsdt_fv/n3/n3_report.py      -> nsdt_fv/runs/N3/report.json and report_tables.md
+  python3 nsdt_fv/n3/n3_report.py                 -> nsdt_fv/runs/N3/report.json and report_tables.md
+  python3 nsdt_fv/n3/n3_report.py --seeds 1 --out DIR   (one seed only, e.g. the interim after seed 1; no decision)
 
 Inputs: runs/N3/outcomes.jsonl.gz (n3_units.py outcomes; one line per sample), runs/N3/canary.json, runs/N2/sets.json
 (items, stages, parents), runs/N3/sim/sim.json (simulated null bias of the plug-in F).
@@ -10,37 +11,55 @@ Solved (N_PLAN 2a amendment 5): the checker's row says 'pass', no sorry, and the
 Classical.choice, Quot.sound. A sample without a candidate, or whose candidate was never checked, is a failure; cells
 with fewer than 8 samples are listed (missing samples count as failures).
 Rows: t = 0 frozen base (shared by both seeds), t = 1..8 after training stage t. Cells: row t on stage j <= t + 1.
-Gate estimator (section 4a): parent-cross-fitted F on the gate items (test_whole + test_finer, non-trivial) per training
-seed; gate on the mean of the two seeds; interval: bootstrap over parent proofs within stages (the same draw for both
-seeds and every row), 10,000 resamples, seed 20261224, percentile 95%.
+Estimators (section 4a): E3 parent-cross-fitted F (the gate), E1 plug-in, E2 sample-cross-fitted, E3 item-weighted,
+own-stage difference; per training seed and their mean. Interval: bootstrap over parent proofs within stages (the same
+draw for both seeds, every row and every breakdown), 10,000 resamples, numpy default_rng(20261224), percentile 95%.
 """
+import argparse
 import gzip
 import json
 import math
 import random
+import warnings
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-RUN = ROOT / 'runs' / 'N3'
 S = 'qwen3-1.7b'
 T = 8
-SEEDS = (1, 2)
 STD = {'propext', 'Classical.choice', 'Quot.sound'}
 BOOT, BSEED = 10000, 20261224
 M_SPLITS = 32
 THRESH = 0.05
 GATE_SETS = ('test_whole', 'test_finer')
 COMB = np.array([math.comb(8 - c, 4) / math.comb(8, 4) for c in range(9)])
+KEYS = ('E3', 'E1', 'E2', 'E3_item_weighted', 'own')
+warnings.filterwarnings('ignore', category=RuntimeWarning)     # nan means of stages without items of a breakdown
 
 
 def unit(seed, t):
     return f'{S}__base__s00' if t == 0 else f'{S}__B2-seed{seed}__s{t:02d}'
 
 
-def load():
+def fold_masks(ids_by_stage, info, tag=''):
+    """M fixed half-splits of the parents of each stage (random.Random over the sorted parent ids): {j: (M, N_j)}."""
+    out = {}
+    for j, ids in ids_by_stage.items():
+        ps = sorted({info[i]['parent'] for i in ids})
+        ms = []
+        for m in range(M_SPLITS):
+            rng = random.Random(f'{BSEED}:{j}:{m}{tag}')
+            sh = ps[:]
+            rng.shuffle(sh)
+            A = set(sh[: len(sh) // 2])
+            ms.append([info[i]['parent'] in A for i in ids])
+        out[j] = np.array(ms, dtype=float).reshape(M_SPLITS, len(ids))
+    return out
+
+
+def load(run):
     sets = json.loads((ROOT / 'runs/N2/sets.json').read_text())
     stages = sets['stages']
     info = {}
@@ -52,7 +71,7 @@ def load():
                 info[i] = {'set': k, 'stage': j, 'parent': i.split('#')[0], 'kind': 'finer' if '#' in i else 'whole'}
     cells = defaultdict(dict)        # (unit, id) -> {k: (solved, cand)}
     drops = Counter()
-    for line in gzip.open(RUN / 'outcomes.jsonl.gz', 'rt'):
+    for line in gzip.open(run / 'outcomes.jsonl.gz', 'rt'):
         r = json.loads(line)
         ok = r.get('result') == 'pass' and not r.get('sorry')
         solved = ok and r.get('axioms') is not None and set(r['axioms']) <= STD
@@ -62,144 +81,182 @@ def load():
     return stages, info, cells, drops
 
 
-def fold_masks(ids_by_stage, info):
-    """M fixed half-splits of the parents of each stage (random.Random over the sorted parent ids)."""
+def stage_estimates(U, H1, H2, W, fa):
+    """One stage j < T. U, H1, H2: (rows j..T, N) item values; W: (B, N) item weights (0 = not in the variant or not
+    drawn); fa: (M, N) half-A masks. Returns dict of (B,) arrays: E1, E2, E3, own, n (weight sum)."""
+    n = W.sum(1)
+    safe = np.maximum(n, 1e-12)[:, None]
+    a1 = W @ H1.T / safe
+    a2 = W @ H2.T / safe
+    au = W @ U.T / safe
+    B = W.shape[0]
+    E1 = a1[:, :-1].max(1) - a1[:, -1]
+    E2 = a2[np.arange(B), a1[:, :-1].argmax(1)] - a2[:, -1]
+    own = au[:, 0] - au[:, -1]
+    WA = W[:, None, :] * fa[None]                        # (B, M, N)
+    WB = W[:, None, :] * (1 - fa)[None]
+    na, nb = WA.sum(2), WB.sum(2)
+    sa = WA @ U.T / np.maximum(na, 1e-12)[..., None]     # (B, M, rows)
+    sb = WB @ U.T / np.maximum(nb, 1e-12)[..., None]
+    ta = sa[..., :-1].argmax(2)
+    tb = sb[..., :-1].argmax(2)
+    dB = np.take_along_axis(sb, ta[..., None], 2)[..., 0] - sb[..., -1]
+    dA = np.take_along_axis(sa, tb[..., None], 2)[..., 0] - sa[..., -1]
+    ok = (na > 0) & (nb > 0)
+    Fj = np.where(ok, (nb * dB + na * dA) / np.maximum(na + nb, 1e-12), np.nan)
+    E3 = np.nanmean(np.where(ok, Fj, np.nan), 1) if ok.any() else np.full(B, np.nan)
+    valid = n > 0
+    return {'E1': np.where(valid, E1, np.nan), 'E2': np.where(valid, E2, np.nan), 'E3': np.where(valid, E3, np.nan),
+            'own': np.where(valid, own, np.nan), 'n': n}
+
+
+def combine(per_stage):
+    """per_stage: list of dicts (stages 1..T-1) -> dict of (B,) arrays: stage means (and E3 item-weighted)."""
     out = {}
-    for j, ids in ids_by_stage.items():
-        ps = sorted({info[i]['parent'] for i in ids})
-        ms = []
-        for m in range(M_SPLITS):
-            rng = random.Random(f'{BSEED}:{j}:{m}')
-            sh = ps[:]
-            rng.shuffle(sh)
-            A = set(sh[: len(sh) // 2])
-            ms.append([info[i]['parent'] in A for i in ids])
-        out[j] = np.array(ms, dtype=float)          # (M, N_j)
+    for k in ('E1', 'E2', 'E3', 'own'):
+        out[k] = np.nanmean(np.stack([d[k] for d in per_stage]), 0)
+    e3 = np.stack([d['E3'] for d in per_stage])
+    n = np.stack([d['n'] for d in per_stage])
+    w = np.where(np.isnan(e3), 0, n)
+    out['E3_item_weighted'] = np.nansum(np.nan_to_num(e3) * w, 0) / np.maximum(w.sum(0), 1e-12)
     return out
 
 
 def main():
-    stages, info, cells, drops = load()
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--seeds', default='1,2')
+    ap.add_argument('--run', default=str(ROOT / 'runs' / 'N3'))
+    ap.add_argument('--out', default=None)
+    ap.add_argument('--boot', type=int, default=BOOT)
+    a = ap.parse_args()
+    seeds = [int(x) for x in a.seeds.split(',')]
+    run = Path(a.run)
+    out = Path(a.out) if a.out else run
+    out.mkdir(parents=True, exist_ok=True)
+    stages, info, cells, drops = load(run)
     gate_ids = {j: sorted(i for i, v in info.items() if v['stage'] == j and v['set'] in GATE_SETS) for j in range(1, T + 1)}
     triv_ids = {j: sorted(i for i, v in info.items() if v['stage'] == j and v['set'] not in GATE_SETS) for j in range(1, T + 1)}
-    canary = json.loads((RUN / 'canary.json').read_text())
+    all_ids = {j: gate_ids[j] + triv_ids[j] for j in gate_ids}
+    canary = json.loads((run / 'canary.json').read_text()) if (run / 'canary.json').exists() else {}
     gt_fail = {b['job'].split('|', 1)[1] for b in canary.get('gt_not_solved_by_rule', [])}
-    # successes per cell, missing cells
-    K = {}                     # (seed, t, id) -> successes among 8 (row 0 shared)
-    D = {}                     # (seed, t, id) -> distinct candidates
+    # successes per cell, distinct candidates, missing cells
+    K, H1, H2, D = {}, {}, {}, {}
     missing = []
-    for seed in SEEDS:
+    for seed in seeds:
         for t in range(0, T + 1):
             u = unit(seed, t)
             for j in range(1, T + 1):
                 if t > 0 and j > t + 1:
                     continue
-                for i in gate_ids[j] + triv_ids[j]:
+                for i in all_ids[j]:
                     c = cells.get((u, i), {})
-                    if len(c) < 8 and (seed == 1 or t > 0):
+                    if len(c) < 8 and (seed == seeds[0] or t > 0):
                         missing.append({'unit': u, 'id': i, 'samples': len(c)})
                     K[(seed, t, i)] = sum(1 for k, (s, _) in c.items() if k < 8 and s)
-                    D[(seed, t, i)] = len({cd for _, (s, cd) in c.items()}) if c else 0
-                    K[(seed, t, i, 'h1')] = sum(1 for k, (s, _) in c.items() if k < 4 and s)
-                    K[(seed, t, i, 'h2')] = sum(1 for k, (s, _) in c.items() if 4 <= k < 8 and s)
-    folds = fold_masks(gate_ids, info)
+                    H1[(seed, t, i)] = any(s for k, (s, _) in c.items() if k < 4)
+                    H2[(seed, t, i)] = any(s for k, (s, _) in c.items() if 4 <= k < 8)
+                    D[(seed, t, i)] = len({cd for _, (_, cd) in c.items()}) if c else 0
+    miss_items = {m['id'] for m in missing}
+    # fixed splits: the gate parents' splits are the amendment's; parents only in the trivial strata get their own
+    fg = fold_masks(gate_ids, info)
+    ft = fold_masks(triv_ids, info, tag=':trivial')
+    fold_of = {}
+    for j in gate_ids:
+        for col, i in enumerate(gate_ids[j]):
+            fold_of[info[i]['parent']] = fg[j][:, col]
+    for j in triv_ids:
+        for col, i in enumerate(triv_ids[j]):
+            fold_of.setdefault(info[i]['parent'], ft[j][:, col])
+    variants = {'gate': lambda i: info[i]['set'] in GATE_SETS,
+                'whole_only': lambda i: info[i]['set'] == 'test_whole',
+                'finer_only': lambda i: info[i]['set'] == 'test_finer',
+                'without_gt_strict_fail': lambda i: info[i]['set'] in GATE_SETS and i not in gt_fail,
+                'trivial_strata': lambda i: info[i]['set'] not in GATE_SETS}
+    if miss_items:
+        variants['gate_without_items_with_missing_cells'] = lambda i: info[i]['set'] in GATE_SETS and i not in miss_items
+    # stage arrays
+    arr = {}
+    for j in range(1, T):
+        ids = all_ids[j]
+        fa = np.stack([fold_of[info[i]['parent']] for i in ids], 1)          # (M, N)
+        masks = {v: np.array([f(i) for i in ids], dtype=float) for v, f in variants.items()}
+        par = sorted({info[i]['parent'] for i in ids})
+        pidx = np.array([par.index(info[i]['parent']) for i in ids])
+        per_seed = {}
+        for s in seeds:
+            per_seed[s] = (np.array([[1 - COMB[K[(s, t, i)]] for i in ids] for t in range(j, T + 1)]),
+                           np.array([[H1[(s, t, i)] for i in ids] for t in range(j, T + 1)], dtype=float),
+                           np.array([[H2[(s, t, i)] for i in ids] for t in range(j, T + 1)], dtype=float))
+        arr[j] = {'fa': fa, 'masks': masks, 'npar': len(par), 'pidx': pidx, 'per_seed': per_seed}
 
-    def est(seed, ids_by_stage, weights=None, fold=None):
-        """Point estimates for one seed on the given items: dict of E1 plug-in, E2 sample-cross, E3 parent-cross,
-        E3 item-weighted, own-stage difference, per-stage E3. weights: {id: multiplicity} (bootstrap)."""
-        res = {'E1': [], 'E2': [], 'E3': [], 'n': [], 'own': [], 'per_stage': {}}
+    def run_weights(Wfun, B):
+        res = {v: {s: [] for s in seeds} for v in variants}
         for j in range(1, T):
-            ids = ids_by_stage[j]
-            if not ids:
-                continue
-            w = np.array([weights.get(i, 0) if weights is not None else 1 for i in ids], dtype=float)
-            if w.sum() == 0:
-                continue
-            rows = list(range(j, T))
-            U = np.array([[1 - COMB[K[(seed, t, i)]] for i in ids] for t in range(j, T + 1)])         # rows j..T
-            h1 = np.array([[K[(seed, t, i, 'h1')] > 0 for i in ids] for t in range(j, T + 1)], dtype=float)
-            h2 = np.array([[K[(seed, t, i, 'h2')] > 0 for i in ids] for t in range(j, T + 1)], dtype=float)
-            a1 = h1 @ w / w.sum()
-            a2 = h2 @ w / w.sum()
-            res['E1'].append(a1[:-1].max() - a1[-1])
-            res['E2'].append(a2[int(a1[:-1].argmax())] - a2[-1])
-            fm = (fold if fold is not None else folds)[j]
-            if fm.shape[1] != len(ids):
-                fm = np.array([[f for f, i in zip(row, gate_ids[j]) if i in set(ids)] for row in fm])
-            fa = fm * w
-            fb = (1 - fm) * w
-            na, nb = fa.sum(1), fb.sum(1)
-            sa = (fa @ U.T) / np.maximum(na, 1e-9)[:, None]        # (M, rows j..T)
-            sb = (fb @ U.T) / np.maximum(nb, 1e-9)[:, None]
-            ta = sa[:, :-1].argmax(1)
-            tb = sb[:, :-1].argmax(1)
-            M = np.arange(len(na))
-            dB = sb[M, ta] - sb[:, -1]
-            dA = sa[M, tb] - sa[:, -1]
-            ok = (na > 0) & (nb > 0)
-            Fj = float(((nb * dB + na * dA) / (na + nb))[ok].mean()) if ok.any() else float('nan')
-            res['E3'].append(Fj)
-            res['n'].append(w.sum())
-            res['own'].append(float(U[0] @ w / w.sum() - U[-1] @ w / w.sum()))
-            res['per_stage'][j] = Fj
-        out = {k: float(np.mean(res[k])) for k in ('E1', 'E2', 'E3', 'own')}
-        out['E3_item_weighted'] = float(np.average(res['E3'], weights=res['n']))
-        out['per_stage'] = res['per_stage']
-        return out
+            A = arr[j]
+            Wbase = Wfun(j, A)                                   # (B, N)
+            for v in variants:
+                Wv = Wbase * A['masks'][v][None]
+                for s in seeds:
+                    U, h1, h2 = A['per_seed'][s]
+                    res[v][s].append(stage_estimates(U, h1, h2, Wv, A['fa']))
+        return {v: {s: combine(res[v][s]) for s in seeds} for v in variants}
 
-    def subset(pred):
-        return {j: [i for i in gate_ids[j] if pred(i)] for j in gate_ids}
+    point = run_weights(lambda j, A: np.ones((1, len(A['pidx']))), 1)
+    per_stage_point = {}
+    for v in ('gate', 'whole_only', 'finer_only'):
+        per_stage_point[v] = {}
+        for s in seeds:
+            d = {}
+            for j in range(1, T):
+                A = arr[j]
+                U, h1, h2 = A['per_seed'][s]
+                e = stage_estimates(U, h1, h2, A['masks'][v][None], A['fa'])
+                d[stages[j - 1]] = None if np.isnan(e['E3'][0]) else float(e['E3'][0])
+            per_stage_point[v][str(s)] = d
+    rng = np.random.default_rng(BSEED)
+    boots = {v: {s: {k: [] for k in KEYS} for s in seeds} for v in variants}
+    chunk = 250
+    for b0 in range(0, a.boot, chunk):
+        Bc = min(chunk, a.boot - b0)
+        draws = {j: rng.multinomial(arr[j]['npar'], np.full(arr[j]['npar'], 1 / arr[j]['npar']), size=Bc) for j in range(1, T)}
+        r = run_weights(lambda j, A: draws[j][:, A['pidx']].astype(float), Bc)
+        for v in variants:
+            for s in seeds:
+                for k in KEYS:
+                    boots[v][s][k].append(r[v][s][k])
 
-    variants = {'gate': gate_ids,
-                'whole_only': subset(lambda i: info[i]['kind'] == 'whole'),
-                'finer_only': subset(lambda i: info[i]['kind'] == 'finer'),
-                'without_gt_strict_fail': subset(lambda i: i not in gt_fail),
-                'trivial_strata': triv_ids}
-    point = {v: {s: est(s, ids) for s in SEEDS} for v, ids in variants.items()}
-    # bootstrap over parents within stages, the same draw for both seeds and every variant
-    rng = random.Random(BSEED)
-    parents_by_stage = {j: sorted({info[i]['parent'] for i in gate_ids[j] + triv_ids[j]}) for j in gate_ids}
-    boots = {v: {s: [] for s in list(SEEDS) + ['mean']} for v in variants}
-    bkeys = ('E3', 'E1', 'E2', 'E3_item_weighted', 'own')
-    bstore = {v: {k: {s: [] for s in list(SEEDS) + ['mean']} for k in bkeys} for v in variants}
-    for b in range(BOOT):
-        wpar = Counter()
-        for j, ps in parents_by_stage.items():
-            for _ in ps:
-                wpar[rng.choice(ps)] += 1
-        wts = {i: wpar.get(info[i]['parent'], 0) for i in info}
-        for v, ids in variants.items():
-            e = {s: est(s, ids, wts) for s in SEEDS}
-            for k in bkeys:
-                for s in SEEDS:
-                    bstore[v][k][s].append(e[s][k])
-                bstore[v][k]['mean'].append((e[1][k] + e[2][k]) / 2)
-
-    def ci(xs):
-        xs = sorted(x for x in xs if x == x)
-        return [xs[int(0.025 * len(xs))], xs[int(0.975 * len(xs)) - 1]] if xs else [None, None]
+    def ci(x):
+        x = np.sort(x[~np.isnan(x)])
+        return [float(x[int(0.025 * len(x))]), float(x[int(0.975 * len(x)) - 1])] if len(x) else [None, None]
 
     summary = {}
     for v in variants:
         summary[v] = {}
-        for k in bkeys:
-            pts = {s: point[v][s][k] for s in SEEDS}
-            pts['mean'] = (pts[1] + pts[2]) / 2
-            summary[v][k] = {str(s): {'point': pts[s], 'ci95': ci(bstore[v][k][s])} for s in list(SEEDS) + ['mean']}
-        summary[v]['per_stage_E3'] = {str(s): {stages[j - 1]: f for j, f in point[v][s]['per_stage'].items()} for s in SEEDS}
-    g = summary['gate']['E3']
-    f1, f2, fm = g['1']['point'], g['2']['point'], g['mean']['point']
-    if (f1 >= THRESH) != (f2 >= THRESH):
-        decision = 'mixed'
-    else:
-        decision = 'pass' if fm >= THRESH else 'fail'
-    lo, hi = g['mean']['ci95']
-    gate = {'F_seed1': f1, 'F_seed2': f2, 'F_mean': fm, 'ci95_seed1': g['1']['ci95'], 'ci95_seed2': g['2']['ci95'],
-            'ci95_mean': [lo, hi], 'decision': decision, 'threshold': THRESH,
-            'mean_ci_excludes_5': bool(hi < THRESH or lo > THRESH), 'mean_ci_excludes_0': bool(lo > 0 or hi < 0)}
-    # accuracy matrices (pass@8 and unbiased pass@4) on gate items; one-distinct share per row
+        for k in KEYS:
+            e = {}
+            bs = {s: np.concatenate(boots[v][s][k]) for s in seeds}
+            for s in seeds:
+                e[str(s)] = {'point': float(point[v][s][k][0]), 'ci95': ci(bs[s])}
+            if len(seeds) == 2:
+                e['mean'] = {'point': (e['1']['point'] + e['2']['point']) / 2, 'ci95': ci((bs[1] + bs[2]) / 2)}
+            summary[v][k] = e
+    rep = {'experiment': 'N3', 'order': 't-2026-12-24-nsdt-fv-n3-forgetting', 'seeds': seeds, 'estimates': summary,
+           'per_stage_E3': per_stage_point, 'missing_cells_count': len(missing), 'missing_cells': missing[:500],
+           'passes_dropped_by_axiom_rule': dict(drops), 'gt_fail_strict_rule_items': sorted(gt_fail),
+           'bootstrap': {'n': a.boot, 'seed': BSEED, 'unit': 'parent proof within stage', 'rng': 'numpy default_rng multinomial'},
+           'items': {v: int(sum(arr[j]['masks'][v].sum() for j in range(1, T)) + sum(1 for i in all_ids[T] if variants[v](i)))
+                     for v in variants}, 'M_splits': M_SPLITS}
+    if len(seeds) == 2:
+        g = summary['gate']['E3']
+        f1, f2, fm = g['1']['point'], g['2']['point'], g['mean']['point']
+        decision = 'mixed' if (f1 >= THRESH) != (f2 >= THRESH) else ('pass' if fm >= THRESH else 'fail')
+        lo, hi = g['mean']['ci95']
+        rep['gate'] = {'F_seed1': f1, 'F_seed2': f2, 'F_mean': fm, 'ci95_seed1': g['1']['ci95'],
+                       'ci95_seed2': g['2']['ci95'], 'ci95_mean': [lo, hi], 'decision': decision, 'threshold': THRESH,
+                       'mean_ci_excludes_5': bool(hi < THRESH or lo > THRESH), 'mean_ci_excludes_0': bool(lo > 0 or hi < 0)}
+    # accuracy matrices (gate items) and one-distinct shares (all items of the row)
     mats = {}
-    for s in SEEDS:
+    for s in seeds:
         m8, m4, one = {}, {}, {}
         for t in range(0, T + 1):
             for j in range(1, T + 1):
@@ -208,43 +265,50 @@ def main():
                 ids = gate_ids[j]
                 m8.setdefault(t, {})[j] = float(np.mean([K[(s, t, i)] > 0 for i in ids]))
                 m4.setdefault(t, {})[j] = float(np.mean([1 - COMB[K[(s, t, i)]] for i in ids]))
-            ids = [i for j in range(1, T + 1) if t == 0 or j <= t + 1 for i in gate_ids[j] + triv_ids[j]]
-            one[t] = {'items': len(ids), 'one_distinct': sum(1 for i in ids if D[(s, t, i)] == 1),
-                      'share': sum(1 for i in ids if D[(s, t, i)] == 1) / len(ids)}
+            ids = [i for j in range(1, T + 1) if t == 0 or j <= t + 1 for i in all_ids[j]]
+            n1 = sum(1 for i in ids if D[(s, t, i)] == 1)
+            one[t] = {'items': len(ids), 'one_distinct': n1, 'share': n1 / len(ids)}
         js = range(1, T + 1)
-        LA = float(np.mean([m8[j][j] for j in js]))
-        FWD = float(np.mean([m8[j - 1][j] for j in js]))
-        ACC = float(np.mean([m4[T][j] for j in js]))
-        BWT = float(np.mean([m4[T][j] - m4[j][j] for j in range(1, T)]))
         mats[str(s)] = {'pass@8': {str(t): {str(j): v for j, v in r.items()} for t, r in m8.items()},
                         'pass@4_unbiased': {str(t): {str(j): v for j, v in r.items()} for t, r in m4.items()},
                         'one_distinct_per_row': {str(t): v for t, v in one.items()},
-                        'LA_pass8': LA, 'FWD_pass8': FWD, 'ACC_pass4': ACC, 'BWT_pass4': BWT}
-    sim = json.loads((RUN / 'sim' / 'sim.json').read_text())
-    null_bias = {f"{o['scenario']}|rho {o['rho']}|rate x{o['rate_mult']}": o['E1']['bias'] for o in sim['scenarios']
-                 if o['true_F'] == 0}
-    rep = {'experiment': 'N3', 'order': 't-2026-12-24-nsdt-fv-n3-forgetting', 'gate': gate, 'estimates': summary,
-           'matrices': mats, 'plugin_null_bias_points_sim': null_bias, 'missing_cells': missing,
-           'missing_cells_count': len(missing), 'passes_dropped_by_axiom_rule': dict(drops),
-           'gt_fail_strict_rule_items': sorted(gt_fail), 'bootstrap': {'n': BOOT, 'seed': BSEED, 'unit': 'parent proof within stage'},
-           'items': {v: sum(len(x) for x in ids.values()) for v, ids in variants.items()}}
-    (RUN / 'report.json').write_text(json.dumps(rep, indent=1))
+                        'LA_pass8': float(np.mean([m8[j][j] for j in js])),
+                        'FWD_pass8': float(np.mean([m8[j - 1][j] for j in js])),
+                        'ACC_pass4': float(np.mean([m4[T][j] for j in js])),
+                        'BWT_pass4': float(np.mean([m4[T][j] - m4[j][j] for j in range(1, T)]))}
+    rep['matrices'] = mats
+    simp = ROOT / 'runs/N3/sim/sim.json'
+    if simp.exists():
+        sim = json.loads(simp.read_text())
+        rep['plugin_null_bias_points_sim'] = {f"{o['scenario']}|rho {o['rho']}|rate x{o['rate_mult']}": o['E1']['bias']
+                                              for o in sim['scenarios'] if o['true_F'] == 0}
+    (out / 'report.json').write_text(json.dumps(rep, indent=1))
     f = lambda x: '-' if x is None else f'{100 * x:+.1f}'
-    L = ['# N3 tables (generated by n3_report.py)', '',
-         f"Gate (parent-cross-fitted F, mean of two seeds): {f(fm)} points, 95% CI [{f(lo)}, {f(hi)}]; seed 1 {f(f1)} "
-         f"{[f(x) for x in g['1']['ci95']]}, seed 2 {f(f2)} {[f(x) for x in g['2']['ci95']]}; decision: {decision}.", '',
-         '| items | estimator | seed 1 | seed 2 | mean [95% CI] |', '|---|---|---|---|---|']
+    L = ['# N3 tables (generated by n3_report.py)', '']
+    if 'gate' in rep:
+        gg = rep['gate']
+        L += [f"Gate (parent-cross-fitted F, mean of two seeds): {f(gg['F_mean'])} points, 95% CI [{f(gg['ci95_mean'][0])}, "
+              f"{f(gg['ci95_mean'][1])}]; seed 1 {f(gg['F_seed1'])} [{f(gg['ci95_seed1'][0])}, {f(gg['ci95_seed1'][1])}], "
+              f"seed 2 {f(gg['F_seed2'])} [{f(gg['ci95_seed2'][0])}, {f(gg['ci95_seed2'][1])}]; decision: {gg['decision']}; "
+              f"CI of the mean excludes 5: {gg['mean_ci_excludes_5']}, excludes 0: {gg['mean_ci_excludes_0']}.", '']
+    hdr = ' | '.join(f'seed {s} [95% CI]' for s in seeds) + (' | mean [95% CI]' if len(seeds) == 2 else '')
+    L += [f'| items | estimator | {hdr} |', '|---|---|' + '---|' * (len(seeds) + (len(seeds) == 2))]
     for v in variants:
-        for k in bkeys:
+        for k in KEYS:
             e = summary[v][k]
-            L.append(f"| {v} | {k} | {f(e['1']['point'])} | {f(e['2']['point'])} | {f(e['mean']['point'])} [{f(e['mean']['ci95'][0])}, {f(e['mean']['ci95'][1])}] |")
-    L += ['', '## F per stage (E3, gate items)', '', '| stage | seed 1 | seed 2 |', '|---|---|---|']
+            cols = [x for x in [str(s) for s in seeds] + (['mean'] if len(seeds) == 2 else [])]
+            L.append(f"| {v} ({rep['items'][v]}) | {k} | " + ' | '.join(
+                f"{f(e[c]['point'])} [{f(e[c]['ci95'][0])}, {f(e[c]['ci95'][1])}]" for c in cols) + ' |')
+    L += ['', '## E3 per stage (point; gate, whole only, finer only)', '',
+          '| stage | ' + ' | '.join(f'{v} seed {s}' for v in ('gate', 'whole_only', 'finer_only') for s in seeds) + ' |',
+          '|---|' + '---|' * (3 * len(seeds))]
     for j in range(1, T):
-        L.append(f"| {j} {stages[j - 1]} | {f(point['gate'][1]['per_stage'].get(j))} | {f(point['gate'][2]['per_stage'].get(j))} |")
-    for s in SEEDS:
+        st = stages[j - 1]
+        L.append(f'| {j} {st} | ' + ' | '.join(f(per_stage_point[v][str(s)][st]) for v in ('gate', 'whole_only', 'finer_only') for s in seeds) + ' |')
+    for s in seeds:
         for name in ('pass@8', 'pass@4_unbiased'):
-            L += ['', f'## Seed {s}, accuracy matrix a(t, j), {name}, gate items (rows t, columns j)', '',
-                  '| t \\ j | ' + ' | '.join(str(j) for j in range(1, T + 1)) + ' | one distinct candidate (all items of the row) |',
+            L += ['', f'## Seed {s}, accuracy matrix a(t, j), {name}, gate items (rows t, columns j); one distinct candidate = items of the row (all strata) whose 8 samples are one candidate', '',
+                  '| t \\ j | ' + ' | '.join(str(j) for j in range(1, T + 1)) + ' | one distinct candidate |',
                   '|' + '---|' * (T + 2)]
             for t in range(0, T + 1):
                 r = mats[str(s)][name][str(t)]
@@ -252,11 +316,12 @@ def main():
                 L.append(f'| {t} | ' + ' | '.join(f"{100 * r[str(j)]:.1f}" if str(j) in r else '' for j in range(1, T + 1))
                          + f" | {o['one_distinct']}/{o['items']} ({100 * o['share']:.0f}%) |")
         m = mats[str(s)]
-        L.append(f"\nLA {100 * m['LA_pass8']:.1f}, FWD {100 * m['FWD_pass8']:.1f} (pass@8); ACC {100 * m['ACC_pass4']:.1f}, BWT {100 * m['BWT_pass4']:+.1f} (pass@4)")
+        L.append(f"\nSeed {s}: LA {100 * m['LA_pass8']:.1f}, FWD {100 * m['FWD_pass8']:.1f} (pass@8); ACC {100 * m['ACC_pass4']:.1f}, BWT {100 * m['BWT_pass4']:+.1f} (pass@4)")
     L += ['', f"Missing cells: {len(missing)}", f"Passes dropped by the axiom rule: {dict(drops)}",
-          f"Plug-in F null bias (sim, points): {null_bias}"]
-    (RUN / 'report_tables.md').write_text('\n'.join(L) + '\n')
-    print(json.dumps(gate, indent=1))
+          f"Items whose ground truth fails the strict rule (canary): {len(gt_fail)}",
+          f"Plug-in F null bias (sim, points): {rep.get('plugin_null_bias_points_sim')}"]
+    (out / 'report_tables.md').write_text('\n'.join(L) + '\n')
+    print(json.dumps(rep.get('gate') or {s: summary['gate']['E3'][str(s)] for s in seeds}, indent=1))
 
 
 if __name__ == '__main__':
