@@ -1,0 +1,23 @@
+2026-12-23T20:29:58Z UNIT qwen3-1.7b__B6-train start
+2026-12-23T22:40:04Z UNIT qwen3-1.7b__B6-train end rc=0
+2026-12-23T22:40:04Z UNIT qwen3-1.7b__B6__curated start
+2026-12-23T23:29:03Z UNIT qwen3-1.7b__B6__curated end rc=0 missing=0 of 884
+2026-12-23T23:29:04Z UNIT qwen3-1.7b__B6__retrieved start
+2026-12-24T00:25:04Z UNIT qwen3-1.7b__B6__retrieved end rc=0 missing=0 of 884
+2026-12-24T00:25:04Z UNIT qwen3-1.7b__B0__curated.q1 start
+2026-12-24T02:14:48Z UNIT qwen3-1.7b__B0__curated.q1 end rc=0 missing=0 of 221
+2026-12-24T02:14:48Z UNIT qwen3-1.7b__B1__retrieved.q1 start
+2026-12-24T04:23:36Z UNIT qwen3-1.7b__B1__retrieved.q1 end rc=0 missing=0 of 221
+2026-12-24T04:23:36Z UNIT qwen3-1.7b__B0__curated.q2 start
+2026-12-24T06:14:31Z UNIT qwen3-1.7b__B0__curated.q2 end rc=0 missing=0 of 221
+2026-12-24T06:14:31Z UNIT qwen3-1.7b__B1__retrieved.q2 start
+2026-12-24T08:14:48Z UNIT qwen3-1.7b__B1__retrieved.q2 end rc=0 missing=0 of 221
+2026-12-24T08:14:48Z UNIT qwen3-1.7b__B0__curated.q3 start
+2026-12-24T10:04:40Z UNIT qwen3-1.7b__B0__curated.q3 end rc=0 missing=0 of 221
+2026-12-24T10:04:40Z UNIT qwen3-1.7b__B1__retrieved.q3 start
+2026-12-24T12:09:19Z UNIT qwen3-1.7b__B1__retrieved.q3 end rc=0 missing=0 of 221
+2026-12-24T12:09:19Z UNIT qwen3-1.7b__B0__curated.q4 start
+2026-12-24T13:55:58Z UNIT qwen3-1.7b__B0__curated.q4 end rc=0 missing=0 of 221
+2026-12-24T13:55:58Z UNIT qwen3-1.7b__B1__retrieved.q4 start
+2026-12-24T16:02:41Z UNIT qwen3-1.7b__B1__retrieved.q4 end rc=0 missing=0 of 221
+2026-12-24T16:02:41Z queue done

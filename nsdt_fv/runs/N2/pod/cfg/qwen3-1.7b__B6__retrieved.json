@@ -1,0 +1,22 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "lora": "/home/jovyan/n2/g1/adapters/qwen3-1.7b",
+ "lora_rank": 32,
+ "prompts": "/home/jovyan/n2/prep/test_retrieved.jsonl.gz",
+ "out_dir": "/home/jovyan/n2/g1/gens/qwen3-1.7b__B6__retrieved",
+ "n": 8,
+ "temperature": 0.6,
+ "top_p": 0.95,
+ "max_tokens": null,
+ "think_budget": 2048,
+ "answer_budget": 6144,
+ "max_prompt_tokens": 4096,
+ "gpu_mem_util": 0.9,
+ "max_num_seqs": 128,
+ "dtype": "bfloat16",
+ "chunk": 32,
+ "seed": 0,
+ "raw_every": 16,
+ "lib_dir": "/home/jovyan/c3/bin",
+ "merge_dir": "/home/jovyan/n2/g1/merged/qwen3-1.7b__B6__retrieved"
+}

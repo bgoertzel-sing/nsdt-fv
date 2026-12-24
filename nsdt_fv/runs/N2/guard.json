@@ -1,0 +1,33 @@
+{
+ "examples": 3171,
+ "by_kind": {
+  "whole": 2043,
+  "finer": 1128
+ },
+ "min_piece_chars": 40,
+ "held_out_proofs": 534,
+ "held_out_distinctive_pieces": 403,
+ "held_out_statement_keys": 1251,
+ "n1_rule_raised": 0,
+ "n1_rule_raised_items": [],
+ "n1_rule_injected": {
+  "distinctive_test_piece:raised": 200,
+  "held_out_proof:raised": 200,
+  "test_statement:raised": 200
+ },
+ "lean_guard_examples": 6342,
+ "lean_guard_raised": 0,
+ "lean_guard_raised_items": [],
+ "lean_guard_injected": {
+  "any_held_out_proof:n": 200,
+  "distinctive_held_out_proof:n": 200,
+  "distinctive_held_out_proof:raised": 200,
+  "any_held_out_proof:raised": 161
+ },
+ "held_out_proof_containments": [],
+ "n_containments": 0,
+ "train_ids_in_test": 0,
+ "train_statements_equal_to_test": 0,
+ "train_finer_parent_not_wake": 0,
+ "passes": true
+}

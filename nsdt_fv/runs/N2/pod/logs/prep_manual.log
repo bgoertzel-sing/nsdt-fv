@@ -1,0 +1,50 @@
+indexes: {'capless-lean@w1': 645, 'capless-lean@w2': 848, 'clean@w1': 1208, 'clean@w2': 1757, 'iris-lean@w1': 998, 'iris-lean@w2': 1768, 'lean-formal-reasoning-program@w1': 493, 'lean-formal-reasoning-program@w2': 786} 12s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 30/199 [00:00<00:00, 294.72it/s]Loading weights:  48%|████▊     | 95/199 [00:00<00:00, 425.62it/s]Loading weights:  91%|█████████▏| 182/199 [00:00<00:00, 593.80it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 584.39it/s]
+capless-lean@w1: 0 docs, 239 queries
+capless-lean@w2: 0 docs, 233 queries
+clean@w1: 0 docs, 450 queries
+clean@w2: 0 docs, 259 queries
+iris-lean@w1: 0 docs, 23 queries
+iris-lean@w2: 0 docs, 127 queries
+lean-formal-reasoning-program@w1: 0 docs, 98 queries
+lean-formal-reasoning-program@w2: 0 docs, 90 queries
+embeddings done
+{
+ "stats": {
+  "test_curated": 884,
+  "test_retrieved": 884,
+  "train_whole": 2043,
+  "train_finer": 1128
+ },
+ "guard": {
+  "examples": 3171,
+  "by_kind": {
+   "whole": 2043,
+   "finer": 1128
+  },
+  "min_piece_chars": 40,
+  "held_out_proofs": 534,
+  "held_out_distinctive_pieces": 403,
+  "held_out_statement_keys": 1251,
+  "n1_rule_raised": 0,
+  "n1_rule_injected": {
+   "distinctive_test_piece:raised": 200,
+   "held_out_proof:raised": 200,
+   "test_statement:raised": 200
+  },
+  "lean_guard_examples": 6342,
+  "lean_guard_raised": 0,
+  "lean_guard_injected": {
+   "any_held_out_proof:n": 200,
+   "distinctive_held_out_proof:n": 200,
+   "distinctive_held_out_proof:raised": 200,
+   "any_held_out_proof:raised": 161
+  },
+  "n_containments": 0,
+  "train_ids_in_test": 0,
+  "train_statements_equal_to_test": 0,
+  "train_finer_parent_not_wake": 0,
+  "passes": true
+ },
+ "seconds": 1219
+}

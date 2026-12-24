@@ -1,0 +1,708 @@
+{
+ "rule": "strict",
+ "boot": 10000,
+ "seed": 20261223,
+ "threshold": 0.1,
+ "g1": {
+  "pooled": {
+   "point": 0.0616,
+   "ci95": [
+    0.04,
+    0.0847
+   ],
+   "items": 763,
+   "parents": 475,
+   "stages": 8,
+   "b6_arm": "B6c",
+   "frozen_arm": "B0",
+   "b6_rate": 0.1009,
+   "frozen_rate": 0.0393
+  },
+  "stage": {
+   "point": 0.0695,
+   "ci95": [
+    0.0435,
+    0.0989
+   ],
+   "items": 763,
+   "parents": 475,
+   "stages": 8,
+   "b6_arm": "B6c",
+   "frozen_arm": "B0",
+   "b6_rate": 0.1117,
+   "frozen_rate": 0.0422
+  },
+  "decision": "fail"
+ },
+ "breakdowns": {
+  "whole_only": {
+   "pooled": {
+    "point": 0.0905,
+    "ci95": [
+     0.0632,
+     0.1179
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   },
+   "stage_average": {
+    "point": 0.1005,
+    "ci95": [
+     0.0614,
+     0.1416
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   }
+  },
+  "finer_only": {
+   "pooled": {
+    "point": 0.0139,
+    "ci95": [
+     -0.0144,
+     0.0446
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   },
+   "stage_average": {
+    "point": 0.0193,
+    "ci95": [
+     -0.0093,
+     0.0479
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   }
+  },
+  "trivial_whole": {
+   "pooled": {
+    "point": 0.0556,
+    "ci95": [
+     -0.1111,
+     0.2222
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   },
+   "stage_average": {
+    "point": 0.0625,
+    "ci95": [
+     -0.0714,
+     0.2232
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   }
+  },
+  "trivial_finer": {
+   "pooled": {
+    "point": 0.0097,
+    "ci95": [
+     -0.0849,
+     0.1019
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   },
+   "stage_average": {
+    "point": -0.055,
+    "ci95": [
+     -0.1712,
+     0.0254
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   }
+  },
+  "trivial_both": {
+   "pooled": {
+    "point": 0.0165,
+    "ci95": [
+     -0.0684,
+     0.1
+    ],
+    "items": 121,
+    "parents": 68,
+    "stages": 6
+   },
+   "stage_average": {
+    "point": -0.0233,
+    "ci95": [
+     -0.1494,
+     0.0786
+    ],
+    "items": 121,
+    "parents": 68,
+    "stages": 6
+   }
+  },
+  "stage:capless-lean@w1": {
+   "pooled": {
+    "point": 0.101,
+    "ci95": [
+     0.0,
+     0.2118
+    ],
+    "items": 99,
+    "parents": 43,
+    "stages": 1
+   }
+  },
+  "stage:lean-formal-reasoning-program@w1": {
+   "pooled": {
+    "point": 0.0,
+    "ci95": [
+     -0.1,
+     0.0968
+    ],
+    "items": 34,
+    "parents": 15,
+    "stages": 1
+   }
+  },
+  "stage:iris-lean@w1": {
+   "pooled": {
+    "point": 0.1619,
+    "ci95": [
+     0.0762,
+     0.2476
+    ],
+    "items": 105,
+    "parents": 105,
+    "stages": 1
+   }
+  },
+  "stage:clean@w1": {
+   "pooled": {
+    "point": 0.0163,
+    "ci95": [
+     -0.0056,
+     0.0435
+    ],
+    "items": 184,
+    "parents": 75,
+    "stages": 1
+   }
+  },
+  "stage:capless-lean@w2": {
+   "pooled": {
+    "point": 0.2308,
+    "ci95": [
+     0.125,
+     0.3636
+    ],
+    "items": 65,
+    "parents": 39,
+    "stages": 1
+   }
+  },
+  "stage:lean-formal-reasoning-program@w2": {
+   "pooled": {
+    "point": 0.037,
+    "ci95": [
+     0.0,
+     0.1304
+    ],
+    "items": 27,
+    "parents": 16,
+    "stages": 1
+   }
+  },
+  "stage:iris-lean@w2": {
+   "pooled": {
+    "point": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "items": 136,
+    "parents": 136,
+    "stages": 1
+   }
+  },
+  "stage:clean@w2": {
+   "pooled": {
+    "point": 0.0088,
+    "ci95": [
+     -0.0211,
+     0.046
+    ],
+    "items": 113,
+    "parents": 46,
+    "stages": 1
+   }
+  },
+  "B6c-B0": {
+   "pooled": {
+    "point": 0.0616,
+    "ci95": [
+     0.04,
+     0.0847
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "stage_average": {
+    "point": 0.0695,
+    "ci95": [
+     0.0435,
+     0.0989
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   }
+  },
+  "B6c-B1": {
+   "pooled": {
+    "point": 0.0773,
+    "ci95": [
+     0.0569,
+     0.1001
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "stage_average": {
+    "point": 0.0902,
+    "ci95": [
+     0.0674,
+     0.1184
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   }
+  },
+  "B6r-B0": {
+   "pooled": {
+    "point": 0.0472,
+    "ci95": [
+     0.025,
+     0.0708
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "stage_average": {
+    "point": 0.0533,
+    "ci95": [
+     0.0268,
+     0.0817
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   }
+  },
+  "B6r-B1": {
+   "pooled": {
+    "point": 0.0629,
+    "ci95": [
+     0.0442,
+     0.0847
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "stage_average": {
+    "point": 0.074,
+    "ci95": [
+     0.0537,
+     0.0995
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   }
+  }
+ },
+ "rates": {
+  "B0": {
+   "combined": {
+    "point": 0.0393,
+    "ci95": [
+     0.0247,
+     0.0568
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "whole": {
+    "point": 0.0337,
+    "ci95": [
+     0.0189,
+     0.0505
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   },
+   "finer": {
+    "point": 0.0486,
+    "ci95": [
+     0.0206,
+     0.0858
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   },
+   "trivial_whole": {
+    "point": 0.3889,
+    "ci95": [
+     0.2222,
+     0.5556
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   },
+   "trivial_finer": {
+    "point": 0.1456,
+    "ci95": [
+     0.0833,
+     0.2222
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   },
+   "per_stage": {
+    "capless-lean@w1": 0.101,
+    "lean-formal-reasoning-program@w1": 0.0294,
+    "iris-lean@w1": 0.0952,
+    "clean@w1": 0.0109,
+    "capless-lean@w2": 0.0923,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.0088
+   }
+  },
+  "B1": {
+   "combined": {
+    "point": 0.0236,
+    "ci95": [
+     0.0139,
+     0.0341
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "whole": {
+    "point": 0.0147,
+    "ci95": [
+     0.0042,
+     0.0253
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   },
+   "finer": {
+    "point": 0.0382,
+    "ci95": [
+     0.0194,
+     0.0586
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   },
+   "trivial_whole": {
+    "point": 0.4444,
+    "ci95": [
+     0.2778,
+     0.5556
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   },
+   "trivial_finer": {
+    "point": 0.1068,
+    "ci95": [
+     0.0526,
+     0.1765
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   },
+   "per_stage": {
+    "capless-lean@w1": 0.0303,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.0476,
+    "clean@w1": 0.0326,
+    "capless-lean@w2": 0.0615,
+    "lean-formal-reasoning-program@w2": 0.0,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.0
+   }
+  },
+  "B6c": {
+   "combined": {
+    "point": 0.1009,
+    "ci95": [
+     0.0795,
+     0.1248
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "whole": {
+    "point": 0.1242,
+    "ci95": [
+     0.0968,
+     0.1516
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   },
+   "finer": {
+    "point": 0.0625,
+    "ci95": [
+     0.0331,
+     0.0979
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   },
+   "trivial_whole": {
+    "point": 0.4444,
+    "ci95": [
+     0.2778,
+     0.5556
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   },
+   "trivial_finer": {
+    "point": 0.1553,
+    "ci95": [
+     0.087,
+     0.2347
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   },
+   "per_stage": {
+    "capless-lean@w1": 0.202,
+    "lean-formal-reasoning-program@w1": 0.0294,
+    "iris-lean@w1": 0.2571,
+    "clean@w1": 0.0272,
+    "capless-lean@w2": 0.3231,
+    "lean-formal-reasoning-program@w2": 0.037,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.0177
+   }
+  },
+  "B6r": {
+   "combined": {
+    "point": 0.0865,
+    "ci95": [
+     0.0668,
+     0.1093
+    ],
+    "items": 763,
+    "parents": 475,
+    "stages": 8
+   },
+   "whole": {
+    "point": 0.1137,
+    "ci95": [
+     0.0884,
+     0.1411
+    ],
+    "items": 475,
+    "parents": 475,
+    "stages": 8
+   },
+   "finer": {
+    "point": 0.0417,
+    "ci95": [
+     0.0191,
+     0.0676
+    ],
+    "items": 288,
+    "parents": 108,
+    "stages": 6
+   },
+   "trivial_whole": {
+    "point": 0.3333,
+    "ci95": [
+     0.2222,
+     0.4444
+    ],
+    "items": 18,
+    "parents": 18,
+    "stages": 4
+   },
+   "trivial_finer": {
+    "point": 0.165,
+    "ci95": [
+     0.1048,
+     0.2414
+    ],
+    "items": 103,
+    "parents": 51,
+    "stages": 6
+   },
+   "per_stage": {
+    "capless-lean@w1": 0.1818,
+    "lean-formal-reasoning-program@w1": 0.0,
+    "iris-lean@w1": 0.219,
+    "clean@w1": 0.0163,
+    "capless-lean@w2": 0.2923,
+    "lean-formal-reasoning-program@w2": 0.037,
+    "iris-lean@w2": 0.0,
+    "clean@w2": 0.0177
+   }
+  }
+ },
+ "a5": {
+  "icc_frozen": {
+   "icc": 0.2863,
+   "parents": 108,
+   "items": 396,
+   "n0": 3.65
+  },
+  "icc_b6": {
+   "icc": 0.3651,
+   "parents": 108,
+   "items": 396,
+   "n0": 3.65
+  },
+  "icc_difference": {
+   "icc": 0.2274,
+   "parents": 108,
+   "items": 396,
+   "n0": 3.65
+  },
+  "finer_frozen_pass8": {
+   "point": 0.0486,
+   "ci95": [
+    0.0206,
+    0.0858
+   ],
+   "items": 288,
+   "parents": 108,
+   "stages": 6
+  },
+  "whole_frozen_pass8": {
+   "point": 0.0337,
+   "ci95": [
+    0.0189,
+    0.0505
+   ],
+   "items": 475,
+   "parents": 475,
+   "stages": 8
+  },
+  "n1_assumptions": {
+   "rho": [
+    0,
+    0.3,
+    0.6
+   ],
+   "finer_frozen_rate": [
+    0.075,
+    0.2,
+    0.35
+   ],
+   "parents_combined": 583
+  },
+  "parents_combined_measured": 475
+ },
+ "units": {
+  "qwen3-1.7b__B6__curated": {
+   "axiom:Lean.ofReduceBool": 8,
+   "axiom:Lean.trustCompiler": 8,
+   "axiom:sorryAx": 16,
+   "extract:empty proof": 24,
+   "extract:no theorem in block": 1312,
+   "extract:ok": 5736,
+   "finish:length": 234,
+   "finish:stop": 6838,
+   "pass_dropped_nonstandard_axiom": 24,
+   "result:None": 1336,
+   "result:fail": 4912,
+   "result:pass": 824,
+   "samples": 7072
+  },
+  "qwen3-1.7b__B6__retrieved": {
+   "axiom:sorryAx": 26,
+   "extract:empty proof": 24,
+   "extract:no theorem in block": 1312,
+   "extract:ok": 5736,
+   "finish:length": 236,
+   "finish:stop": 6836,
+   "pass_dropped_nonstandard_axiom": 26,
+   "result:None": 1336,
+   "result:fail": 5002,
+   "result:pass": 734,
+   "samples": 7072
+  },
+  "qwen3-1.7b__B0__curated": {
+   "axiom:Lean.ofReduceBool": 2,
+   "extract:empty proof": 93,
+   "extract:helper kind not allowed": 10,
+   "extract:no Lean block": 379,
+   "extract:no theorem in block": 1624,
+   "extract:ok": 4756,
+   "extract:proof only": 1,
+   "extract:sorry or axiom": 209,
+   "finish:length": 1052,
+   "finish:stop": 6020,
+   "pass_dropped_nonstandard_axiom": 2,
+   "result:None": 2315,
+   "result:fail": 4642,
+   "result:pass": 115,
+   "samples": 7072
+  },
+  "qwen3-1.7b__B1__retrieved": {
+   "axiom:Lean.ofReduceBool": 1,
+   "extract:empty proof": 182,
+   "extract:helper kind not allowed": 7,
+   "extract:no Lean block": 459,
+   "extract:no theorem in block": 1584,
+   "extract:ok": 4601,
+   "extract:proof only": 4,
+   "extract:sorry or axiom": 235,
+   "finish:length": 1101,
+   "finish:stop": 5971,
+   "pass_dropped_nonstandard_axiom": 1,
+   "result:None": 2467,
+   "result:fail": 4508,
+   "result:pass": 96,
+   "result:repl_crash": 1,
+   "samples": 7072,
+   "sorry_warning": 1
+  }
+ },
+ "missing_cells": {
+  "n": 0,
+  "cells": [],
+  "unchecked_samples": {}
+ }
+}
