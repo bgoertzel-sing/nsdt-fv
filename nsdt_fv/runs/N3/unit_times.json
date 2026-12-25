@@ -1,0 +1,134 @@
+{
+ "qwen3-1.7b__base__s00": {
+  "minutes": 225.5,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s01__train": {
+  "minutes": 13.45,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s01": {
+  "minutes": 7.72,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s02__train": {
+  "minutes": 5.84,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s02": {
+  "minutes": 18.32,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s03__train": {
+  "minutes": 20.93,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s03": {
+  "minutes": 26.86,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s04__train": {
+  "minutes": 27.08,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s04": {
+  "minutes": 32.17,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s05__train": {
+  "minutes": 18.24,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s05": {
+  "minutes": 41.53,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s06__train": {
+  "minutes": 5.34,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s06": {
+  "minutes": 39.61,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s07__train": {
+  "minutes": 36.94,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s07": {
+  "minutes": 48.22,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s08__train": {
+  "minutes": 13.2,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed1__s08": {
+  "minutes": 51.61,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s01__train": {
+  "minutes": 13.51,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s01": {
+  "minutes": 12.55,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s02__train": {
+  "minutes": 6.08,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s02": {
+  "minutes": 14.04,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s03__train": {
+  "minutes": 20.84,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s03": {
+  "minutes": 36.84,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s04__train": {
+  "minutes": 26.92,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s04": {
+  "minutes": 32.9,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s05__train": {
+  "minutes": 18.43,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s05": {
+  "minutes": 52.36,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s06__train": {
+  "minutes": 5.3,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s06": {
+  "minutes": 39.27,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s07__train": {
+  "minutes": 36.7,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s07": {
+  "minutes": 47.24,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s08__train": {
+  "minutes": 13.1,
+  "sessions": 1
+ },
+ "qwen3-1.7b__B2-seed2__s08": {
+  "minutes": 47.29,
+  "sessions": 1
+ }
+}

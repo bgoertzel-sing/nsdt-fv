@@ -1,0 +1,314 @@
+{
+ "stages": {
+  "capless-lean@w1": {
+   "examples": 349,
+   "by_kind": {
+    "whole": 172,
+    "finer": 177
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 698,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "lean-formal-reasoning-program@w1": {
+   "examples": 144,
+   "by_kind": {
+    "whole": 70,
+    "finer": 74
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 288,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "iris-lean@w1": {
+   "examples": 447,
+   "by_kind": {
+    "whole": 424,
+    "finer": 23
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 894,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "clean@w1": {
+   "examples": 629,
+   "by_kind": {
+    "whole": 331,
+    "finer": 298
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 1258,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "capless-lean@w2": {
+   "examples": 378,
+   "by_kind": {
+    "whole": 172,
+    "finer": 206
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 756,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "lean-formal-reasoning-program@w2": {
+   "examples": 135,
+   "by_kind": {
+    "whole": 61,
+    "finer": 74
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 270,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "iris-lean@w2": {
+   "examples": 740,
+   "by_kind": {
+    "whole": 613,
+    "finer": 127
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 1480,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  },
+  "clean@w2": {
+   "examples": 349,
+   "by_kind": {
+    "whole": 200,
+    "finer": 149
+   },
+   "min_piece_chars": 40,
+   "held_out_proofs": 534,
+   "held_out_distinctive_pieces": 403,
+   "held_out_statement_keys": 1251,
+   "n1_rule_raised": 0,
+   "n1_rule_raised_items": [],
+   "n1_rule_injected": {
+    "distinctive_test_piece:raised": 200,
+    "held_out_proof:raised": 200,
+    "test_statement:raised": 200
+   },
+   "lean_guard_examples": 698,
+   "lean_guard_raised": 0,
+   "lean_guard_raised_items": [],
+   "lean_guard_injected": {
+    "any_held_out_proof:n": 200,
+    "distinctive_held_out_proof:n": 200,
+    "distinctive_held_out_proof:raised": 200,
+    "any_held_out_proof:raised": 161
+   },
+   "held_out_proof_containments": [],
+   "n_containments": 0,
+   "train_ids_in_test": 0,
+   "train_statements_equal_to_test": 0,
+   "train_finer_parent_not_wake": 0,
+   "passes": true
+  }
+ },
+ "train_counts": {
+  "capless-lean@w1": {
+   "whole": 172,
+   "finer": 177
+  },
+  "lean-formal-reasoning-program@w1": {
+   "whole": 70,
+   "finer": 74
+  },
+  "iris-lean@w1": {
+   "whole": 424,
+   "finer": 23
+  },
+  "clean@w1": {
+   "whole": 331,
+   "finer": 298
+  },
+  "capless-lean@w2": {
+   "whole": 172,
+   "finer": 206
+  },
+  "lean-formal-reasoning-program@w2": {
+   "whole": 61,
+   "finer": 74
+  },
+  "iris-lean@w2": {
+   "whole": 613,
+   "finer": 127
+  },
+  "clean@w2": {
+   "whole": 200,
+   "finer": 149
+  }
+ },
+ "row_prompts": {
+  "0": 884,
+  "1": 145,
+  "2": 250,
+  "3": 483,
+  "4": 553,
+  "5": 585,
+  "6": 721,
+  "7": 884,
+  "8": 884
+ },
+ "passes": true
+}
