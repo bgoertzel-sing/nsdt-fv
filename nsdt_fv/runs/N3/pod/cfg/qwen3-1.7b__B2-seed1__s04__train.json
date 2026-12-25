@@ -1,0 +1,18 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "train": "/home/jovyan/n3/prep/train_s04.jsonl.gz",
+ "out_dir": "/home/jovyan/n3/run/adapters/seed1/s04",
+ "init_adapter": "/home/jovyan/n3/run/adapters/seed1/s03",
+ "no_think": true,
+ "r": 32,
+ "alpha": 64,
+ "layers_top_fraction": null,
+ "dropout": 0.05,
+ "lr": 0.0001,
+ "epochs": 2,
+ "max_seq": 5120,
+ "batch": 2,
+ "grad_accum": 8,
+ "dtype": "bfloat16",
+ "seed": 104
+}

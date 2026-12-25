@@ -1,0 +1,20 @@
+2026-12-24T17:53:42Z 1 
+2026-12-24T17:54:13Z 1 
+2026-12-24T17:54:43Z 1 
+2026-12-24T17:55:14Z 1 
+2026-12-24T17:55:44Z 1 
+2026-12-24T17:56:14Z 1 
+2026-12-24T17:56:45Z 1 
+2026-12-24T17:57:15Z 1 
+2026-12-24T17:57:46Z 1 
+2026-12-24T17:58:16Z 1 
+2026-12-24T17:58:46Z 1 
+2026-12-24T17:59:17Z 1 
+2026-12-24T17:59:47Z 1 
+2026-12-24T18:00:18Z 1 
+2026-12-24T18:00:48Z PREPDONE 0 
+2026-12-24T18:00:49Z GUARD True {'capless-lean@w1': (True, 0, 0, 0), 'lean-formal-reasoning-program@w1': (True, 0, 0, 0), 'iris-lean@w1': (True, 0, 0, 0), 'clean@w1': (True, 0, 0, 0), 'capless-lean@w2': (True, 0, 0, 0), 'lean-formal-reasoning-program@w2': (True, 0, 0, 0), 'iris-lean@w2': (True, 0, 0, 0), 'clean@w2': (True, 0, 0, 0)}
+ 463358 bash /home/jovyan/n3/bin/n3_queue.sh
+ 463396 bash /home/jovyan/n3/bin/n3_checkloop.sh
+2026-12-24T18:02:19Z launched
+2026-12-24T18:02:19Z watcher started

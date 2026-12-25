@@ -1,0 +1,35 @@
+{
+ "jobs": 3081,
+ "rows": 3081,
+ "results": {
+  "cand": {
+   "fail": 2991,
+   "pass": 90
+  }
+ },
+ "wall_s": 0.0,
+ "workers": 8,
+ "resumed": true,
+ "worker_errors": [],
+ "complete": true,
+ "repl_starts": 0,
+ "timeouts": 0,
+ "repl_crashes": 0,
+ "full_mode_files": 0,
+ "mem_restarts": 0,
+ "chunk_s": 0.0,
+ "prefix_error_rows": 0,
+ "full_mode_rows": 0,
+ "tactics": [
+  "rfl",
+  "simp",
+  "simp_all",
+  "omega",
+  "decide",
+  "grind",
+  "aesop"
+ ],
+ "budget_s": 30.0,
+ "t7_timeout_s": 120,
+ "cand_timeout_s": 300
+}

@@ -228,6 +228,94 @@ with lean-mlir: frozen base row 4.5 h, adapter evaluations 10.6 h, training 3.3 
 retrieved mode brings it to 33.5 h. Fallback T = 8: 12.5 h (10.4 h with C3's 4 samples on retention cells). The same
 model gives 4.8 h for C3's B2 curated, which took 1.35 h (base row) + 1.9 h (evaluations) + 1.5 h (training).
 
+## 4a. N3 amendments (order t-2026-12-24-nsdt-fv-n3-forgetting), committed before any N3 training
+
+These amend section 4. They were written and committed before the first N3 training step and before any N3 model
+output existed; the only inputs are C3's B2 outcomes (exported without text from the pod by `nsdt_fv/n3/n3_c3export.py`
+into `runs/N3/sim/c3_b2_samples.jsonl.gz`), N2's committed outcomes and sets, and the simulation below. Nothing here was
+chosen with knowledge of an N3 outcome. Base: main 21468c7 (N2 merged).
+
+1. **Stream (T = 8, the section 4 fallback).** lean-mlir stays out (N2: not built within 8 CPU-hours). The stream is
+   **not longer in stages than C3's**: the same 8 stages (two windows of capless-lean, lean-formal-reasoning-program,
+   iris-lean, clean). What N3 adds over C3 is more items and more samples, not more stages: training on 3,171 items
+   (2,043 whole + 1,128 finer, `train_whole` + `train_finer` of runs/N2/sets.json) against C3's 2,053 whole items (1.5
+   times; "about twice" in the order is an overstatement of the item count); every non-trivial test item (763 gate items:
+   475 whole + 288 finer, from 475 parent proofs) against C3's sample of 363 whole items; 8 samples in every cell
+   against C3's 4 on retention cells. The trivial strata (121 items) are generated in every cell and reported only.
+2. **Items and prompts.** N2's, unchanged: runs/N2/sets.json (sets, stages, seeded generation order) and N2's prep files
+   (curated test prompts, check job fields, canary; sha256 in runs/N2/prep_files.sha256, verified by
+   `nsdt_fv/n3/n3_prep.py` before use). Training file of stage t = the N2 training records of that stage (N2's B6 file
+   split by stage). Rule L1: N2's guard (N1's text rule and the LeanHoldoutGuard, each with injected leaks; exact
+   containment of held-out proofs; id and statement overlaps) is run **on every stage's training set separately**;
+   the GPU queue refuses to start unless every stage passes (`~/n3/prep/guard.json`).
+3. **Estimator (order, Do 1).** `nsdt_fv/n3/n3_sim.py` (seed 20261224; output runs/N3/sim/sim.json, sim.md) fits a
+   cell model to C3's B2 curated cells (latent item logit with spread sigma, item x row churn tau, collapse probability c
+   = all 8 samples one candidate; matched to P(all 8 pass | any pass) = 0.259 in 108 solved 8-sample cells,
+   P(solved@4 at row t+1 | solved at t) = 0.807 and | not solved = 0.056 over 1,199 retention pairs; fit sigma 5.25,
+   tau 0.25, c 0.05). The high-agreement scenario refits c to N2's B6 curated cells (P(all 8 | any) = 0.981 over 104
+   solved items; one distinct candidate in 83.3% of 884 items): c = 0.98. It then simulates the N3 design (8 stages, the
+   763 gate items and their 475 parents, rows j..8 per stage, two training seeds; 2,000 replicates in the main
+   scenarios, 500 in the sensitivity ones: parent correlation rho 0.3/0.6, solve rates x1/x2, churn forced to tau 0.5
+   and 1.0). Bias at no forgetting, points, mean of two seeds:
+
+   | estimator | C3-B2 agreement | N2-B6 agreement | range over all scenarios |
+   |---|---|---|---|
+   | E1 plug-in (plan formula, samples 1-4) | +2.01 | +2.20 | +1.93 to +2.41 |
+   | E2 cross-fit over samples (section 4: row chosen on samples 1-4, read on 5-8) | +0.15 | **+2.15** | +0.15 to +2.37 |
+   | E3 cross-fit over parent proofs (below) | -0.01 | -0.01 | -0.07 to +0.03 |
+
+   **E2's bias exceeds 0.5 points when the samples agree as N2's B6 did (+2.2 points, as large as the plug-in's), so E2
+   is replaced. The gate estimator is E3, the cross-fit over parent proofs:** for each stage j < 8, a(t, j) is the mean
+   over the stage's gate items of the unbiased pass@4 estimate from all 8 samples, 1 - C(8 - c, 4) / C(8, 4) with c the
+   item's solved samples (the same estimand as the plan's pass@4, without discarding samples); the stage's parent
+   proofs are split into two halves (a parent's whole item and its finer items stay together); on half A the row t* in
+   j..7 with the highest a is chosen and F_j = a(t*, j) - a(8, j) is read on half B, and the other way round; the two
+   readings are averaged with weights equal to the items of the half they are read on; this is averaged over 32 fixed
+   splits (random.Random('20261224:<j>:<m>').shuffle of the sorted parent ids, m = 0..31). F = mean of F_j over j = 1..7
+   (each stage the same weight, as the plan's F). A choice on one half cannot exploit the other half's noise, item
+   churn or sample agreement, so the maximum's bias does not return. E3 in the simulation (mean of two seeds; 95%
+   half-width = 1.96 x the replicate s.d.; decision rule of item 4):
+
+   | true F (points) | C3-B2 agreement: bias / half-width (2 seeds; 1 seed) / P(pass, mixed, fail) | N2-B6 agreement: same |
+   |---|---|---|
+   | 0 | -0.01 / 1.11 (1.62) / (0.00, 0.00, 1.00) | -0.01 / 1.80 (2.54) / (0.00, 0.00, 1.00) |
+   | 2.5 | -0.05 / 1.23 (1.65) / (0.00, 0.00, 1.00) | -0.01 / 1.78 (2.41) / (0.00, 0.05, 0.95) |
+   | 5.0 | -0.04 / 1.48 (1.85) / (0.27, 0.40, 0.33) | +0.01 / 1.90 (2.55) / (0.27, 0.47, 0.27) |
+   | 7.5 | -0.00 / 1.80 (2.06) / (0.99, 0.01, 0.00) | +0.05 / 2.15 (2.71) / (0.95, 0.04, 0.00) |
+
+   Probability of the right decision (fail below 5, pass at or above 5): 1.00 at 0 in every scenario; 0.90-1.00 at 2.5;
+   0.91-0.99 at 7.5; at exactly 5 a pass needs both seeds at or above 5 and happens in 25-32% of runs, with
+   "mixed" in 37-49% (at the threshold an unbiased estimator cannot do better; "mixed" sends it to the humans). The
+   95% half-width of the mean is 1.1-2.4 points over all scenarios (one seed: 1.5-3.1), below section 4's 2.4-2.7
+   for the T = 8 fallback because all 8 samples enter every cell's pass@4 and two seeds are averaged.
+4. **Two training seeds (order, Do 2).** B2 is trained twice from the frozen base, training seed 100 s + t for stage t
+   of seed s = 1, 2 (C3 used t), generation seed 100 s + t for row t. **Both seeds run whatever the first shows.** The
+   frozen base row (t = 0, generation seed 0 as C3) is the same model for both seeds and is generated once and shared;
+   it enters no F estimator (F uses rows j..8 with j >= 1), only the base row of the matrix and FWD. **Gate on the mean
+   of the two seeds' E3:** both seeds at or above 5 points: **pass**; both below 5: **fail**; one at or above 5 and the
+   other below: **mixed**, the humans decide. (Both at or above 5 implies a mean at or above 5, both below implies a
+   mean below, so the mean decides whenever the seeds agree.)
+5. **Interval.** Bootstrap over parent proofs within stages, the same draw for both seeds, every row and every
+   breakdown; 10,000 resamples, seed 20261224, percentile 95%; a parent keeps its half in every split. The report says
+   whether the interval of the mean excludes 5 points and whether it excludes 0; an interval that includes 0 and 5 is
+   reported as undecided, never as "no forgetting".
+6. **Reported beside the gate (order, A4).** E1 (plug-in) with its simulated null bias (+1.9 to +2.4 points), E2,
+   item-weighted E3 (stages weighted by their gate items), the own-stage difference a(j, j) - a(8, j) (unbiased pass@4),
+   E3 on whole items only and on finer items only, F_j per stage, E3 without the items whose own ground truth fails the
+   strict solved rule in N3's canary, and the trivial strata; LA, FWD (pass@8), ACC, BWT (pass@4); the accuracy matrix
+   per seed (pass@8 and pass@4) and, per row, the share of items with one distinct candidate among their 8 samples.
+7. **Solved, missing cells.** As N2 (section 2a item 5): pass, no sorry, standard axioms only (`#print axioms`). A
+   sample without a candidate or an unchecked candidate is a failure; cells with fewer than 8 samples are listed with
+   their cause and count as failures, and the effect of dropping them is shown.
+8. **Recipe** (unchanged from C3's B2): LoRA r 32, alpha 64, dropout 0.05 on all layers, lr 1e-4, 2 epochs, batch 2 x 8,
+   max length 5,120, no reasoning block (no_think), each stage from the previous stage's adapter; generation without
+   reasoning, temperature 0.6, top-p 0.95, answer cap 6,144 (runs/C3/capcheck/cap.json), curated context only. Every
+   unit visits its prompts in N2's seeded generation order (runs/N2/sets.json generation_order, restricted to the
+   row's stages).
+9. **GPU hours** (C3's measured rates on the same pod: base 1.67 s/sample, adapter rows 0.7 s/sample, training 94 min for
+   2,053 items): base row 7,072 samples 3.3 h; per seed 36,040 row samples 7.0 h and training about 2.4 h; **about 22
+   GPU-hours** for both seeds.
+
 ## 5. Order of work
 
 1. N2 (about 18 GPU-hours) on the sets of section 2; report G1 on all kinds.

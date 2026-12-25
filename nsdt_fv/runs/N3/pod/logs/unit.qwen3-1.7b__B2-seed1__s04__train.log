@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 4568.56it/s]
+/home/jovyan/c2/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+continuing from /home/jovyan/n3/run/adapters/seed1/s03
+trainable params: 34,865,152 || all params: 1,755,440,128 || trainable%: 1.9861
+[W1224 23:25:11.531774254 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2678063104 bytes (free: 1341194240, total: 25298141184).
+  epoch 1 step 20/80 loss 0.4295 2177 tok/s
+  epoch 1 step 40/80 loss 0.3516 2177 tok/s
+/home/jovyan/c2/venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen3-1.7B - will assume that the vocabulary was not modified.
+  warnings.warn(
+epoch 1: mean loss 0.3944, 629 examples (0 too long), 13.5 min
+  epoch 2 step 60/80 loss 0.2981 2163 tok/s
+  epoch 2 step 80/80 loss 0.2762 2200 tok/s
+epoch 2: mean loss 0.2882, 629 examples (0 too long), 13.3 min
+training done

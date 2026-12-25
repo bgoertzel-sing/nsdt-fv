@@ -1,0 +1,22 @@
+{
+ "epochs": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "mean_loss": 0.2486703567260078,
+   "examples": 349,
+   "skipped_too_long": 0,
+   "tokens": 888153,
+   "minutes": 6.7
+  },
+  {
+   "epoch": 2,
+   "mean_loss": 0.1456490847574813,
+   "examples": 349,
+   "skipped_too_long": 0,
+   "tokens": 879093,
+   "minutes": 6.6
+  }
+ ],
+ "minutes": 13.3
+}

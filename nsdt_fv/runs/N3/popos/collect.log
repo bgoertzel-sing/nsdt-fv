@@ -1,0 +1,4 @@
+{"qwen3-1.7b__B2-seed1__s01": 1160, "qwen3-1.7b__B2-seed1__s02": 2000, "qwen3-1.7b__B2-seed1__s03": 3864, "qwen3-1.7b__B2-seed1__s04": 4424, "qwen3-1.7b__B2-seed1__s05": 4680, "qwen3-1.7b__B2-seed1__s06": 5768, "qwen3-1.7b__B2-seed1__s07": 7072, "qwen3-1.7b__B2-seed1__s08": 7072, "qwen3-1.7b__B2-seed2__s01": 1160, "qwen3-1.7b__B2-seed2__s02": 2000, "qwen3-1.7b__B2-seed2__s03": 3864, "qwen3-1.7b__B2-seed2__s04": 4424, "qwen3-1.7b__B2-seed2__s05": 4680, "qwen3-1.7b__B2-seed2__s06": 5768, "qwen3-1.7b__B2-seed2__s07": 7072, "qwen3-1.7b__B2-seed2__s08": 7072, "qwen3-1.7b__base__s00": 7072}
+677243842a8740622978b7e07b01eb750e033956fd2eafb79f8bf858a9020b4b  /home/jovyan/n3/commit/bundle.tgz
+357 /home/jovyan/n3/commit/pod_outputs.sha256
+collected

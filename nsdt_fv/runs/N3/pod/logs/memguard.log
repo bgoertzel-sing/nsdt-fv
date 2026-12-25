@@ -1,0 +1,11 @@
+2026-12-24T17:40:49Z memguard start pid 460357 limit_kb 16777216
+2026-12-25T00:51:47Z killed repl pid 580009 rss_kb 16875960 etimes 154 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 37718417408 checking check/qwen3-1.7b__B2-seed1__s05/jobs.jsonl 
+2026-12-25T01:09:47Z killed repl pid 589173 rss_kb 17406620 etimes 61 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 37829718016 checking check/qwen3-1.7b__B2-seed1__s05/jobs.jsonl 
+2026-12-25T03:04:25Z killed repl pid 630382 rss_kb 16854492 etimes 34 /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl cg_current 39601938432 checking check/qwen3-1.7b__B2-seed1__s07/jobs.jsonl 
+2026-12-25T07:42:48Z killed repl pid 728342 rss_kb 16853504 etimes 36 /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl cg_current 37419294720 checking check/qwen3-1.7b__B2-seed2__s05/jobs.jsonl 
+2026-12-25T07:48:52Z killed repl pid 730851 rss_kb 16828096 etimes 47 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 37482803200 checking check/qwen3-1.7b__B2-seed2__s05/jobs.jsonl 
+2026-12-25T08:04:55Z killed repl pid 737626 rss_kb 17272736 etimes 50 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 37636521984 checking check/qwen3-1.7b__B2-seed2__s05/jobs.jsonl 
+2026-12-25T10:07:18Z killed repl pid 783029 rss_kb 17654888 etimes 49 /home/jovyan/c0/repl/clean/.lake/build/bin/repl cg_current 46159486976 checking check/qwen3-1.7b__B2-seed2__s07/jobs.jsonl 
+2026-12-25T10:23:42Z killed repl pid 790730 rss_kb 16917444 etimes 42 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 39555895296 checking check/qwen3-1.7b__B2-seed2__s07/jobs.jsonl 
+2026-12-25T11:28:33Z killed repl pid 818546 rss_kb 17035376 etimes 118 /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl cg_current 39535562752 checking check/qwen3-1.7b__B2-seed2__s08/jobs.jsonl 
+2026-12-25T11:38:02Z killed repl pid 825211 rss_kb 17055848 etimes 40 /home/jovyan/c0/repl/clean/.lake/build/bin/repl cg_current 34114588672 checking check/qwen3-1.7b__B2-seed2__s08/jobs.jsonl 
