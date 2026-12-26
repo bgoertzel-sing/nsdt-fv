@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # N4A step 2 (pod side, CPU only): for one candidate, build the repository at one commit and try ONE extraction module
-# with ntp-toolkit and with the plan's Appendix A fallback extractor. Cloned code is untrusted: this runs only on the pod.
+# with ntp-toolkit and with the plan's Appendix A fallback extractor (n4a/fallback_extract_n4a.lean: one-line port to v4.3x). Cloned code is untrusted: this runs only on the pod.
 # Everything under $N4A (default ~/n4a); resumable: each step has a done marker, the build has a 2-hour cap.
 #   pod_try.sh <name> <url> <subdir|.> <commit> <Module>
 # Rows: $N4A/out/<name>/result.json (one per candidate), $N4A/build_times.csv; logs in $N4A/logs/<name>.*.log.
@@ -57,18 +57,28 @@ if [ ! -e "$N4A/done/$name.extract" ]; then
   timeout 3600 lake build "$mod" > "$LOG.mod.log" 2>&1; rc_mod=$?
   # fallback (Appendix A): one process importing the module
   s1=$(date +%s)
-  timeout 1800 lake env lean --run "$HOME/c1/bin/fallback_extract.lean" "$OUT/fallback.jsonl" "$mod" > "$LOG.fallback.log" 2>&1; rc_fb=$?
+  timeout 1800 lake env lean --run "$N4A/bin/fallback_extract_n4a.lean" "$OUT/fallback.jsonl" "$mod" > "$LOG.fallback.log" 2>&1; rc_fb=$?
   fb_s=$(( $(date +%s) - s1 ))
   fb_end=$(tail -c 300 "$OUT/fallback.jsonl" 2>/dev/null | grep -c '"rec":"end"')
-  fb_thm=$(grep -c '"kind":"theorem"' "$OUT/fallback.jsonl" 2>/dev/null); fb_thm=${fb_thm:-0}
-  fb_thm_mod=$(grep '"kind":"theorem"' "$OUT/fallback.jsonl" 2>/dev/null | grep -c "\"module\":\"$mod\""); fb_thm_mod=${fb_thm_mod:-0}
+  # theorem records of the module that are not auxiliary (proof_/match_/internal names) and have a source range
+  # (generated equation/induction lemmas have none): the whole-proof obligations
+  read -r fb_thm fb_thm_mod < <(python3 -c "
+import json, sys
+a = m = 0
+for l in open(sys.argv[1], errors='replace'):
+    try: r = json.loads(l)
+    except ValueError: continue
+    if r.get('rec') == 'const' and r.get('kind') == 'theorem':
+        a += 1
+        m += (not r.get('aux')) and bool(r.get('range')) and r.get('module') == sys.argv[2]
+print(a, m)" "$OUT/fallback.jsonl" "$mod" 2>/dev/null || echo 0 0)
   # ntp-toolkit, newest commits first; lakefile restored afterwards
   TK=$HOME/c1/git/ntp-toolkit
   git -C "$TK" fetch -q origin 2>/dev/null
   lf=lakefile.lean; [ -f "$lf" ] || lf=lakefile.toml
   cp "$lf" "$OUT/lakefile.orig"
   tk_ok=false; tk_commit=none; tk_lines=0; tk_s=0; tk_tried=""
-  for c in $(git -C "$TK" log --format=%h -n 4 origin/HEAD 2>/dev/null); do
+  for c in $(git -C "$TK" log --format=%h -n 1 origin/HEAD 2>/dev/null); do   # newest commit only (the 4 newest all failed on v4.36: new Info constructors, DocGen4 import)
     tk_tried="$tk_tried $c"
     rm -rf ntp; mkdir -p ntp
     git -C "$TK" archive "$c" TrainingData TrainingData.lean scripts | tar x -C ntp
