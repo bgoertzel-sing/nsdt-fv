@@ -1,0 +1,206 @@
+{
+ "area": "pure math: analytic number theory",
+ "entries": 10995,
+ "first_date": "2024-01-09T18:15:43Z",
+ "head": "c4281119245aeadd5ee226e42d6e4235ae966830",
+ "head_date": "2026-12-22T16:10:53Z",
+ "keys_ever": 10832,
+ "live_at_head": 150,
+ "live_testlike": 0,
+ "max_per_commit": [
+  2993,
+  "8a3a3905"
+ ],
+ "n_commits": 1307,
+ "n_keys": 10832,
+ "n_windows_ge300": 18,
+ "name": "PrimeNumberTheoremAnd",
+ "post_qwen3_live": 147,
+ "post_qwen3_share": 0.98,
+ "scan_seconds": 11.0,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.38.0-rc2"
+  ]
+ ],
+ "url": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "b9f54bbc390cf273846fe4287a9a45d60eace9fb",
+   "end_date": "2024-03-11T23:43:20Z",
+   "end_index": 192,
+   "first_commit": "72469c9c20e86acbab56dd9bb25a6d0c047b2091",
+   "n_commits": 193,
+   "n_new": 322,
+   "start_date": "2024-01-09T18:15:43Z"
+  },
+  {
+   "end_commit": "cf14b4a0bf9f1ad3d7d43406f190c1669fbf422d",
+   "end_date": "2024-04-03T14:24:07Z",
+   "end_index": 212,
+   "first_commit": "3aeff530f1fcd3b99a8a5fbcb4fda5aea6004ef1",
+   "n_commits": 20,
+   "n_new": 327,
+   "start_date": "2024-03-12T00:26:35Z"
+  },
+  {
+   "end_commit": "ca76287be25d9c5f3a37e715db980892f40c0a75",
+   "end_date": "2024-05-03T17:13:12Z",
+   "end_index": 246,
+   "first_commit": "ab4af7a0ae81c39d4775f034272fba8723a20a84",
+   "n_commits": 34,
+   "n_new": 309,
+   "start_date": "2024-04-03T14:34:08Z"
+  },
+  {
+   "end_commit": "f3cd63ef88123d019b6d7552f414d28a75f6152d",
+   "end_date": "2025-06-23T02:47:07Z",
+   "end_index": 326,
+   "first_commit": "56a0a7b4b9c64a6217b54f58f307a1ca98b55c80",
+   "n_commits": 80,
+   "n_new": 300,
+   "start_date": "2024-05-13T15:05:24Z"
+  },
+  {
+   "end_commit": "450fc9b664ffa5d6cef9c33975dd90931b17f592",
+   "end_date": "2026-01-03T04:12:08Z",
+   "end_index": 499,
+   "first_commit": "10e321061c0ebbca56f06918ffe6a5bd2adadd09",
+   "n_commits": 173,
+   "n_new": 304,
+   "start_date": "2025-06-23T04:29:11Z"
+  },
+  {
+   "end_commit": "40d613b8bf254e852e281c031df18b7a3f14f625",
+   "end_date": "2026-01-17T06:02:11Z",
+   "end_index": 653,
+   "first_commit": "14f8af77197b22947621c5beceed652f12bfe44d",
+   "n_commits": 154,
+   "n_new": 321,
+   "start_date": "2026-01-03T11:56:52Z"
+  },
+  {
+   "end_commit": "5928b3d118b06a867012e44ea694729b66d6902f",
+   "end_date": "2026-02-07T17:32:32Z",
+   "end_index": 796,
+   "first_commit": "a4184c039fddbcf1bbd3c2277158d2e7a4250d89",
+   "n_commits": 143,
+   "n_new": 337,
+   "start_date": "2026-01-17T16:25:19Z"
+  },
+  {
+   "end_commit": "4d6cf4ead7b1c3097d84cb4f76efd3add29ffda6",
+   "end_date": "2026-02-18T17:32:32Z",
+   "end_index": 857,
+   "first_commit": "53d3af6c1e7d02cc0661b1925b3a2561ae909d2a",
+   "n_commits": 61,
+   "n_new": 330,
+   "start_date": "2026-02-07T17:34:24Z"
+  },
+  {
+   "end_commit": "1e5f55faa8d22bfa6d568ce7ea4de8024ccfbf59",
+   "end_date": "2026-03-15T16:40:00Z",
+   "end_index": 969,
+   "first_commit": "ba494eab9838f1dec0ee8cf9dde55b78db6fe3a6",
+   "n_commits": 112,
+   "n_new": 335,
+   "start_date": "2026-02-18T20:08:20Z"
+  },
+  {
+   "end_commit": "561a3c2e653edde2bdd200b461227a2d3b2a0720",
+   "end_date": "2026-04-12T00:11:42Z",
+   "end_index": 1026,
+   "first_commit": "8ebe5e3b1561f4a5ad77f415b080a3ed11cb0bec",
+   "n_commits": 57,
+   "n_new": 302,
+   "start_date": "2026-03-15T16:40:16Z"
+  },
+  {
+   "end_commit": "73a87f0be7c8e48eb02968f291f86f30d18a03c6",
+   "end_date": "2026-05-09T14:49:48Z",
+   "end_index": 1080,
+   "first_commit": "b841f1f01785d3619516bed411896a94f816642d",
+   "n_commits": 54,
+   "n_new": 300,
+   "start_date": "2026-04-13T06:01:18Z"
+  },
+  {
+   "end_commit": "9f6bb66bb5c02d10e0a7aedfb929379afdc5042e",
+   "end_date": "2026-06-04T12:52:02Z",
+   "end_index": 1135,
+   "first_commit": "323a5a968d45fca49f22b8d96a3cb271ecb215fe",
+   "n_commits": 55,
+   "n_new": 302,
+   "start_date": "2026-05-09T19:52:56Z"
+  },
+  {
+   "end_commit": "314768110433a647a5cbc9343c06a428c3c74c80",
+   "end_date": "2026-06-08T19:12:44Z",
+   "end_index": 1150,
+   "first_commit": "f60a50a93cfc7d205db1c3d1653a922effb27375",
+   "n_commits": 15,
+   "n_new": 363,
+   "start_date": "2026-06-04T14:54:05Z"
+  },
+  {
+   "end_commit": "9667aac60f98ab60f802e8b979fc4fdc0c6701d0",
+   "end_date": "2026-06-09T05:20:41Z",
+   "end_index": 1155,
+   "first_commit": "65ff935578210d96a87e7186fcca26dc7ed068da",
+   "n_commits": 5,
+   "n_new": 339,
+   "start_date": "2026-06-08T21:20:47Z"
+  },
+  {
+   "end_commit": "8a3a3905ac385bcd0d0e6daed5b739e12d1e0b6f",
+   "end_date": "2026-06-10T15:06:52Z",
+   "end_index": 1161,
+   "first_commit": "a249829a55039f4122d87650ef5c1109d18c1a6a",
+   "n_commits": 6,
+   "n_new": 3082,
+   "start_date": "2026-06-09T07:11:17Z"
+  },
+  {
+   "end_commit": "33f60328c9adeb97790bb2346647efa561ab1974",
+   "end_date": "2026-06-13T20:40:23Z",
+   "end_index": 1182,
+   "first_commit": "c3d34ba2c00c2edad3289d29cbaad908b21822d0",
+   "n_commits": 21,
+   "n_new": 784,
+   "start_date": "2026-06-10T23:28:38Z"
+  },
+  {
+   "end_commit": "aa3388368afebbc6731596a19af6c26a803f2da8",
+   "end_date": "2026-06-20T00:33:39Z",
+   "end_index": 1213,
+   "first_commit": "dec5bd363c676644079cd023f87438fcb722be81",
+   "n_commits": 31,
+   "n_new": 323,
+   "start_date": "2026-06-13T22:27:27Z"
+  },
+  {
+   "end_commit": "bedc347cbdd60a9029fae729f5f3f326a5a9f618",
+   "end_date": "2026-07-19T19:27:41Z",
+   "end_index": 1253,
+   "first_commit": "c16e19c49cdb8f452265de8515c1fa55c074e559",
+   "n_commits": 40,
+   "n_new": 303,
+   "start_date": "2026-06-20T00:34:55Z"
+  },
+  {
+   "end_commit": "c4281119245aeadd5ee226e42d6e4235ae966830",
+   "end_date": "2026-12-22T16:10:53Z",
+   "end_index": 1306,
+   "first_commit": "241946a280bb93be85dfa75bd644f1fa6a8b15c6",
+   "n_commits": 53,
+   "n_new": 25,
+   "start_date": "2026-07-19T19:28:10Z"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "area": "program verification: Rust via Aeneas (Lean library)",
+ "entries": 4627,
+ "first_date": "2021-11-02T12:51:27Z",
+ "head": "b8ec57b5a8512e6d1a9dead60da7dca591be77ab",
+ "head_date": "2026-12-25T12:31:50Z",
+ "keys_ever": 4588,
+ "live_at_head": 2047,
+ "live_testlike": 247,
+ "max_per_commit": [
+  809,
+  "fe10cfa4"
+ ],
+ "n_commits": 2196,
+ "n_keys": 4588,
+ "n_windows_ge300": 9,
+ "name": "aeneas",
+ "post_qwen3_live": 1564,
+ "post_qwen3_share": 0.764,
+ "scan_seconds": 5.3,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "backends/lean/lean-toolchain",
+   "leanprover/lean4:v4.38.0-rc2"
+  ],
+  [
+   "tests/lean/lean-toolchain",
+   "leanprover/lean4:v4.38.0-rc2"
+  ]
+ ],
+ "url": "https://github.com/AeneasVerif/aeneas",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "03a175b423c9ccff2160300c4d349978f9b1aeb9",
+   "end_date": "2024-04-12T06:59:55Z",
+   "end_index": 1348,
+   "first_commit": "09bfbde5ebdc60cef109b570b6c6f567a5b516b0",
+   "n_commits": 1349,
+   "n_new": 307,
+   "start_date": "2021-11-02T12:51:27Z"
+  },
+  {
+   "end_commit": "1f4b3094d78490f1107ae4ef2fc99f29cdf69371",
+   "end_date": "2025-01-17T14:58:50Z",
+   "end_index": 1533,
+   "first_commit": "67eaff0b90d693c86d9848cbf598e7c86caba4c4",
+   "n_commits": 185,
+   "n_new": 489,
+   "start_date": "2024-04-12T17:21:29Z"
+  },
+  {
+   "end_commit": "fe10cfa4153813e2083121a34a563cee75e6c03e",
+   "end_date": "2025-03-03T13:13:19Z",
+   "end_index": 1550,
+   "first_commit": "5e2dcdc00eadeac4429de69895d97c32755e9ff7",
+   "n_commits": 17,
+   "n_new": 816,
+   "start_date": "2025-01-17T18:08:28Z"
+  },
+  {
+   "end_commit": "bc9ffbdfec79df7e8e62d7f3db637b0232eae751",
+   "end_date": "2025-03-26T22:10:56Z",
+   "end_index": 1568,
+   "first_commit": "a384b371d479ddb1b312179d1e56efa43d5694a7",
+   "n_commits": 18,
+   "n_new": 307,
+   "start_date": "2025-03-03T15:44:34Z"
+  },
+  {
+   "end_commit": "8c788cd8608ee10f93aa74d1af4d9e070c956554",
+   "end_date": "2026-01-07T16:24:15Z",
+   "end_index": 1716,
+   "first_commit": "0c87ae52b7963acabb8d487bd55e573ff56a94f6",
+   "n_commits": 148,
+   "n_new": 304,
+   "start_date": "2025-03-27T12:23:06Z"
+  },
+  {
+   "end_commit": "a96a98b9d47dad911e7e1b4757a5ab6f7a4b0ff3",
+   "end_date": "2026-03-20T16:49:02Z",
+   "end_index": 1836,
+   "first_commit": "60fe37e99d4fb2d59b86bd108ac49100a3b64e3c",
+   "n_commits": 120,
+   "n_new": 346,
+   "start_date": "2026-01-07T19:01:46Z"
+  },
+  {
+   "end_commit": "1163128c8872202c0b8b2c99367010f58bcc146c",
+   "end_date": "2026-05-29T06:13:12Z",
+   "end_index": 1962,
+   "first_commit": "891f8d5241665625f824265cdb5999cbb6ffa39c",
+   "n_commits": 126,
+   "n_new": 323,
+   "start_date": "2026-03-20T18:02:18Z"
+  },
+  {
+   "end_commit": "a3446f524976ee5bb292addda712d465f9f7a96f",
+   "end_date": "2026-09-23T13:55:18Z",
+   "end_index": 2100,
+   "first_commit": "d096d136c2f7cf0eef947e7e51bf86fdccd467b0",
+   "n_commits": 138,
+   "n_new": 630,
+   "start_date": "2026-05-29T09:27:42Z"
+  },
+  {
+   "end_commit": "b8ec57b5a8512e6d1a9dead60da7dca591be77ab",
+   "end_date": "2026-12-25T12:31:50Z",
+   "end_index": 2195,
+   "first_commit": "557f7a15f3b75e18ddae224fc65db0807b70acdf",
+   "n_commits": 95,
+   "n_new": 317,
+   "start_date": "2026-09-23T16:03:04Z"
+  }
+ ]
+}

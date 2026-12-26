@@ -1,0 +1,65 @@
+{
+ "area": "zkVM Rust components",
+ "entries": 169,
+ "first_date": "2026-03-25T09:20:47Z",
+ "head": "49a83d2a231c24f8a26a694ca2badaa36fb3914d",
+ "head_date": "2026-04-18T22:47:59Z",
+ "keys_ever": 169,
+ "live_at_head": 152,
+ "live_testlike": 0,
+ "max_per_commit": [
+  70,
+  "2640fef0"
+ ],
+ "n_commits": 10,
+ "n_keys": 169,
+ "n_windows_ge300": 0,
+ "name": "rust-lean",
+ "post_qwen3_live": 152,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.1,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "aeneas-FRI/fold_arity_lean/lean-toolchain",
+   "leanprover/lean4:v4.28.0"
+  ],
+  [
+   "aeneas-FRI/fold_step_lean/lean-toolchain",
+   "leanprover/lean4:v4.28.0"
+  ],
+  [
+   "hax-horner/lean-toolchain",
+   "leanprover/lean4:v4.26.0"
+  ],
+  [
+   "hax-horner/lean/lean-toolchain",
+   "leanprover/lean4:v4.26.0"
+  ],
+  [
+   "hax-merkle/lean-compoly/lean-toolchain",
+   "leanprover/lean4:v4.22.0-rc2"
+  ],
+  [
+   "hax-merkle/lean-toolchain",
+   "leanprover/lean4:v4.22.0"
+  ],
+  [
+   "hax-merkle/lean/lean-toolchain",
+   "leanprover/lean4:v4.23.0"
+  ]
+ ],
+ "url": "https://github.com/Verified-zkEVM/rust-lean",
+ "vsb_dependency_hits": {
+  "ArkLib": [
+   "49a83d2a23"
+  ],
+  "VCV-io": [
+   "49a83d2a23"
+  ]
+ },
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": []
+}

@@ -1,0 +1,71 @@
+{
+ "area": "cryptography: IOPs, commitments",
+ "entries": 2529,
+ "first_date": "2025-04-29T09:17:58Z",
+ "head": "534328c84f8f71588cfc640dfb897747f661a3d2",
+ "head_date": "2026-12-17T19:18:06Z",
+ "keys_ever": 2525,
+ "live_at_head": 1808,
+ "live_testlike": 100,
+ "max_per_commit": [
+  503,
+  "9a3b6788"
+ ],
+ "n_commits": 121,
+ "n_keys": 2525,
+ "n_windows_ge300": 4,
+ "name": "z-lean",
+ "post_qwen3_live": 1808,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.7,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.35.0"
+  ]
+ ],
+ "url": "https://github.com/z-tech/z-lean",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "4cef1f007d1803a8697448fe8528119d6e76e7e3",
+   "end_date": "2026-05-17T14:24:26Z",
+   "end_index": 106,
+   "first_commit": "ea9963dde75f73242e3522fbffa2a06f5d40b772",
+   "n_commits": 107,
+   "n_new": 526,
+   "start_date": "2025-04-29T09:17:58Z"
+  },
+  {
+   "end_commit": "7238c11fc72e81449124ded099fbaeaebbd81bb6",
+   "end_date": "2026-12-04T09:49:35Z",
+   "end_index": 112,
+   "first_commit": "9f38cfede202a601e7c92b2fcac69c93449b9af9",
+   "n_commits": 6,
+   "n_new": 510,
+   "start_date": "2026-05-27T09:44:39Z"
+  },
+  {
+   "end_commit": "f11260e7f2ac42d0413de3d900f0d88ef3c88319",
+   "end_date": "2026-12-07T16:28:43Z",
+   "end_index": 113,
+   "first_commit": "f11260e7f2ac42d0413de3d900f0d88ef3c88319",
+   "n_commits": 1,
+   "n_new": 352,
+   "start_date": "2026-12-07T16:28:43Z"
+  },
+  {
+   "end_commit": "534328c84f8f71588cfc640dfb897747f661a3d2",
+   "end_date": "2026-12-17T19:18:06Z",
+   "end_index": 120,
+   "first_commit": "8a16375bf4ba4e77d189d797f432b246f3882bcb",
+   "n_commits": 7,
+   "n_new": 618,
+   "start_date": "2026-12-07T21:01:38Z"
+  }
+ ]
+}

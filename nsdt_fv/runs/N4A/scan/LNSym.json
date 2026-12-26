@@ -1,0 +1,55 @@
+{
+ "area": "hardware ISA (Arm) symbolic simulation",
+ "entries": 1221,
+ "first_date": "2024-01-04T14:50:35Z",
+ "head": "9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e",
+ "head_date": "2026-11-29T00:09:46Z",
+ "keys_ever": 1221,
+ "live_at_head": 807,
+ "live_testlike": 11,
+ "max_per_commit": [
+  143,
+  "bfd1ea10"
+ ],
+ "n_commits": 240,
+ "n_keys": 1221,
+ "n_windows_ge300": 2,
+ "name": "LNSym",
+ "post_qwen3_live": 159,
+ "post_qwen3_share": 0.197,
+ "scan_seconds": 2.0,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.35.0"
+  ]
+ ],
+ "url": "https://github.com/leanprover/LNSym",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {
+  "lean-mlir": 3
+ },
+ "vsb_key_overlap_total": 3,
+ "vsb_stmt_overlap_total": 3,
+ "windows_ge300": [
+  {
+   "end_commit": "6730f51d757dae3f46e172a80d0a8b1f2e9aa932",
+   "end_date": "2024-08-13T23:30:06Z",
+   "end_index": 102,
+   "first_commit": "cbde32163aded76ff4a80d8aa921210782a289e0",
+   "n_commits": 103,
+   "n_new": 317,
+   "start_date": "2024-01-04T14:50:35Z"
+  },
+  {
+   "end_commit": "9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e",
+   "end_date": "2026-11-29T00:09:46Z",
+   "end_index": 239,
+   "first_commit": "a290dc4c7507e36bc3943f2e19bf02d608e2174f",
+   "n_commits": 137,
+   "n_new": 577,
+   "start_date": "2024-08-13T23:39:06Z"
+  }
+ ]
+}

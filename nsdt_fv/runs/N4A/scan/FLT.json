@@ -1,0 +1,120 @@
+{
+ "area": "pure math: number theory",
+ "entries": 4147,
+ "first_date": "2023-11-19T17:35:29Z",
+ "head": "86225c8a025d5407116db2fa120845c56600b885",
+ "head_date": "2026-12-21T11:44:51Z",
+ "keys_ever": 4066,
+ "live_at_head": 2246,
+ "live_testlike": 0,
+ "max_per_commit": [
+  402,
+  "941f909b"
+ ],
+ "n_commits": 1085,
+ "n_keys": 4066,
+ "n_windows_ge300": 9,
+ "name": "FLT",
+ "post_qwen3_live": 1941,
+ "post_qwen3_share": 0.864,
+ "scan_seconds": 3.6,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "blueprint-verso/lean-toolchain",
+   "leanprover/lean4:v4.31.0"
+  ],
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.37.0-rc1"
+  ]
+ ],
+ "url": "https://github.com/ImperialCollegeLondon/FLT",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "91b83fd6f646f2b2ac32634f951387b39f2be629",
+   "end_date": "2024-08-03T10:57:57Z",
+   "end_index": 194,
+   "first_commit": "be00edb4ed52b5268c47a6ff027ced308edfa396",
+   "n_commits": 195,
+   "n_new": 308,
+   "start_date": "2023-11-19T17:35:29Z"
+  },
+  {
+   "end_commit": "97658f44b97bd0141b6192f4c9da729872c06625",
+   "end_date": "2025-03-13T18:13:23Z",
+   "end_index": 485,
+   "first_commit": "36518b752edca3dcc427c45510f168c75ab28efe",
+   "n_commits": 291,
+   "n_new": 343,
+   "start_date": "2024-08-03T10:57:59Z"
+  },
+  {
+   "end_commit": "712f3bf6ee9816db9ab93e39bfe79495dc2a6fa3",
+   "end_date": "2025-05-13T11:57:55Z",
+   "end_index": 584,
+   "first_commit": "4659559cee6509bb2bd23646b1c7c51461f5d6a1",
+   "n_commits": 99,
+   "n_new": 310,
+   "start_date": "2025-03-14T11:08:28Z"
+  },
+  {
+   "end_commit": "86f9c4aaffe264c8f91306532d05cbe3a63e6b8a",
+   "end_date": "2025-08-07T08:06:39Z",
+   "end_index": 719,
+   "first_commit": "69ca46f8442b9eda73a0100a55a10ff6c8e51fc9",
+   "n_commits": 135,
+   "n_new": 325,
+   "start_date": "2025-05-13T13:56:41Z"
+  },
+  {
+   "end_commit": "3c9d5604540b3b9f50857802d85ea6230103e764",
+   "end_date": "2026-01-08T13:45:10Z",
+   "end_index": 838,
+   "first_commit": "ddb340fd83fc4a582cf883df5c70c71cab5f2b7e",
+   "n_commits": 119,
+   "n_new": 306,
+   "start_date": "2025-08-07T08:09:17Z"
+  },
+  {
+   "end_commit": "941f909b31864cd3cc59547551db4e1b1f62a342",
+   "end_date": "2026-06-27T16:44:22Z",
+   "end_index": 988,
+   "first_commit": "5c2aa9fd9120d195a0fb0178fe221ac0bab617cd",
+   "n_commits": 150,
+   "n_new": 625,
+   "start_date": "2026-01-10T21:30:49Z"
+  },
+  {
+   "end_commit": "eaab46af42ab9814602f78c3a129b5f27ab00994",
+   "end_date": "2026-07-06T14:33:21Z",
+   "end_index": 1002,
+   "first_commit": "91d59f2eb39cbea51b5808145386dd762ce62378",
+   "n_commits": 14,
+   "n_new": 470,
+   "start_date": "2026-06-28T20:13:57Z"
+  },
+  {
+   "end_commit": "5dbec2072918cfee3699add70c31c4f42146925a",
+   "end_date": "2026-07-07T14:11:24Z",
+   "end_index": 1008,
+   "first_commit": "8c4bb0b2046a1d564623057bb359212f92e0d1f2",
+   "n_commits": 6,
+   "n_new": 338,
+   "start_date": "2026-07-06T15:09:11Z"
+  },
+  {
+   "end_commit": "86225c8a025d5407116db2fa120845c56600b885",
+   "end_date": "2026-12-21T11:44:51Z",
+   "end_index": 1084,
+   "first_commit": "0e600fdd1c943d2e5fd752a99a6788bc50346acc",
+   "n_commits": 76,
+   "n_new": 387,
+   "start_date": "2026-07-07T21:43:15Z"
+  }
+ ]
+}

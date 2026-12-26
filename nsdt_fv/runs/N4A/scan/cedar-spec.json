@@ -1,0 +1,138 @@
+{
+ "area": "authorization-language verification",
+ "entries": 5838,
+ "first_date": "2023-05-09T20:38:12Z",
+ "head": "031ba9512ee863f709a3497b19133da7186c64ab",
+ "head_date": "2026-12-22T20:16:26Z",
+ "keys_ever": 5808,
+ "live_at_head": 2833,
+ "live_testlike": 0,
+ "max_per_commit": [
+  1423,
+  "82b32d48"
+ ],
+ "n_commits": 815,
+ "n_keys": 5808,
+ "n_windows_ge300": 11,
+ "name": "cedar-spec",
+ "post_qwen3_live": 2634,
+ "post_qwen3_share": 0.93,
+ "scan_seconds": 4.4,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "cedar-lean/lean-toolchain",
+   "leanprover/lean4:v4.36.0"
+  ],
+  [
+   "lean-toolchain",
+   "cedar-lean/lean-toolchain"
+  ]
+ ],
+ "url": "https://github.com/cedar-policy/cedar-spec",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "812cc9b696dd181639fd01ec6fd9c8f07fe8cb7b",
+   "end_date": "2024-01-31T19:54:25Z",
+   "end_index": 126,
+   "first_commit": "8ca8e0674f3be6819845cab7b0fe8a7d80e51d6a",
+   "n_commits": 127,
+   "n_new": 309,
+   "start_date": "2023-05-09T20:38:12Z"
+  },
+  {
+   "end_commit": "80ce0f0dedd33e0dda94edcfd12a1d05225beb57",
+   "end_date": "2024-05-23T18:22:54Z",
+   "end_index": 211,
+   "first_commit": "e39eb2b843584745c79940a2dbba693f944b4baf",
+   "n_commits": 85,
+   "n_new": 304,
+   "start_date": "2024-02-01T19:33:45Z"
+  },
+  {
+   "end_commit": "dc924a08d3493f818016dcbe8464d5fa278d9ae7",
+   "end_date": "2025-04-03T00:18:48Z",
+   "end_index": 418,
+   "first_commit": "5deb20656dfc6fb94d34650a9878ea4a0cca2108",
+   "n_commits": 207,
+   "n_new": 323,
+   "start_date": "2024-05-23T21:31:23Z"
+  },
+  {
+   "end_commit": "82b32d4858c59089263374e705a1914289ca5acf",
+   "end_date": "2025-05-30T19:03:05Z",
+   "end_index": 438,
+   "first_commit": "218109ad82ca9e92302eca0ca7b901b6638ed89c",
+   "n_commits": 20,
+   "n_new": 1559,
+   "start_date": "2025-04-07T22:13:48Z"
+  },
+  {
+   "end_commit": "2040979d7e104f98c32896db3aa1841192e60244",
+   "end_date": "2025-07-08T17:28:43Z",
+   "end_index": 466,
+   "first_commit": "324d12f0036ee9acaacae20d9db4bcdca780111b",
+   "n_commits": 28,
+   "n_new": 320,
+   "start_date": "2025-05-30T20:40:04Z"
+  },
+  {
+   "end_commit": "bb739f6a996e0834b4237b96571e3cb1139378ec",
+   "end_date": "2025-07-18T16:12:20Z",
+   "end_index": 472,
+   "first_commit": "d170b8ddc999f6db2fe6c6cd879e29ac1f59c756",
+   "n_commits": 6,
+   "n_new": 348,
+   "start_date": "2025-07-09T20:59:18Z"
+  },
+  {
+   "end_commit": "9af9455044afbb60723d218f5bce3b7d42fe8995",
+   "end_date": "2025-11-21T18:31:19Z",
+   "end_index": 560,
+   "first_commit": "040cf5e1c82f7e6d69e401609003f6e639813dac",
+   "n_commits": 88,
+   "n_new": 310,
+   "start_date": "2025-07-21T19:03:21Z"
+  },
+  {
+   "end_commit": "8d500499cd2a456e48ab6e11218dac0454155d23",
+   "end_date": "2026-02-09T17:16:29Z",
+   "end_index": 618,
+   "first_commit": "b7698ba2bc9d0b5021c66fed0f9f1dd5705d5d2f",
+   "n_commits": 58,
+   "n_new": 301,
+   "start_date": "2025-11-21T20:10:23Z"
+  },
+  {
+   "end_commit": "92004950c053d0844c813b115c1634c01934c728",
+   "end_date": "2026-09-23T18:22:43Z",
+   "end_index": 748,
+   "first_commit": "96ec37bf9443be2188df186f5e787e2ea40f51e9",
+   "n_commits": 130,
+   "n_new": 314,
+   "start_date": "2026-02-09T19:01:57Z"
+  },
+  {
+   "end_commit": "7893e685a91a6a391d609fd9940a1c13dcdf2472",
+   "end_date": "2026-10-19T22:36:17Z",
+   "end_index": 765,
+   "first_commit": "747db643b48a8c4a35bdf3abd35484b42a1ae0bc",
+   "n_commits": 17,
+   "n_new": 659,
+   "start_date": "2026-09-23T19:30:11Z"
+  },
+  {
+   "end_commit": "031ba9512ee863f709a3497b19133da7186c64ab",
+   "end_date": "2026-12-22T20:16:26Z",
+   "end_index": 814,
+   "first_commit": "04e6c65a15aa0c022ca2d3f344799332ec60e31c",
+   "n_commits": 49,
+   "n_new": 408,
+   "start_date": "2026-10-20T16:59:01Z"
+  }
+ ]
+}

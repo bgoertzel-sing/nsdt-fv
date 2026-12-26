@@ -1,0 +1,80 @@
+{
+ "area": "distributed protocols (Raft)",
+ "entries": 1772,
+ "first_date": "2016-01-07T05:18:16Z",
+ "head": "ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc",
+ "head_date": "2026-06-03T14:38:43Z",
+ "keys_ever": 1770,
+ "live_at_head": 779,
+ "live_testlike": 0,
+ "max_per_commit": [
+  140,
+  "24ee7bc5"
+ ],
+ "n_commits": 742,
+ "n_keys": 1770,
+ "n_windows_ge300": 5,
+ "name": "raft-lean-squad",
+ "post_qwen3_live": 779,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 1.1,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "formal-verification/lean/lean-toolchain",
+   "leanprover/lean4:v4.28.0"
+  ]
+ ],
+ "url": "https://github.com/dsyme/raft-lean-squad",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "090fecffea90a97ab8775d3f74fa0c1a56450d61",
+   "end_date": "2026-03-20T16:28:33Z",
+   "end_index": 527,
+   "first_commit": "2275ab007270c8f286d86d51feb259602aeca897",
+   "n_commits": 528,
+   "n_new": 307,
+   "start_date": "2016-01-07T05:18:16Z"
+  },
+  {
+   "end_commit": "9f45df9d9efa0b3e6edda21bd54327f51c3ffa4d",
+   "end_date": "2026-03-22T00:30:28Z",
+   "end_index": 550,
+   "first_commit": "73b000bb7438d080decd5a008ab23b6325db8123",
+   "n_commits": 23,
+   "n_new": 309,
+   "start_date": "2026-03-20T16:28:45Z"
+  },
+  {
+   "end_commit": "fcc815e9b220da8d3b1e74b917edc924bf995a70",
+   "end_date": "2026-03-26T12:27:52Z",
+   "end_index": 575,
+   "first_commit": "9d1e80324685e811ed56f56d9954a0b91b70a83a",
+   "n_commits": 25,
+   "n_new": 318,
+   "start_date": "2026-03-22T00:30:58Z"
+  },
+  {
+   "end_commit": "da6bc87a6c583113dcf511f4391db153ace4bfae",
+   "end_date": "2026-04-02T13:55:27Z",
+   "end_index": 614,
+   "first_commit": "8ffff7d96136713bc0e42af146b7375942a5ae8b",
+   "n_commits": 39,
+   "n_new": 302,
+   "start_date": "2026-03-26T12:36:21Z"
+  },
+  {
+   "end_commit": "ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc",
+   "end_date": "2026-06-03T14:38:43Z",
+   "end_index": 741,
+   "first_commit": "3cc92d4815a5afb0e05ff37a97a558f250d8e509",
+   "n_commits": 127,
+   "n_new": 475,
+   "start_date": "2026-04-02T20:12:07Z"
+  }
+ ]
+}

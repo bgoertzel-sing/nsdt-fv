@@ -1,0 +1,53 @@
+{
+ "area": "smart contracts: Solidity semantics",
+ "entries": 6879,
+ "first_date": "2026-05-11T17:43:53Z",
+ "head": "6f899b80263ba63aa69b46aed4907c9e37e0b06e",
+ "head_date": "2026-11-24T12:33:03Z",
+ "keys_ever": 6879,
+ "live_at_head": 71,
+ "live_testlike": 0,
+ "max_per_commit": [
+  5861,
+  "a55a0e1c"
+ ],
+ "n_commits": 839,
+ "n_keys": 6879,
+ "n_windows_ge300": 1,
+ "name": "solidity-lean",
+ "post_qwen3_live": 71,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 44.7,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.28.0"
+  ]
+ ],
+ "url": "https://github.com/paradigmxyz/solidity-lean",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "a55a0e1ccf585d3c7c2d02a7b0efcd4112f5ed1b",
+   "end_date": "2026-05-11T17:43:53Z",
+   "end_index": 0,
+   "first_commit": "a55a0e1ccf585d3c7c2d02a7b0efcd4112f5ed1b",
+   "n_commits": 1,
+   "n_new": 5861,
+   "start_date": "2026-05-11T17:43:53Z"
+  },
+  {
+   "end_commit": "6f899b80263ba63aa69b46aed4907c9e37e0b06e",
+   "end_date": "2026-11-24T12:33:03Z",
+   "end_index": 838,
+   "first_commit": "6d735163d91038f34a1098aae8dc3e44b08aabfd",
+   "n_commits": 838,
+   "n_new": 71,
+   "start_date": "2026-05-11T17:52:22Z"
+  }
+ ]
+}

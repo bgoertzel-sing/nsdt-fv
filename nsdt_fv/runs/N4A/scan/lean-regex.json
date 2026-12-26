@@ -1,0 +1,101 @@
+{
+ "area": "algorithms: verified regex engine",
+ "entries": 3451,
+ "first_date": "2023-12-17T09:34:22Z",
+ "head": "94d147ce899f598322aa339d1bf4099487801901",
+ "head_date": "2026-12-16T12:48:09Z",
+ "keys_ever": 3282,
+ "live_at_head": 884,
+ "live_testlike": 0,
+ "max_per_commit": [
+  372,
+  "e2e33d6a"
+ ],
+ "n_commits": 224,
+ "n_keys": 3282,
+ "n_windows_ge300": 6,
+ "name": "lean-regex",
+ "post_qwen3_live": 821,
+ "post_qwen3_share": 0.929,
+ "scan_seconds": 1.0,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "correctness/lean-toolchain",
+   "leanprover/lean4:v4.36.0"
+  ],
+  [
+   "docbuild/lean-toolchain",
+   "leanprover/lean4:v4.36.0"
+  ],
+  [
+   "regex/lean-toolchain",
+   "leanprover/lean4:v4.36.0"
+  ],
+  [
+   "regexvibe/lean-toolchain",
+   "leanprover/lean4:v4.36.0"
+  ]
+ ],
+ "url": "https://github.com/pandaman64/lean-regex",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "7857999c2bf1692520907afe0c41f70273ab5e81",
+   "end_date": "2024-12-24T13:05:50Z",
+   "end_index": 116,
+   "first_commit": "1323bac564a572b8e99372b4cfd296a2688bede2",
+   "n_commits": 117,
+   "n_new": 307,
+   "start_date": "2023-12-17T09:34:22Z"
+  },
+  {
+   "end_commit": "79dcc8b89fcac5402adcb0288562effec345f78f",
+   "end_date": "2025-04-20T14:12:14Z",
+   "end_index": 140,
+   "first_commit": "87bdf99373d695a858198a3dc662a9eef78ac78b",
+   "n_commits": 24,
+   "n_new": 343,
+   "start_date": "2024-12-25T11:02:37Z"
+  },
+  {
+   "end_commit": "54ba332b76f32bc7056db9a45d7bf71f60c46a9b",
+   "end_date": "2025-05-05T12:13:40Z",
+   "end_index": 144,
+   "first_commit": "1f6b73957c2db7ef2772e83712ca23485d8b6cd6",
+   "n_commits": 4,
+   "n_new": 323,
+   "start_date": "2025-04-24T14:10:45Z"
+  },
+  {
+   "end_commit": "e2e33d6acda69268ac1b9753db484797384348b9",
+   "end_date": "2025-12-06T06:30:12Z",
+   "end_index": 192,
+   "first_commit": "bf4d096f0a947bc6ab3f8c9f0437106dc41405d5",
+   "n_commits": 48,
+   "n_new": 396,
+   "start_date": "2025-05-05T13:48:00Z"
+  },
+  {
+   "end_commit": "47dfe20d627de64b51e1a248328888352afa9a2b",
+   "end_date": "2026-03-10T10:55:31Z",
+   "end_index": 205,
+   "first_commit": "e499c52213a525a865d87adcf8941b3fac2c72c4",
+   "n_commits": 13,
+   "n_new": 352,
+   "start_date": "2025-12-06T11:41:51Z"
+  },
+  {
+   "end_commit": "94d147ce899f598322aa339d1bf4099487801901",
+   "end_date": "2026-12-16T12:48:09Z",
+   "end_index": 223,
+   "first_commit": "48fc31d54103162a26e4ee0dc8664e8f856bd6b4",
+   "n_commits": 18,
+   "n_new": 307,
+   "start_date": "2026-03-15T04:23:13Z"
+  }
+ ]
+}

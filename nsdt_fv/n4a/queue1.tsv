@@ -1,0 +1,14 @@
+# name	url	subdir	commit (HEAD at scan)	module for the extraction try (pick_module.py)
+cedar-spec	https://github.com/cedar-policy/cedar-spec	cedar-lean	031ba9512ee863f709a3497b19133da7186c64ab	Cedar.Thm.Ext.IPAddr.Lemmas
+lean-regex	https://github.com/pandaman64/lean-regex	regex	94d147ce899f598322aa339d1bf4099487801901	Regex.NFA.Compile.ProofData.Basic
+lean4lean	https://github.com/digama0/lean4lean	.	d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436	Lean4Lean.Experimental.Thierry2
+cslib	https://github.com/leanprover/cslib	.	0cffa368b032376ae1d55c6b5b4e804c41ac1c4b	Cslib.Computability.Languages.OmegaLanguage
+Foundation	https://github.com/FormalizedFormalLogic/Foundation	.	f4a03bd8da536173a26c94313041a1a438f6bc71	Foundation.FirstOrder.Arithmetic.Exponential.Bit
+aeneas	https://github.com/AeneasVerif/aeneas	backends/lean	b8ec57b5a8512e6d1a9dead60da7dca591be77ab	Aeneas.Tactic.Conv.Bvify.Bvify
+LNSym	https://github.com/leanprover/LNSym	.	9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e	Arm.State
+SampCert	https://github.com/leanprover/SampCert	.	170f03ac24af288719adb0eb2727516e53ddd61c	SampCert.Samplers.BernoulliNegativeExponential.Properties
+z-lean	https://github.com/z-tech/z-lean	.	534328c84f8f71588cfc640dfb897747f661a3d2	IOPKnowledge.Query
+con-nf	https://github.com/leanprover-community/con-nf	.	73f4033c7db83bce99c327606ad1ed9e947cd7f9	ConNF.FOA.BaseApprox
+PhysLean	https://github.com/leanprover-community/physlib	.	2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429	Physlib.SpaceAndTime.Space.Module
+FLT	https://github.com/ImperialCollegeLondon/FLT	.	86225c8a025d5407116db2fa120845c56600b885	FLT.Data.Hurwitz
+carleson	https://github.com/fpvandoorn/carleson	.	88504dcdf4e449265e78c5ba303f6ce6b2977faa	Carleson.ToMathlib.RealInterpolation.Misc

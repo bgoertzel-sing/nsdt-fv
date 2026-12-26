@@ -1,0 +1,70 @@
+{
+ "area": "zkVM constraints",
+ "entries": 11083,
+ "first_date": "2026-02-04T10:17:09Z",
+ "head": "7523c23a3148100a0f201b33385c0f8e01b2c858",
+ "head_date": "2026-07-15T03:35:37Z",
+ "keys_ever": 11083,
+ "live_at_head": 10571,
+ "live_testlike": 0,
+ "max_per_commit": [
+  8821,
+  "15374bfc"
+ ],
+ "n_commits": 10,
+ "n_keys": 11083,
+ "n_windows_ge300": 3,
+ "name": "openvm-fv",
+ "post_qwen3_live": 10571,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 7.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "VmExtensions/lean-toolchain",
+   "leanprover/lean4:v4.26.0"
+  ],
+  [
+   "ci/comparator/lean-toolchain",
+   "leanprover/lean4:v4.26.0"
+  ],
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.26.0"
+  ]
+ ],
+ "url": "https://github.com/openvm-org/openvm-fv",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "d8d9a9298c23f30d5267fd12facf8a7cc431fe7f",
+   "end_date": "2026-02-04T10:17:09Z",
+   "end_index": 0,
+   "first_commit": "d8d9a9298c23f30d5267fd12facf8a7cc431fe7f",
+   "n_commits": 1,
+   "n_new": 1941,
+   "start_date": "2026-02-04T10:17:09Z"
+  },
+  {
+   "end_commit": "15374bfcb2b0d816828e61f6f129fc36d3571e54",
+   "end_date": "2026-07-10T15:27:56Z",
+   "end_index": 7,
+   "first_commit": "cf13db2c514a7e160b469ff06f9bcb80fc2e89fd",
+   "n_commits": 7,
+   "n_new": 8821,
+   "start_date": "2026-02-04T22:34:42Z"
+  },
+  {
+   "end_commit": "7523c23a3148100a0f201b33385c0f8e01b2c858",
+   "end_date": "2026-07-15T03:35:37Z",
+   "end_index": 9,
+   "first_commit": "0d3fa664569ba5beaba4d21c64230d8b52bb57b7",
+   "n_commits": 2,
+   "n_new": 321,
+   "start_date": "2026-07-15T03:31:08Z"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "area": "pure math: sphere packing",
+ "entries": 2486,
+ "first_date": "2024-02-28T08:44:27Z",
+ "head": "a7edea16ba530904519f8e143111e626703dae4a",
+ "head_date": "2026-12-21T14:42:01Z",
+ "keys_ever": 2477,
+ "live_at_head": 908,
+ "live_testlike": 12,
+ "max_per_commit": [
+  221,
+  "b4b7e155"
+ ],
+ "n_commits": 574,
+ "n_keys": 2477,
+ "n_windows_ge300": 5,
+ "name": "Sphere-Packing-Lean",
+ "post_qwen3_live": 768,
+ "post_qwen3_share": 0.846,
+ "scan_seconds": 3.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.37.0"
+  ]
+ ],
+ "url": "https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "b4b7e155f5118604c6e9c9cc7a7f867b49cbeb3a",
+   "end_date": "2025-01-23T15:26:40Z",
+   "end_index": 214,
+   "first_commit": "c06bd4964c3d0c7aeb2bc8371b7353b0d9432ab1",
+   "n_commits": 215,
+   "n_new": 503,
+   "start_date": "2024-02-28T08:44:27Z"
+  },
+  {
+   "end_commit": "900b2bd0b64e92356c669bf55230aa8b5ef18d5d",
+   "end_date": "2025-06-02T08:42:37Z",
+   "end_index": 284,
+   "first_commit": "1563095a85227d53c5457eddf31779a336199747",
+   "n_commits": 70,
+   "n_new": 302,
+   "start_date": "2025-01-23T15:38:05Z"
+  },
+  {
+   "end_commit": "f69b1858c92eaae38acddbd0c2c558e3a81d759f",
+   "end_date": "2025-07-20T18:27:41Z",
+   "end_index": 344,
+   "first_commit": "8b06aed7c2c2711fdda6c6b1dc253342b3795566",
+   "n_commits": 60,
+   "n_new": 323,
+   "start_date": "2025-06-02T08:51:15Z"
+  },
+  {
+   "end_commit": "340de74de307c375da78c6cfdb8f796aa1b15f5b",
+   "end_date": "2026-01-05T20:05:54Z",
+   "end_index": 425,
+   "first_commit": "b56bcc69f342135544f53a1bbfcfd405d037e96e",
+   "n_commits": 81,
+   "n_new": 330,
+   "start_date": "2025-07-22T00:24:34Z"
+  },
+  {
+   "end_commit": "a7edea16ba530904519f8e143111e626703dae4a",
+   "end_date": "2026-12-21T14:42:01Z",
+   "end_index": 573,
+   "first_commit": "4d360b40301097777e751942562b28239985e4ec",
+   "n_commits": 148,
+   "n_new": 432,
+   "start_date": "2026-01-06T13:37:43Z"
+  }
+ ]
+}

@@ -1,0 +1,738 @@
+[
+ {
+  "repo": "capless-lean",
+  "role": "development",
+  "note": "",
+  "category": "Type systems",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.21.0",
+  "mathlib": true,
+  "benchmark_tasks": 60,
+  "pinned_commit": "93ed9e194b",
+  "first_date": "2024-05-26",
+  "pinned_date": "2025-06-27",
+  "commits_to_pinned": 99,
+  "live_at_pinned": 443,
+  "est_window_obligations": 531,
+  "w2_new": [
+   265,
+   266
+  ],
+  "w2_wake_test": [
+   [
+    183,
+    46
+   ],
+   [
+    180,
+    45
+   ]
+  ],
+  "forward_commits": 1,
+  "forward_new": 0
+ },
+ {
+  "repo": "clean",
+  "role": "development",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.24.0",
+  "mathlib": true,
+  "benchmark_tasks": 59,
+  "pinned_commit": "a134f91ff4",
+  "first_date": "2024-07-30",
+  "pinned_date": "2025-11-17",
+  "commits_to_pinned": 215,
+  "live_at_pinned": 651,
+  "est_window_obligations": 858,
+  "w2_new": [
+   428,
+   430
+  ],
+  "w2_wake_test": [
+   [
+    318,
+    79
+   ],
+   [
+    314,
+    79
+   ]
+  ],
+  "forward_commits": 113,
+  "forward_new": 3922
+ },
+ {
+  "repo": "iris-lean",
+  "role": "development",
+  "note": "",
+  "category": "Framework",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.26.0",
+  "mathlib": false,
+  "benchmark_tasks": 24,
+  "pinned_commit": "36d042d249",
+  "first_date": "2022-03-12",
+  "pinned_date": "2025-10-15",
+  "commits_to_pinned": 170,
+  "live_at_pinned": 1060,
+  "est_window_obligations": 1061,
+  "w2_new": [
+   538,
+   523
+  ],
+  "w2_wake_test": [
+   [
+    427,
+    107
+   ],
+   [
+    403,
+    101
+   ]
+  ],
+  "forward_commits": 386,
+  "forward_new": 5170
+ },
+ {
+  "repo": "lean-formal-reasoning-program",
+  "role": "development",
+  "note": "",
+  "category": "Semantics",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.9.0-rc2",
+  "mathlib": true,
+  "benchmark_tasks": 20,
+  "pinned_commit": "d00c7ea879",
+  "first_date": "2024-06-17",
+  "pinned_date": "2025-07-25",
+  "commits_to_pinned": 77,
+  "live_at_pinned": 325,
+  "est_window_obligations": 325,
+  "w2_new": [
+   158,
+   167
+  ],
+  "w2_wake_test": [
+   [
+    118,
+    29
+   ],
+   [
+    128,
+    32
+   ]
+  ],
+  "forward_commits": 1,
+  "forward_new": 0
+ },
+ {
+  "repo": "ArkLib",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.22.0",
+  "mathlib": true,
+  "benchmark_tasks": 60,
+  "pinned_commit": "779e3ec12d",
+  "first_date": "2024-05-31",
+  "pinned_date": "2026-01-23",
+  "commits_to_pinned": 426,
+  "live_at_pinned": 2511,
+  "est_window_obligations": 2846,
+  "w2_new": [
+   1306,
+   1540
+  ],
+  "w2_wake_test": [
+   [
+    1017,
+    254
+   ],
+   [
+    1197,
+    299
+   ]
+  ],
+  "forward_commits": 943,
+  "forward_new": 12603
+ },
+ {
+  "repo": "CvxLean",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.8.0-rc1",
+  "mathlib": true,
+  "benchmark_tasks": 9,
+  "pinned_commit": "c62c2f292c",
+  "first_date": "2022-10-14",
+  "pinned_date": "2024-05-20",
+  "commits_to_pinned": 32,
+  "live_at_pinned": 150,
+  "est_window_obligations": 191,
+  "w2_new": [
+   109,
+   82
+  ],
+  "w2_wake_test": [
+   [
+    82,
+    20
+   ],
+   [
+    62,
+    16
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ },
+ {
+  "repo": "formal-snarks-project",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.10.0-rc2",
+  "mathlib": true,
+  "benchmark_tasks": 2,
+  "pinned_commit": "dcfc78d456",
+  "first_date": "2020-11-19",
+  "pinned_date": "2024-07-14",
+  "commits_to_pinned": 229,
+  "live_at_pinned": 50,
+  "est_window_obligations": 96,
+  "w2_new": [
+   46,
+   50
+  ],
+  "w2_wake_test": [
+   [
+    37,
+    9
+   ],
+   [
+    38,
+    10
+   ]
+  ],
+  "forward_commits": 35,
+  "forward_new": 90
+ },
+ {
+  "repo": "FVIntmax",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.14.0-rc2",
+  "mathlib": true,
+  "benchmark_tasks": 21,
+  "pinned_commit": "d7c4cbc5ec",
+  "first_date": "2024-08-26",
+  "pinned_date": "2025-05-30",
+  "commits_to_pinned": 27,
+  "live_at_pinned": 274,
+  "est_window_obligations": 311,
+  "w2_new": [
+   279,
+   32
+  ],
+  "w2_wake_test": [
+   [
+    209,
+    52
+   ],
+   [
+    22,
+    6
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ },
+ {
+  "repo": "IntroEffects",
+  "role": "held-out",
+  "note": "",
+  "category": "Semantics",
+  "license": "Written-Consent",
+  "toolchain_at_pinned": "leanprover/lean4:v4.26.0",
+  "mathlib": false,
+  "benchmark_tasks": 3,
+  "pinned_commit": "62aea95b39",
+  "first_date": "2025-07-21",
+  "pinned_date": "2025-07-31",
+  "commits_to_pinned": 16,
+  "live_at_pinned": 19,
+  "est_window_obligations": 25,
+  "w2_new": [
+   15,
+   10
+  ],
+  "w2_wake_test": [
+   [
+    11,
+    3
+   ],
+   [
+    6,
+    1
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ },
+ {
+  "repo": "juvix-lean",
+  "role": "held-out",
+  "note": "",
+  "category": "Semantics",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.19.0-rc2",
+  "mathlib": true,
+  "benchmark_tasks": 20,
+  "pinned_commit": "f202e04219",
+  "first_date": "2024-12-12",
+  "pinned_date": "2025-07-22",
+  "commits_to_pinned": 12,
+  "live_at_pinned": 172,
+  "est_window_obligations": 177,
+  "w2_new": [
+   76,
+   101
+  ],
+  "w2_wake_test": [
+   [
+    48,
+    12
+   ],
+   [
+    77,
+    19
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ },
+ {
+  "repo": "lean-hoare",
+  "role": "held-out",
+  "note": "",
+  "category": "Semantics",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.22.0-rc2",
+  "mathlib": false,
+  "benchmark_tasks": 4,
+  "pinned_commit": "46f12825c6",
+  "first_date": "2024-10-24",
+  "pinned_date": "2025-07-23",
+  "commits_to_pinned": 23,
+  "live_at_pinned": 36,
+  "est_window_obligations": 36,
+  "w2_new": [
+   12,
+   24
+  ],
+  "w2_wake_test": [
+   [
+    6,
+    2
+   ],
+   [
+    19,
+    5
+   ]
+  ],
+  "forward_commits": 1,
+  "forward_new": 0
+ },
+ {
+  "repo": "lean-mlir",
+  "role": "held-out",
+  "note": "5.1 shortlist, dropped at C0/N2 (build)",
+  "category": "Compiler",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:nightly-2025-11-30",
+  "mathlib": true,
+  "benchmark_tasks": 59,
+  "pinned_commit": "72aca6a669",
+  "first_date": "2023-02-17",
+  "pinned_date": "2025-12-01",
+  "commits_to_pinned": 1849,
+  "live_at_pinned": 21143,
+  "est_window_obligations": 24555,
+  "w2_new": [
+   12629,
+   11926
+  ],
+  "w2_wake_test": [
+   [
+    10080,
+    2520
+   ],
+   [
+    9510,
+    2378
+   ]
+  ],
+  "forward_commits": 87,
+  "forward_new": 127
+ },
+ {
+  "repo": "LeanExprEvaluator",
+  "role": "held-out",
+  "note": "",
+  "category": "Semantics",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.24.0",
+  "mathlib": false,
+  "benchmark_tasks": 6,
+  "pinned_commit": "0aff7447df",
+  "first_date": "2025-10-22",
+  "pinned_date": "2025-10-25",
+  "commits_to_pinned": 28,
+  "live_at_pinned": 24,
+  "est_window_obligations": 29,
+  "w2_new": [
+   15,
+   14
+  ],
+  "w2_wake_test": [
+   [
+    7,
+    2
+   ],
+   [
+    9,
+    2
+   ]
+  ],
+  "forward_commits": 2,
+  "forward_new": 0
+ },
+ {
+  "repo": "Lentil",
+  "role": "held-out",
+  "note": "",
+  "category": "Framework",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.20.0",
+  "mathlib": false,
+  "benchmark_tasks": 1,
+  "pinned_commit": "dbdd02c5f9",
+  "first_date": "2024-05-06",
+  "pinned_date": "2025-07-03",
+  "commits_to_pinned": 40,
+  "live_at_pinned": 88,
+  "est_window_obligations": 107,
+  "w2_new": [
+   54,
+   53
+  ],
+  "w2_wake_test": [
+   [
+    42,
+    11
+   ],
+   [
+    42,
+    10
+   ]
+  ],
+  "forward_commits": 126,
+  "forward_new": 358
+ },
+ {
+  "repo": "LeroyCompilerVerificationCourse",
+  "role": "held-out",
+  "note": "",
+  "category": "Compiler",
+  "license": "LGPL-2.1",
+  "toolchain_at_pinned": "leanprover/lean4:v4.23.0-rc2",
+  "mathlib": false,
+  "benchmark_tasks": 19,
+  "pinned_commit": "a2730e7f92",
+  "first_date": "2025-03-25",
+  "pinned_date": "2025-09-22",
+  "commits_to_pinned": 76,
+  "live_at_pinned": 114,
+  "est_window_obligations": 194,
+  "w2_new": [
+   96,
+   98
+  ],
+  "w2_wake_test": [
+   [
+    66,
+    16
+   ],
+   [
+    67,
+    17
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ },
+ {
+  "repo": "loom",
+  "role": "held-out",
+  "note": "",
+  "category": "Framework",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.23.0",
+  "mathlib": true,
+  "benchmark_tasks": 24,
+  "pinned_commit": "e0f37f6caf",
+  "first_date": "2025-02-12",
+  "pinned_date": "2025-11-17",
+  "commits_to_pinned": 184,
+  "live_at_pinned": 252,
+  "est_window_obligations": 304,
+  "w2_new": [
+   152,
+   152
+  ],
+  "w2_wake_test": [
+   [
+    116,
+    29
+   ],
+   [
+    106,
+    27
+   ]
+  ],
+  "forward_commits": 11,
+  "forward_new": 0
+ },
+ {
+  "repo": "pcf-lean",
+  "role": "held-out",
+  "note": "",
+  "category": "Semantics",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.8.0",
+  "mathlib": true,
+  "benchmark_tasks": 7,
+  "pinned_commit": "3d133f2f5c",
+  "first_date": "2024-06-07",
+  "pinned_date": "2024-06-14",
+  "commits_to_pinned": 15,
+  "live_at_pinned": 43,
+  "est_window_obligations": 56,
+  "w2_new": [
+   25,
+   31
+  ],
+  "w2_wake_test": [
+   [
+    18,
+    5
+   ],
+   [
+    21,
+    5
+   ]
+  ],
+  "forward_commits": 1,
+  "forward_new": 0
+ },
+ {
+  "repo": "splean",
+  "role": "held-out",
+  "note": "",
+  "category": "Framework",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.11.0",
+  "mathlib": true,
+  "benchmark_tasks": 24,
+  "pinned_commit": "c5530d40af",
+  "first_date": "2024-06-18",
+  "pinned_date": "2024-12-12",
+  "commits_to_pinned": 237,
+  "live_at_pinned": 537,
+  "est_window_obligations": 662,
+  "w2_new": [
+   332,
+   330
+  ],
+  "w2_wake_test": [
+   [
+    260,
+    65
+   ],
+   [
+    245,
+    61
+   ]
+  ],
+  "forward_commits": 1,
+  "forward_new": 0
+ },
+ {
+  "repo": "TTBFL",
+  "role": "held-out",
+  "note": "",
+  "category": "Type systems",
+  "license": "zlib",
+  "toolchain_at_pinned": "leanprover/lean4:v4.13.0",
+  "mathlib": true,
+  "benchmark_tasks": 22,
+  "pinned_commit": "4196a4d3a5",
+  "first_date": "2024-03-15",
+  "pinned_date": "2025-04-28",
+  "commits_to_pinned": 144,
+  "live_at_pinned": 232,
+  "est_window_obligations": 240,
+  "w2_new": [
+   122,
+   118
+  ],
+  "w2_wake_test": [
+   [
+    90,
+    22
+   ],
+   [
+    85,
+    21
+   ]
+  ],
+  "forward_commits": 9,
+  "forward_new": 6
+ },
+ {
+  "repo": "VCV-io",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.24.0-rc1",
+  "mathlib": true,
+  "benchmark_tasks": 24,
+  "pinned_commit": "409d778d6a",
+  "first_date": "2024-03-11",
+  "pinned_date": "2025-09-23",
+  "commits_to_pinned": 100,
+  "live_at_pinned": 874,
+  "est_window_obligations": 1025,
+  "w2_new": [
+   513,
+   512
+  ],
+  "w2_wake_test": [
+   [
+    398,
+    100
+   ],
+   [
+    402,
+    101
+   ]
+  ],
+  "forward_commits": 790,
+  "forward_new": 17873
+ },
+ {
+  "repo": "veil",
+  "role": "held-out",
+  "note": "",
+  "category": "Framework",
+  "license": "Apache-2.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.24.0",
+  "mathlib": true,
+  "benchmark_tasks": 6,
+  "pinned_commit": "4a17cf1603",
+  "first_date": "2024-02-01",
+  "pinned_date": "2025-10-22",
+  "commits_to_pinned": 556,
+  "live_at_pinned": 57,
+  "est_window_obligations": 81,
+  "w2_new": [
+   41,
+   40
+  ],
+  "w2_wake_test": [
+   [
+    32,
+    8
+   ],
+   [
+    28,
+    7
+   ]
+  ],
+  "forward_commits": 115,
+  "forward_new": 555
+ },
+ {
+  "repo": "verified-compiler",
+  "role": "held-out",
+  "note": "",
+  "category": "Compiler",
+  "license": "MIT",
+  "toolchain_at_pinned": "leanprover/lean4:v4.18.0",
+  "mathlib": false,
+  "benchmark_tasks": 6,
+  "pinned_commit": "4c79694f5b",
+  "first_date": "2025-01-18",
+  "pinned_date": "2025-04-23",
+  "commits_to_pinned": 6,
+  "live_at_pinned": 27,
+  "est_window_obligations": 27,
+  "w2_new": [
+   27,
+   0
+  ],
+  "w2_wake_test": [
+   [
+    17,
+    4
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "forward_commits": 2,
+  "forward_new": 0
+ },
+ {
+  "repo": "wadray_verification",
+  "role": "held-out",
+  "note": "",
+  "category": "Applied verif.",
+  "license": "GPL-3.0",
+  "toolchain_at_pinned": "leanprover/lean4:v4.9.0-rc2",
+  "mathlib": true,
+  "benchmark_tasks": 20,
+  "pinned_commit": "2e0d2e5d23",
+  "first_date": "2023-12-22",
+  "pinned_date": "2024-06-21",
+  "commits_to_pinned": 85,
+  "live_at_pinned": 106,
+  "est_window_obligations": 107,
+  "w2_new": [
+   58,
+   49
+  ],
+  "w2_wake_test": [
+   [
+    38,
+    9
+   ],
+   [
+    32,
+    8
+   ]
+  ],
+  "forward_commits": 0,
+  "forward_new": 0
+ }
+]

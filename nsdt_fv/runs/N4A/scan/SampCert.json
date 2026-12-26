@@ -1,0 +1,44 @@
+{
+ "area": "verified differential-privacy samplers",
+ "entries": 1597,
+ "first_date": "2024-01-27T20:52:34Z",
+ "head": "170f03ac24af288719adb0eb2727516e53ddd61c",
+ "head_date": "2026-12-20T17:16:36Z",
+ "keys_ever": 1572,
+ "live_at_head": 561,
+ "live_testlike": 0,
+ "max_per_commit": [
+  158,
+  "4bfdd8c9"
+ ],
+ "n_commits": 261,
+ "n_keys": 1572,
+ "n_windows_ge300": 1,
+ "name": "SampCert",
+ "post_qwen3_live": 222,
+ "post_qwen3_share": 0.396,
+ "scan_seconds": 1.0,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.37.1"
+  ]
+ ],
+ "url": "https://github.com/leanprover/SampCert",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "170f03ac24af288719adb0eb2727516e53ddd61c",
+   "end_date": "2026-12-20T17:16:36Z",
+   "end_index": 260,
+   "first_commit": "67fe91af32108db2e0727c9b382dd69623b21e9d",
+   "n_commits": 261,
+   "n_new": 561,
+   "start_date": "2024-01-27T20:52:34Z"
+  }
+ ]
+}

@@ -1,0 +1,1520 @@
+{
+ "area": "smart contracts",
+ "entries": 113627,
+ "first_date": "2024-09-24T08:01:39Z",
+ "head": "3771ad108f4f272e378066c6079f0047f90f23c6",
+ "head_date": "2026-12-25T02:41:22Z",
+ "keys_ever": 112160,
+ "live_at_head": 33016,
+ "live_testlike": 0,
+ "max_per_commit": [
+  12992,
+  "9b045b8e"
+ ],
+ "n_commits": 3783,
+ "n_keys": 112160,
+ "n_windows_ge300": 165,
+ "name": "blanc",
+ "post_qwen3_live": 33016,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 84.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.37.1"
+  ]
+ ],
+ "url": "https://github.com/skbaek/blanc",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 4,
+ "windows_ge300": [
+  {
+   "end_commit": "6aaf6d8cd26722fc71ea4876db99490d9992ab6e",
+   "end_date": "2024-09-24T08:30:24Z",
+   "end_index": 1,
+   "first_commit": "1bad3013f1cd1759489b6eccbf1b335c89642d62",
+   "n_commits": 2,
+   "n_new": 505,
+   "start_date": "2024-09-24T08:01:39Z"
+  },
+  {
+   "end_commit": "ca1fadb2b24e76d7cce77bafd5074ee89d1e8188",
+   "end_date": "2025-10-25T20:17:23Z",
+   "end_index": 99,
+   "first_commit": "fe8ec25cbe2af3572c88544df35b741ed519a4a0",
+   "n_commits": 98,
+   "n_new": 376,
+   "start_date": "2024-09-25T18:13:05Z"
+  },
+  {
+   "end_commit": "5360d2c53f0aa8dce5fb2451cbda6e0509de6b22",
+   "end_date": "2026-03-27T04:05:31Z",
+   "end_index": 105,
+   "first_commit": "eb179d73bb5bb8c87b94d5d2e59ea3a9114d603e",
+   "n_commits": 6,
+   "n_new": 313,
+   "start_date": "2025-11-02T23:19:27Z"
+  },
+  {
+   "end_commit": "fe2d2d85a5300e0297a523f45b1fb9ce45d9b3dc",
+   "end_date": "2026-07-02T12:18:12Z",
+   "end_index": 226,
+   "first_commit": "be9137cc93424f045c14f2ef3d92cdf70e13f3b2",
+   "n_commits": 121,
+   "n_new": 304,
+   "start_date": "2026-03-31T16:21:19Z"
+  },
+  {
+   "end_commit": "b46f13f85287a1ff7ce94ac2e0537631a7ad8d8e",
+   "end_date": "2026-07-08T14:56:45Z",
+   "end_index": 284,
+   "first_commit": "2d3daf7de44c16f30e5e34a734b481ca0738b048",
+   "n_commits": 58,
+   "n_new": 308,
+   "start_date": "2026-07-02T12:29:12Z"
+  },
+  {
+   "end_commit": "218c264513bd6aab229f9ea70738ade1640cf97b",
+   "end_date": "2026-07-13T18:38:01Z",
+   "end_index": 351,
+   "first_commit": "a82972d4f0d6bbf8d5b7dfd303f12d997c9bd536",
+   "n_commits": 67,
+   "n_new": 301,
+   "start_date": "2026-07-08T15:14:05Z"
+  },
+  {
+   "end_commit": "cb890c3426abf748e115a2f03b4197b0cd6def09",
+   "end_date": "2026-07-29T18:08:23Z",
+   "end_index": 421,
+   "first_commit": "5a5451ed78804579c59c70eb0ecdd203f4c5baf7",
+   "n_commits": 70,
+   "n_new": 315,
+   "start_date": "2026-07-13T19:24:35Z"
+  },
+  {
+   "end_commit": "11c1e794ae40e2f2400769fdbe8c1ceab8f5d3fc",
+   "end_date": "2026-07-30T19:54:27Z",
+   "end_index": 430,
+   "first_commit": "766ffcedaad71b337be0377a8b0bb43cdb012387",
+   "n_commits": 9,
+   "n_new": 882,
+   "start_date": "2026-07-29T18:13:35Z"
+  },
+  {
+   "end_commit": "51d6f777514a1322f339615b4fa82b59d4ece48c",
+   "end_date": "2026-08-05T00:03:50Z",
+   "end_index": 515,
+   "first_commit": "ecad8192c3ca91a82112c4f365501c9767412081",
+   "n_commits": 85,
+   "n_new": 305,
+   "start_date": "2026-07-30T20:11:08Z"
+  },
+  {
+   "end_commit": "b4a1b4fa09f25c43e53ef78696f6a0f64d75cb48",
+   "end_date": "2026-08-06T12:13:23Z",
+   "end_index": 588,
+   "first_commit": "5bc607117db085be6edb6494144c614e1bc58a87",
+   "n_commits": 73,
+   "n_new": 303,
+   "start_date": "2026-08-05T00:09:31Z"
+  },
+  {
+   "end_commit": "89f62006d0983c839d457fdd9de91abe79ee0061",
+   "end_date": "2026-08-08T14:48:47Z",
+   "end_index": 613,
+   "first_commit": "d0a49d9f547bbfff4c619c71657cc6ee8bec81fe",
+   "n_commits": 25,
+   "n_new": 1214,
+   "start_date": "2026-08-06T12:29:23Z"
+  },
+  {
+   "end_commit": "769fd84d8af247a8546e45ac5206c5ded41fb52e",
+   "end_date": "2026-08-09T23:36:15Z",
+   "end_index": 635,
+   "first_commit": "bb41e673fefc087f0db488d93605c949d802dddc",
+   "n_commits": 22,
+   "n_new": 333,
+   "start_date": "2026-08-08T18:34:35Z"
+  },
+  {
+   "end_commit": "58e616dc98f014f449424c7ad9d83282faadff1f",
+   "end_date": "2026-08-10T06:42:14Z",
+   "end_index": 636,
+   "first_commit": "58e616dc98f014f449424c7ad9d83282faadff1f",
+   "n_commits": 1,
+   "n_new": 533,
+   "start_date": "2026-08-10T06:42:14Z"
+  },
+  {
+   "end_commit": "3c0ed75e7f6cb7128b1a6b4eca5e8d2e33bb0823",
+   "end_date": "2026-08-10T14:30:40Z",
+   "end_index": 642,
+   "first_commit": "5239d920ae9749384a66a49d00fbb429e30f8720",
+   "n_commits": 6,
+   "n_new": 324,
+   "start_date": "2026-08-10T07:13:45Z"
+  },
+  {
+   "end_commit": "973409142967a38337850321e737b3f1e857e800",
+   "end_date": "2026-08-10T23:05:34Z",
+   "end_index": 663,
+   "first_commit": "de5dbf799cb356365c5b24313b70dc196b0c4a30",
+   "n_commits": 21,
+   "n_new": 317,
+   "start_date": "2026-08-10T14:58:30Z"
+  },
+  {
+   "end_commit": "a7b3916d1990609b03d3ca42a2a6162a7488d521",
+   "end_date": "2026-08-11T07:58:47Z",
+   "end_index": 683,
+   "first_commit": "e9cb48a425e717a42a580116ce268113d4e7c732",
+   "n_commits": 20,
+   "n_new": 304,
+   "start_date": "2026-08-10T23:15:09Z"
+  },
+  {
+   "end_commit": "4a0b602e674f641921611f5e1902c821f54fb068",
+   "end_date": "2026-08-11T11:01:00Z",
+   "end_index": 688,
+   "first_commit": "eb89b09a995beae765c23ae9b0da32ed6160f287",
+   "n_commits": 5,
+   "n_new": 307,
+   "start_date": "2026-08-11T08:26:15Z"
+  },
+  {
+   "end_commit": "81993bfa72eb41ae6d9e2bf1e8a16ca1fa01b8fa",
+   "end_date": "2026-08-13T01:28:16Z",
+   "end_index": 713,
+   "first_commit": "7790ebcdfd5f049c614e3895f00caeab3c051c5a",
+   "n_commits": 25,
+   "n_new": 619,
+   "start_date": "2026-08-11T11:21:50Z"
+  },
+  {
+   "end_commit": "15fde0f94198368b634eccaebfc9b7f94585b9ac",
+   "end_date": "2026-08-14T01:11:56Z",
+   "end_index": 755,
+   "first_commit": "43dedf7fc04f8c66b62d402f2e8ffe7413460534",
+   "n_commits": 42,
+   "n_new": 301,
+   "start_date": "2026-08-13T01:38:19Z"
+  },
+  {
+   "end_commit": "08ef6e5ec4c42c4f827a31b2736798cee10f946d",
+   "end_date": "2026-08-15T09:14:55Z",
+   "end_index": 767,
+   "first_commit": "446583550cf819cfd1de50a7eb827072b1742f80",
+   "n_commits": 12,
+   "n_new": 356,
+   "start_date": "2026-08-14T01:14:43Z"
+  },
+  {
+   "end_commit": "b02f0a9990b96d8aa778876dd1a7d5357471aaa4",
+   "end_date": "2026-08-16T08:56:07Z",
+   "end_index": 786,
+   "first_commit": "512dfaedc1ccc8a4af25e8545d2d2d726efd8816",
+   "n_commits": 19,
+   "n_new": 301,
+   "start_date": "2026-08-15T10:10:12Z"
+  },
+  {
+   "end_commit": "96367704d0ca4c79dc0d2e21b0346396cf608269",
+   "end_date": "2026-08-17T20:56:22Z",
+   "end_index": 847,
+   "first_commit": "021ec40d269f469f3561482919377e6c0ded1ef0",
+   "n_commits": 61,
+   "n_new": 316,
+   "start_date": "2026-08-16T09:00:57Z"
+  },
+  {
+   "end_commit": "6a2eb10568b3a0443b6097ab73e3f7370057d6fb",
+   "end_date": "2026-08-18T11:18:22Z",
+   "end_index": 875,
+   "first_commit": "454ecd57ea36906d7e585e0eec5547b34da4ec4f",
+   "n_commits": 28,
+   "n_new": 339,
+   "start_date": "2026-08-17T21:58:49Z"
+  },
+  {
+   "end_commit": "57dd9d82e95c78ecacf21b60425e56be6fcd0776",
+   "end_date": "2026-08-18T21:15:12Z",
+   "end_index": 886,
+   "first_commit": "6c9d86d1178fae247d0697f471d33affd92ebfe2",
+   "n_commits": 11,
+   "n_new": 435,
+   "start_date": "2026-08-18T12:26:12Z"
+  },
+  {
+   "end_commit": "b500de0b25072ed3be191d97360fe53a6e091586",
+   "end_date": "2026-08-19T04:00:20Z",
+   "end_index": 898,
+   "first_commit": "c63c6e9a1d0b2198f8bf56a9d85f69edef1baffc",
+   "n_commits": 12,
+   "n_new": 300,
+   "start_date": "2026-08-18T22:16:01Z"
+  },
+  {
+   "end_commit": "da6602307247d36abaea87cbb41c2f21dca825db",
+   "end_date": "2026-08-23T08:45:34Z",
+   "end_index": 960,
+   "first_commit": "da802fcf7cb8f5d28ac94cd8c7ae06037ab5a81a",
+   "n_commits": 62,
+   "n_new": 467,
+   "start_date": "2026-08-19T04:02:26Z"
+  },
+  {
+   "end_commit": "81285d4d172fdc967569ecdf0cc4d88a20d37608",
+   "end_date": "2026-08-26T19:38:09Z",
+   "end_index": 1080,
+   "first_commit": "2ef6e88d88fb10ddce27882bd5fb60a7041a7915",
+   "n_commits": 120,
+   "n_new": 302,
+   "start_date": "2026-08-23T08:57:58Z"
+  },
+  {
+   "end_commit": "79742006bd8a82edc53cc14f0fbfa15c7d27fd45",
+   "end_date": "2026-08-28T03:22:54Z",
+   "end_index": 1094,
+   "first_commit": "bb82d9268c81bee25c2891a9ca51126692874871",
+   "n_commits": 14,
+   "n_new": 511,
+   "start_date": "2026-08-26T20:37:49Z"
+  },
+  {
+   "end_commit": "226bfad05b8bdd4623b600ca36fb527f003d85dc",
+   "end_date": "2026-08-30T00:28:35Z",
+   "end_index": 1117,
+   "first_commit": "4c05f5f602e87845053db7b596331497b06f00ae",
+   "n_commits": 23,
+   "n_new": 955,
+   "start_date": "2026-08-28T07:12:53Z"
+  },
+  {
+   "end_commit": "04e8ff76678ac169d8db53a156b9cd504d6687b6",
+   "end_date": "2026-08-30T09:55:18Z",
+   "end_index": 1134,
+   "first_commit": "875c567f398046ea19d286892e8bc0ff803edbe7",
+   "n_commits": 17,
+   "n_new": 333,
+   "start_date": "2026-08-30T02:19:42Z"
+  },
+  {
+   "end_commit": "76c9863dcc28b002b55ab6456d76a1cab1a8e9e0",
+   "end_date": "2026-08-31T01:53:34Z",
+   "end_index": 1157,
+   "first_commit": "a6943b2d541f4435a5a014688fbfa7e31f95feed",
+   "n_commits": 23,
+   "n_new": 1117,
+   "start_date": "2026-08-30T11:05:08Z"
+  },
+  {
+   "end_commit": "97d31b4ff1f82611b607a6597126f2ad78d521a7",
+   "end_date": "2026-09-01T12:48:03Z",
+   "end_index": 1167,
+   "first_commit": "18ca2b4310688465300378067b3a76f9bfadf4a5",
+   "n_commits": 10,
+   "n_new": 357,
+   "start_date": "2026-08-31T02:33:24Z"
+  },
+  {
+   "end_commit": "86636a440ad357c3c330de34d3b88e2d85874bdc",
+   "end_date": "2026-09-02T19:32:15Z",
+   "end_index": 1182,
+   "first_commit": "f5cb2e1602a1371db0191752364b84bfa047ab12",
+   "n_commits": 15,
+   "n_new": 500,
+   "start_date": "2026-09-01T12:53:53Z"
+  },
+  {
+   "end_commit": "f513b0120edd3a7cc2855cffca85acb2e42dacaf",
+   "end_date": "2026-09-07T16:37:09Z",
+   "end_index": 1202,
+   "first_commit": "af12f0889352ea0273480033634457caff20593b",
+   "n_commits": 20,
+   "n_new": 382,
+   "start_date": "2026-09-02T19:32:52Z"
+  },
+  {
+   "end_commit": "a599f2c6996d8febdf79fe77b6fd9f0973e7ff0c",
+   "end_date": "2026-09-08T17:42:10Z",
+   "end_index": 1237,
+   "first_commit": "dbb6a7be7cef3f25e3d49db6c49b39c92c0ad18e",
+   "n_commits": 35,
+   "n_new": 346,
+   "start_date": "2026-09-07T16:44:34Z"
+  },
+  {
+   "end_commit": "16c50ae13caec2fdf9f45d548031980c3df31893",
+   "end_date": "2026-09-13T13:55:46Z",
+   "end_index": 1294,
+   "first_commit": "3d3f5347b643ad2c75707f573ba4b835e3356dcf",
+   "n_commits": 57,
+   "n_new": 382,
+   "start_date": "2026-09-08T18:33:58Z"
+  },
+  {
+   "end_commit": "b5b797fbe9f1cfafa96836c98a7b2b22e994fb76",
+   "end_date": "2026-09-13T13:55:46Z",
+   "end_index": 1299,
+   "first_commit": "316cfdaa8b46287edbfbdd6e6cf9130988f6c365",
+   "n_commits": 5,
+   "n_new": 310,
+   "start_date": "2026-09-13T13:55:46Z"
+  },
+  {
+   "end_commit": "c8cfe01ccedfcb6d1541103601f65ea86a6413f6",
+   "end_date": "2026-09-18T06:07:34Z",
+   "end_index": 1310,
+   "first_commit": "14d95721b393c641328c52b84206c2c2301eaa9b",
+   "n_commits": 11,
+   "n_new": 1883,
+   "start_date": "2026-09-13T13:55:46Z"
+  },
+  {
+   "end_commit": "db06ab21fd13dc32b561eb4b5d60022a4fc0b76e",
+   "end_date": "2026-09-18T15:25:04Z",
+   "end_index": 1314,
+   "first_commit": "366f2891fe2ed0cb77f5125e3e49044c84e439ae",
+   "n_commits": 4,
+   "n_new": 332,
+   "start_date": "2026-09-18T11:48:11Z"
+  },
+  {
+   "end_commit": "4a07c55e607ee1f4a2d6320f20411400c9063346",
+   "end_date": "2026-09-19T13:17:05Z",
+   "end_index": 1321,
+   "first_commit": "09f090501883a80ba1f92bfde820ee423c8e6859",
+   "n_commits": 7,
+   "n_new": 412,
+   "start_date": "2026-09-18T15:49:47Z"
+  },
+  {
+   "end_commit": "6b8fd116d043402750c839d5837434c13ff62bd7",
+   "end_date": "2026-09-21T06:08:37Z",
+   "end_index": 1322,
+   "first_commit": "6b8fd116d043402750c839d5837434c13ff62bd7",
+   "n_commits": 1,
+   "n_new": 889,
+   "start_date": "2026-09-21T06:08:37Z"
+  },
+  {
+   "end_commit": "464854ed9ef2f7f2fa041bd03cfd894454f09300",
+   "end_date": "2026-09-22T05:02:51Z",
+   "end_index": 1375,
+   "first_commit": "695f34548f5eadd05c20743e0a38892c297abb98",
+   "n_commits": 53,
+   "n_new": 308,
+   "start_date": "2026-09-21T06:44:41Z"
+  },
+  {
+   "end_commit": "f4d79c900119249acf0851562bbc1e5777d0c39a",
+   "end_date": "2026-09-22T18:07:28Z",
+   "end_index": 1441,
+   "first_commit": "f4c8509863806bd5afe4035a1c58fd12dce4d063",
+   "n_commits": 66,
+   "n_new": 302,
+   "start_date": "2026-09-22T05:38:24Z"
+  },
+  {
+   "end_commit": "fef354b64ae56a419b3ae4f02332978f145dacaf",
+   "end_date": "2026-09-23T00:28:08Z",
+   "end_index": 1457,
+   "first_commit": "1fb48faa7ccff17082bb2c08d2c5320100e9716a",
+   "n_commits": 16,
+   "n_new": 307,
+   "start_date": "2026-09-22T18:07:31Z"
+  },
+  {
+   "end_commit": "24374126f5a9801fd833c0e4724a68b30813313c",
+   "end_date": "2026-09-23T02:01:30Z",
+   "end_index": 1474,
+   "first_commit": "5fdf2d30ed5756e058f68e868c0bc4fdde35715c",
+   "n_commits": 17,
+   "n_new": 571,
+   "start_date": "2026-09-23T00:34:26Z"
+  },
+  {
+   "end_commit": "9e6d08ccc8b2b83ad90b4b069fa5f53ba353e761",
+   "end_date": "2026-09-23T03:15:34Z",
+   "end_index": 1484,
+   "first_commit": "c414662bcb6a035fbc4efc5e4eb51d56792f91c0",
+   "n_commits": 10,
+   "n_new": 666,
+   "start_date": "2026-09-23T02:13:16Z"
+  },
+  {
+   "end_commit": "256d089e37f3fb28b0aeeb6bd8758bbcdf7b0277",
+   "end_date": "2026-09-24T11:17:26Z",
+   "end_index": 1560,
+   "first_commit": "9e279a9ed5ab12ff38b5a7a524666452fffa522f",
+   "n_commits": 76,
+   "n_new": 379,
+   "start_date": "2026-09-23T03:23:27Z"
+  },
+  {
+   "end_commit": "4d7784155da691e469b91f813c1602026928cf7a",
+   "end_date": "2026-09-25T18:23:02Z",
+   "end_index": 1609,
+   "first_commit": "9e429e3471d6bee2b4de6a8fbee8f5350450e054",
+   "n_commits": 49,
+   "n_new": 313,
+   "start_date": "2026-09-24T11:21:22Z"
+  },
+  {
+   "end_commit": "97f1b764950d9cd1d8f8ebbffc9100df16b5ffc3",
+   "end_date": "2026-09-26T00:32:18Z",
+   "end_index": 1627,
+   "first_commit": "01e9cac913a50557068126234dd1e6eeb558ad8a",
+   "n_commits": 18,
+   "n_new": 304,
+   "start_date": "2026-09-25T18:27:07Z"
+  },
+  {
+   "end_commit": "97d34e99c7a2fc243430988b7db0d65b3cfb1d1d",
+   "end_date": "2026-09-26T01:53:10Z",
+   "end_index": 1637,
+   "first_commit": "38bbb824a9679397664d83197015b01e91fde4bc",
+   "n_commits": 10,
+   "n_new": 306,
+   "start_date": "2026-09-26T00:50:08Z"
+  },
+  {
+   "end_commit": "c351fdf1ccff33274f4a515336c29aaf7fc1cf69",
+   "end_date": "2026-09-26T15:07:30Z",
+   "end_index": 1663,
+   "first_commit": "8386f4ca4919f6979f941487955fcccdb55e5ced",
+   "n_commits": 26,
+   "n_new": 351,
+   "start_date": "2026-09-26T01:53:10Z"
+  },
+  {
+   "end_commit": "eaa9f0f19d4abb28badff45bb39de30cf87b934a",
+   "end_date": "2026-09-27T06:59:50Z",
+   "end_index": 1677,
+   "first_commit": "fd16a6a8021be62af3c5ac7197f110411f4ae80c",
+   "n_commits": 14,
+   "n_new": 431,
+   "start_date": "2026-09-26T16:07:06Z"
+  },
+  {
+   "end_commit": "f4c06a164024316e921cd8174c92bc55293c6dbe",
+   "end_date": "2026-09-27T11:12:19Z",
+   "end_index": 1685,
+   "first_commit": "788c8373f4bb8ba21d58004222ba4297812779de",
+   "n_commits": 8,
+   "n_new": 309,
+   "start_date": "2026-09-27T07:57:53Z"
+  },
+  {
+   "end_commit": "82a4ddefd8356f2010c84f782c59da46cd7782bb",
+   "end_date": "2026-09-27T14:08:46Z",
+   "end_index": 1694,
+   "first_commit": "1fc4b905409a7c2ca68a0aa10689e3cdc93d0537",
+   "n_commits": 9,
+   "n_new": 307,
+   "start_date": "2026-09-27T11:26:22Z"
+  },
+  {
+   "end_commit": "a5c7cb0e0fadac29ef584f30144271395f1c5b34",
+   "end_date": "2026-09-27T20:17:10Z",
+   "end_index": 1698,
+   "first_commit": "f3846ab8cfc84ebc3cb21947c1b3a3dc44969704",
+   "n_commits": 4,
+   "n_new": 1154,
+   "start_date": "2026-09-27T14:08:52Z"
+  },
+  {
+   "end_commit": "f8d83309e40732402977c11d76399ed47c68a4d4",
+   "end_date": "2026-09-29T00:55:12Z",
+   "end_index": 1734,
+   "first_commit": "4191a9937a93e00226d6ebf6b8c3ce121331b42b",
+   "n_commits": 36,
+   "n_new": 308,
+   "start_date": "2026-09-27T20:42:04Z"
+  },
+  {
+   "end_commit": "36c0c74ddf7b22506468246f3339d97c86a7114d",
+   "end_date": "2026-09-29T02:50:43Z",
+   "end_index": 1738,
+   "first_commit": "d5e663c577e54f1ff8bdebc0f2f81a9a8168ba9e",
+   "n_commits": 4,
+   "n_new": 443,
+   "start_date": "2026-09-29T00:55:42Z"
+  },
+  {
+   "end_commit": "12197f79494dcd78ff9ea720118b2f961a64c287",
+   "end_date": "2026-09-29T04:55:46Z",
+   "end_index": 1743,
+   "first_commit": "426aeca6945f9a1d5a37656058798ebdbe254655",
+   "n_commits": 5,
+   "n_new": 401,
+   "start_date": "2026-09-29T03:14:45Z"
+  },
+  {
+   "end_commit": "261f83fa09782c9372ac7c00e9e2c849bb241581",
+   "end_date": "2026-09-29T07:01:58Z",
+   "end_index": 1748,
+   "first_commit": "cb228395f5b4156f93f45cac3708d249f802aa76",
+   "n_commits": 5,
+   "n_new": 314,
+   "start_date": "2026-09-29T05:50:18Z"
+  },
+  {
+   "end_commit": "c29623da5d0f4904ba24ac58d9a71a60468765b9",
+   "end_date": "2026-09-29T08:25:39Z",
+   "end_index": 1752,
+   "first_commit": "5b167092b57a6743443d146f2c16096fdfb3fced",
+   "n_commits": 4,
+   "n_new": 389,
+   "start_date": "2026-09-29T07:01:58Z"
+  },
+  {
+   "end_commit": "13eb44a19ee11b0d8297cd2cde65e0a19bcf5e11",
+   "end_date": "2026-10-03T20:22:16Z",
+   "end_index": 1848,
+   "first_commit": "eb0832e5e6e0743c23b093cdb74b77b0d2810b87",
+   "n_commits": 96,
+   "n_new": 983,
+   "start_date": "2026-09-29T08:31:26Z"
+  },
+  {
+   "end_commit": "f0349cabdbeffa36195e4f6d0e1c82262bcd0b4c",
+   "end_date": "2026-10-05T21:17:18Z",
+   "end_index": 1877,
+   "first_commit": "c0dc56e6cf4cce229590e262df72cd59a087fe99",
+   "n_commits": 29,
+   "n_new": 310,
+   "start_date": "2026-10-03T20:23:01Z"
+  },
+  {
+   "end_commit": "e703982504b1eec375f6953914299947f9690768",
+   "end_date": "2026-10-06T00:45:26Z",
+   "end_index": 1883,
+   "first_commit": "6d3f6e55ba588d9399e2869e83af252e89d5e7ac",
+   "n_commits": 6,
+   "n_new": 340,
+   "start_date": "2026-10-05T21:26:21Z"
+  },
+  {
+   "end_commit": "57dd939d2b5fcea69be09cc675d1537996c1f266",
+   "end_date": "2026-10-06T08:07:55Z",
+   "end_index": 1893,
+   "first_commit": "d33809830e5c1f8a7b2752c142598008e3ef6ac5",
+   "n_commits": 10,
+   "n_new": 2753,
+   "start_date": "2026-10-06T00:49:54Z"
+  },
+  {
+   "end_commit": "1d2af25b9f770e27d951161d0eeb3dd47c76b715",
+   "end_date": "2026-10-08T16:12:50Z",
+   "end_index": 1944,
+   "first_commit": "d8f69bb8bf29c90f8d69263c389347dde03b6e7f",
+   "n_commits": 51,
+   "n_new": 300,
+   "start_date": "2026-10-06T08:20:04Z"
+  },
+  {
+   "end_commit": "ab05aeb6a5d38db07b49795c4de30ba08053236d",
+   "end_date": "2026-10-08T21:30:59Z",
+   "end_index": 2057,
+   "first_commit": "9b012cd7c9bb56dc71842324f866bffbc4ff05d8",
+   "n_commits": 113,
+   "n_new": 301,
+   "start_date": "2026-10-08T16:18:19Z"
+  },
+  {
+   "end_commit": "7da636dcf025ea7ca8f67ed4f75a9d1857e82224",
+   "end_date": "2026-10-11T18:25:59Z",
+   "end_index": 2145,
+   "first_commit": "80fb9f7c0939abfdb081f1ff43df66ba3b865d50",
+   "n_commits": 88,
+   "n_new": 315,
+   "start_date": "2026-10-08T21:31:01Z"
+  },
+  {
+   "end_commit": "8e6fec73ea959be8d511cd5989717e72047791f6",
+   "end_date": "2026-10-12T09:33:44Z",
+   "end_index": 2183,
+   "first_commit": "0c5ed3d769c3427699474926eb2acaf349c5c31b",
+   "n_commits": 38,
+   "n_new": 372,
+   "start_date": "2026-10-11T18:29:52Z"
+  },
+  {
+   "end_commit": "40e1e94cec35bc4ff60551c2019e146cf380b136",
+   "end_date": "2026-10-16T02:37:56Z",
+   "end_index": 2265,
+   "first_commit": "59f2f2dce8604df9acc6a50bb22586b05e1cdb50",
+   "n_commits": 82,
+   "n_new": 311,
+   "start_date": "2026-10-12T09:33:44Z"
+  },
+  {
+   "end_commit": "4a105bb046491d00fa37c2b879ee5e57d1fbd3e7",
+   "end_date": "2026-10-17T01:30:16Z",
+   "end_index": 2289,
+   "first_commit": "bfc24726ae611781c66f4082afca948f1a97d0cd",
+   "n_commits": 24,
+   "n_new": 314,
+   "start_date": "2026-10-16T02:37:56Z"
+  },
+  {
+   "end_commit": "c2634b8d33ca087e4f4df70371bd4e0d3871fc5f",
+   "end_date": "2026-10-17T03:17:03Z",
+   "end_index": 2302,
+   "first_commit": "dfc645b888b4b9a95fd1d9e12c52c30896710eff",
+   "n_commits": 13,
+   "n_new": 300,
+   "start_date": "2026-10-17T01:41:51Z"
+  },
+  {
+   "end_commit": "812cd1fbfa5f3480361bd88c56b33d375b9345c6",
+   "end_date": "2026-10-17T04:15:59Z",
+   "end_index": 2312,
+   "first_commit": "b5a4fb6a1ab1b406d5b45d10c4c046d64a85d77e",
+   "n_commits": 10,
+   "n_new": 307,
+   "start_date": "2026-10-17T03:21:20Z"
+  },
+  {
+   "end_commit": "78ae95103efb6c26c6404acf73127c2a4a1353f6",
+   "end_date": "2026-10-17T07:52:44Z",
+   "end_index": 2319,
+   "first_commit": "faf9fbbbd292a2e54b03ce7a35d73a1bc33e9335",
+   "n_commits": 7,
+   "n_new": 394,
+   "start_date": "2026-10-17T04:30:56Z"
+  },
+  {
+   "end_commit": "e2b08655ad9ced475eafbd45dfc1e0b53f1649a4",
+   "end_date": "2026-10-17T18:25:21Z",
+   "end_index": 2336,
+   "first_commit": "0bdb3d91324e8439a69018bb40148799102eac8b",
+   "n_commits": 17,
+   "n_new": 1032,
+   "start_date": "2026-10-17T12:54:41Z"
+  },
+  {
+   "end_commit": "df822bd9bbcb712fc778076b6bdc8362ab303568",
+   "end_date": "2026-10-17T20:12:55Z",
+   "end_index": 2349,
+   "first_commit": "c49c794517b989f8b81555527ff711a0c082600f",
+   "n_commits": 13,
+   "n_new": 301,
+   "start_date": "2026-10-17T18:33:36Z"
+  },
+  {
+   "end_commit": "1e9e7e32dde5cfd5d16b721e7c636ad2e7450fce",
+   "end_date": "2026-10-17T21:04:58Z",
+   "end_index": 2355,
+   "first_commit": "9f3585da4e63494c2d165a3b849b2c2ca28c45cd",
+   "n_commits": 6,
+   "n_new": 347,
+   "start_date": "2026-10-17T20:16:42Z"
+  },
+  {
+   "end_commit": "d3167b9b4f721d5467fcd468f58bea57a2db7aef",
+   "end_date": "2026-10-18T00:01:52Z",
+   "end_index": 2362,
+   "first_commit": "d6b329590945e9b590e2ea703fcdf8c1230c95a5",
+   "n_commits": 7,
+   "n_new": 327,
+   "start_date": "2026-10-17T21:17:54Z"
+  },
+  {
+   "end_commit": "6958cd2ecedaf67389ce98de1379ba36b7837ada",
+   "end_date": "2026-10-18T12:22:51Z",
+   "end_index": 2410,
+   "first_commit": "ff058ea1d47d3721c503cad1ef9319914e91e060",
+   "n_commits": 48,
+   "n_new": 337,
+   "start_date": "2026-10-18T00:07:10Z"
+  },
+  {
+   "end_commit": "4c26083d66c7e4f3e227d35bac7f164ada10bd78",
+   "end_date": "2026-10-18T14:30:49Z",
+   "end_index": 2428,
+   "first_commit": "e3092cdb77300fe9d3a13d7675957cc5e197e0a5",
+   "n_commits": 18,
+   "n_new": 607,
+   "start_date": "2026-10-18T12:28:29Z"
+  },
+  {
+   "end_commit": "3430ccc903e87e8a1c518906b05f8b93b0116f40",
+   "end_date": "2026-10-18T17:50:51Z",
+   "end_index": 2437,
+   "first_commit": "9989f8b99347741becf71090a7a29ff613f6ccd8",
+   "n_commits": 9,
+   "n_new": 472,
+   "start_date": "2026-10-18T14:31:05Z"
+  },
+  {
+   "end_commit": "7b106de3482b5ca7479f04f868d91aa921b2ed13",
+   "end_date": "2026-10-18T21:21:18Z",
+   "end_index": 2443,
+   "first_commit": "d123cdce7fcd1323d9770c8cd511738516141a56",
+   "n_commits": 6,
+   "n_new": 363,
+   "start_date": "2026-10-18T17:53:20Z"
+  },
+  {
+   "end_commit": "b3d5455452829c064272e3559e48d6e2bed5b4d5",
+   "end_date": "2026-10-18T22:31:53Z",
+   "end_index": 2444,
+   "first_commit": "b3d5455452829c064272e3559e48d6e2bed5b4d5",
+   "n_commits": 1,
+   "n_new": 1218,
+   "start_date": "2026-10-18T22:31:53Z"
+  },
+  {
+   "end_commit": "9c45faf433e7192a2e1a19c6eadd519dd1275856",
+   "end_date": "2026-10-18T23:12:41Z",
+   "end_index": 2445,
+   "first_commit": "9c45faf433e7192a2e1a19c6eadd519dd1275856",
+   "n_commits": 1,
+   "n_new": 773,
+   "start_date": "2026-10-18T23:12:41Z"
+  },
+  {
+   "end_commit": "52b9e3ec491d80cddd3a3feb2c4640a93a5d7919",
+   "end_date": "2026-10-21T11:20:20Z",
+   "end_index": 2500,
+   "first_commit": "8a01eace16ba634000ff6000b393df0529210c00",
+   "n_commits": 55,
+   "n_new": 451,
+   "start_date": "2026-10-18T23:18:36Z"
+  },
+  {
+   "end_commit": "d14b310b1177e3f18d5eb84039baba631478064a",
+   "end_date": "2026-10-22T00:24:48Z",
+   "end_index": 2523,
+   "first_commit": "67ea6eff573a2ef5330f7053271de5ff38555737",
+   "n_commits": 23,
+   "n_new": 315,
+   "start_date": "2026-10-21T11:42:40Z"
+  },
+  {
+   "end_commit": "e44fc944eaafdde533f347151585b01425ed5803",
+   "end_date": "2026-10-22T04:04:06Z",
+   "end_index": 2533,
+   "first_commit": "d417d908c9d884890739a44c7968086d8504a38e",
+   "n_commits": 10,
+   "n_new": 9440,
+   "start_date": "2026-10-22T01:20:31Z"
+  },
+  {
+   "end_commit": "7229c6c2b20af885a9e06d2a35bbcb5a312e1c9d",
+   "end_date": "2026-10-23T11:21:12Z",
+   "end_index": 2540,
+   "first_commit": "457e3f4806d99550130ca504a54d89ace075ae69",
+   "n_commits": 7,
+   "n_new": 315,
+   "start_date": "2026-10-22T04:07:16Z"
+  },
+  {
+   "end_commit": "0fa1c039c6f2d5203f367a43ca9905da7e06df6f",
+   "end_date": "2026-10-23T19:30:03Z",
+   "end_index": 2551,
+   "first_commit": "b4ee2de828445ab26f7de5a34c67ad15bfaace29",
+   "n_commits": 11,
+   "n_new": 412,
+   "start_date": "2026-10-23T11:56:20Z"
+  },
+  {
+   "end_commit": "35f0aab0480fc89c91baf323e9bce8656208614b",
+   "end_date": "2026-10-24T00:02:13Z",
+   "end_index": 2562,
+   "first_commit": "241953667d2243f8982dcc3791490782a3d3f511",
+   "n_commits": 11,
+   "n_new": 369,
+   "start_date": "2026-10-23T19:31:08Z"
+  },
+  {
+   "end_commit": "3b9d48b4622b01e808a71756646b60f465b10344",
+   "end_date": "2026-10-24T03:05:41Z",
+   "end_index": 2565,
+   "first_commit": "3e093d31b9c4663ba1fdf67c559e1e6d2c07e128",
+   "n_commits": 3,
+   "n_new": 380,
+   "start_date": "2026-10-24T01:26:56Z"
+  },
+  {
+   "end_commit": "222e7f0d510b15fe65abfbeec55ee7cffd1699cc",
+   "end_date": "2026-10-24T10:53:53Z",
+   "end_index": 2576,
+   "first_commit": "caf8a358c52c515125b243e404cbdcbe32a19895",
+   "n_commits": 11,
+   "n_new": 342,
+   "start_date": "2026-10-24T03:12:53Z"
+  },
+  {
+   "end_commit": "31105c8cb903d0adf21bf2038786e91f50b77f54",
+   "end_date": "2026-10-26T13:23:02Z",
+   "end_index": 2587,
+   "first_commit": "423fc6c4dbc5694f5d52eeee63cdfa8aaba18f12",
+   "n_commits": 11,
+   "n_new": 2179,
+   "start_date": "2026-10-24T11:05:36Z"
+  },
+  {
+   "end_commit": "4087d1cd00f0db2e41f2a5cf393173a6009eab68",
+   "end_date": "2026-10-26T23:54:29Z",
+   "end_index": 2613,
+   "first_commit": "088b6caa0348ba212f32c301a66a56a25d9a7e7f",
+   "n_commits": 26,
+   "n_new": 2411,
+   "start_date": "2026-10-26T14:58:34Z"
+  },
+  {
+   "end_commit": "83ab5343f736ee3764989e18af9daa65faaa584d",
+   "end_date": "2026-10-27T10:44:12Z",
+   "end_index": 2653,
+   "first_commit": "4eaf2b5e14da2ea8aea7c78efa03f182d3e9735c",
+   "n_commits": 40,
+   "n_new": 352,
+   "start_date": "2026-10-27T00:11:54Z"
+  },
+  {
+   "end_commit": "d22275045c242bd05159817eee0938591833e32f",
+   "end_date": "2026-10-27T14:42:22Z",
+   "end_index": 2668,
+   "first_commit": "0c7ff1a48e15c310201f6195601f0d91ac1da505",
+   "n_commits": 15,
+   "n_new": 336,
+   "start_date": "2026-10-27T10:54:06Z"
+  },
+  {
+   "end_commit": "43fb4ed0160d34ea313a9d32c63aea29621ab33c",
+   "end_date": "2026-10-28T03:53:58Z",
+   "end_index": 2702,
+   "first_commit": "04a22d136d980ba4c48c1f58e24ba994ff881444",
+   "n_commits": 34,
+   "n_new": 340,
+   "start_date": "2026-10-27T15:11:11Z"
+  },
+  {
+   "end_commit": "5b935afd8e3b52776bf4028aca1356d5945b797f",
+   "end_date": "2026-10-28T07:53:42Z",
+   "end_index": 2710,
+   "first_commit": "74a26bac23873b5b9bf7d71394b34b959832c53e",
+   "n_commits": 8,
+   "n_new": 500,
+   "start_date": "2026-10-28T04:08:17Z"
+  },
+  {
+   "end_commit": "59a4767e7546486a8e46932d5374882a18951ac5",
+   "end_date": "2026-10-28T23:14:21Z",
+   "end_index": 2752,
+   "first_commit": "2f3ac4a8c0f08d87da046250cd1f06e8c96e9963",
+   "n_commits": 42,
+   "n_new": 4681,
+   "start_date": "2026-10-28T08:42:13Z"
+  },
+  {
+   "end_commit": "f8084f2a65caa0129ba27627489587e9a1c7e211",
+   "end_date": "2026-10-29T21:16:23Z",
+   "end_index": 2769,
+   "first_commit": "1f911a6b2fdb125bdf6a26151a12af4682b30d58",
+   "n_commits": 17,
+   "n_new": 303,
+   "start_date": "2026-10-28T23:40:23Z"
+  },
+  {
+   "end_commit": "c16eafa5da2e506ae60e5a5a1b468687e51320e6",
+   "end_date": "2026-10-30T10:34:12Z",
+   "end_index": 2783,
+   "first_commit": "008dc5a7359210d4228109690adf8315d06c8103",
+   "n_commits": 14,
+   "n_new": 409,
+   "start_date": "2026-10-29T21:18:58Z"
+  },
+  {
+   "end_commit": "d564d8005ac6b46b473e263d969b48f6762e6e9b",
+   "end_date": "2026-10-30T16:02:13Z",
+   "end_index": 2811,
+   "first_commit": "8b2baa022e159045b77998e44cb55c1350e5fb13",
+   "n_commits": 28,
+   "n_new": 334,
+   "start_date": "2026-10-30T10:36:17Z"
+  },
+  {
+   "end_commit": "0d8fd8fa72d7375eaf05738da23efcfb97b824ae",
+   "end_date": "2026-11-01T00:54:14Z",
+   "end_index": 2831,
+   "first_commit": "5d51878c30cb5239d405d6d199157b62bd3fa303",
+   "n_commits": 20,
+   "n_new": 510,
+   "start_date": "2026-10-30T16:02:24Z"
+  },
+  {
+   "end_commit": "5441150e42475589df5a6196b6357d210fdfcb3b",
+   "end_date": "2026-11-01T04:21:48Z",
+   "end_index": 2842,
+   "first_commit": "8a70fd0d3372743bacbc2e64a471249a8de45b32",
+   "n_commits": 11,
+   "n_new": 300,
+   "start_date": "2026-11-01T01:02:46Z"
+  },
+  {
+   "end_commit": "d62bbca1f172e904d44e84f88f0ea6538e4503cf",
+   "end_date": "2026-11-02T12:42:33Z",
+   "end_index": 2867,
+   "first_commit": "61e4c311440b67087d0daae6c4da9fb43748812d",
+   "n_commits": 25,
+   "n_new": 542,
+   "start_date": "2026-11-01T05:00:50Z"
+  },
+  {
+   "end_commit": "d0cd65c98235414ddc1ed9a5c0bccfe9c610a583",
+   "end_date": "2026-11-05T21:28:41Z",
+   "end_index": 2896,
+   "first_commit": "620e44badd15118dc455c00943ed15157b1c573f",
+   "n_commits": 29,
+   "n_new": 336,
+   "start_date": "2026-11-02T12:50:29Z"
+  },
+  {
+   "end_commit": "0a0332282204bd99e8e228be8ce787d20a4ed238",
+   "end_date": "2026-11-07T01:18:02Z",
+   "end_index": 2904,
+   "first_commit": "8ab379d793121fcbf3b9ba0d78422e9cb5840afa",
+   "n_commits": 8,
+   "n_new": 4273,
+   "start_date": "2026-11-05T22:10:11Z"
+  },
+  {
+   "end_commit": "9829c331cd77028b1aebeafb708e5a46c47f9295",
+   "end_date": "2026-11-07T05:25:10Z",
+   "end_index": 2915,
+   "first_commit": "a480c882df5d6531a03082f58906a564893432eb",
+   "n_commits": 11,
+   "n_new": 306,
+   "start_date": "2026-11-07T01:22:56Z"
+  },
+  {
+   "end_commit": "dd19228aef11769da4dc8a873555361d651f942d",
+   "end_date": "2026-11-07T10:11:05Z",
+   "end_index": 2927,
+   "first_commit": "2d0d2789ffa7ecf2d35405a9f6e6bbc1ae190936",
+   "n_commits": 12,
+   "n_new": 320,
+   "start_date": "2026-11-07T05:32:51Z"
+  },
+  {
+   "end_commit": "7e7c21f4061742134f41168ff9c3efc797fcdd70",
+   "end_date": "2026-11-07T11:29:06Z",
+   "end_index": 2930,
+   "first_commit": "a3f8bcf82d408d70ee57b7dce643249378f64523",
+   "n_commits": 3,
+   "n_new": 409,
+   "start_date": "2026-11-07T10:53:35Z"
+  },
+  {
+   "end_commit": "e1f6c4dc7c8e067b1a2f501c03565e4f7c579745",
+   "end_date": "2026-11-07T16:28:24Z",
+   "end_index": 2935,
+   "first_commit": "79e5f30d9f88a04a9e40eb5c58ae9e6e8128c7b0",
+   "n_commits": 5,
+   "n_new": 617,
+   "start_date": "2026-11-07T11:34:03Z"
+  },
+  {
+   "end_commit": "a155f5f2b8e179a7c462f17c489999935d8d13dc",
+   "end_date": "2026-11-08T17:59:18Z",
+   "end_index": 3000,
+   "first_commit": "8e4854e0949862c602dcc6b3a771a3f88f798362",
+   "n_commits": 65,
+   "n_new": 396,
+   "start_date": "2026-11-07T16:40:16Z"
+  },
+  {
+   "end_commit": "c8773915446a13ffdea7232a47a7f0e622af930f",
+   "end_date": "2026-11-09T23:46:50Z",
+   "end_index": 3042,
+   "first_commit": "7dba87798ccf01f4c41553e002bfc76471e2e8d1",
+   "n_commits": 42,
+   "n_new": 303,
+   "start_date": "2026-11-08T17:59:18Z"
+  },
+  {
+   "end_commit": "e47f19b89a192f56c94a92f04a11ac1405afd2d2",
+   "end_date": "2026-11-11T07:50:34Z",
+   "end_index": 3067,
+   "first_commit": "4296877674aa8a154882976a79acfac8c60dce57",
+   "n_commits": 25,
+   "n_new": 382,
+   "start_date": "2026-11-10T00:32:05Z"
+  },
+  {
+   "end_commit": "bca899b71c80dffe753aac8763d3d77a8f963f72",
+   "end_date": "2026-11-11T10:43:37Z",
+   "end_index": 3068,
+   "first_commit": "bca899b71c80dffe753aac8763d3d77a8f963f72",
+   "n_commits": 1,
+   "n_new": 640,
+   "start_date": "2026-11-11T10:43:37Z"
+  },
+  {
+   "end_commit": "609f2e2c6ca811f90b92af59be4a67cf53050fec",
+   "end_date": "2026-11-11T18:27:34Z",
+   "end_index": 3105,
+   "first_commit": "bb3f5a57bc80bc02dbe5a6ad2b2280f2b18cbc75",
+   "n_commits": 37,
+   "n_new": 302,
+   "start_date": "2026-11-11T10:43:49Z"
+  },
+  {
+   "end_commit": "b9085e60f7901f89f07135cf093fb6d822120731",
+   "end_date": "2026-11-12T02:50:45Z",
+   "end_index": 3132,
+   "first_commit": "14a92697ab0b7eb95def2aac167dc00effd049cd",
+   "n_commits": 27,
+   "n_new": 311,
+   "start_date": "2026-11-11T18:28:48Z"
+  },
+  {
+   "end_commit": "d2f17ce84a74b67ef0976078d36779c20835720e",
+   "end_date": "2026-11-12T16:01:46Z",
+   "end_index": 3143,
+   "first_commit": "b99992cabb9d16e5c3ca7f0cbe18db54a7a37445",
+   "n_commits": 11,
+   "n_new": 485,
+   "start_date": "2026-11-12T02:55:14Z"
+  },
+  {
+   "end_commit": "4b234e0e37f109ae33f06b50a3377da3fcc74b42",
+   "end_date": "2026-11-13T04:28:15Z",
+   "end_index": 3150,
+   "first_commit": "d27b552942fb64e0c3332615a4e5b00e1e81e6d2",
+   "n_commits": 7,
+   "n_new": 439,
+   "start_date": "2026-11-12T17:25:01Z"
+  },
+  {
+   "end_commit": "98070a88bcbae510c63ee0999c80cd4eb33d4ca3",
+   "end_date": "2026-11-27T19:37:45Z",
+   "end_index": 3189,
+   "first_commit": "3b99fca70bd23e72c9f0750f2fed06f798199682",
+   "n_commits": 39,
+   "n_new": 311,
+   "start_date": "2026-11-13T05:44:30Z"
+  },
+  {
+   "end_commit": "1863c2456f5a187ea9b59379c758e1eabd55b79c",
+   "end_date": "2026-11-27T20:55:00Z",
+   "end_index": 3196,
+   "first_commit": "098cca80780bbaf2686b0f4668193e0f49b543bd",
+   "n_commits": 7,
+   "n_new": 515,
+   "start_date": "2026-11-27T20:11:16Z"
+  },
+  {
+   "end_commit": "994c92814cd3e13428deb0367cd1a3c35066e0e5",
+   "end_date": "2026-11-27T21:55:32Z",
+   "end_index": 3202,
+   "first_commit": "14c78a0877e3fcebcec3ea1c60be02b3dcae91fc",
+   "n_commits": 6,
+   "n_new": 317,
+   "start_date": "2026-11-27T21:15:23Z"
+  },
+  {
+   "end_commit": "8dddecce9499d5af9a2087ecbf053ef476118718",
+   "end_date": "2026-11-27T23:41:43Z",
+   "end_index": 3216,
+   "first_commit": "f8a278c5a1c50894bf485c49f1d6dd71ff3da498",
+   "n_commits": 14,
+   "n_new": 416,
+   "start_date": "2026-11-27T22:07:00Z"
+  },
+  {
+   "end_commit": "712cb8e976c83d9d4696c47b6e99914fa0e08d93",
+   "end_date": "2026-11-28T00:50:11Z",
+   "end_index": 3221,
+   "first_commit": "40b8927da83aa9022f832c1640f3006841a5e6c6",
+   "n_commits": 5,
+   "n_new": 622,
+   "start_date": "2026-11-27T23:59:29Z"
+  },
+  {
+   "end_commit": "ebfd586a170c77f3df126ec8acfa992dec8d53ec",
+   "end_date": "2026-11-28T07:34:59Z",
+   "end_index": 3236,
+   "first_commit": "579aa647b3b674c4433d06f81df74df94978ca55",
+   "n_commits": 15,
+   "n_new": 431,
+   "start_date": "2026-11-28T00:58:29Z"
+  },
+  {
+   "end_commit": "99150a736248b6fd8818f6e01628aa5f0cf441f4",
+   "end_date": "2026-11-28T10:39:58Z",
+   "end_index": 3243,
+   "first_commit": "7fbd33bbbb7e9d9744599d0282995f8524dd0681",
+   "n_commits": 7,
+   "n_new": 394,
+   "start_date": "2026-11-28T08:40:04Z"
+  },
+  {
+   "end_commit": "f2b260339bddcbf3d5d411455151aa36ea3bcdc9",
+   "end_date": "2026-11-28T13:38:39Z",
+   "end_index": 3247,
+   "first_commit": "6defa13166e742073f6ec636e32f809dd24f280d",
+   "n_commits": 4,
+   "n_new": 719,
+   "start_date": "2026-11-28T11:00:18Z"
+  },
+  {
+   "end_commit": "abaaee442d7ca722a5f6070441cab73c41e674a0",
+   "end_date": "2026-11-28T15:03:43Z",
+   "end_index": 3250,
+   "first_commit": "e85372b499ead4ec454e8f672a95a773ba18d153",
+   "n_commits": 3,
+   "n_new": 1290,
+   "start_date": "2026-11-28T13:38:39Z"
+  },
+  {
+   "end_commit": "b1da917b902783e541cdc312e806920b96368eab",
+   "end_date": "2026-11-28T17:18:03Z",
+   "end_index": 3257,
+   "first_commit": "f7d4f794a640c6543eaa775725423123593cbd7c",
+   "n_commits": 7,
+   "n_new": 311,
+   "start_date": "2026-11-28T15:25:31Z"
+  },
+  {
+   "end_commit": "bb402ba6e5ff4c96523411b2700baad09f80032e",
+   "end_date": "2026-11-28T17:22:46Z",
+   "end_index": 3258,
+   "first_commit": "bb402ba6e5ff4c96523411b2700baad09f80032e",
+   "n_commits": 1,
+   "n_new": 513,
+   "start_date": "2026-11-28T17:22:46Z"
+  },
+  {
+   "end_commit": "ddbec6bf4570a380824681d4c236210eb299c718",
+   "end_date": "2026-11-28T19:16:39Z",
+   "end_index": 3266,
+   "first_commit": "5970f273e43a25a79ff231c1d9439716feb8a8c8",
+   "n_commits": 8,
+   "n_new": 304,
+   "start_date": "2026-11-28T17:46:13Z"
+  },
+  {
+   "end_commit": "a51f467cf69068fd1556fd43306bc18e0fd562e9",
+   "end_date": "2026-11-28T21:35:06Z",
+   "end_index": 3278,
+   "first_commit": "2da91594f245a52a0375e60833275a9f847e81ba",
+   "n_commits": 12,
+   "n_new": 310,
+   "start_date": "2026-11-28T19:16:45Z"
+  },
+  {
+   "end_commit": "541e1e2ab14425bcc4faa8e2a177bf7d9d281743",
+   "end_date": "2026-11-28T23:01:05Z",
+   "end_index": 3288,
+   "first_commit": "0c28deee77a3aab024b4bae11db89995a54d6acd",
+   "n_commits": 10,
+   "n_new": 409,
+   "start_date": "2026-11-28T21:47:55Z"
+  },
+  {
+   "end_commit": "13ac59d3171a4edc3381a75f6b16611edf723e0e",
+   "end_date": "2026-11-29T04:51:36Z",
+   "end_index": 3315,
+   "first_commit": "55a913045acf9ca5e09fbe728ece223af288786b",
+   "n_commits": 27,
+   "n_new": 359,
+   "start_date": "2026-11-28T23:09:55Z"
+  },
+  {
+   "end_commit": "fa72020a91882afef25c03c34d22de5748e7bf88",
+   "end_date": "2026-11-29T07:17:09Z",
+   "end_index": 3327,
+   "first_commit": "af496b7ec15b80ecf0fbac3f268d1471a55e1f52",
+   "n_commits": 12,
+   "n_new": 317,
+   "start_date": "2026-11-29T05:33:13Z"
+  },
+  {
+   "end_commit": "86d5d7ed4a68da3209c1930addeea098abefd23c",
+   "end_date": "2026-11-29T09:35:57Z",
+   "end_index": 3341,
+   "first_commit": "b16af3b0cffa386567846fc8af4aac407efe9f37",
+   "n_commits": 14,
+   "n_new": 333,
+   "start_date": "2026-11-29T07:29:06Z"
+  },
+  {
+   "end_commit": "a919de63ad88a77c40b1d0ba804791b354cf5dbf",
+   "end_date": "2026-11-29T13:29:11Z",
+   "end_index": 3361,
+   "first_commit": "7050dddcbdd0fbf7bd1d0444fa4344bc4d22c6e5",
+   "n_commits": 20,
+   "n_new": 323,
+   "start_date": "2026-11-29T09:44:15Z"
+  },
+  {
+   "end_commit": "f796582bdb1836051fc95b37e19f6d3935326505",
+   "end_date": "2026-11-29T23:22:48Z",
+   "end_index": 3366,
+   "first_commit": "931db508c44a20635beeb68f090a284283b51925",
+   "n_commits": 5,
+   "n_new": 379,
+   "start_date": "2026-11-29T13:37:22Z"
+  },
+  {
+   "end_commit": "0963e69a76a8d443e8d71c3ca8a930bd6c8155fa",
+   "end_date": "2026-11-30T10:12:59Z",
+   "end_index": 3369,
+   "first_commit": "0d2af95ede85d750838d259ad2f6986fcae18828",
+   "n_commits": 3,
+   "n_new": 844,
+   "start_date": "2026-11-29T23:34:25Z"
+  },
+  {
+   "end_commit": "3e398584cb937b875dd36994bb775b3a656938b3",
+   "end_date": "2026-12-04T08:20:12Z",
+   "end_index": 3381,
+   "first_commit": "a9d154a7edaa2a32004ce3a639f7ad34ab02aee3",
+   "n_commits": 12,
+   "n_new": 583,
+   "start_date": "2026-11-30T10:12:59Z"
+  },
+  {
+   "end_commit": "b655435b2ad22c9a2865233c2c1ba1ffe245d710",
+   "end_date": "2026-12-09T13:31:03Z",
+   "end_index": 3397,
+   "first_commit": "87af5817caab35cd5a6f5ed9d4def38d4e0ae85a",
+   "n_commits": 16,
+   "n_new": 852,
+   "start_date": "2026-12-04T08:23:15Z"
+  },
+  {
+   "end_commit": "a584c90dc4e3d0b090300065ae84669856df7c44",
+   "end_date": "2026-12-10T01:24:14Z",
+   "end_index": 3422,
+   "first_commit": "6526ae66685b08e09e0b1075bf38beddc9e85af9",
+   "n_commits": 25,
+   "n_new": 782,
+   "start_date": "2026-12-09T13:35:42Z"
+  },
+  {
+   "end_commit": "def9d4478863fbebef8379e6389c839cf0156c52",
+   "end_date": "2026-12-10T04:12:09Z",
+   "end_index": 3435,
+   "first_commit": "2f00f8e1164747539932aca09d5d968578c943cb",
+   "n_commits": 13,
+   "n_new": 307,
+   "start_date": "2026-12-10T01:42:02Z"
+  },
+  {
+   "end_commit": "4a2d7955a5b22698511d530eee08d87294639ddb",
+   "end_date": "2026-12-10T05:56:56Z",
+   "end_index": 3440,
+   "first_commit": "9f2c545623414cf0a16125d7daf92ce993c369cf",
+   "n_commits": 5,
+   "n_new": 311,
+   "start_date": "2026-12-10T04:42:31Z"
+  },
+  {
+   "end_commit": "e58ff4bf58c1febbde90dde9c63b612f0eb7d60f",
+   "end_date": "2026-12-10T13:00:51Z",
+   "end_index": 3461,
+   "first_commit": "dec3dc72630db969332ddcbc69c4712e74391e02",
+   "n_commits": 21,
+   "n_new": 309,
+   "start_date": "2026-12-10T06:30:28Z"
+  },
+  {
+   "end_commit": "181aefc307242860c29e08c248c8bb91f041853e",
+   "end_date": "2026-12-10T17:32:38Z",
+   "end_index": 3487,
+   "first_commit": "f49463deba05525f0ef342a7f427656aeb460d86",
+   "n_commits": 26,
+   "n_new": 762,
+   "start_date": "2026-12-10T13:08:01Z"
+  },
+  {
+   "end_commit": "93e8bf1262ff34a60e797bf03538c544f6d6f0f6",
+   "end_date": "2026-12-10T17:32:59Z",
+   "end_index": 3490,
+   "first_commit": "fda22fced2638e5e6236783d29f2aae514353635",
+   "n_commits": 3,
+   "n_new": 438,
+   "start_date": "2026-12-10T17:32:55Z"
+  },
+  {
+   "end_commit": "0eed8125555b81c19571d754a64816b47fe1046a",
+   "end_date": "2026-12-10T21:19:59Z",
+   "end_index": 3504,
+   "first_commit": "03c1de9259a601ce03981eb3fffd675b767e201a",
+   "n_commits": 14,
+   "n_new": 326,
+   "start_date": "2026-12-10T17:45:15Z"
+  },
+  {
+   "end_commit": "b50a78559f5134b971637853096941c6eb28f808",
+   "end_date": "2026-12-10T22:37:14Z",
+   "end_index": 3509,
+   "first_commit": "c95ffbd1309974e65f7700b37555a9ccc85d43da",
+   "n_commits": 5,
+   "n_new": 700,
+   "start_date": "2026-12-10T21:52:04Z"
+  },
+  {
+   "end_commit": "650da9e12aebcd716987aa5d0be2fdc2ad5eb5cf",
+   "end_date": "2026-12-11T03:44:57Z",
+   "end_index": 3514,
+   "first_commit": "3c459ed713a0eec2ac5673f5da01c26b0f52cffd",
+   "n_commits": 5,
+   "n_new": 415,
+   "start_date": "2026-12-10T22:42:43Z"
+  },
+  {
+   "end_commit": "193c46f6cc90493f6ab98bfa173a46cc67b27029",
+   "end_date": "2026-12-11T04:13:46Z",
+   "end_index": 3521,
+   "first_commit": "477b21f8f55c262f6ae2e3baa4bb0f1f5c003d34",
+   "n_commits": 7,
+   "n_new": 415,
+   "start_date": "2026-12-11T03:45:09Z"
+  },
+  {
+   "end_commit": "4a8c955ce16c7792b17beeda4ae8ab3752fa5106",
+   "end_date": "2026-12-11T11:31:53Z",
+   "end_index": 3543,
+   "first_commit": "4fc315744e52016536022fda71910fa0ca2efe3b",
+   "n_commits": 22,
+   "n_new": 323,
+   "start_date": "2026-12-11T05:04:58Z"
+  },
+  {
+   "end_commit": "7ce88fd494fca38aefb930455afefdc509d3f320",
+   "end_date": "2026-12-11T15:17:20Z",
+   "end_index": 3558,
+   "first_commit": "082ae9930ba6a0b7e0f6414900ffc4187ec93ac0",
+   "n_commits": 15,
+   "n_new": 881,
+   "start_date": "2026-12-11T11:38:27Z"
+  },
+  {
+   "end_commit": "d1cbbb5d44321c8a32577cfe1270d1df8d3cf43e",
+   "end_date": "2026-12-11T17:16:07Z",
+   "end_index": 3580,
+   "first_commit": "cbd916c595432834170a108c413287fc4016713f",
+   "n_commits": 22,
+   "n_new": 452,
+   "start_date": "2026-12-11T15:21:16Z"
+  },
+  {
+   "end_commit": "1670f4202513ba3dfc56c5b82d718796dc911ff9",
+   "end_date": "2026-12-11T19:24:56Z",
+   "end_index": 3605,
+   "first_commit": "4cf9204f265b34db9a966a18ac5a8169248aa9f5",
+   "n_commits": 25,
+   "n_new": 321,
+   "start_date": "2026-12-11T17:16:07Z"
+  },
+  {
+   "end_commit": "59492e11505c92241bdc8aa022560f4b6c5dbdcd",
+   "end_date": "2026-12-11T20:35:03Z",
+   "end_index": 3615,
+   "first_commit": "131778bc2002a555c25eb885c9a8b864fe0e2354",
+   "n_commits": 10,
+   "n_new": 1455,
+   "start_date": "2026-12-11T19:33:45Z"
+  },
+  {
+   "end_commit": "6fd609e78aa03067854e8363b412dc0e4c2acc69",
+   "end_date": "2026-12-11T22:17:13Z",
+   "end_index": 3636,
+   "first_commit": "dbf14270cdc212c7604c2e550b0b5b901f3b5c5f",
+   "n_commits": 21,
+   "n_new": 307,
+   "start_date": "2026-12-11T20:35:13Z"
+  },
+  {
+   "end_commit": "e49c1302361de284fee1cd1cd6f6621a951c1d66",
+   "end_date": "2026-12-11T23:45:02Z",
+   "end_index": 3653,
+   "first_commit": "641de10afb527c393feacf254dbe727f4662225f",
+   "n_commits": 17,
+   "n_new": 305,
+   "start_date": "2026-12-11T22:18:20Z"
+  },
+  {
+   "end_commit": "619488e6c0b7cc853bea85dc5469f4c300afdced",
+   "end_date": "2026-12-12T02:41:36Z",
+   "end_index": 3672,
+   "first_commit": "f4ed7089f17810160bb4df0816f2ed89f2ac4aef",
+   "n_commits": 19,
+   "n_new": 319,
+   "start_date": "2026-12-11T23:45:34Z"
+  },
+  {
+   "end_commit": "6d9a2a54794f209bf6efe1ac0500f62be7e92101",
+   "end_date": "2026-12-12T06:08:30Z",
+   "end_index": 3691,
+   "first_commit": "6f26298c2ceea21b633932a631bf416a7d5d9e6f",
+   "n_commits": 19,
+   "n_new": 310,
+   "start_date": "2026-12-12T02:46:47Z"
+  },
+  {
+   "end_commit": "a7e24a4fc852047c2ba047eb741720f8b0e16769",
+   "end_date": "2026-12-12T09:14:05Z",
+   "end_index": 3705,
+   "first_commit": "c75665dc3d623ac7393555c474013f175afa9335",
+   "n_commits": 14,
+   "n_new": 493,
+   "start_date": "2026-12-12T06:13:06Z"
+  },
+  {
+   "end_commit": "c68c898bd6fd14f0d2b65fda04e6449fb7404c4d",
+   "end_date": "2026-12-12T11:37:13Z",
+   "end_index": 3714,
+   "first_commit": "b6ef3a249ea06f72d2d77e74bd356fe8523df914",
+   "n_commits": 9,
+   "n_new": 522,
+   "start_date": "2026-12-12T09:22:27Z"
+  },
+  {
+   "end_commit": "9b045b8ef89ac74d5f6d7aa98ea1eee54577da6c",
+   "end_date": "2026-12-12T12:26:35Z",
+   "end_index": 3721,
+   "first_commit": "cc2e16530c1d8ab110f7e65f3b5adc545496e88b",
+   "n_commits": 7,
+   "n_new": 13140,
+   "start_date": "2026-12-12T11:37:40Z"
+  },
+  {
+   "end_commit": "516f7142e7894e1a6bd2d33558248b2c2e09f9cb",
+   "end_date": "2026-12-12T13:04:40Z",
+   "end_index": 3728,
+   "first_commit": "cbf5e71fabf39e8a8210f00bab22a95590426d8b",
+   "n_commits": 7,
+   "n_new": 417,
+   "start_date": "2026-12-12T12:28:34Z"
+  },
+  {
+   "end_commit": "0f0046c9891f1f46389cf6c5465e0849a0dcdd62",
+   "end_date": "2026-12-12T17:36:19Z",
+   "end_index": 3738,
+   "first_commit": "3268b4f8cdcba9a6391a8ddca5476edc593fa32d",
+   "n_commits": 10,
+   "n_new": 308,
+   "start_date": "2026-12-12T13:23:04Z"
+  },
+  {
+   "end_commit": "3771ad108f4f272e378066c6079f0047f90f23c6",
+   "end_date": "2026-12-25T02:41:22Z",
+   "end_index": 3782,
+   "first_commit": "d64ee7176d8992251237ee681cf5d5d020a77355",
+   "n_commits": 44,
+   "n_new": 647,
+   "start_date": "2026-12-12T17:48:50Z"
+  }
+ ]
+}
