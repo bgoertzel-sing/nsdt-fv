@@ -1,0 +1,16 @@
+0c37e12a9526c7f8705ed33ab3977786ede46521f61621ee302f14e77cc2b8a3  ./canary_report_repro.json
+e31ad0405e8f8ec6b0325945d6fd11ebd8185757d93ebc3b1f7d7aa440513b4f  ./outcomes.jsonl.gz
+620923b99ea2875e62ca819169983254c145bc2953ac80e6b13fa848c22c6341  ./pod/cause_counts_v2.json
+03eca728034e7e0533851ebf807317fd0c57557e6e7c754edfb0d6652aae8b7b  ./pod/check_canary.json
+9016b46fc3b7d274ee653b2b1f1107114a957989fa10ed8e4a2e6bfa667cf0bf  ./pod/check/gt/summary.json
+94876744153928d3d87588aa7a2290e3dfc7e0b3bf625c158100577dd1f3ff4a  ./pod/check/qwen3-1.7b__B6__curated/summary.json
+f53c2255d052bb300c853cb824cfdc9f3a82118e5883cfecdc3f4736be7e200f  ./pod/check/qwen3-1.7b__B6__retrieved/summary.json
+33e61d020c605bd8e606375d3648743e0601243c138ea1874d399fbd54a27b49  ./pod/gens/qwen3-1.7b__B6__curated/repeat_guard.json
+caf2643f61157c856d1b798971b1433f4e7f22ab185e60cf266442af88e6e77d  ./pod/gens/qwen3-1.7b__B6__retrieved/repeat_guard.json
+999a8538a4b2bf48088d371b6833bde57848266ea1da90d52fdcba4b64ee46ea  ./pod/logs/checkloop.driver.log
+d05bd6a7db8f3401e5702b8b554b8ab19e0fc191345e860a383ff5145d19e14a  ./pod/logs/queue.driver.log
+c507fc239d1532f3b06b6b44897e8b5504be61784c549d44954e5029af9b29c4  ./pod/other_runs_counts_c2s.json
+e5030a1f8f08d4a07bda95db74a403170fdf3f72b94117848d190864db10f210  ./pod/other_runs_counts.json
+356abf0235b8d180df454839dde9d21ae22abe060243b93ea4d0fbe07e836c0b  ./pod/pilot/gens/repeat_guard.json
+5d00c338fb946afb13b566dfacff4fba13150abc3f75033404ccc565eff8dde0  ./report.json
+c0ea5fdc894ad232f2f305ebcff1ed47d74699e30df016184ce66276c131daab  ./sets.json

@@ -1,0 +1,92 @@
+{
+ "qwen3-1.7b__B0__curated": {
+  "attempts": 7072,
+  "stored_raw": 56,
+  "distinct_stored_reasoning": 56,
+  "top_stored_reasoning": [
+   [
+    "\"<think>\\nOkay, let's try to tackle this p\"",
+    1
+   ],
+   [
+    "\"<think>\\nOkay, let's try to tackle this p\"",
+    1
+   ]
+  ],
+  "attempts_sharing_reasoning_signature": 30,
+  "share_pct": 0.42,
+  "pairs_same_signature": 15,
+  "of_which_same_answer": 0,
+  "distinct_answers_hist": {
+   "5": 1,
+   "6": 1,
+   "7": 4,
+   "8": 878
+  }
+ },
+ "qwen3-1.7b__B1__retrieved": {
+  "attempts": 7072,
+  "stored_raw": 56,
+  "distinct_stored_reasoning": 56,
+  "top_stored_reasoning": [
+   [
+    "\"<think>\\nOkay, let's try to tackle this p\"",
+    1
+   ],
+   [
+    "\"<think>\\nOkay, let's tackle this problem \"",
+    1
+   ]
+  ],
+  "attempts_sharing_reasoning_signature": 38,
+  "share_pct": 0.54,
+  "pairs_same_signature": 19,
+  "of_which_same_answer": 0,
+  "distinct_answers_hist": {
+   "7": 5,
+   "8": 879
+  }
+ },
+ "qwen3-1.7b__B6__curated": {
+  "attempts": 7072,
+  "stored_raw": 56,
+  "distinct_stored_reasoning": 1,
+  "top_stored_reasoning": [
+   [
+    "'<think>\\n\\n</think>'",
+    56
+   ]
+  ],
+  "attempts_sharing_reasoning_signature": 7072,
+  "share_pct": 100.0,
+  "pairs_same_signature": 24752,
+  "of_which_same_answer": 22579,
+  "distinct_answers_hist": {
+   "1": 720,
+   "2": 142,
+   "3": 19,
+   "4": 3
+  }
+ },
+ "qwen3-1.7b__B6__retrieved": {
+  "attempts": 7072,
+  "stored_raw": 56,
+  "distinct_stored_reasoning": 1,
+  "top_stored_reasoning": [
+   [
+    "'<think>\\n\\n</think>'",
+    56
+   ]
+  ],
+  "attempts_sharing_reasoning_signature": 7072,
+  "share_pct": 100.0,
+  "pairs_same_signature": 24752,
+  "of_which_same_answer": 22195,
+  "distinct_answers_hist": {
+   "1": 700,
+   "2": 150,
+   "3": 22,
+   "4": 12
+  }
+ }
+}

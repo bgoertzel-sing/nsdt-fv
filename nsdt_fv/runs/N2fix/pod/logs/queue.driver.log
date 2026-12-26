@@ -1,0 +1,7 @@
+2026-12-26T08:58:14Z UNIT pilot start
+2026-12-26T09:03:00Z UNIT pilot end rc=0 missing=0 of 16
+2026-12-26T09:03:00Z UNIT qwen3-1.7b__B6__curated start
+2026-12-26T09:59:38Z UNIT qwen3-1.7b__B6__curated end rc=0 missing=0 of 884
+2026-12-26T09:59:39Z UNIT qwen3-1.7b__B6__retrieved start
+2026-12-26T11:07:25Z UNIT qwen3-1.7b__B6__retrieved end rc=0 missing=0 of 884
+2026-12-26T11:07:25Z queue done
