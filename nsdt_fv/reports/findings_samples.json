@@ -1,0 +1,97 @@
+{
+ "N2": {
+  "B0__curated": {
+   "items": 884,
+   "one_distinct_candidate": 137,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.007208387942332897,
+    "stage_average": 0.007714066885739956
+   },
+   "pass@8": {
+    "pooled": 0.039318479685452164,
+    "stage_average": 0.04221084700016076
+   }
+  },
+  "B1__retrieved": {
+   "items": 884,
+   "one_distinct_candidate": 111,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.004259501965923985,
+    "stage_average": 0.004199504827901567
+   },
+   "pass@8": {
+    "pooled": 0.023591087811271297,
+    "stage_average": 0.021508654389089173
+   }
+  },
+  "B6__curated": {
+   "items": 884,
+   "one_distinct_candidate": 736,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.09960681520314547,
+    "stage_average": 0.11048692153946155
+   },
+   "pass@8": {
+    "pooled": 0.10091743119266056,
+    "stage_average": 0.11169522650882846
+   }
+  },
+  "B6__retrieved": {
+   "items": 884,
+   "one_distinct_candidate": 713,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.08584534731323722,
+    "stage_average": 0.09456521067356966
+   },
+   "pass@8": {
+    "pooled": 0.08650065530799476,
+    "stage_average": 0.09552674913510811
+   }
+  }
+ },
+ "N3": {
+  "B2-seed1__s08": {
+   "items": 884,
+   "one_distinct_candidate": 209,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.08371559633027523,
+    "stage_average": 0.09066542719422681
+   },
+   "pass@8": {
+    "pooled": 0.1559633027522936,
+    "stage_average": 0.1683889068594442
+   }
+  },
+  "B2-seed2__s08": {
+   "items": 884,
+   "one_distinct_candidate": 195,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.08060288335517693,
+    "stage_average": 0.0890241848058185
+   },
+   "pass@8": {
+    "pooled": 0.15203145478374835,
+    "stage_average": 0.16973405506778072
+   }
+  },
+  "base__s00": {
+   "items": 884,
+   "one_distinct_candidate": 153,
+   "gate_items": 763,
+   "pass@1": {
+    "pooled": 0.0081913499344692,
+    "stage_average": 0.00975057067955673
+   },
+   "pass@8": {
+    "pooled": 0.04193971166448231,
+    "stage_average": 0.050288773662158226
+   }
+  }
+ }
+}
