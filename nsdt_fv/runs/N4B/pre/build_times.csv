@@ -1,0 +1,6 @@
+snapshot,step,start_utc,seconds,exit
+lean4lean@n4b,deps,2026-12-26T11:32:46Z,0,0
+lean4lean@n4b,build,2026-12-26T11:32:46Z,13,0
+FLT@n4b,deps,2026-12-26T11:32:59Z,27,0
+FLT@n4b,cache,2026-12-26T11:33:26Z,144,0
+FLT@n4b,build,2026-12-26T11:35:50Z,17,0
