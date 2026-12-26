@@ -356,9 +356,12 @@ development repositories from VeriSoftBench's 23 only. For the forgetting test (
    con-nf, lean-regex, SampCert. Caveats carried into N4: raft-lean-squad's proofs come largely from an AI agent workflow and
    EquiVM's declarations largely from a generation pipeline; LNSym's last window is mostly older than Qwen3 (L5 share 0.28).
 2. **Independence from the 23 and the plan's test material.** No N4 repository depends on one of the 23 (lake manifests at
-   HEAD and at every window end), is a fork of one (GitHub metadata), or shares more than 9 declaration keys (qualified
-   name + statement hash) with any declaration ever seen in C1-prep's committed histories of the 23; the 1-9 shared keys of
-   cslib (1, VCV-io) and LNSym (3, lean-mlir) are dropped from the stream. aeneas is used under backends/lean only (its
+   HEAD and at every window end), is a fork of one (GitHub metadata), or has a file copied from one: every declaration key (qualified name + statement
+   hash) that also occurs in C1-prep's committed histories of the 23 is checked by file path hash, and a repository is
+   excluded if such a key sits in a file with the same path as the 23's file, or if it shares keys in bulk (leansat 354
+   and batteries 28 were rejected). In N4A no kept repository has a shared key in a same-path file: cslib (1 key, VCV-io)
+   and LNSym (3 keys, lean-mlir, no longer live at HEAD) share keys only in files with different paths; those 4 keys are
+   removed from the stream when step B extracts it. aeneas is used under backends/lean only (its
    tests/ hold a Curve25519 test, plan 5.5 material); no repository contains miniF2F or VeriBench-FTP material by path or
    manifest. The 23 stay as in 5.1: the four development repositories (clean, iris-lean, lean-formal-reasoning-program,
    capless-lean) and the held-out rest, untouched.
