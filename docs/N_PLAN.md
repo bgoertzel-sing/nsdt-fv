@@ -143,6 +143,37 @@ output existed; nothing below was chosen with knowledge of an N2 outcome.
    count: every finer test item's parent is a test_whole item, so the combined set has 475 parent clusters (section
    2's table said 583, the sum of the two kinds' parent counts).
 
+## 2c. N2 correction (order t-2026-12-26-nsdt-fv-g1-seed-fix), committed before any new generation
+
+A correction of N2's measurement, not a new experiment. It was written and committed before the first regenerated
+sample existed; nothing below was chosen with knowledge of a new outcome.
+
+1. **Why.** In the reasoning mode c3_gen.py writes each answer in a second request, and N2 gave every second request
+   the same seed (`sp2`, the config seed 0). Counted on N2's stored generations (884 items x 8 = 7,072 attempts per
+   arm): every B6 attempt, both context modes, has the same empty reasoning (`<think>\n\n</think>`, 3 tokens), so all
+   8 second requests of an item had the same prompt and the same seed; among same-item pairs with answers of at least
+   64 tokens, 18,331 of 20,284 (curated) and 18,065 of 20,485 (retrieved) answers are identical, and 720 / 700 of 884
+   items have one distinct answer. B0 and B1 reason: 0.42% (B0) and 0.54% (B1) of attempts share their reasoning
+   signature (length, reasoning tokens, forced) with another attempt on their item, and none of those pairs has the
+   same answer.
+2. **What changes.** Only the second-request seed: attempt k on item i gets seed
+   int(sha256("<config seed>|<i>|<k>")[:8], 16) mod 2^31 (c3_lib.answer_seed), recorded per sample as `answer_seed`,
+   with a sha256 of the reasoning (`reasoning_sha`). A guard (c3_lib.repeat_guard, after every chunk) stops the run if
+   two attempts on one item share a second-request seed, or if more than half of at least 200 long-answer same-item
+   pairs with different reasoning have identical answers. Identical answers after identical reasoning with distinct
+   seeds do not stop the run; they are counted and reported (that is the model's own agreement).
+3. **What is regenerated.** B6 curated, then B6 retrieved, with N2's adapter (~/n2/g1/adapters/qwen3-1.7b,
+   adapter_model.safetensors sha256 0beabcac40427126f9ae4652c45e4569e7d5dc0d0f043cac2dd2b9cf49983397, identical to
+   its epoch_2), N2's prompts, configuration (config seed 0, temperature 0.6, top-p 0.95, reasoning budget 2,048,
+   answer cap 6,144, 8 samples), generation order, checker and solved rule (2a.5).
+4. **Frozen arms.** If at most 2% of B0's (or B1's) attempts have the same reasoning as another attempt on their
+   item, that arm's N2 outcomes stay; otherwise it is regenerated too. By the counts in 1, B0 (0.42%) and B1 (0.54%)
+   stay.
+5. **Everything else is N2's:** threshold +10, the combined set (763 items, 475 parents), the pooled and stage-average
+   estimators and the pass/fail/mixed rule (2a.1), arm choice (2a.3), bootstrap (2a.6, seed 20261223), computed with
+   N2's committed script (nsdt_fv/n2/n2_report.py) on N2's outcomes with only the B6 rows replaced. N2's files stay
+   unchanged in the repository.
+
 ## 3. Longer stream options (for N3)
 
 | option | stages | training items per stage | test items per stage (non-trivial, whole + finer) | cost outside the GPU | F half-width (sim, cross-fit, k = 8) |
