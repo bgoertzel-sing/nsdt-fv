@@ -1,0 +1,5 @@
+✔ [3645/3653] Built Aeneas.Tactic (1.5s)
+✔ [3647/3653] Built Aeneas.Command.Decompose.Tests (66s)
+✔ [3649/3653] Built Aeneas.Command (907ms)
+✔ [3651/3653] Built Aeneas (1.5s)
+Build completed successfully (3653 jobs).

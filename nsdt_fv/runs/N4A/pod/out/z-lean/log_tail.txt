@@ -1,0 +1,5 @@
+⚠ [3352/3355] Built SumcheckProtocol.Tests.SharpSATTests (3.7s)
+warning: SumcheckProtocol/Tests/SharpSATTests.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3353/3355] Built SumcheckProtocol.Tests (3.6s)
+✔ [3354/3355] Built SumcheckProtocol (3.5s)
+Build completed successfully (3355 jobs).

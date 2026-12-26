@@ -1,0 +1,28 @@
+{
+ "name": "aeneas",
+ "commit": "b8ec57b5a8512e6d1a9dead60da7dca591be77ab",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 259,
+  "total_s": 455,
+  "project_oleans": 272,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "Aeneas.Tactic.Conv.Bvify.Bvify",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 75,
+  "fallback_theorems_all": 126,
+  "fallback_s": 6,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 32
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "name": "z-lean",
+ "commit": "534328c84f8f71588cfc640dfb897747f661a3d2",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 220,
+  "total_s": 473,
+  "project_oleans": 142,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "IOPKnowledge.Query",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 38,
+  "fallback_theorems_all": 66,
+  "fallback_s": 9,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 41
+ }
+}

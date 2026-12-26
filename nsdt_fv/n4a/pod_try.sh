@@ -54,7 +54,12 @@ fi
 # 3. extraction of one module: build it, then the fallback extractor, then ntp-toolkit (full_proof_training_data)
 if [ ! -e "$N4A/done/$name.extract" ]; then
   s0=$(date +%s)
-  timeout 3600 lake build "$mod" > "$LOG.mod.log" 2>&1; rc_mod=$?
+  # the queue may have removed .lake/packages to save space: fetch them and the Mathlib cache again before building
+  if [ ! -d .lake/packages ] || { grep -q '"mathlib"' lake-manifest.json 2>/dev/null && [ ! -d .lake/packages/mathlib ]; }; then
+    python3 "$HOME/c0/bin/prefetch_revs.py" . > "$LOG.mod.log" 2>&1
+    grep -q '"mathlib"' lake-manifest.json 2>/dev/null && timeout 3600 lake exe cache get >> "$LOG.mod.log" 2>&1
+  fi
+  timeout 3600 lake build "$mod" >> "$LOG.mod.log" 2>&1; rc_mod=$?
   # fallback (Appendix A): one process importing the module
   s1=$(date +%s)
   timeout 1800 lake env lean --run "$N4A/bin/fallback_extract_n4a.lean" "$OUT/fallback.jsonl" "$mod" > "$LOG.fallback.log" 2>&1; rc_fb=$?

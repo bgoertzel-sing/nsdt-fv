@@ -1,0 +1,28 @@
+{
+ "name": "carleson",
+ "commit": "88504dcdf4e449265e78c5ba303f6ce6b2977faa",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.37.0-rc2",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 173,
+  "total_s": 429,
+  "project_oleans": 125,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "Carleson.ToMathlib.RealInterpolation.Misc",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 87,
+  "fallback_theorems_all": 140,
+  "fallback_s": 10,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 39
+ }
+}

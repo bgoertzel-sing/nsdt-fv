@@ -21,9 +21,9 @@
   76
  ],
  "lean-regex": [
-  "regex",
-  "Regex.NFA.Compile.ProofData.Basic",
-  74
+  "correctness",
+  "RegexCorrectness.NFA.Semantics.Path",
+  31
  ],
  "aeneas": [
   "backends/lean",
@@ -64,5 +64,15 @@
   ".",
   "ConNF.FOA.BaseApprox",
   77
+ ],
+ "raft-lean-squad": [
+  "formal-verification/lean",
+  "FVSquad.RaftElection",
+  53
+ ],
+ "EquiVM": [
+  ".",
+  "Reasoning.MemCascade",
+  80
  ]
 }

@@ -1,0 +1,5 @@
+✔ [1030/1035] Built Cedar.Thm:c.o (138ms)
+✔ [1031/1035] Built Cedar (1.1s)
+✔ [1033/1035] Built Cedar:c.o (128ms)
+✔ [1034/1035] Built Cedar:static (156ms)
+Build completed successfully (1035 jobs).

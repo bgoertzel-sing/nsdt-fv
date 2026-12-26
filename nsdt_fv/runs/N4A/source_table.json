@@ -2481,31 +2481,31 @@
   "first": "2021-11-02",
   "head_date": "2026-12-25",
   "commits": 2196,
-  "live_keys": 2047,
-  "live_names": 2032,
-  "names_ever": 3639,
-  "testlike_live": 247,
+  "live_keys": 1866,
+  "live_names": 1851,
+  "names_ever": 3409,
+  "testlike_live": 66,
   "max_per_commit": [
-   809,
+   771,
    "fe10cfa4"
   ],
-  "key_windows_ge300": 9,
+  "key_windows_ge300": 8,
   "name_windows": [
    {
     "first_commit": "09bfbde5eb",
-    "end_commit": "03a175b423",
+    "end_commit": "219d47888c",
     "start": "2021-11-02",
-    "end": "2024-04-12",
-    "n_commits": 1349,
-    "n_new": 307
+    "end": "2024-07-19",
+    "n_commits": 1451,
+    "n_new": 308
    },
    {
-    "first_commit": "67eaff0b90",
+    "first_commit": "5eb7442a64",
     "end_commit": "1f4b3094d7",
-    "start": "2024-04-12",
+    "start": "2024-07-22",
     "end": "2025-01-17",
-    "n_commits": 185,
-    "n_new": 463
+    "n_commits": 83,
+    "n_new": 333
    },
    {
     "first_commit": "5e2dcdc00e",
@@ -2513,7 +2513,7 @@
     "start": "2025-01-17",
     "end": "2025-03-03",
     "n_commits": 17,
-    "n_new": 712
+    "n_new": 708
    },
    {
     "first_commit": "a384b371d4",
@@ -2529,7 +2529,7 @@
     "start": "2025-04-04",
     "end": "2026-01-09",
     "n_commits": 145,
-    "n_new": 331
+    "n_new": 325
    },
    {
     "first_commit": "5cc9a1d04b",
@@ -2537,7 +2537,7 @@
     "start": "2026-01-09",
     "end": "2026-05-26",
     "n_commits": 230,
-    "n_new": 326
+    "n_new": 319
    },
    {
     "first_commit": "6717fccc56",
@@ -2545,7 +2545,7 @@
     "start": "2026-05-26",
     "end": "2026-09-08",
     "n_commits": 143,
-    "n_new": 328
+    "n_new": 322
    },
    {
     "first_commit": "33e3b2b4a5",
@@ -2553,13 +2553,13 @@
     "start": "2026-09-08",
     "end": "2026-12-25",
     "n_commits": 102,
-    "n_new": 554
+    "n_new": 528
    }
   ],
   "name_windows_ge300": 8,
   "name_windows_ge300_post_qwen3": 3,
-  "post_qwen3_share_keys": 0.764,
-  "post_qwen3_share_names": 0.678,
+  "post_qwen3_share_keys": 0.763,
+  "post_qwen3_share_names": 0.72,
   "toolchains": [
    [
     "backends/lean/lean-toolchain",
@@ -5129,45 +5129,37 @@
   "first": "2023-12-17",
   "head_date": "2026-12-16",
   "commits": 224,
-  "live_keys": 884,
-  "live_names": 884,
-  "names_ever": 1953,
+  "live_keys": 629,
+  "live_names": 629,
+  "names_ever": 1144,
   "testlike_live": 0,
   "max_per_commit": [
    372,
    "e2e33d6a"
   ],
-  "key_windows_ge300": 6,
+  "key_windows_ge300": 5,
   "name_windows": [
    {
     "first_commit": "1323bac564",
-    "end_commit": "7857999c2b",
+    "end_commit": "a4a417f4a2",
     "start": "2023-12-17",
-    "end": "2024-12-24",
-    "n_commits": 117,
-    "n_new": 307
+    "end": "2025-01-13",
+    "n_commits": 124,
+    "n_new": 340
    },
    {
-    "first_commit": "87bdf99373",
-    "end_commit": "79dcc8b89f",
-    "start": "2024-12-25",
-    "end": "2025-04-20",
-    "n_commits": 24,
-    "n_new": 309
-   },
-   {
-    "first_commit": "1f6b73957c",
+    "first_commit": "805ab0a4fd",
     "end_commit": "94d147ce89",
-    "start": "2025-04-24",
+    "start": "2025-01-14",
     "end": "2026-12-16",
-    "n_commits": 83,
-    "n_new": 562
+    "n_commits": 100,
+    "n_new": 460
    }
   ],
-  "name_windows_ge300": 3,
+  "name_windows_ge300": 2,
   "name_windows_ge300_post_qwen3": 0,
-  "post_qwen3_share_keys": 0.929,
-  "post_qwen3_share_names": 0.624,
+  "post_qwen3_share_keys": 0.9,
+  "post_qwen3_share_names": 0.472,
   "toolchains": [
    [
     "correctness/lean-toolchain",
@@ -5187,7 +5179,7 @@
    ]
   ],
   "vsb_key_overlap": {},
-  "vsb_stmt_overlap": 1,
+  "vsb_stmt_overlap": 0,
   "vsb_deps": {},
   "license": "Apache-2.0",
   "fork": false,

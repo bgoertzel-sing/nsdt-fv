@@ -1,0 +1,7 @@
+lean-regex	https://github.com/pandaman64/lean-regex	correctness	94d147ce899f598322aa339d1bf4099487801901	RegexCorrectness.NFA.Semantics.Path
+cedar-spec	https://github.com/cedar-policy/cedar-spec	cedar-lean	031ba9512ee863f709a3497b19133da7186c64ab	Cedar.Thm.Ext.IPAddr.Lemmas
+lean4lean	https://github.com/digama0/lean4lean	.	d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436	Lean4Lean.Experimental.Thierry2
+cslib	https://github.com/leanprover/cslib	.	0cffa368b032376ae1d55c6b5b4e804c41ac1c4b	Cslib.Computability.Languages.OmegaLanguage
+Foundation	https://github.com/FormalizedFormalLogic/Foundation	.	f4a03bd8da536173a26c94313041a1a438f6bc71	Foundation.FirstOrder.Arithmetic.Exponential.Bit
+raft-lean-squad	https://github.com/dsyme/raft-lean-squad	formal-verification/lean	ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc	FVSquad.RaftElection
+EquiVM	https://github.com/argotorg/EquiVM	.	ad41a1b659a7529eff9a3174e17bf9138f4084d3	Reasoning.MemCascade

@@ -337,3 +337,38 @@ chosen with knowledge of an N3 outcome. Base: main 21468c7 (N2 merged).
    come from C1-prep's source scan, not from an extraction.
 6. GPU rates are C3's measured seconds per sample and per training example-epoch on the same pod; finer training
    examples are costed as whole ones (they are shorter, so this overestimates).
+
+## 7. N4 step A: development repositories beyond plan 5.1 (order t-2026-12-26-nsdt-fv-n4a-repo-scan)
+
+**Decided by andy on 2026-12-26; Ben can override.** N3 found no measurable forgetting (mean F +0.1 points [-1.6, +1.5]) on a
+stream that could hardly show it: the same four repositories recur, stages are small and the stage-specific gain was about
+4-5 points of pass@8 (own stage 13-15 after training against 8.5-9.7 on stages not yet trained). Plan 5.1 takes the
+development repositories from VeriSoftBench's 23 only. For the forgetting test (N4) this is changed:
+
+1. **New development repositories, outside the 23.** The forgetting stream of N4 is built from the repositories listed as
+   viable in reports/N4A.md (runs/N4A/candidates.md), chosen by a fixed rule: a window of at least 300 obligations (source
+   scan x extraction yield measured on the pod), a build within 2 hours on the pod (measured), a working extractor (the
+   Appendix A fallback extractor, ported to Lean v4.36-v4.38 in n4a/fallback_extract_n4a.lean; ntp-toolkit does not build
+   on those toolchains), and a license that allows our use. The N4A scan found 15 viable repositories in 10 areas (runs/N4A/candidates.md). **Proposed N4 development set (10):**
+   cedar-spec (authorization-language verification), LNSym (Arm ISA), z-lean (cryptographic IOPs), Foundation (mathematical
+   logic), lean4lean (type theory), cslib (CS theory), raft-lean-squad (distributed protocols), EquiVM (smart contracts),
+   PhysLean/physlib (physics), FLT (number theory). **Reserves** (viable, not in the proposed stream): aeneas, carleson,
+   con-nf, lean-regex, SampCert. Caveats carried into N4: raft-lean-squad's proofs come largely from an AI agent workflow and
+   EquiVM's declarations largely from a generation pipeline; LNSym's last window is mostly older than Qwen3 (L5 share 0.28).
+2. **Independence from the 23 and the plan's test material.** No N4 repository depends on one of the 23 (lake manifests at
+   HEAD and at every window end), is a fork of one (GitHub metadata), or shares more than 9 declaration keys (qualified
+   name + statement hash) with any declaration ever seen in C1-prep's committed histories of the 23; the 1-9 shared keys of
+   cslib (1, VCV-io) and LNSym (3, lean-mlir) are dropped from the stream. aeneas is used under backends/lean only (its
+   tests/ hold a Curve25519 test, plan 5.5 material); no repository contains miniF2F or VeriBench-FTP material by path or
+   manifest. The 23 stay as in 5.1: the four development repositories (clean, iris-lean, lean-formal-reasoning-program,
+   capless-lean) and the held-out rest, untouched.
+3. **Windows.** Plan 5.2 with a name-level definition of 'new' (a declaration name live at the window end and absent at
+   the previous cut), windows cut greedily at >= 300 new names, the last K windows of each repository; the stream orders
+   them by end date and separates neighbours from the same repository (n4a/stream.py, runs/N4A/stream.md). There is no
+   benchmark pin outside the 23: c* := the commit at the scan (runs/N4A/scan/<repo>.json 'head').
+4. **L5.** Every stage reports the share of its new names first committed after Qwen3's release (2025-04-29).
+5. **Learning gain before forgetting.** A stream is used for the forgetting gate only if the pilot (step B) shows an
+   own-stage gain of at least 10 points of pass@4 (a(j,j) - a(j-1,j)) on its stages: with half of the gain lost by the end,
+   that is a true F of about 5 points, which E3 (section 4a) detects with power >= 0.99 at 60 or more test items per stage,
+   8 samples and two seeds (n4a/gain_sim.py, runs/N4A/gain). Below that, a null result says little about stability.
+6. **No full run before andy says go.** Step B is a CPU-prepared, GPU pilot of one or two stages (reports/N4A.md).

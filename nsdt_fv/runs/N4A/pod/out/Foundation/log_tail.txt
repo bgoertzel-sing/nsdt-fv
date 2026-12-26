@@ -1,0 +1,5 @@
+✔ [3069/3077] Built Foundation.ProvabilityLogic.Classification.General (9.1s)
+✔ [3071/3077] Built Foundation.ProvabilityLogic.Example (1.6s)
+✔ [3073/3077] Built Foundation.ProvabilityLogic.Classification.Truth (2.4s)
+✔ [3075/3077] Built Foundation (1.2s)
+Build completed successfully (3077 jobs).

@@ -1,0 +1,17 @@
+{
+ "EquiVM": 1.0,
+ "FLT": 1.0,
+ "Foundation": 1.0,
+ "LNSym": 1.0,
+ "PhysLean": 1.0,
+ "SampCert": 1.0,
+ "aeneas": 1.0,
+ "carleson": 1.0,
+ "cedar-spec": 1.0,
+ "con-nf": 1.0,
+ "cslib": 1.0,
+ "lean-regex": 1.0,
+ "lean4lean": 1.0,
+ "raft-lean-squad": 1.0,
+ "z-lean": 1.0
+}

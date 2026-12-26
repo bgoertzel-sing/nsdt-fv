@@ -1,0 +1,5 @@
+✔ [1837/1845] Built RegexCorrectness.Regex.Captures (2.5s)
+✔ [1839/1845] Built RegexCorrectness.Regex.Utilities (1.5s)
+✔ [1841/1845] Built RegexCorrectness.Regex (1.2s)
+✔ [1843/1845] Built RegexCorrectness (1.2s)
+Build completed successfully (1845 jobs).

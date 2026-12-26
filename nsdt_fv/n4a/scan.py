@@ -174,6 +174,22 @@ def summarize(c: dict, hist: dict, clone: str, vkeys, vstmts, vper, pats) -> dic
     }
 
 
+# Candidates scanned under one path prefix only (the Lean project that is built), with the reason.
+PREFIX = {"aeneas": (("backends/lean/",), "only the Lean library is used; tests/ holds a Curve25519 test (plan 5.5 material)"),
+          "lean-regex": (("regex/", "correctness/"), "the built project is correctness/ (requires regex/); regexvibe/ is a separate, not built project")}
+
+
+def prefixed_git(prefixes):
+    prefix = tuple(prefixes)
+    class PrefixGit(vh.Git):
+        def lean_tree(self, commit):
+            return {p: s for p, s in super().lean_tree(commit).items() if p.startswith(prefix)}
+
+        def diff(self, a, b):
+            return [x for x in super().diff(a, b) if x[0].startswith(prefix)]
+    return PrefixGit
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--clones", required=True)
@@ -197,17 +213,26 @@ def main(argv=None):
         t0 = time.time()
         head = subprocess.run(["git", "-C", clone, "rev-parse", "HEAD"], capture_output=True).stdout.decode().strip()
         info = {"commit": head, "url": c["url"], "commit_date": None}
+        orig_git = vh.Git
+        if c["name"] in PREFIX:
+            vh.Git = prefixed_git(PREFIX[c["name"]][0])
         try:
             hist = vh.scan_repo(c["name"], info, clone)
         except Exception as e:  # noqa: BLE001 - record and continue with the next candidate
             json.dump({"name": c["name"], "error": repr(e)}, open(outp, "w"))
             print(f"{c['name']}: ERROR {e!r}", flush=True)
             continue
+        finally:
+            vh.Git = orig_git
+        if c["name"] in PREFIX:
+            hist["path_prefix"] = PREFIX[c["name"]][0]
         with gzip.GzipFile(os.path.join(a.out, "history", c["name"] + ".json.gz"), "wb", mtime=0) as f:
             f.write(json.dumps(hist, sort_keys=True, separators=(",", ":")).encode())
         s = summarize(c, hist, clone, vkeys, vstmts, vper, pats)
         s["scan_seconds"] = round(time.time() - t0, 1)
         s["scan_version"] = vh.SCAN_VERSION
+        if c["name"] in PREFIX:
+            s["path_prefix"], s["path_prefix_reason"] = PREFIX[c["name"]]
         json.dump(s, open(outp, "w"), indent=1, sort_keys=True)
         print(f"{c['name']}: commits {s['n_commits']} live {s['live_at_head']} windows>=300 {s['n_windows_ge300']} "
               f"post-Qwen3 {s['post_qwen3_share']} vsb key overlap {s['vsb_key_overlap_total']} "

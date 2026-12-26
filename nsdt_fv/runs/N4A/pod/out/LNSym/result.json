@@ -1,0 +1,28 @@
+{
+ "name": "LNSym",
+ "commit": "9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "rc_cache": "na",
+  "rc_build": 0,
+  "build_s": 101,
+  "total_s": 194,
+  "project_oleans": 64,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "Arm.State",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 77,
+  "fallback_theorems_all": 308,
+  "fallback_s": 8,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 64
+ }
+}

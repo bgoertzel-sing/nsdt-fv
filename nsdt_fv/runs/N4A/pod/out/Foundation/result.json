@@ -1,0 +1,28 @@
+{
+ "name": "Foundation",
+ "commit": "f4a03bd8da536173a26c94313041a1a438f6bc71",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.37.0",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 560,
+  "total_s": 817,
+  "project_oleans": 332,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "Foundation.FirstOrder.Arithmetic.Exponential.Bit",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 114,
+  "fallback_theorems_all": 190,
+  "fallback_s": 8,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 60
+ }
+}

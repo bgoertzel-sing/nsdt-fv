@@ -6,7 +6,7 @@
  ],
  "lean-regex": [
   "pod",
-  ""
+  "built as its correctness/ project (requires regex/); scanned under regex/ + correctness/"
  ],
  "lean4lean": [
   "pod",
@@ -22,7 +22,7 @@
  ],
  "aeneas": [
   "pod",
-  "Lean library of the Aeneas toolchain (backends/lean); not the curve25519-dalek project of plan 5.5"
+  "Lean library of the Aeneas toolchain (backends/lean, scanned under that path only; tests/ holds a Curve25519 test, plan 5.5 material); not the curve25519-dalek project"
  ],
  "LNSym": [
   "pod",
@@ -53,12 +53,12 @@
   ""
  ],
  "raft-lean-squad": [
-  "second-wave",
-  "distributed protocols; proofs largely produced by an AI agent workflow"
+  "pod",
+  "second pass (distributed-systems area); proofs largely produced by an AI agent workflow"
  ],
  "EquiVM": [
-  "second-wave",
-  "smart contracts; most declarations from a generation pipeline (max 63121 keys entering in one commit)"
+  "pod",
+  "second pass (smart-contract area); most declarations from a generation pipeline (max 63121 keys entering in one commit)"
  ],
  "SciLean": [
   "second-wave",
