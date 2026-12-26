@@ -156,6 +156,7 @@ docs/N_PLAN.md section 7: new development repositories beyond 5.1 (the proposed 
 - raft-lean-squad's proofs come largely from an AI agent workflow, and EquiVM's declarations largely from a generation pipeline. Both are kept for area coverage, and both are flagged.
 - The 23-overlap check uses exact (name, statement) hashes; a renamed copy with an edited statement would not be caught. The dependency and fork checks cover the direct routes.
 - The pod keeps the N4A snapshots under ~/n4a (PVC at 73% used); step B can reuse them.
+- The pop-os keep-alive is stopped. The in-pod keep-alive was stopped at 10:10Z and restarted at 10:13Z, because the co-located g1fix job (GPU generation) had no keep-alive of its own on the pod. It is still running. To stop it: `touch ~/n4a/ka_pod.stop` on the pod.
 
 ## Code and refs
 
