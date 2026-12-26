@@ -469,3 +469,74 @@ guard) and before the first training step and the first generation of N4B: no N4
    "undecided".
 7. **Limits of scope.** No held-out repository, no other model or arm, no full stream, no paid call; no source or proof text
    of the two repositories in this repository (item ids appear only as sha256 prefixes).
+
+
+## 7b. N4 step C: the pilot again with Qwen3-8B on a rented GPU (order t-2026-12-26-nsdt-fv-n4c-pilot-8b), committed before any 8B training or generation
+
+Approved by andy on 2026-12-26; andy rents and pays for the GPU (one A100 80GB on Runpod, on demand, about $2 an hour,
+idle or not) and alone can stop or delete it. Written after the bundle and the dry run (item 4) and before the rented
+pod existed: no 8B model output existed. Question: does an 8B model learn about 10 points of pass@4 per new repository,
+where Qwen3-1.7B learned 1.3 (N4B: mean G +1.3)?
+
+1. **What stays as 7a, unchanged.** Items, sets and generation order (runs/N4B/pod/sets_public.json, sha256 209a58ae...;
+   gen_order.jsonl.gz de31a906...; sets.json 06d7a676...), the training files (train_lean4lean.jsonl.gz ce2f4a78...,
+   train_FLT.jsonl.gz 986a4cdc...), prompts, curated context, the LoRA recipe (r 32, alpha 64, dropout 0.05, all layers,
+   lr 1e-4, 2 epochs, batch 2 x 8, max length 5,120, no_think, second stage from the first stage's adapter), the seeds
+   (order 1: 101/102, order 2: 201/202, base row 0; generation order seed 20261226), the generation settings (N3's
+   single-request mode without reasoning, temperature 0.6, top-p 0.95, answer cap 6,144 from ~/c3/cap.json, 8 samples,
+   max prompt 4,096 tokens, vLLM bf16, gpu_mem_util 0.90, max_num_seqs 128), the checker and the item solved rule (N4B's
+   n2_check.py and n3_units.py on Ilya's pod, unchanged; strict rule beside), the measures, the bootstrap (over items within
+   stage, same draw for every row, 10,000 resamples, seed 20261226) and the **reading rule**: "enough" if the 95% interval
+   of the mean G lies entirely above 10 points, "too little" if entirely below, otherwise "undecided"; a narrow, partial
+   or undecided result is not a go. No tuning.
+2. **What changes.** (a) The model: Qwen/Qwen3-8B (the Hub revision is logged by the setup script; no token used).
+   (b) The GPU: one rented A100 80GB instead of Ilya's RTX 3090; the checks stay on Ilya's pod. (c) Paths and the unit
+   prefix qwen3-8b. (d) The run order (item 3). (e) N4B's fallback stays allowed: a training unit that fails with CUDA
+   out of memory at batch 2 x 8 is rerun once at batch 1 x 16 (same effective batch), recorded in the unit's config.
+   Nothing else. Code: nsdt_fv/n4c/n4c_queue.sh is n4b/n4b_queue.sh with these changes only (model, paths and lib dir as
+   parameters, bundle check instead of the pod-local sets/guard check, which the bundle inputs already carry, run order,
+   first start/last end in unit_times.json); the generation and training code is N4B's pod copy, byte for byte (c3_gen.py
+   = the blob of nsdt_fv/c3/c3_gen.py at 7fa034a; c3_train.py, c2_lib.py, c2_extract.py = main), checked by
+   nsdt_fv/n4c/bundle_inputs.sha256. Acceptance check: a diff of each 8B unit config against N4B's
+   (runs/N4B/pod/gen_cfg) differs only in model, paths, lib_dir and an allowed batch change (tests/test_N4C.py).
+3. **Run order on the rented pod.** Order 1 (train lean4lean, row r1, train FLT, row r2), order 2 (train FLT, r1, train
+   lean4lean, r2), then the frozen base row last, so that a stop at the time limit keeps the main figure (which needs
+   only the four adapter rows). Sequential, one unit at a time. Only setup, training and generation run there.
+4. **Bundle and dry run (done before this commit).** N4B's files on Ilya's pod were intact (91 of 91 prep/stream
+   checksums match runs/N4B/pod_outputs.sha256). One bundle (nsdt_fv/n4c/n4c_bundle.sh on the pod): code, cap, prompts,
+   training files, the pinned package versions of the venv N4B ran in (requirements_n4c.lock, pip freeze: torch 2.14.0,
+   vLLM 0.35.0, transformers 5.25.1, peft 0.22.0; CUDA 13 wheels, so the rented pod's driver must report CUDA >= 13.0),
+   the setup script (n4c_setup.sh: checksums, driver check, Python 3.12 venv from the lock and a diff against it, model
+   download, smoke test) and the queue, with SHA256SUMS. The dry run (n4c_dryrun.sh) unpacked the bundle on Ilya's pod,
+   checked it and ran the unchanged queue with Qwen3-1.7B on the first 4 prompts of gen_order.jsonl.gz and the first
+   8 records of each training file (2026-12-26 20:52-21:11Z): all 9 units (4 training, 5 rows, in 7b's order) ended rc 0,
+   every row with missing=0 (8 samples per prompt), the adapter merge and cleanup worked, and each unit config differs
+   from N4B's only in paths. The first dry row also went through the copy path (n4c_sync.sh: tar, per-file checksums on
+   pop-os and on Ilya's pod) and N4B's checker on Ilya's pod (31 candidates, check complete, no worker error). The dry
+   outputs are not pilot results and are not used. Bundle: ~/n4c/bundle.tgz, sha256 276e7cfa...; its SHA256SUMS sha256
+   c2a13ba9....
+5. **The 12-hour rule.** At most 12 hours of the rented pod, counted from the first login, setup and idle time included.
+   After the first training unit and the first row, the total is projected from the measured times; if it exceeds 12
+   hours, the running unit finishes, the queue stops, and the worker blocks with the figures. A watcher on pop-os
+   (n4c_watch.sh, one check a minute) logs GPU use, copies each finished unit off (n4c_sync.sh, checksums on both
+   sides), wakes the worker when a unit ends or fails or the GPU is idle for 10 minutes, and writes queue.stop at
+   10.5 hours as a guard. When the GPU work is done, or stuck (nothing running and no fix within 30 minutes): all samples,
+   adapters, logs and configs are copied off and their checksums compared on both sides; then the worker posts in the
+   Work group, tagging glicerico, that the pod can be deleted (or what is stuck), and blocks with the same words.
+6. **Checks** run on Ilya's pod with N4B's checker as each row arrives (n4c_checkloop.sh), so a fault shows while the
+   rented pod is up. Every row must have all 8 samples per item; an unchecked sample counts as a failure, is listed, and
+   is bounded as in N4B (n4b_unchecked.py's upper bound).
+7. **Beside the main figure** (all as 7a item 4, each beside the 1.7B figure from runs/N4B): own stage against the frozen
+   base (pass@8 and pass@4), the first stage's gain, distinct-candidate and no-theorem shares, the main figure without
+   the strict-rule gate items, the trivial stratum, the first stage after the second. **8B minus 1.7B** differences are
+   paired by item (same items, same bootstrap draw), with 95% intervals, and marked secondary. **Transfer before own
+   training:** per repository, the gain over the frozen base after training only on the other repository (FLT:
+   a(order 1 r1) - a(base); lean4lean: a(order 2 r1) - a(base)), beside the gain after its own stage (r2 - base) and the
+   share of the second that the first already gives. If the base row is lost to the time limit, these are reported as
+   missing, not estimated.
+8. **Cost.** The full 8B stream of step A (and without raft-lean-squad and EquiVM) in GPU-hours and dollars at the rented
+   price, from the measured 8B unit times (as 7a item 6), and what it could detect at the measured gain (n4a/gain_sim.py,
+   as 7a item 5). The pod log: first login, each unit's start and end, last use, idle time, total hours against 12,
+   estimated cost.
+9. **Limits of scope.** No full stream, no other model, no held-out VeriSoftBench repository, no other paid use; no token
+   or key on the rented pod; its address stays out of the repository; no source or proof text of the repositories here.
