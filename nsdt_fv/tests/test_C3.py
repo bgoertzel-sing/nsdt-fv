@@ -68,3 +68,50 @@ def test_forgetting_known_answer():
     assert a8[2][2] == 1.0 and a4[2][2] == 0.0       # pass@8 counts sample 5, pass@4 does not
     lo, hi = L3.bootstrap_F(per_t, tb, 2, n=200, seed=0)
     assert lo == hi == 1.0
+
+
+# --- order t-2026-12-26-nsdt-fv-g1-seed-fix -------------------------------------------------------------------------
+def _rec(i, k, ans, seed, ntok=100):
+    return {'id': i, 'k': k, 'answer': ans, 'answer_tokens': ntok, 'answer_seed': seed}
+
+
+def test_answer_seed_distinct_per_item_and_attempt_and_recorded():
+    ids = [f'item{i}' for i in range(884)]
+    seeds = {(i, k): L3.answer_seed(0, i, k) for i in ids for k in range(8)}
+    assert len(set(seeds.values())) == len(seeds)                      # no collision on N2's 884 x 8
+    assert all(0 <= s < 2 ** 31 for s in seeds.values())
+    assert L3.answer_seed(0, 'item3', 5) == seeds[('item3', 5)]       # deterministic, so recomputable from the record
+    assert L3.answer_seed(1, 'item3', 5) != seeds[('item3', 5)]
+
+
+def test_repeat_guard_stops_on_shared_seed_as_in_n2():
+    recs = [_rec('a', k, 'same proof', 0) for k in range(8)]          # N2: every second request had seed 0
+    why, s = L3.repeat_guard(recs)
+    assert why and s['shared_seed_pairs'] == 28
+
+
+def test_repeat_guard_stops_when_different_reasoning_gives_identical_answers():
+    recs = [dict(_rec(f'i{n}', k, 'same proof', L3.answer_seed(0, f'i{n}', k)), reasoning_sha=f'r{k}')
+            for n in range(10) for k in range(8)]
+    why, s = L3.repeat_guard(recs)                                    # 280 long pairs, all identical, reasoning differs
+    assert why and s['diff_reasoning_pairs'] == 280 and s['diff_reasoning_identical'] == 280
+
+
+def test_repeat_guard_counts_but_allows_model_agreement_after_same_reasoning():
+    recs = [dict(_rec(f'i{n}', k, 'same proof', L3.answer_seed(0, f'i{n}', k)), reasoning_sha='empty')
+            for n in range(10) for k in range(8)]
+    why, s = L3.repeat_guard(recs)                                    # distinct seeds, same reasoning: reported, not stopped
+    assert why is None and s['same_reasoning_identical'] == 280
+
+
+def test_repeat_guard_passes_independent_attempts_and_ignores_short_answers():
+    recs = [_rec(f'i{n}', k, f'proof {n}.{k}', L3.answer_seed(0, f'i{n}', k)) for n in range(10) for k in range(8)]
+    recs += [_rec(f's{n}', k, 'simp', L3.answer_seed(0, f's{n}', k), ntok=3) for n in range(30) for k in range(8)]
+    why, s = L3.repeat_guard(recs)
+    assert why is None and s['pairs'] == 280 and s['identical'] == 0
+
+
+def test_gen_uses_per_attempt_answer_seed():
+    src = (Path(__file__).resolve().parents[1] / 'c3' / 'c3_gen.py').read_text()
+    assert 'reasoning_sha' in src and 'L3.answer_seed(' in src and "e[3]['answer_seed'] = sd" in src and 'L3.repeat_guard(' in src
+    assert 'res2 = llm.generate([c[2] for c in conts], sp2,' not in src

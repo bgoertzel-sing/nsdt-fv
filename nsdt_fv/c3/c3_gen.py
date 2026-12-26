@@ -15,6 +15,7 @@ for at most think_budget tokens (stopping at '</think>'); a sample still reasoni
 (closing the reasoning, budget forcing as in s1), then every sample that closed its reasoning writes its answer in at
 most answer_budget more tokens. max_tokens is then unused. Without the two keys the behaviour is unchanged."""
 import gzip
+import hashlib
 import json
 import os
 import re
@@ -25,6 +26,8 @@ from pathlib import Path
 cfg = json.load(open(sys.argv[1]))
 sys.path.insert(0, cfg['lib_dir'])
 import c2_lib as L2  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import c3_lib as L3  # noqa: E402  (g1-seed-fix: answer_seed, repeat_guard)
 
 out_dir = Path(cfg['out_dir'])
 out_dir.mkdir(parents=True, exist_ok=True)
@@ -208,10 +211,16 @@ for k in todo:
                 conts.append((j, len(row) - 1, texts[j] + t))
             outs.append(row)
         if conts:
-            res2 = llm.generate([c[2] for c in conts], sp2, lora_request=lora_req, use_tqdm=False)
-            for (j, s, _), r2 in zip(conts, res2):
+            # g1-seed-fix: N2 gave every second request the same seed (cfg seed), so attempts with identical reasoning
+            # wrote identical answers; now each item and attempt gets its own recorded seed (L3.answer_seed)
+            seeds2 = [L3.answer_seed(cfg.get('seed', 0), batch[j]['id'], s) for j, s, _ in conts]
+            sps2 = [SamplingParams(n=1, temperature=cfg['temperature'], top_p=cfg['top_p'],
+                                   max_tokens=cfg['answer_budget'], seed=sd) for sd in seeds2]
+            res2 = llm.generate([c[2] for c in conts], sps2, lora_request=lora_req, use_tqdm=False)
+            for (j, s, _), r2, sd in zip(conts, res2, seeds2):
                 o = r2.outputs[0]
                 e = outs[j][s]
+                e[3]['answer_seed'] = sd
                 e[0] += o.text
                 e[1] += len(o.token_ids)
                 e[2] = o.finish_reason
@@ -248,6 +257,8 @@ for k in todo:
             rec = {'id': r['id'], 'k': s, 'n_tokens': n_tok, 'prompt_tokens': ntoks[j], 'finish': fin,
                    'cand': cand, 'extract': why, 'answer': answer[-8000:],
                    'reasoning_chars': len(text) - len(answer), **extra}
+            if 'answer_seed' in extra:   # g1-seed-fix: hash of the reasoning, so repeats are counted on the text
+                rec['reasoning_sha'] = hashlib.sha256(text[:len(text) - len(answer)].encode()).hexdigest()[:16]
             if s == 0 and (k + j) % cfg.get('raw_every', 16) == 0:
                 rec['raw'] = text
             lines.append(json.dumps(rec))
@@ -257,6 +268,15 @@ for k in todo:
     with gzip.open(tmp, 'wt') as g:
         g.write('\n'.join(lines) + '\n')
     os.replace(tmp, f)
+    if backend == 'vllm' and budget and not cfg.get('no_repeat_guard'):
+        seen = []
+        for ff in sorted(out_dir.glob('chunk_*.jsonl.gz')):
+            seen += [json.loads(x) for x in gzip.open(ff, 'rt')]
+        why_stop, gs = L3.repeat_guard(seen)
+        json.dump(gs, open(out_dir / 'repeat_guard.json', 'w'))
+        if why_stop:
+            print(f'REPEAT GUARD: {why_stop}; stopping (stats {gs})', flush=True)
+            sys.exit(5)
     print(f'  call {k // chunk + 1}/{len(todo)}: {len(batch)} prompts in {time.time() - t0:.0f}s '
           f'({sum(x[1] for row in outs for x in row) / max(1, time.time() - t0):.0f} tokens/s)', flush=True)
 print(f'done in {(time.time() - t_start) / 60:.1f} min ({backend})', flush=True)

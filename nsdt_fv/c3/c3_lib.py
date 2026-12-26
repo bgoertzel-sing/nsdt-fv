@@ -169,3 +169,62 @@ def bootstrap_F(per_t, test_by_stage, T, n=2000, seed=0):
     if not vals:
         return None, None
     return vals[int(0.025 * len(vals))], vals[int(0.975 * len(vals)) - 1]
+
+
+# --- order t-2026-12-26-nsdt-fv-g1-seed-fix: independent second-request seeds and a repeat guard ---------------------
+ANSWER_SEED_SCHEME = 'sha256("<cfg seed>|<item id>|<k>")[:8] as int, mod 2**31'
+GUARD_MIN_TOKENS = 64        # only answers this long count: a short proof can repeat by chance
+GUARD_MAX_SHARE = 0.5        # stop if more than half of such same-item pairs are identical despite distinct seeds
+GUARD_MIN_PAIRS = 200        # ... once at least this many pairs have been seen
+
+
+def answer_seed(base_seed, item_id, k):
+    """The recorded seed of attempt k's second request (answer) on item `item_id`: distinct per item and attempt."""
+    h = hashlib.sha256(f'{base_seed}|{item_id}|{k}'.encode()).hexdigest()
+    return int(h[:8], 16) % (2 ** 31)
+
+
+def reasoning_key(r):
+    """What identifies an attempt's reasoning: its sha256 when recorded (g1-seed-fix runs), else N2's signature."""
+    return r.get('reasoning_sha') or (r.get('reasoning_chars'), r.get('think_tokens'), r.get('forced'))
+
+
+def repeat_stats(recs, min_tokens=GUARD_MIN_TOKENS):
+    """Same-item attempt pairs whose answers both have >= min_tokens tokens, split by whether the two attempts share
+    their reasoning; identical answers in each part; and same-item pairs sharing a second-request seed (0 after the fix)."""
+    by = defaultdict(list)
+    for r in recs:
+        by[r['id']].append(r)
+    s = dict(pairs=0, identical=0, same_reasoning_pairs=0, same_reasoning_identical=0, diff_reasoning_pairs=0,
+             diff_reasoning_identical=0, shared_seed_pairs=0)
+    for rs in by.values():
+        for i in range(len(rs)):
+            for j in range(i + 1, len(rs)):
+                a, b = rs[i], rs[j]
+                if a.get('answer_seed') is not None and a.get('answer_seed') == b.get('answer_seed'):
+                    s['shared_seed_pairs'] += 1
+                if a.get('answer_tokens', 0) < min_tokens or b.get('answer_tokens', 0) < min_tokens:
+                    continue
+                same_r = reasoning_key(a) == reasoning_key(b)
+                eq = a['answer'] == b['answer']
+                s['pairs'] += 1
+                s['identical'] += eq
+                part = 'same_reasoning' if same_r else 'diff_reasoning'
+                s[part + '_pairs'] += 1
+                s[part + '_identical'] += eq
+    return s
+
+
+def repeat_guard(recs, max_share=GUARD_MAX_SHARE, min_pairs=GUARD_MIN_PAIRS, min_tokens=GUARD_MIN_TOKENS):
+    """None if the repetition is explained, else the reason to stop. Stops when two attempts on one item share a
+    second-request seed (N2's fault), or when, among >= min_pairs long-answer pairs with DIFFERENT reasoning, more than
+    max_share have identical answers (neither reasoning nor seed explains that). Identical answers after identical
+    reasoning with distinct seeds are counted, not stopped on: that is the model's own agreement, which the order
+    (Acceptance 4) wants measured and reported."""
+    s = repeat_stats(recs, min_tokens)
+    if s['shared_seed_pairs']:
+        return f"{s['shared_seed_pairs']} same-item attempt pairs share a second-request seed", s
+    if s['diff_reasoning_pairs'] >= min_pairs and s['diff_reasoning_identical'] > max_share * s['diff_reasoning_pairs']:
+        return (f"{s['diff_reasoning_identical']} of {s['diff_reasoning_pairs']} long-answer pairs with different "
+                f"reasoning have identical answers (> {max_share:.0%})", s)
+    return None, s
