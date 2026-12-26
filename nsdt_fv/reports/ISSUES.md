@@ -352,3 +352,4 @@ choices are in CHANGES.md ("S3").
     its test set is drawn mostly from them; clean@w1 has 17 and clean@w2 8 (runs/C1/stream_summary.json,
     window_details.entry_sources). Before C2 uses iris-lean@w2's test set, a better entry rule is needed (follow file
     renames, or use the first commit whose snapshot elaborates the declaration).
+79. **Shared second-request seed in reasoning mode (N2, C3).** c3_gen.py gave every answer request the config seed. When a model's reasoning is empty (B6), the 8 attempts on an item collapse into roughly one sample. Fixed in 2afe63b (per-attempt seed, recorded, guarded). N2's G1 was re-measured in reports/N2fix.md (fail -> pass). C3's B6 runs have the same defect (pod counts in runs/N2fix/pod/other_runs_counts.json) and are not corrected.
