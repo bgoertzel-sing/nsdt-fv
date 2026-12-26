@@ -19,7 +19,10 @@ The task was to correct N2's G1 measurement. In reasoning mode, c3_gen.py writes
 | Report canary | done | g1fix_report.py run on N2's own outcomes reproduces runs/N2/report.json exactly (runs/N2fix/canary_report_repro.json) |
 | B0, B1 kept per 2c.4 | done | shared-reasoning share 0.42% / 0.54% (below 2%) |
 | N2's files untouched | done | git diff main -- nsdt_fv/runs/N2 is empty; runs/N2fix/sets.json is byte-identical to runs/N2/sets.json |
-| Test suite | done | pytest, rc=0 |
+| Test suite | done | full suite (python3 -m pytest -q from repo root): 152 passed, 0 failed, rc=0 |
+| All code and data used are committed | done | code: 2afe63b, c44740f, 16d992a, ed346fe; inputs are N2's committed runs/N2 files; outputs in runs/N2fix; pod-side generations (60 files) pinned by sha256 in runs/N2fix/pod_outputs.sha256 |
+| No notes or chat text in the repository | done | grep of all added lines since efef6bd for chat/bot/note markers: 0 hits |
+| Numbers from the final runs only | done | every number in this report comes from runs/N2fix/report.json (final B6 units) or N2's runs/N2/report.json; pilot numbers are not used |
 
 ## Results (N2's strict solved rule, pass@8)
 
@@ -64,4 +67,4 @@ A5 with the new B6 rows: ICC frozen 0.286 (unchanged), B6 0.417 (N2: 0.365), dif
 
 ## Provenance
 
-Branch hive/t-2026-12-26-nsdt-fv-g1-seed-fix on main efef6bd. Commits: 2afe63b (fix, guard, tests), e6847c2 (N_PLAN 2c), c44740f (pod queue), 16d992a (checkloop), ed346fe (g1fix_report.py), and the result commit (this report, runs/N2fix). Recompute: `python3 nsdt_fv/g1fix/g1fix_report.py` (runs n2_report.py unchanged on runs/N2fix). runs/N2fix/SHA256SUMS lists all 16 files. Pod-side generations stay on the pod (~/g1fix); their guard summaries and check summaries are committed under runs/N2fix/pod.
+Branch hive/t-2026-12-26-nsdt-fv-g1-seed-fix on main efef6bd. Commits: 2afe63b (fix, guard, tests), e6847c2 (N_PLAN 2c), c44740f (pod queue), 16d992a (checkloop), ed346fe (g1fix_report.py), and the result commit (this report, runs/N2fix). Recompute: `python3 nsdt_fv/g1fix/g1fix_report.py` (runs n2_report.py unchanged on runs/N2fix). runs/N2fix/SHA256SUMS lists all 17 files. Pod-side generations: sha256 in runs/N2fix/pod_outputs.sha256 (60 files). Pod-side generations stay on the pod (~/g1fix); their guard summaries and check summaries are committed under runs/N2fix/pod.
