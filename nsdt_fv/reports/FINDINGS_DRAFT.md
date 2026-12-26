@@ -27,7 +27,7 @@ An item is solved if Lean accepts at least one of k attempts: "pass@8" is eight 
 
 **N2.** With 763 items the intervals narrowed and both estimates stayed below 10: +6.2 pooled (+4.0 to +8.5) and +7.0 as a stage average (+4.4 to +9.9). Whole proofs carried the gain, +9.1 pooled (+6.3 to +11.8). Finer steps hardly moved, +1.4 (−1.4 to +4.5). [runs/N2/report.json]
 
-**The sampling fault.** In the mode used for G1, the model first reasons and then writes its answer in a second request. Every second request used the same random seed (`c3/c3_gen.py`, `sp2`). Attempts whose reasoning is identical therefore get near-identical answers. The frozen model's attempts still differ, because its reasoning varies. The trained model's mostly don't. A trained model is not repetitive by nature: N3's final models, sampled in one request, gave a single distinct answer on only 209 and 195 of the same 884 items.
+**The sampling fault.** In the mode used for G1, the model first reasons and then writes its answer in a second request. Every second request used the same random seed (`c3/c3_gen.py`, `sp2`). Attempts whose reasoning is identical therefore get near-identical answers. This cause is read from the code; the reasoning texts are not in the repository. The repetition itself is measured: the frozen model's attempts mostly differ, the trained model's mostly don't. A trained model is not repetitive by nature: N3's final models, sampled in one request, gave a single distinct answer on only 209 and 195 of the same 884 items.
 
 | N2 arm (curated context) | items with one distinct answer in 8 | pass@1, pooled | pass@8, pooled |
 |---|---|---|---|
