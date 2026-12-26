@@ -1,0 +1,2 @@
+python3 -m pytest -q nsdt_fv/tests
+150 tests passed (one dot per test, no failures), exit 0

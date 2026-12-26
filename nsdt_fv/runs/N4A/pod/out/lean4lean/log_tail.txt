@@ -1,0 +1,5 @@
+✔ [278/284] Built Lean4Lean.Verify.Environment.Extension (2.6s)
+⚠ [280/284] Built Lean4Lean.Verify.Environment (2.7s)
+warning: Lean4Lean/Verify/Environment.lean:224:8: declaration uses `sorry`
+✔ [282/284] Built Lean4Lean.Verify (1.7s)
+Build completed successfully (284 jobs).

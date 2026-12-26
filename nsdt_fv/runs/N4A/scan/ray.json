@@ -1,0 +1,116 @@
+{
+ "area": "pure math: complex dynamics",
+ "entries": 5504,
+ "first_date": "2023-01-02T14:55:16Z",
+ "head": "75d38a904591d9ae222c5ee99952815ef07b60d9",
+ "head_date": "2026-11-28T18:56:18Z",
+ "keys_ever": 5494,
+ "live_at_head": 930,
+ "live_testlike": 0,
+ "max_per_commit": [
+  1070,
+  "60e07d53"
+ ],
+ "n_commits": 173,
+ "n_keys": 5494,
+ "n_windows_ge300": 9,
+ "name": "ray",
+ "post_qwen3_live": 585,
+ "post_qwen3_share": 0.629,
+ "scan_seconds": 2.3,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.35.0"
+  ]
+ ],
+ "url": "https://github.com/girving/ray",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "7f59cc95a8b5f5933562da452f886df009a835af",
+   "end_date": "2023-01-02T14:55:16Z",
+   "end_index": 0,
+   "first_commit": "7f59cc95a8b5f5933562da452f886df009a835af",
+   "n_commits": 1,
+   "n_new": 555,
+   "start_date": "2023-01-02T14:55:16Z"
+  },
+  {
+   "end_commit": "436464879ef94c03c228e0800caff707b3f82af3",
+   "end_date": "2023-09-03T20:16:34Z",
+   "end_index": 4,
+   "first_commit": "f5291764e382c704a4093a714d8e31a647c40b6c",
+   "n_commits": 4,
+   "n_new": 812,
+   "start_date": "2023-01-02T20:39:08Z"
+  },
+  {
+   "end_commit": "60e07d53effe1a15925f2111ce565165bbbe11a0",
+   "end_date": "2023-10-11T19:43:59Z",
+   "end_index": 6,
+   "first_commit": "75b27a8206a5eac9f96fd1616dd24d61273ebcff",
+   "n_commits": 2,
+   "n_new": 1070,
+   "start_date": "2023-09-04T20:09:49Z"
+  },
+  {
+   "end_commit": "12af3408830cc9c01822a88298febc1e1003ef57",
+   "end_date": "2024-01-02T23:06:39Z",
+   "end_index": 27,
+   "first_commit": "88fe4781c0f2054dc48aaab3e6c536408ecdc3de",
+   "n_commits": 21,
+   "n_new": 336,
+   "start_date": "2023-10-11T20:34:29Z"
+  },
+  {
+   "end_commit": "6613a7ea6c5a382d231ad7b0e186beac3b4ec11e",
+   "end_date": "2024-01-23T22:32:54Z",
+   "end_index": 50,
+   "first_commit": "eaede1656cd6949a67994da683fe313aabd6bc8e",
+   "n_commits": 23,
+   "n_new": 442,
+   "start_date": "2024-01-03T15:56:32Z"
+  },
+  {
+   "end_commit": "a28efd5373687a75602a16b34534f41010b941a7",
+   "end_date": "2024-02-05T21:37:55Z",
+   "end_index": 53,
+   "first_commit": "dfb6e69fca105637cf6147e9111420eb2581b00d",
+   "n_commits": 3,
+   "n_new": 512,
+   "start_date": "2024-01-24T09:19:38Z"
+  },
+  {
+   "end_commit": "5227a08af646b04745ce25022a869a8f90a4701e",
+   "end_date": "2024-10-03T21:30:22Z",
+   "end_index": 106,
+   "first_commit": "c8ccce697b4461ce72049c9ddc066b99032acea0",
+   "n_commits": 53,
+   "n_new": 329,
+   "start_date": "2024-02-05T22:14:03Z"
+  },
+  {
+   "end_commit": "ea4637e2ec399d5d622a0ed7609387b6b65bb36a",
+   "end_date": "2025-08-14T14:58:04Z",
+   "end_index": 114,
+   "first_commit": "06aa499cb5c0c5641742cb443185e6f204710673",
+   "n_commits": 8,
+   "n_new": 350,
+   "start_date": "2024-10-03T21:33:16Z"
+  },
+  {
+   "end_commit": "75d38a904591d9ae222c5ee99952815ef07b60d9",
+   "end_date": "2026-11-28T18:56:18Z",
+   "end_index": 172,
+   "first_commit": "5d3864a1178738c41864962a11727ec45ee33469",
+   "n_commits": 58,
+   "n_new": 466,
+   "start_date": "2025-08-15T08:23:16Z"
+  }
+ ]
+}

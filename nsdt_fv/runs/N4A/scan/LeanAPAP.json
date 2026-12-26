@@ -1,0 +1,134 @@
+{
+ "area": "pure math: additive combinatorics",
+ "entries": 5741,
+ "first_date": "2023-03-15T09:35:37Z",
+ "head": "ca703d2781333f2896032807a09c42fd6d792430",
+ "head_date": "2026-12-18T15:39:37Z",
+ "keys_ever": 5694,
+ "live_at_head": 650,
+ "live_testlike": 0,
+ "max_per_commit": [
+  654,
+  "bb13fc4b"
+ ],
+ "n_commits": 499,
+ "n_keys": 5694,
+ "n_windows_ge300": 11,
+ "name": "LeanAPAP",
+ "post_qwen3_live": 401,
+ "post_qwen3_share": 0.617,
+ "scan_seconds": 3.3,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.37.0-rc1"
+  ]
+ ],
+ "url": "https://github.com/YaelDillies/apap",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "40696ffde5f7b857472be2c41821bc3f649bc613",
+   "end_date": "2023-06-30T21:10:26Z",
+   "end_index": 42,
+   "first_commit": "7eb3dd745b835bc1efe3dd23ccd1f48b3ba1d0b5",
+   "n_commits": 43,
+   "n_new": 303,
+   "start_date": "2023-03-15T09:35:37Z"
+  },
+  {
+   "end_commit": "e3e80575d1578f7c491f8b884d3db8cd4a9cc60a",
+   "end_date": "2023-07-25T20:39:23Z",
+   "end_index": 94,
+   "first_commit": "c36b59bf1fbb154368540175f27ae0c4a6fbe750",
+   "n_commits": 52,
+   "n_new": 334,
+   "start_date": "2023-07-01T08:21:17Z"
+  },
+  {
+   "end_commit": "bb13fc4b677811b754d5a8612adb2fc65c5f7d5d",
+   "end_date": "2023-10-22T18:47:59Z",
+   "end_index": 126,
+   "first_commit": "24f0cc576dfcc523bb6a8a49658f05f220b0d5f1",
+   "n_commits": 32,
+   "n_new": 953,
+   "start_date": "2023-07-25T20:40:41Z"
+  },
+  {
+   "end_commit": "9e6fe6ed468f19418ab56e7da9b91c16c22756e5",
+   "end_date": "2023-10-22T18:47:59Z",
+   "end_index": 135,
+   "first_commit": "893a59c5c6e8b35a6227528d691b0542f7f27517",
+   "n_commits": 9,
+   "n_new": 338,
+   "start_date": "2023-10-22T18:47:59Z"
+  },
+  {
+   "end_commit": "1da41b2908c848f5d0ee70932a19ee19f3d9062c",
+   "end_date": "2023-12-15T20:53:42Z",
+   "end_index": 176,
+   "first_commit": "43bfb2221bdf09726a4ee59ec2ea4ba104b5c094",
+   "n_commits": 41,
+   "n_new": 338,
+   "start_date": "2023-10-22T18:47:59Z"
+  },
+  {
+   "end_commit": "1f3283640ff714b3323a58ad6fa8981c2a280383",
+   "end_date": "2023-12-18T10:59:14Z",
+   "end_index": 179,
+   "first_commit": "c335cd88ef47e4ae964400eadec15666469d4fce",
+   "n_commits": 3,
+   "n_new": 440,
+   "start_date": "2023-12-16T15:35:02Z"
+  },
+  {
+   "end_commit": "a30cfb8c114082d374ca633a5a09f1ec026e88f1",
+   "end_date": "2023-12-30T15:24:34Z",
+   "end_index": 208,
+   "first_commit": "419df063180186413eda64cb728b481010c60fb8",
+   "n_commits": 29,
+   "n_new": 303,
+   "start_date": "2023-12-18T13:38:24Z"
+  },
+  {
+   "end_commit": "c47863c98d0030e2bac94a501faa1c1115853d4e",
+   "end_date": "2024-08-13T22:27:49Z",
+   "end_index": 293,
+   "first_commit": "cad35ac4cd8545e6359e95bb27c0c1b788963224",
+   "n_commits": 85,
+   "n_new": 448,
+   "start_date": "2024-01-03T17:17:42Z"
+  },
+  {
+   "end_commit": "70cc5347a60b0fdb6c05d0c87e49899d1a9c2d0a",
+   "end_date": "2024-08-30T12:04:31Z",
+   "end_index": 323,
+   "first_commit": "83bee2b40b419ecf7587bde8dc28eb4ecb47c6ec",
+   "n_commits": 30,
+   "n_new": 469,
+   "start_date": "2024-08-13T22:36:10Z"
+  },
+  {
+   "end_commit": "78c191d9f5ecabb90a11a3633320cc7a222f6b49",
+   "end_date": "2025-03-05T14:04:21Z",
+   "end_index": 389,
+   "first_commit": "e066429e28c774be6f5368c185559687fc6733fa",
+   "n_commits": 66,
+   "n_new": 303,
+   "start_date": "2024-08-30T12:15:29Z"
+  },
+  {
+   "end_commit": "ca703d2781333f2896032807a09c42fd6d792430",
+   "end_date": "2026-12-18T15:39:37Z",
+   "end_index": 498,
+   "first_commit": "fed824703aa40f41f8a1417a5d9513cabf7d1e8f",
+   "n_commits": 109,
+   "n_new": 416,
+   "start_date": "2025-03-06T11:37:43Z"
+  }
+ ]
+}

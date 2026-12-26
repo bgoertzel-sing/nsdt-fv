@@ -1,0 +1,171 @@
+{
+ "_doc": "N4A per-candidate decision at the source-level stage (before any pod build). 'pod' = sent to the pod for build + one-module extraction; 'second-wave' = held back unless needed; 'rejected' with the reason. Pod outcomes are merged by n4a/collect.py.",
+ "cedar-spec": [
+  "pod",
+  ""
+ ],
+ "lean-regex": [
+  "pod",
+  "built as its correctness/ project (requires regex/); scanned under regex/ + correctness/"
+ ],
+ "lean4lean": [
+  "pod",
+  ""
+ ],
+ "cslib": [
+  "pod",
+  "1 key shared with VCV-io (C1-prep hashes): that declaration is dropped from the stream"
+ ],
+ "Foundation": [
+  "pod",
+  ""
+ ],
+ "aeneas": [
+  "pod",
+  "Lean library of the Aeneas toolchain (backends/lean, scanned under that path only; tests/ holds a Curve25519 test, plan 5.5 material); not the curve25519-dalek project"
+ ],
+ "LNSym": [
+  "pod",
+  "3 keys shared with lean-mlir (C1-prep hashes): dropped from the stream"
+ ],
+ "SampCert": [
+  "pod",
+  ""
+ ],
+ "z-lean": [
+  "pod",
+  ""
+ ],
+ "con-nf": [
+  "pod",
+  ""
+ ],
+ "PhysLean": [
+  "pod",
+  "repository moved to leanprover-community/physlib"
+ ],
+ "FLT": [
+  "pod",
+  ""
+ ],
+ "carleson": [
+  "pod",
+  ""
+ ],
+ "raft-lean-squad": [
+  "pod",
+  "second pass (distributed-systems area); proofs largely produced by an AI agent workflow"
+ ],
+ "EquiVM": [
+  "pod",
+  "second pass (smart-contract area); most declarations from a generation pipeline (max 63121 keys entering in one commit)"
+ ],
+ "SciLean": [
+  "second-wave",
+  "pre-Qwen3 heavy (0.04 of live names after 2025-04-29)"
+ ],
+ "pfr": [
+  "second-wave",
+  "pure math, 0.19 post-Qwen3"
+ ],
+ "ray": [
+  "second-wave",
+  "pure math, 0.49 post-Qwen3"
+ ],
+ "LeanAPAP": [
+  "second-wave",
+  "pure math, 0 windows of >=300 after the Qwen3 release"
+ ],
+ "Sphere-Packing-Lean": [
+  "second-wave",
+  "pure math"
+ ],
+ "ArtificialAlgorithms": [
+  "second-wave",
+  "AI-generated algorithms; one window of >=300 names"
+ ],
+ "sp1-lean": [
+  "rejected",
+  "depends on clean (one of the 23) in its lake manifest"
+ ],
+ "rust-lean": [
+  "rejected",
+  "depends on ArkLib and VCV-io (two of the 23); no license file"
+ ],
+ "InVeil": [
+  "rejected",
+  "depends on veil, loom and Lentil (three of the 23); a single commit"
+ ],
+ "leansat": [
+  "rejected",
+  "354 declaration keys shared with lean-mlir (copied files); archived; no declaration after the Qwen3 release"
+ ],
+ "batteries": [
+  "rejected",
+  "28 declaration keys shared with VCV-io and ArkLib; a dependency of most of the 23; 0.68 post-Qwen3"
+ ],
+ "Clear": [
+  "rejected",
+  "license: all rights reserved (Nethermind); archived"
+ ],
+ "sail-riscv-lean": [
+  "rejected",
+  "no license; machine-generated translation of the Sail RISC-V model (blobs > 2 MB; scan stopped)"
+ ],
+ "compfiles": [
+  "rejected",
+  "competition problems: overlap risk with miniF2F (the plan's anchor, 5.5)"
+ ],
+ "equational_theories": [
+  "rejected",
+  "bulk machine-generated (18972 names in one commit); 0.007 post-Qwen3"
+ ],
+ "ix": [
+  "rejected",
+  "bulk machine-generated (79035 names in one commit), 13 sub-projects"
+ ],
+ "blanc": [
+  "rejected",
+  "bulk machine-generated (12992 names in one commit; 2257 files)"
+ ],
+ "LeanHardware": [
+  "rejected",
+  "6 commits, 4698 of 4698 names in one commit: no history to cut into windows"
+ ],
+ "openvm-fv": [
+  "rejected",
+  "10 commits, 8821 of 10528 names in one commit: no history to cut into windows"
+ ],
+ "EVMYulLean": [
+  "rejected",
+  "39 live theorem names (< 300)"
+ ],
+ "fpaxos-tlaplus": [
+  "rejected",
+  "15 live theorem names; no license for the Lean part"
+ ],
+ "riscv-lean": [
+  "rejected",
+  "201 live names, no window of >= 300; 3 keys shared with lean-mlir"
+ ],
+ "proven-zk": [
+  "rejected",
+  "122 live names, no window of >= 300"
+ ],
+ "Lean4CStheory-Library": [
+  "rejected",
+  "136 live names, no window of >= 300"
+ ],
+ "infinity-cosmos": [
+  "rejected",
+  "137 live names at HEAD (content moved out), no window of >= 300"
+ ],
+ "solidity-lean": [
+  "rejected",
+  "71 live names (< 300)"
+ ],
+ "PrimeNumberTheoremAnd": [
+  "rejected",
+  "archived, 150 live names at HEAD (content moved to other projects)"
+ ]
+}

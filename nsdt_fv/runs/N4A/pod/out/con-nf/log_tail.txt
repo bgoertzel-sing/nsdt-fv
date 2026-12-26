@@ -1,0 +1,5 @@
+✔ [2179/2187] Built ConNF.External.Basic (3.7s)
+✔ [2181/2187] Built ConNF.External.WellOrder (1.7s)
+✔ [2183/2187] Built ConNF.External.Counting (2.2s)
+✔ [2185/2187] Built ConNF (964ms)
+Build completed successfully (2187 jobs).

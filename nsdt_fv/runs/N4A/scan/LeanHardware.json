@@ -1,0 +1,44 @@
+{
+ "area": "hardware RTL",
+ "entries": 4698,
+ "first_date": "2026-12-04T07:10:57Z",
+ "head": "117682b8166b372f1675abebd986c49cb58a8d76",
+ "head_date": "2026-12-23T13:32:01Z",
+ "keys_ever": 4698,
+ "live_at_head": 4698,
+ "live_testlike": 7,
+ "max_per_commit": [
+  4698,
+  "72e75802"
+ ],
+ "n_commits": 6,
+ "n_keys": 4698,
+ "n_windows_ge300": 1,
+ "name": "LeanHardware",
+ "post_qwen3_live": 4698,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.29.0"
+  ]
+ ],
+ "url": "https://github.com/hkust-zhiyao/LeanHardware",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "117682b8166b372f1675abebd986c49cb58a8d76",
+   "end_date": "2026-12-23T13:32:01Z",
+   "end_index": 5,
+   "first_commit": "72e75802e1305e4217d37913ea3b249e4923603f",
+   "n_commits": 6,
+   "n_new": 4698,
+   "start_date": "2026-12-04T07:10:57Z"
+  }
+ ]
+}

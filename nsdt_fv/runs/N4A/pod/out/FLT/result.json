@@ -1,0 +1,28 @@
+{
+ "name": "FLT",
+ "commit": "86225c8a025d5407116db2fa120845c56600b885",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 291,
+  "total_s": 483,
+  "project_oleans": 261,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "FLT.Data.Hurwitz",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 75,
+  "fallback_theorems_all": 114,
+  "fallback_s": 16,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 39
+ }
+}

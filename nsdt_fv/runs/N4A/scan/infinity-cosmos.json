@@ -1,0 +1,44 @@
+{
+ "area": "pure math: category theory",
+ "entries": 7575,
+ "first_date": "2024-08-01T12:18:48Z",
+ "head": "d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6",
+ "head_date": "2026-12-04T15:00:24Z",
+ "keys_ever": 7379,
+ "live_at_head": 137,
+ "live_testlike": 0,
+ "max_per_commit": [
+  7021,
+  "113669b8"
+ ],
+ "n_commits": 403,
+ "n_keys": 7379,
+ "n_windows_ge300": 0,
+ "name": "infinity-cosmos",
+ "post_qwen3_live": 96,
+ "post_qwen3_share": 0.701,
+ "scan_seconds": 1.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.34.0-rc1"
+  ]
+ ],
+ "url": "https://github.com/emilyriehl/infinity-cosmos",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6",
+   "end_date": "2026-12-04T15:00:24Z",
+   "end_index": 402,
+   "first_commit": "07370e1f2288791bd8ad9e5704c83420e73cf620",
+   "n_commits": 403,
+   "n_new": 137,
+   "start_date": "2024-08-01T12:18:48Z"
+  }
+ ]
+}

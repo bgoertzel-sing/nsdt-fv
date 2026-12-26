@@ -1,0 +1,5 @@
+✔ [18805/18813] Built FLT.GaloisRepresentation.Automorphic (2.9s)
+✔ [18807/18813] Built FLT.AutomorphicForm.QuaternionAlgebra.InnerProduct (24s)
+✔ [18809/18813] Built FLT (3.2s)
+✔ [18811/18813] Built FermatsLastTheorem (15s)
+Build completed successfully (18813 jobs).

@@ -1,0 +1,28 @@
+{
+ "name": "lean-regex",
+ "commit": "94d147ce899f598322aa339d1bf4099487801901",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 73,
+  "total_s": 280,
+  "project_oleans": 73,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "RegexCorrectness.NFA.Semantics.Path",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 31,
+  "fallback_theorems_all": 72,
+  "fallback_s": 21,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 47
+ }
+}

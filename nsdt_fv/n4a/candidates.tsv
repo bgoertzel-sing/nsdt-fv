@@ -1,0 +1,43 @@
+# name	url	area (N4A candidates outside VeriSoftBench's 23; names and links only)
+cedar-spec	https://github.com/cedar-policy/cedar-spec	authorization-language verification
+LNSym	https://github.com/leanprover/LNSym	hardware ISA (Arm) symbolic simulation
+SampCert	https://github.com/leanprover/SampCert	verified differential-privacy samplers
+Foundation	https://github.com/FormalizedFormalLogic/Foundation	mathematical logic
+FLT	https://github.com/ImperialCollegeLondon/FLT	pure math: number theory
+carleson	https://github.com/fpvandoorn/carleson	pure math: harmonic analysis
+PrimeNumberTheoremAnd	https://github.com/AlexKontorovich/PrimeNumberTheoremAnd	pure math: analytic number theory
+pfr	https://github.com/teorth/pfr	pure math: additive combinatorics
+equational_theories	https://github.com/teorth/equational_theories	universal algebra (largely generated)
+PhysLean	https://github.com/leanprover-community/physlib	physics
+cslib	https://github.com/leanprover/cslib	CS theory (automata, lambda calculus)
+lean4lean	https://github.com/digama0/lean4lean	type theory (Lean kernel)
+lean-regex	https://github.com/pandaman64/lean-regex	algorithms: verified regex engine
+EVMYulLean	https://github.com/NethermindEth/EVMYulLean	smart contracts: EVM/Yul semantics
+aeneas	https://github.com/AeneasVerif/aeneas	program verification: Rust via Aeneas (Lean library)
+SciLean	https://github.com/lecopivo/SciLean	scientific computing
+batteries	https://github.com/leanprover-community/batteries	algorithms and data structures
+infinity-cosmos	https://github.com/emilyriehl/infinity-cosmos	pure math: category theory
+con-nf	https://github.com/leanprover-community/con-nf	logic: set theory (New Foundations)
+leansat	https://github.com/leanprover/leansat	algorithms: SAT, bit-blasting
+riscv-lean	https://github.com/opencompl/riscv-lean	hardware ISA (RISC-V)
+sail-riscv-lean	https://github.com/opencompl/sail-riscv-lean	hardware ISA (generated)
+LeanHardware	https://github.com/hkust-zhiyao/LeanHardware	hardware RTL
+openvm-fv	https://github.com/openvm-org/openvm-fv	zkVM constraints
+sp1-lean	https://github.com/succinctlabs/sp1-lean	zkVM constraints
+rust-lean	https://github.com/Verified-zkEVM/rust-lean	zkVM Rust components
+z-lean	https://github.com/z-tech/z-lean	cryptography: IOPs, commitments
+ix	https://github.com/argumentcomputer/ix	zero-knowledge proof-carrying code
+fpaxos-tlaplus	https://github.com/fpaxos/fpaxos-tlaplus	distributed protocols
+raft-lean-squad	https://github.com/dsyme/raft-lean-squad	distributed protocols (Raft)
+blanc	https://github.com/skbaek/blanc	smart contracts
+solidity-lean	https://github.com/paradigmxyz/solidity-lean	smart contracts: Solidity semantics
+compfiles	https://github.com/dwrensha/compfiles	competition mathematics
+LeanAPAP	https://github.com/YaelDillies/apap	pure math: additive combinatorics
+Sphere-Packing-Lean	https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean	pure math: sphere packing
+ray	https://github.com/girving/ray	pure math: complex dynamics
+Clear	https://github.com/NethermindEth/Clear	smart contracts: Yul verification
+proven-zk	https://github.com/reilabs/proven-zk	cryptography: ZK circuits
+ArtificialAlgorithms	https://github.com/GasStationManager/ArtificialAlgorithms	algorithms (AI-assisted)
+Lean4CStheory-Library	https://github.com/Lean4CStheory/Lean4CStheory-Library	algorithms (teaching)
+InVeil	https://github.com/verse-lab/InVeil	distributed protocols (Veil-based)
+EquiVM	https://github.com/argotorg/EquiVM	smart contracts: EVM refinement

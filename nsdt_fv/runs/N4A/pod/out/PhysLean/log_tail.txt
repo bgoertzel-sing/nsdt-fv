@@ -1,0 +1,5 @@
+✔ [10873/10881] Built QuantumInfo.Entropy.DPI (12s)
+✔ [10875/10881] Built QuantumInfo.ResourceTheory.HypothesisTesting (4.9s)
+✔ [10877/10881] Built QuantumInfo.ResourceTheory.SteinsLemma (17s)
+✔ [10879/10881] Built QuantumInfo (2.5s)
+Build completed successfully (10881 jobs).

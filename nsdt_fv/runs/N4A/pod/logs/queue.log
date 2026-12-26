@@ -1,0 +1,79 @@
+2026-12-26T07:40:19Z queue start pid 845431
+2026-12-26T07:40:19Z start cedar-spec 031ba9512ee863f709a3497b19133da7186c64ab Cedar.Thm.Ext.IPAddr.Lemmas
+2026-12-26T07:45:33Z end cedar-spec rc=0 {"name": "cedar-spec", "commit": "031ba9512ee863f709a3497b19133da7186c64ab", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "na", "rc_build": 0, "build_s": 238, "total_s": 290, "project_oleans": 325, "timed_out": false}, "extract": {"module": "Cedar.Thm.Ext.IPAddr.Lemmas", "rc_module_build": 0, "fallback_rc": 1, "fallback_complete": 0, "fallback_theorems_in_module": 0, "fallback_th
+2026-12-26T07:45:33Z start lean-regex 94d147ce899f598322aa339d1bf4099487801901 Regex.NFA.Compile.ProofData.Basic
+2026-12-26T07:46:05Z end lean-regex rc=0 {"name": "lean-regex", "commit": "94d147ce899f598322aa339d1bf4099487801901", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "na", "rc_build": 0, "build_s": 18, "total_s": 18, "project_oleans": 46, "timed_out": false}, "extract": {"module": "Regex.NFA.Compile.ProofData.Basic", "rc_module_build": 0, "fallback_rc": 1, "fallback_complete": 0, "fallback_theorems_in_module": 0, "fallback
+2026-12-26T07:46:05Z start lean4lean d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436 Lean4Lean.Experimental.Thierry2
+2026-12-26T07:50:03Z end lean4lean rc=0 {"name": "lean4lean", "commit": "d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "na", "rc_build": 0, "build_s": 200, "total_s": 205, "project_oleans": 89, "timed_out": false}, "extract": {"module": "Lean4Lean.Experimental.Thierry2", "rc_module_build": 0, "fallback_rc": 1, "fallback_complete": 0, "fallback_theorems_in_module": 0, "fallback_
+2026-12-26T07:50:03Z start cslib 0cffa368b032376ae1d55c6b5b4e804c41ac1c4b Cslib.Computability.Languages.OmegaLanguage
+2026-12-26T07:57:06Z end cslib rc=0 {"name": "cslib", "commit": "0cffa368b032376ae1d55c6b5b4e804c41ac1c4b", "build": {"toolchain": "leanprover/lean4:v4.38.0-rc2", "rc_cache": "0", "rc_build": 0, "build_s": 155, "total_s": 392, "project_oleans": 357, "timed_out": false}, "extract": {"module": "Cslib.Computability.Languages.OmegaLanguage", "rc_module_build": 0, "fallback_rc": 1, "fallback_complete": 0, "fallback_theorems_in_module": 0
+2026-12-26T07:57:06Z start Foundation f4a03bd8da536173a26c94313041a1a438f6bc71 Foundation.FirstOrder.Arithmetic.Exponential.Bit
+2026-12-26T08:11:47Z end Foundation rc=0 {"name": "Foundation", "commit": "f4a03bd8da536173a26c94313041a1a438f6bc71", "build": {"toolchain": "leanprover/lean4:v4.37.0", "rc_cache": "0", "rc_build": 0, "build_s": 560, "total_s": 817, "project_oleans": 332, "timed_out": false}, "extract": {"module": "Foundation.FirstOrder.Arithmetic.Exponential.Bit", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_modu
+8.0G	/home/jovyan/n4a/snap/Foundation/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T08:13:40Z cleaned Foundation packages (free was 69G, now 75G)
+2026-12-26T08:13:40Z start aeneas b8ec57b5a8512e6d1a9dead60da7dca591be77ab Aeneas.Tactic.Conv.Bvify.Bvify
+2026-12-26T08:21:51Z end aeneas rc=0 {"name": "aeneas", "commit": "b8ec57b5a8512e6d1a9dead60da7dca591be77ab", "build": {"toolchain": "leanprover/lean4:v4.38.0-rc2", "rc_cache": "0", "rc_build": 0, "build_s": 259, "total_s": 455, "project_oleans": 272, "timed_out": false}, "extract": {"module": "Aeneas.Tactic.Conv.Bvify.Bvify", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 75, "fallback
+8.0G	/home/jovyan/n4a/snap/aeneas/backends/lean/.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T08:23:44Z cleaned aeneas packages (free was 68G, now 72G)
+2026-12-26T08:23:44Z start LNSym 9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e Arm.State
+2026-12-26T08:28:20Z end LNSym rc=0 {"name": "LNSym", "commit": "9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e", "build": {"toolchain": "leanprover/lean4:v4.35.0", "rc_cache": "na", "rc_build": 0, "build_s": 101, "total_s": 194, "project_oleans": 64, "timed_out": false}, "extract": {"module": "Arm.State", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 77, "fallback_theorems_all": 308, "fall
+2026-12-26T08:28:20Z start SampCert 170f03ac24af288719adb0eb2727516e53ddd61c SampCert.Samplers.BernoulliNegativeExponential.Properties
+2026-12-26T08:35:26Z end SampCert rc=0 {"name": "SampCert", "commit": "170f03ac24af288719adb0eb2727516e53ddd61c", "build": {"toolchain": "leanprover/lean4:v4.37.1", "rc_cache": "0", "rc_build": 0, "build_s": 116, "total_s": 365, "project_oleans": 91, "timed_out": false}, "extract": {"module": "SampCert.Samplers.BernoulliNegativeExponential.Properties", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_i
+8.0G	/home/jovyan/n4a/snap/SampCert/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T08:37:19Z cleaned SampCert packages (free was 60G, now 66G)
+2026-12-26T08:37:19Z start z-lean 534328c84f8f71588cfc640dfb897747f661a3d2 IOPKnowledge.Query
+2026-12-26T08:45:55Z end z-lean rc=0 {"name": "z-lean", "commit": "534328c84f8f71588cfc640dfb897747f661a3d2", "build": {"toolchain": "leanprover/lean4:v4.35.0", "rc_cache": "0", "rc_build": 0, "build_s": 220, "total_s": 473, "project_oleans": 142, "timed_out": false}, "extract": {"module": "IOPKnowledge.Query", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 38, "fallback_theorems_all": 
+8.2G	/home/jovyan/n4a/snap/z-lean/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T08:47:52Z cleaned z-lean packages (free was 59G, now 64G)
+2026-12-26T08:47:52Z start con-nf 73f4033c7db83bce99c327606ad1ed9e947cd7f9 ConNF.FOA.BaseApprox
+2026-12-26T08:54:28Z end con-nf rc=0 {"name": "con-nf", "commit": "73f4033c7db83bce99c327606ad1ed9e947cd7f9", "build": {"toolchain": "leanprover/lean4:v4.37.0-rc1", "rc_cache": "0", "rc_build": 0, "build_s": 72, "total_s": 336, "project_oleans": 65, "timed_out": false}, "extract": {"module": "ConNF.FOA.BaseApprox", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 86, "fallback_theorems_al
+8.1G	/home/jovyan/n4a/snap/con-nf/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T08:56:23Z cleaned con-nf packages (free was 56G, now 63G)
+2026-12-26T08:56:23Z start PhysLean 2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429 Physlib.SpaceAndTime.Space.Module
+2026-12-26T09:16:17Z end PhysLean rc=0 {"name": "PhysLean", "commit": "2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429", "build": {"toolchain": "leanprover/lean4:v4.37.1", "rc_cache": "0", "rc_build": 0, "build_s": 924, "total_s": 1131, "project_oleans": 887, "timed_out": false}, "extract": {"module": "Physlib.SpaceAndTime.Space.Module", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 75, "fallba
+7.9G	/home/jovyan/n4a/snap/PhysLean/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T09:18:13Z cleaned PhysLean packages (free was 47G, now 50G)
+2026-12-26T09:18:13Z start FLT 86225c8a025d5407116db2fa120845c56600b885 FLT.Data.Hurwitz
+2026-12-26T09:26:58Z end FLT rc=0 {"name": "FLT", "commit": "86225c8a025d5407116db2fa120845c56600b885", "build": {"toolchain": "leanprover/lean4:v4.37.0-rc1", "rc_cache": "0", "rc_build": 0, "build_s": 291, "total_s": 483, "project_oleans": 261, "timed_out": false}, "extract": {"module": "FLT.Data.Hurwitz", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 75, "fallback_theorems_all": 1
+8.0G	/home/jovyan/n4a/snap/FLT/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T09:28:56Z cleaned FLT packages (free was 42G, now 49G)
+2026-12-26T09:28:56Z start carleson 88504dcdf4e449265e78c5ba303f6ce6b2977faa Carleson.ToMathlib.RealInterpolation.Misc
+2026-12-26T09:36:46Z end carleson rc=0 {"name": "carleson", "commit": "88504dcdf4e449265e78c5ba303f6ce6b2977faa", "build": {"toolchain": "leanprover/lean4:v4.37.0-rc2", "rc_cache": "0", "rc_build": 0, "build_s": 173, "total_s": 429, "project_oleans": 125, "timed_out": false}, "extract": {"module": "Carleson.ToMathlib.RealInterpolation.Misc", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 
+7.7G	/home/jovyan/n4a/snap/carleson/./.lake/packages
+/home/jovyan/n4a/bin/pod_queue.sh: line 31: /usr/bin/rm: Argument list too long
+2026-12-26T09:38:42Z cleaned carleson packages (free was 38G, now 46G)
+2026-12-26T09:38:42Z queue finished
+2026-12-26T09:39:03Z queue start pid 952790
+2026-12-26T09:39:03Z start lean-regex 94d147ce899f598322aa339d1bf4099487801901 RegexCorrectness.NFA.Semantics.Path
+2026-12-26T09:44:30Z end lean-regex rc=0 {"name": "lean-regex", "commit": "94d147ce899f598322aa339d1bf4099487801901", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "0", "rc_build": 0, "build_s": 73, "total_s": 280, "project_oleans": 73, "timed_out": false}, "extract": {"module": "RegexCorrectness.NFA.Semantics.Path", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 31, "fallb
+7.5G	/home/jovyan/n4a/snap/lean-regex/correctness/.lake/packages
+2026-12-26T09:47:23Z cleaned lean-regex packages (free was 38G, now 49G)
+2026-12-26T09:47:23Z start cedar-spec 031ba9512ee863f709a3497b19133da7186c64ab Cedar.Thm.Ext.IPAddr.Lemmas
+2026-12-26T09:47:34Z end cedar-spec rc=0 {"name": "cedar-spec", "commit": "031ba9512ee863f709a3497b19133da7186c64ab", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "na", "rc_build": 0, "build_s": 238, "total_s": 290, "project_oleans": 325, "timed_out": false}, "extract": {"module": "Cedar.Thm.Ext.IPAddr.Lemmas", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 79, "fallback_t
+76M	/home/jovyan/n4a/snap/cedar-spec/cedar-lean/.lake/packages
+2026-12-26T09:47:36Z cleaned cedar-spec packages (free was 49G, now 49G)
+2026-12-26T09:47:36Z start lean4lean d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436 Lean4Lean.Experimental.Thierry2
+2026-12-26T09:47:44Z end lean4lean rc=0 {"name": "lean4lean", "commit": "d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "na", "rc_build": 0, "build_s": 200, "total_s": 205, "project_oleans": 89, "timed_out": false}, "extract": {"module": "Lean4Lean.Experimental.Thierry2", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 83, "fallback
+83M	/home/jovyan/n4a/snap/lean4lean/./.lake/packages
+2026-12-26T09:47:45Z cleaned lean4lean packages (free was 49G, now 49G)
+2026-12-26T09:47:45Z start cslib 0cffa368b032376ae1d55c6b5b4e804c41ac1c4b Cslib.Computability.Languages.OmegaLanguage
+2026-12-26T09:48:31Z end cslib rc=0 {"name": "cslib", "commit": "0cffa368b032376ae1d55c6b5b4e804c41ac1c4b", "build": {"toolchain": "leanprover/lean4:v4.38.0-rc2", "rc_cache": "0", "rc_build": 0, "build_s": 155, "total_s": 392, "project_oleans": 357, "timed_out": false}, "extract": {"module": "Cslib.Computability.Languages.OmegaLanguage", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 6
+8.0G	/home/jovyan/n4a/snap/cslib/./.lake/packages
+2026-12-26T09:50:18Z cleaned cslib packages (free was 49G, now 57G)
+2026-12-26T09:50:18Z skip Foundation
+2026-12-26T09:50:18Z start raft-lean-squad ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc FVSquad.RaftElection
+2026-12-26T09:51:26Z end raft-lean-squad rc=0 {"name": "raft-lean-squad", "commit": "ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc", "build": {"toolchain": "leanprover/lean4:v4.28.0", "rc_cache": "na", "rc_build": 0, "build_s": 18, "total_s": 58, "project_oleans": 79, "timed_out": false}, "extract": {"module": "FVSquad.RaftElection", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 53, "fallback_theore
+0	/home/jovyan/n4a/snap/raft-lean-squad/formal-verification/lean/.lake/packages
+2026-12-26T09:51:26Z cleaned raft-lean-squad packages (free was 57G, now 57G)
+2026-12-26T09:51:26Z start EquiVM ad41a1b659a7529eff9a3174e17bf9138f4084d3 Reasoning.MemCascade
+2026-12-26T10:00:32Z end EquiVM rc=0 {"name": "EquiVM", "commit": "ad41a1b659a7529eff9a3174e17bf9138f4084d3", "build": {"toolchain": "leanprover/lean4:v4.36.0", "rc_cache": "0", "rc_build": 0, "build_s": 165, "total_s": 387, "project_oleans": 38, "timed_out": false}, "extract": {"module": "Reasoning.MemCascade", "rc_module_build": 0, "fallback_rc": 0, "fallback_complete": 1, "fallback_theorems_in_module": 80, "fallback_theorems_all":
+7.6G	/home/jovyan/n4a/snap/EquiVM/./.lake/packages
+2026-12-26T10:02:30Z cleaned EquiVM packages (free was 48G, now 52G)
+2026-12-26T10:02:30Z queue finished

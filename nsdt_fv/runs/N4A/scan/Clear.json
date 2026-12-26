@@ -1,0 +1,44 @@
+{
+ "area": "smart contracts: Yul verification",
+ "entries": 434,
+ "first_date": "2024-07-03T12:57:39Z",
+ "head": "6ef2e7eda01080e5d5fd7474354c1a71adab5071",
+ "head_date": "2025-08-06T22:05:42Z",
+ "keys_ever": 434,
+ "live_at_head": 419,
+ "live_testlike": 0,
+ "max_per_commit": [
+  419,
+  "6d8a5275"
+ ],
+ "n_commits": 19,
+ "n_keys": 434,
+ "n_windows_ge300": 1,
+ "name": "Clear",
+ "post_qwen3_live": 0,
+ "post_qwen3_share": 0.0,
+ "scan_seconds": 0.1,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.9.1"
+  ]
+ ],
+ "url": "https://github.com/NethermindEth/Clear",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "6ef2e7eda01080e5d5fd7474354c1a71adab5071",
+   "end_date": "2025-08-06T22:05:42Z",
+   "end_index": 18,
+   "first_commit": "6d8a5275bdc8f9c6e715462e8995efe7008c3f9b",
+   "n_commits": 19,
+   "n_new": 419,
+   "start_date": "2024-07-03T12:57:39Z"
+  }
+ ]
+}

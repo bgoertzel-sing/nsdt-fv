@@ -1,0 +1,28 @@
+{
+ "name": "con-nf",
+ "commit": "73f4033c7db83bce99c327606ad1ed9e947cd7f9",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 72,
+  "total_s": 336,
+  "project_oleans": 65,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "ConNF.FOA.BaseApprox",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 86,
+  "fallback_theorems_all": 115,
+  "fallback_s": 8,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 55
+ }
+}

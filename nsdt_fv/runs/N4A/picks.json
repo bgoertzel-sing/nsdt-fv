@@ -1,0 +1,78 @@
+{
+ "_doc": "pick_module.py output: [subdir, module, source-level theorem/lemma count of the module file]",
+ "cedar-spec": [
+  "cedar-lean",
+  "Cedar.Thm.Ext.IPAddr.Lemmas",
+  76
+ ],
+ "Foundation": [
+  ".",
+  "Foundation.FirstOrder.Arithmetic.Exponential.Bit",
+  79
+ ],
+ "cslib": [
+  ".",
+  "Cslib.Computability.Languages.OmegaLanguage",
+  63
+ ],
+ "lean4lean": [
+  ".",
+  "Lean4Lean.Experimental.Thierry2",
+  76
+ ],
+ "lean-regex": [
+  "correctness",
+  "RegexCorrectness.NFA.Semantics.Path",
+  31
+ ],
+ "aeneas": [
+  "backends/lean",
+  "Aeneas.Tactic.Conv.Bvify.Bvify",
+  75
+ ],
+ "PhysLean": [
+  ".",
+  "Physlib.SpaceAndTime.Space.Module",
+  72
+ ],
+ "LNSym": [
+  ".",
+  "Arm.State",
+  73
+ ],
+ "SampCert": [
+  ".",
+  "SampCert.Samplers.BernoulliNegativeExponential.Properties",
+  57
+ ],
+ "z-lean": [
+  ".",
+  "IOPKnowledge.Query",
+  38
+ ],
+ "FLT": [
+  ".",
+  "FLT.Data.Hurwitz",
+  72
+ ],
+ "carleson": [
+  ".",
+  "Carleson.ToMathlib.RealInterpolation.Misc",
+  79
+ ],
+ "con-nf": [
+  ".",
+  "ConNF.FOA.BaseApprox",
+  77
+ ],
+ "raft-lean-squad": [
+  "formal-verification/lean",
+  "FVSquad.RaftElection",
+  53
+ ],
+ "EquiVM": [
+  ".",
+  "Reasoning.MemCascade",
+  80
+ ]
+}

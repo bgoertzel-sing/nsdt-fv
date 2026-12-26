@@ -1,0 +1,28 @@
+{
+ "name": "cslib",
+ "commit": "0cffa368b032376ae1d55c6b5b4e804c41ac1c4b",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.38.0-rc2",
+  "rc_cache": "0",
+  "rc_build": 0,
+  "build_s": 155,
+  "total_s": 392,
+  "project_oleans": 357,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "Cslib.Computability.Languages.OmegaLanguage",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 65,
+  "fallback_theorems_all": 117,
+  "fallback_s": 35,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 46
+ }
+}

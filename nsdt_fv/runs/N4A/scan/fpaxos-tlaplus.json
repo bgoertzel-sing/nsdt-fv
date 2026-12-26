@@ -1,0 +1,34 @@
+{
+ "area": "distributed protocols",
+ "entries": 34,
+ "first_date": "2016-07-26T20:16:05Z",
+ "head": "ca5e524b7942c8d5db2cb713e8c9b68ddd049e47",
+ "head_date": "2026-10-14T09:30:07Z",
+ "keys_ever": 34,
+ "live_at_head": 15,
+ "live_testlike": 0,
+ "max_per_commit": [
+  17,
+  "28b50604"
+ ],
+ "n_commits": 61,
+ "n_keys": 34,
+ "n_windows_ge300": 0,
+ "name": "fpaxos-tlaplus",
+ "post_qwen3_live": 15,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean/lean-toolchain",
+   "leanprover/lean4:v4.35.0"
+  ]
+ ],
+ "url": "https://github.com/fpaxos/fpaxos-tlaplus",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": []
+}

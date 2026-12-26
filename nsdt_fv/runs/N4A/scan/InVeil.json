@@ -1,0 +1,54 @@
+{
+ "area": "distributed protocols (Veil-based)",
+ "entries": 5978,
+ "first_date": "2026-12-14T17:11:37Z",
+ "head": "42ff1c9eada0d815972577d3b9ce71c5009b5c23",
+ "head_date": "2026-12-14T17:11:37Z",
+ "keys_ever": 5978,
+ "live_at_head": 5978,
+ "live_testlike": 1000,
+ "max_per_commit": [
+  5978,
+  "42ff1c9e"
+ ],
+ "n_commits": 1,
+ "n_keys": 5978,
+ "n_windows_ge300": 1,
+ "name": "InVeil",
+ "post_qwen3_live": 5978,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 5.0,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.35.0"
+  ]
+ ],
+ "url": "https://github.com/verse-lab/InVeil",
+ "vsb_dependency_hits": {
+  "Lentil": [
+   "42ff1c9ead"
+  ],
+  "loom": [
+   "42ff1c9ead"
+  ],
+  "veil": [
+   "42ff1c9ead"
+  ]
+ },
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 1,
+ "windows_ge300": [
+  {
+   "end_commit": "42ff1c9eada0d815972577d3b9ce71c5009b5c23",
+   "end_date": "2026-12-14T17:11:37Z",
+   "end_index": 0,
+   "first_commit": "42ff1c9eada0d815972577d3b9ce71c5009b5c23",
+   "n_commits": 1,
+   "n_new": 5978,
+   "start_date": "2026-12-14T17:11:37Z"
+  }
+ ]
+}

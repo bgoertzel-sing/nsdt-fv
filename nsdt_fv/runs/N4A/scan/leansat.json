@@ -1,0 +1,73 @@
+{
+ "area": "algorithms: SAT, bit-blasting",
+ "entries": 2594,
+ "first_date": "2023-06-05T20:42:21Z",
+ "head": "b83b5d8631ee54bc913b0e6aaf44711c34a50e0d",
+ "head_date": "2024-08-29T08:20:56Z",
+ "keys_ever": 2586,
+ "live_at_head": 1301,
+ "live_testlike": 554,
+ "max_per_commit": [
+  502,
+  "8ecdb6d8"
+ ],
+ "n_commits": 430,
+ "n_keys": 2586,
+ "n_windows_ge300": 4,
+ "name": "leansat",
+ "post_qwen3_live": 0,
+ "post_qwen3_share": 0.0,
+ "scan_seconds": 1.3,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:nightly-2024-08-02"
+  ]
+ ],
+ "url": "https://github.com/leanprover/leansat",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {
+  "lean-mlir": 354
+ },
+ "vsb_key_overlap_total": 354,
+ "vsb_stmt_overlap_total": 472,
+ "windows_ge300": [
+  {
+   "end_commit": "ed6bf5f86960c0140317864e205851362900e141",
+   "end_date": "2024-02-24T13:31:36Z",
+   "end_index": 38,
+   "first_commit": "a50da6ea326e606bb2cf40552aff1820b0d6b8b3",
+   "n_commits": 39,
+   "n_new": 334,
+   "start_date": "2023-06-05T20:42:21Z"
+  },
+  {
+   "end_commit": "c923326f577cea9767867c49300216228020aedd",
+   "end_date": "2024-04-23T11:43:42Z",
+   "end_index": 133,
+   "first_commit": "1f1779631ff187097d43aa0f4e5491b08d7e0c2e",
+   "n_commits": 95,
+   "n_new": 314,
+   "start_date": "2024-02-25T03:40:43Z"
+  },
+  {
+   "end_commit": "e7e7a2c0f262c18e3df9a7fa231e44ae228563d3",
+   "end_date": "2024-06-03T08:13:31Z",
+   "end_index": 252,
+   "first_commit": "373e4041cd2319aa658b3a9a1e777317c20cc0d7",
+   "n_commits": 119,
+   "n_new": 302,
+   "start_date": "2024-04-23T11:43:42Z"
+  },
+  {
+   "end_commit": "b83b5d8631ee54bc913b0e6aaf44711c34a50e0d",
+   "end_date": "2024-08-29T08:20:56Z",
+   "end_index": 429,
+   "first_commit": "daffaa15a26df01eee47b86cf231d9073b269246",
+   "n_commits": 177,
+   "n_new": 812,
+   "start_date": "2024-06-03T08:13:31Z"
+  }
+ ]
+}

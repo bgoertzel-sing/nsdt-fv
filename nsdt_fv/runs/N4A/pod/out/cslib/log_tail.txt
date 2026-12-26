@@ -1,0 +1,5 @@
+✔ [6981/6989] Built Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Typing (11s)
+✔ [6983/6989] Built Cslib.Computability.Languages.OmegaRegularLanguage (2.1s)
+✔ [6985/6989] Built Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Safety (6.4s)
+✔ [6987/6989] Built Cslib (1.5s)
+Build completed successfully (6989 jobs).

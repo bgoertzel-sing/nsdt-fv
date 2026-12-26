@@ -1,0 +1,75 @@
+{
+ "area": "zkVM constraints",
+ "entries": 3286,
+ "first_date": "2025-05-27T19:00:34Z",
+ "head": "512e944ab2a680593125265694dcbd9b058b4dcb",
+ "head_date": "2026-06-26T00:54:41Z",
+ "keys_ever": 3281,
+ "live_at_head": 1636,
+ "live_testlike": 0,
+ "max_per_commit": [
+  1466,
+  "7d7ad672"
+ ],
+ "n_commits": 117,
+ "n_keys": 3281,
+ "n_windows_ge300": 4,
+ "name": "sp1-lean",
+ "post_qwen3_live": 1636,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 22.5,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.28.0"
+  ]
+ ],
+ "url": "https://github.com/succinctlabs/sp1-lean",
+ "vsb_dependency_hits": {
+  "clean": [
+   "512e944ab2"
+  ]
+ },
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 0,
+ "windows_ge300": [
+  {
+   "end_commit": "fabc3af418866a49f4b61b1774eb4494043478fc",
+   "end_date": "2025-07-25T03:03:03Z",
+   "end_index": 84,
+   "first_commit": "ca93186c1c6d6c0e45e2b4342112cc22daafd25a",
+   "n_commits": 85,
+   "n_new": 378,
+   "start_date": "2025-05-27T19:00:34Z"
+  },
+  {
+   "end_commit": "219a90cd89090242f06177a91f99385b0276efb8",
+   "end_date": "2025-08-19T20:40:52Z",
+   "end_index": 97,
+   "first_commit": "669d39364f5fd08b26cfc71031bbae3185ef75e5",
+   "n_commits": 13,
+   "n_new": 345,
+   "start_date": "2025-07-25T22:44:01Z"
+  },
+  {
+   "end_commit": "79c96bd00c3ab282e71426fddd7a6d09b7d7c498",
+   "end_date": "2025-10-01T16:09:03Z",
+   "end_index": 106,
+   "first_commit": "28e5a5929f0a0db1397cfdb7a29d4c9825b23f7d",
+   "n_commits": 9,
+   "n_new": 391,
+   "start_date": "2025-08-21T18:23:50Z"
+  },
+  {
+   "end_commit": "512e944ab2a680593125265694dcbd9b058b4dcb",
+   "end_date": "2026-06-26T00:54:41Z",
+   "end_index": 116,
+   "first_commit": "b8e6cd1212031ac9ae593e79bcf040a271aafc7b",
+   "n_commits": 10,
+   "n_new": 1489,
+   "start_date": "2025-10-04T20:58:52Z"
+  }
+ ]
+}

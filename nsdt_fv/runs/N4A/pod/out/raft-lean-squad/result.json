@@ -1,0 +1,28 @@
+{
+ "name": "raft-lean-squad",
+ "commit": "ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc",
+ "build": {
+  "toolchain": "leanprover/lean4:v4.28.0",
+  "rc_cache": "na",
+  "rc_build": 0,
+  "build_s": 18,
+  "total_s": 58,
+  "project_oleans": 79,
+  "timed_out": false
+ },
+ "extract": {
+  "module": "FVSquad.RaftElection",
+  "rc_module_build": 0,
+  "fallback_rc": 0,
+  "fallback_complete": 1,
+  "fallback_theorems_in_module": 53,
+  "fallback_theorems_all": 79,
+  "fallback_s": 4,
+  "toolkit_ok": false,
+  "toolkit_commit": "none",
+  "toolkit_tried": " 64c9047",
+  "toolkit_lines": 0,
+  "toolkit_s": 0,
+  "extract_total_s": 7
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "area": "hardware ISA (RISC-V)",
+ "entries": 446,
+ "first_date": "2025-10-28T08:50:33Z",
+ "head": "10895ccbbcf4de1a9429509f343eaf086c031d10",
+ "head_date": "2026-12-22T10:58:11Z",
+ "keys_ever": 446,
+ "live_at_head": 201,
+ "live_testlike": 0,
+ "max_per_commit": [
+  135,
+  "be34208f"
+ ],
+ "n_commits": 65,
+ "n_keys": 446,
+ "n_windows_ge300": 0,
+ "name": "riscv-lean",
+ "post_qwen3_live": 201,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.2,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.32.2"
+  ]
+ ],
+ "url": "https://github.com/opencompl/riscv-lean",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {
+  "lean-mlir": 3
+ },
+ "vsb_key_overlap_total": 3,
+ "vsb_stmt_overlap_total": 3,
+ "windows_ge300": []
+}

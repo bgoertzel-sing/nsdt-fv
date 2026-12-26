@@ -1,0 +1,5 @@
+✔ [132/135] Built Arm:c.o (129ms)
+✔ [133/135] Built Main (2.3s)
+✔ [134/135] Built Main:c.o (175ms)
+✔ [135/135] Built lnsym:exe (1.2s)
+Build completed successfully (135 jobs).

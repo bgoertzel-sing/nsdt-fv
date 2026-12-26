@@ -1,0 +1,44 @@
+{
+ "area": "algorithms (AI-assisted)",
+ "entries": 606,
+ "first_date": "2025-07-15T21:56:29Z",
+ "head": "0d78ca4b92004fd539d97661e3c2eeef5099d0a8",
+ "head_date": "2026-04-28T01:04:17Z",
+ "keys_ever": 606,
+ "live_at_head": 568,
+ "live_testlike": 0,
+ "max_per_commit": [
+  174,
+  "056ae3e5"
+ ],
+ "n_commits": 65,
+ "n_keys": 606,
+ "n_windows_ge300": 1,
+ "name": "ArtificialAlgorithms",
+ "post_qwen3_live": 568,
+ "post_qwen3_share": 1.0,
+ "scan_seconds": 0.3,
+ "scan_version": "vsb_history/3",
+ "toolchains_head": [
+  [
+   "lean-toolchain",
+   "leanprover/lean4:v4.27.0"
+  ]
+ ],
+ "url": "https://github.com/GasStationManager/ArtificialAlgorithms",
+ "vsb_dependency_hits": {},
+ "vsb_key_overlap": {},
+ "vsb_key_overlap_total": 0,
+ "vsb_stmt_overlap_total": 3,
+ "windows_ge300": [
+  {
+   "end_commit": "0d78ca4b92004fd539d97661e3c2eeef5099d0a8",
+   "end_date": "2026-04-28T01:04:17Z",
+   "end_index": 64,
+   "first_commit": "545aa0a7376a558e4fcb8755e17b1aee22cdeafd",
+   "n_commits": 65,
+   "n_new": 568,
+   "start_date": "2025-07-15T21:56:29Z"
+  }
+ ]
+}
