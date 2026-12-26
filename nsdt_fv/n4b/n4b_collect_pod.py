@@ -2,7 +2,7 @@
 """N4B collect (pod side): the run's per-sample outcomes and bookkeeping without any repository text, ids replaced by
 sha256(id)[:16] (sets_public.json's 'h'). Uses N3's n3_units.py (N3=~/n4b) for the outcomes. Writes ~/n4b/collect/:
 outcomes.jsonl.gz {unit, h, k, finish, n_tokens, extract, cand, result, sorry, axioms, axioms_error, check_s,
-prefix_error}, canary.json, sets_public.json, extract.json (no texts), guard.json (ids hashed), unit_times.json,
+prefix_error}, canary.json (non-standard axiom names hashed, canary_pub), sets_public.json, extract.json (no texts), guard.json (ids hashed), unit_times.json,
 build_times.csv, train_<unit>.json (training done.json), gen_cfg/*.json, prep_files.sha256.
 """
 import glob
@@ -39,7 +39,31 @@ def hash_ids(o):
     return o
 
 
+def ax_pub(names):
+    """standard axioms by name, any other axiom as 'ax:' + sha256(name)[:16] (n4b_sets.ax_pub); an entry already hashed
+    ('ax:' prefix, which no Lean name has) is kept, so hashing twice changes nothing"""
+    return sorted(a if (a in STD or a.startswith('ax:')) else 'ax:' + h16(a) for a in names)
+
+
+def canary_pub(canary):
+    """canary.json as written by n4b_sets.py carries raw axiom names in gt_not_strict[*].axioms; hash the non-standard
+    ones (review 1). This is the step that produced runs/N4B/pre/canary.json from ~/n4b/canary.json (done inline at the
+    time, committed here afterwards; it reproduces that file byte for byte)."""
+    out = json.loads(json.dumps(canary))
+    for g in out.get('gt_not_strict', []):
+        if g.get('axioms') is not None:
+            g['axioms'] = ax_pub(g['axioms'])
+    return out
+
+
+def write_canary_pub(src, dst):
+    Path(dst).write_text(json.dumps(canary_pub(json.loads(Path(src).read_text())), indent=1))
+
+
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == '--canary':      # n4b_collect_pod.py --canary <raw canary.json> <out>
+        write_canary_pub(sys.argv[2], sys.argv[3])
+        return
     C.mkdir(exist_ok=True)
     env = dict(os.environ, N3=str(N))
     tmp = N / 'tmp' / 'outc'
@@ -51,9 +75,9 @@ def main():
             r = json.loads(l)
             r['h'] = h16(r.pop('id'))
             if r.get('axioms') is not None:      # standard axioms by name, others hashed (as sets_public.json)
-                r['axioms'] = sorted(a if a in STD else 'ax:' + h16(a) for a in r['axioms'])
+                r['axioms'] = ax_pub(r['axioms'])
             f.write(json.dumps(r) + '\n')
-    shutil.copy(N / 'canary.json', C / 'canary.json')
+    write_canary_pub(N / 'canary.json', C / 'canary.json')
     shutil.copy(N / 'sets_public.json', C / 'sets_public.json')
     ex = json.loads((N / 'stream' / 'extract.json').read_text())
     (C / 'extract.json').write_text(json.dumps(hash_ids(ex), indent=1))

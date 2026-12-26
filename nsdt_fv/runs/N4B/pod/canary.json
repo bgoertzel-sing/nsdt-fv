@@ -48,8 +48,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -63,8 +63,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -78,8 +78,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -92,12 +92,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:574c576fdd904ee1",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -111,8 +111,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -126,8 +126,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -141,8 +141,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -156,8 +156,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -171,8 +171,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -186,8 +186,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -201,8 +201,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -216,8 +216,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -231,8 +231,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -246,8 +246,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -260,12 +260,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -279,8 +279,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -294,8 +294,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -308,12 +308,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -327,8 +327,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -342,8 +342,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -357,8 +357,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -372,8 +372,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -387,8 +387,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -402,8 +402,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -417,8 +417,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -432,8 +432,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -447,8 +447,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -462,8 +462,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -477,8 +477,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -492,8 +492,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -507,8 +507,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -522,8 +522,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -537,8 +537,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -552,8 +552,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -567,8 +567,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -582,8 +582,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -597,8 +597,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -612,8 +612,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -627,8 +627,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -642,8 +642,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -657,8 +657,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -672,8 +672,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -687,8 +687,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -702,8 +702,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -717,8 +717,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -732,8 +732,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -747,8 +747,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -762,8 +762,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -777,8 +777,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -791,8 +791,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -805,8 +805,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -819,8 +819,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -834,8 +834,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -849,8 +849,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -864,8 +864,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -888,8 +888,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -903,8 +903,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -918,8 +918,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -931,8 +931,8 @@
    "result": "pass",
    "sorry": false,
    "axioms": [
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -946,8 +946,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -959,8 +959,8 @@
    "result": "pass",
    "sorry": false,
    "axioms": [
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -974,8 +974,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -989,8 +989,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1003,8 +1003,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1017,8 +1017,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1031,8 +1031,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1045,8 +1045,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1059,8 +1059,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1074,8 +1074,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1089,8 +1089,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1104,8 +1104,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1119,8 +1119,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1134,8 +1134,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1149,8 +1149,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1164,8 +1164,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1179,8 +1179,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1194,8 +1194,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1209,8 +1209,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1224,8 +1224,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1239,8 +1239,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1253,8 +1253,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1268,8 +1268,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1283,8 +1283,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1298,8 +1298,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1312,8 +1312,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1326,8 +1326,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1341,8 +1341,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1356,8 +1356,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1371,8 +1371,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1386,8 +1386,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1401,8 +1401,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1416,8 +1416,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1431,8 +1431,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1446,8 +1446,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1460,8 +1460,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1475,8 +1475,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1490,8 +1490,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1505,8 +1505,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1520,8 +1520,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1534,8 +1534,8 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
     "Quot.sound",
+    "ax:d40d2464420236cc",
     "propext"
    ],
    "axioms_error": null,
@@ -1549,38 +1549,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1593,11 +1593,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "ax:7f0546c07829fc7f",
+    "ax:d40d2464420236cc",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1611,8 +1611,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1625,14 +1625,14 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRev_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:a001d7b38c4ef2c0",
+    "ax:ba709e6303328499",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1646,8 +1646,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1660,14 +1660,14 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRev_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:a001d7b38c4ef2c0",
+    "ax:ba709e6303328499",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1681,8 +1681,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1695,8 +1695,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1709,8 +1709,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1723,12 +1723,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:574c576fdd904ee1",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1742,8 +1742,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1757,8 +1757,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1771,11 +1771,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "ax:7f0546c07829fc7f",
+    "ax:d40d2464420236cc",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1788,11 +1788,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "ax:7f0546c07829fc7f",
+    "ax:d40d2464420236cc",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1805,11 +1805,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "ax:7f0546c07829fc7f",
+    "ax:d40d2464420236cc",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1823,8 +1823,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1838,8 +1838,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1853,8 +1853,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1868,8 +1868,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1883,8 +1883,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1898,8 +1898,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1913,8 +1913,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1927,38 +1927,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -1971,38 +1971,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2016,8 +2016,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2031,8 +2031,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2045,38 +2045,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2089,38 +2089,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2133,38 +2133,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2178,8 +2178,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2192,38 +2192,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2237,8 +2237,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2251,38 +2251,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2295,38 +2295,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2339,38 +2339,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2383,38 +2383,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2427,38 +2427,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2471,38 +2471,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2515,38 +2515,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2559,38 +2559,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2603,38 +2603,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2647,38 +2647,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2691,38 +2691,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2735,12 +2735,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2754,8 +2754,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2769,8 +2769,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2784,8 +2784,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2799,8 +2799,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2814,8 +2814,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2829,8 +2829,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2844,8 +2844,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2859,8 +2859,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2874,8 +2874,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2889,8 +2889,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2904,8 +2904,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2919,8 +2919,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2933,12 +2933,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2951,11 +2951,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Data.looseBVarRange_le._native.bv_decide.ax_2",
     "Quot.sound",
-    "mkAppData_eq",
-    "mkData_eq",
-    "mkData_flags._native.bv_decide.ax_2",
+    "ax:0e4d0a39991e7902",
+    "ax:7c26fe6d16bf09d9",
+    "ax:dfa68143f807a714",
+    "ax:f07d87308de7dcc0",
     "propext"
    ],
    "axioms_error": null,
@@ -2970,8 +2970,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -2985,8 +2985,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3000,8 +3000,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3015,8 +3015,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3029,15 +3029,15 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:574c576fdd904ee1",
+    "ax:7f0546c07829fc7f",
+    "ax:a001d7b38c4ef2c0",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3050,38 +3050,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3095,8 +3095,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3110,8 +3110,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3125,8 +3125,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3140,8 +3140,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3155,8 +3155,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3170,8 +3170,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3184,12 +3184,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3203,8 +3203,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3218,8 +3218,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3233,8 +3233,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3248,8 +3248,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3262,38 +3262,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3307,7 +3307,7 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "instantiateN_eq",
+    "ax:3ae02f6efb020b31",
     "propext"
    ],
    "axioms_error": null,
@@ -3322,8 +3322,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "instantiateN_eq",
-    "instantiateRev_eq",
+    "ax:3ae02f6efb020b31",
+    "ax:9686ccca7bff5725",
     "propext"
    ],
    "axioms_error": null,
@@ -3337,12 +3337,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3356,7 +3356,7 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "abstractN_eq",
+    "ax:b733503107c3cd86",
     "propext"
    ],
    "axioms_error": null,
@@ -3371,8 +3371,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3425,38 +3425,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3469,8 +3469,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3484,8 +3484,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3509,8 +3509,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3523,11 +3523,11 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.eqv_eq",
-    "Level.instLawfulBEqLevel",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "ax:7f0546c07829fc7f",
+    "ax:d40d2464420236cc",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3541,8 +3541,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3556,8 +3556,8 @@
    "axioms": [
     "Classical.choice",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3570,38 +3570,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3614,38 +3614,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3658,38 +3658,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3702,38 +3702,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3746,38 +3746,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3790,8 +3790,8 @@
    "sorry": false,
    "axioms": [
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:46489d4ba23aac00",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3804,38 +3804,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3848,38 +3848,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3892,38 +3892,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3936,38 +3936,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -3980,38 +3980,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -4024,38 +4024,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -4068,38 +4068,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -4112,38 +4112,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -4156,38 +4156,38 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "Expr.Data.looseBVarRange_le._native.bv_decide.ax_1_7",
-    "Expr.abstractN_eq",
-    "Expr.abstractRange_eq",
-    "Expr.eqv_eq",
-    "Expr.hasLooseBVar_eq",
-    "Expr.instantiate1_eq",
-    "Expr.instantiateN_eq",
-    "Expr.instantiateRange_eq",
-    "Expr.instantiateRevRange_eq",
-    "Expr.instantiateRev_eq",
-    "Expr.looseBVarRange_eq",
-    "Expr.lowerLooseBVars_eq",
-    "Expr.mkAppData_eq",
-    "Expr.mkData_eq",
-    "Expr.replace_eq",
-    "Lean.Expr.mkData_flags._native.bv_decide.ax_1_12\u271d",
-    "Level.hasMVar_eq",
-    "Level.hasParam_eq",
-    "Level.instLawfulBEqLevel",
-    "Level.isExplicitSubsumedAux_eq",
-    "Level.normalize_eq",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
-    "PersistentHashMap.findAux_isSome",
     "Quot.sound",
-    "Std.TreeMap.all_eq_all_toList",
-    "Syntax.structEq_eq",
-    "propext",
-    "ptrEqConstantInfo_eq",
-    "ptrEqExpr_eq",
-    "sorryAx"
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""
@@ -4200,12 +4200,12 @@
    "sorry": false,
    "axioms": [
     "Classical.choice",
-    "PersistentArray.toList'_push",
-    "PersistentHashMap.WF.find?_eq",
-    "PersistentHashMap.WF.toList'_insert",
     "Quot.sound",
-    "propext",
-    "sorryAx"
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:a001d7b38c4ef2c0",
+    "ax:e5706aa67f0abe8c",
+    "propext"
    ],
    "axioms_error": null,
    "error_head": ""

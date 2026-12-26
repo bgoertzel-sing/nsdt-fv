@@ -66,3 +66,46 @@ def test_report_recovers_planted_gain(tmp_path, monkeypatch):
     assert res['reading'] == ('enough' if (gF + gL) / 2 > 10 else 'too little')
     assert res['trivial_pass4']['base'][R.L] == 100.0
 
+
+def _walk_axioms(o, out):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in ('axioms', 'gt_axioms') and isinstance(v, list):
+                out.extend(v)
+            else:
+                _walk_axioms(v, out)
+    elif isinstance(o, list):
+        for v in o:
+            _walk_axioms(v, out)
+
+
+def test_canary_pub_hashes_axiom_names(tmp_path):
+    from nsdt_fv.n4b import n4b_collect_pod as C
+    raw = {'gt_counts': {}, 'gt_not_strict': [{'id_h16': 'x', 'axioms': ['propext', 'sorryAx', 'Foo.bar_eq']},
+                                              {'id_h16': 'y', 'axioms': None}]}
+    pub = C.canary_pub(raw)
+    ax = pub['gt_not_strict'][0]['axioms']
+    assert 'sorryAx' not in ax and 'Foo.bar_eq' not in ax and 'propext' in ax
+    assert 'ax:' + C.h16('sorryAx') in ax and pub['gt_not_strict'][1]['axioms'] is None
+    assert C.canary_pub(pub) == pub                                   # idempotent
+    assert raw['gt_not_strict'][0]['axioms'] == ['propext', 'sorryAx', 'Foo.bar_eq']   # input untouched
+
+
+def test_committed_n4b_files_have_no_raw_axiom_names():
+    """review 1: every axiom list committed under runs/N4B holds standard axioms or hashes only; the pod copy of the
+    canary equals the pre-run copy"""
+    from pathlib import Path
+    run = Path(R.PKG) / 'runs' / 'N4B'
+    seen = 0
+    for p in sorted(run.rglob('*.json')) + [run / 'pod' / 'outcomes.jsonl.gz']:
+        if p.suffix == '.gz':
+            objs = [json.loads(l) for l in gzip.open(p, 'rt')]
+        else:
+            objs = [json.loads(p.read_text())]
+        ax = []
+        _walk_axioms(objs, ax)
+        seen += len(ax)
+        bad = sorted({a for a in ax if a not in R.STD and not a.startswith('ax:')})
+        assert not bad, (str(p), bad[:5])
+    assert seen > 0
+    assert (run / 'pod' / 'canary.json').read_bytes() == (run / 'pre' / 'canary.json').read_bytes()
