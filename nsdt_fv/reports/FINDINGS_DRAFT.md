@@ -112,7 +112,7 @@ The thresholds, 10 and 5 points, were never changed.
 
 | changed | from | to | reason |
 |---|---|---|---|
-| repositories | five, ten stages | four, eight stages | lean-mlir was not built within the CPU allowance |
+| repositories | five, ten stages | four, eight stages | lean-mlir did not build within the plan's 30-minute limit (C0), nor within 8 CPU-hours when N2 tried again |
 | shortlist | iris-lean, loom, veil, clean, capless-lean | loom and veil replaced by lean-mlir and lean-formal-reasoning-program | the shortlist failed the plan's own selection rule |
 | obligations | all new theorems | those proved by `sorry` left out | they have no proof to learn or check against |
 | bases for G1 | three | Qwen3-1.7B only | it solved most in C2; part of that lead was the answer limit, which hit the other two harder |
@@ -124,7 +124,7 @@ The thresholds, 10 and 5 points, were never changed.
 | G2 runs | one | mean of two training seeds (N3) | to see variation between trainings |
 | arms in N3 | B2 and the smaller-adapter B2c | B2 only, curated context | the gate is defined on B2 |
 
-[C1prep.md, ISSUES.md, C2.md, docs/N_PLAN.md]
+[C0.md, C1prep.md, ISSUES.md, C2.md, C3.md, N2.md, docs/N_PLAN.md]
 
 ## 8. Where the reports disagree
 
