@@ -1,0 +1,222 @@
+{
+ "N2": {
+  "qwen3-1.7b__B0__curated": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 38,
+    "extract_status": {
+     "empty proof": 1,
+     "no Lean block": 40,
+     "no theorem in block": 1009,
+     "ok": 38
+    },
+    "items": 136,
+    "no_candidate": 1050,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 137,
+   "one_distinct_no_candidate": 137,
+   "one_distinct_no_candidate_iris_lean_w2": 109,
+   "one_distinct_repeated_candidate": 0,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 1266
+  },
+  "qwen3-1.7b__B1__retrieved": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 90,
+    "extract_status": {
+     "no Lean block": 45,
+     "no theorem in block": 951,
+     "ok": 90,
+     "sorry or axiom": 2
+    },
+    "items": 136,
+    "no_candidate": 998,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 111,
+   "one_distinct_no_candidate": 111,
+   "one_distinct_no_candidate_iris_lean_w2": 89,
+   "one_distinct_repeated_candidate": 0,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 1473
+  },
+  "qwen3-1.7b__B6__curated": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 0,
+    "extract_status": {
+     "no theorem in block": 1088
+    },
+    "items": 136,
+    "no_candidate": 1088,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 736,
+   "one_distinct_no_candidate": 167,
+   "one_distinct_no_candidate_iris_lean_w2": 136,
+   "one_distinct_repeated_candidate": 569,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 248
+  },
+  "qwen3-1.7b__B6__retrieved": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 0,
+    "extract_status": {
+     "no theorem in block": 1088
+    },
+    "items": 136,
+    "no_candidate": 1088,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 713,
+   "one_distinct_no_candidate": 167,
+   "one_distinct_no_candidate_iris_lean_w2": 136,
+   "one_distinct_repeated_candidate": 546,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 248
+  }
+ },
+ "N2fix": {
+  "qwen3-1.7b__B0__curated": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 38,
+    "extract_status": {
+     "empty proof": 1,
+     "no Lean block": 40,
+     "no theorem in block": 1009,
+     "ok": 38
+    },
+    "items": 136,
+    "no_candidate": 1050,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 137,
+   "one_distinct_no_candidate": 137,
+   "one_distinct_no_candidate_iris_lean_w2": 109,
+   "one_distinct_repeated_candidate": 0,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 1266
+  },
+  "qwen3-1.7b__B1__retrieved": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 90,
+    "extract_status": {
+     "no Lean block": 45,
+     "no theorem in block": 951,
+     "ok": 90,
+     "sorry or axiom": 2
+    },
+    "items": 136,
+    "no_candidate": 998,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 111,
+   "one_distinct_no_candidate": 111,
+   "one_distinct_no_candidate_iris_lean_w2": 89,
+   "one_distinct_repeated_candidate": 0,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 1473
+  },
+  "qwen3-1.7b__B6__curated": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 0,
+    "extract_status": {
+     "no theorem in block": 1088
+    },
+    "items": 136,
+    "no_candidate": 1088,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 205,
+   "one_distinct_no_candidate": 165,
+   "one_distinct_no_candidate_iris_lean_w2": 136,
+   "one_distinct_repeated_candidate": 40,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 238
+  },
+  "qwen3-1.7b__B6__retrieved": {
+   "iris_lean_w2": {
+    "attempts": 1088,
+    "extract_ok": 0,
+    "extract_status": {
+     "no theorem in block": 1088
+    },
+    "items": 136,
+    "no_candidate": 1088,
+    "passed": 0
+   },
+   "items": 884,
+   "one_distinct": 209,
+   "one_distinct_no_candidate": 166,
+   "one_distinct_no_candidate_iris_lean_w2": 136,
+   "one_distinct_repeated_candidate": 43,
+   "other_stages_attempts": 5984,
+   "other_stages_no_candidate": 245
+  }
+ },
+ "n2_one_answer_two_counts": {
+  "qwen3-1.7b__B0__curated": {
+   "answers_eight_distinct": 878,
+   "answers_one_distinct": 0,
+   "attempts": 7072,
+   "candidates_eight_distinct": 338,
+   "candidates_one_distinct": 137,
+   "candidates_one_distinct_no_candidate": 137,
+   "stored_raw": 56
+  },
+  "qwen3-1.7b__B1__retrieved": {
+   "answers_eight_distinct": 879,
+   "answers_one_distinct": 0,
+   "attempts": 7072,
+   "candidates_eight_distinct": 298,
+   "candidates_one_distinct": 111,
+   "candidates_one_distinct_no_candidate": 111,
+   "stored_raw": 56
+  },
+  "qwen3-1.7b__B6__curated": {
+   "answers_eight_distinct": 0,
+   "answers_one_distinct": 720,
+   "attempts": 7072,
+   "candidates_eight_distinct": 0,
+   "candidates_one_distinct": 736,
+   "candidates_one_distinct_no_candidate": 167,
+   "stored_raw": 56
+  },
+  "qwen3-1.7b__B6__retrieved": {
+   "answers_eight_distinct": 0,
+   "answers_one_distinct": 700,
+   "attempts": 7072,
+   "candidates_eight_distinct": 0,
+   "candidates_one_distinct": 713,
+   "candidates_one_distinct_no_candidate": 167,
+   "stored_raw": 56
+  }
+ },
+ "repeat_guard": {
+  "qwen3-1.7b__B6__curated": {
+   "identical": 2407,
+   "pairs_both_at_least_64_tokens": 19768,
+   "share": 0.1218,
+   "shared_seed_pairs": 0
+  },
+  "qwen3-1.7b__B6__retrieved": {
+   "identical": 2416,
+   "pairs_both_at_least_64_tokens": 19740,
+   "share": 0.1224,
+   "shared_seed_pairs": 0
+  }
+ }
+}

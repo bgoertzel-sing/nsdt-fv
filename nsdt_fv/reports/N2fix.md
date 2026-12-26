@@ -2,22 +2,22 @@
 
 ## Summary
 
-The task was to correct N2's G1 measurement. In reasoning mode, c3_gen.py writes each answer in a second request, and N2 gave every second request the same seed. B6 produced empty reasoning on every attempt, so all 8 attempts on an item were in effect the same sample (about 90% of long same-item answer pairs were identical, and 720/700 of 884 items had only one distinct answer). Its pass@8 was really closer to a pass@1. The fix gives each attempt its own seed (N_PLAN 2c, committed before any regeneration). B6 curated and B6 retrieved were regenerated with N2's adapter, prompts, configuration and checker. B0 and B1 reason normally, under 1% of their attempts share reasoning, so 2c.4 keeps their N2 outcomes.
+The task was to correct N2's G1 measurement. In reasoning mode, c3_gen.py writes each answer in a second request, and N2 gave every second request the same seed. B6 produced empty reasoning on every attempt, so all 8 attempts on an item were in effect the same sample (about 90% of same-item answer pairs in which both answers have at least 64 tokens were identical, N_PLAN 2c.1, and 720/700 of 884 items had only one distinct answer text; counted by extracted candidate, as in the tables below, it is 736/713, see "Two counts of one distinct answer"). That the reasoning was empty everywhere is inferred from reasoning signatures (length and token count): N2 stored raw text for only 56 of the 7,072 attempts per unit, and all 56 of B6's are the empty think block. Its pass@8 was really closer to a pass@1. The fix gives each attempt its own seed (N_PLAN 2c, committed before any regeneration). B6 curated and B6 retrieved were regenerated with N2's adapter, prompts, configuration and checker. B0 and B1 reason normally: under 1% of their attempts share a reasoning signature with another attempt on their item, so 2c.4 keeps their N2 outcomes.
 
-**G1 now passes.** With N2's unchanged script (nsdt_fv/n2/n2_report.py), B6 curated minus B0 is **+13.2 points pooled, 95% CI [+10.6, +16.1]**, and the stage average is **+15.5 [+12.3, +19.5]**. Both intervals lie above +10. N2 reported +6.2 and +7.0 (fail). Finer obligations now gain too: +9.4 [+5.6, +13.8] pooled, where N2 had +1.4 [-1.4, +4.5]. Still open: B6 has one training seed, so the intervals don't cover training variation. iris-lean@w2 is still unsolved by every arm. The same seed defect also affects the earlier C3 B6 runs (100% shared reasoning, 134/137 of 160 items with one distinct answer); those runs are not corrected here.
+**G1 now passes.** With N2's unchanged script (nsdt_fv/n2/n2_report.py), B6 curated minus B0 is **+13.2 points pooled, 95% CI [+10.6, +16.1]**, and the stage average is **+15.5 [+12.3, +19.5]**. Both intervals lie above +10. N2 reported +6.2 and +7.0 (fail). Finer obligations now gain too: +9.4 [+5.6, +13.8] pooled, where N2 had +1.4 [-1.4, +4.5]. Still open: B6 has one training seed, so the intervals don't cover training variation. iris-lean@w2 is at zero for every arm, and that is an extraction failure, not a solving result: no B6 attempt there yields a checkable candidate (1,088 of 1,088 per mode), nor do 1,050 (B0) and 998 (B1) of the 1,088 frozen attempts, and the few extracted candidates all fail. The same seed defect also affects the earlier C3 B6 runs (100% of attempts share a reasoning signature, 134/137 of 160 items with one distinct answer); those runs are not corrected here.
 
 ## Self-check
 
 | row | status | evidence |
 |---|---|---|
-| A1 cause confirmed or refuted with counts from the stored texts | done | Confirmed. runs/N2fix/pod/cause_counts_v2.json, from N2's stored generations: B6 curated: all 7,072 attempts share reasoning (stored reasoning is the empty think block); 22,579 of 24,752 same-item same-reasoning pairs have identical answers; 720 of 884 items have one distinct answer. B6 retrieved: 22,195 / 24,752, 700 items. B0 0.42% share reasoning (15 pairs, 0 identical answers), B1 0.54% (19 pairs, 0). Adapter stored and matching: sha256 0beabcac... for ~/n2/g1/adapters/qwen3-1.7b/adapter_model.safetensors and its epoch_2 copy (sha256sum on the pod, 2026-12-26), mtime 22:40:02Z = N2 training end, as recorded in N_PLAN 2c.3 |
+| A1 cause confirmed or refuted with counts from the stored texts | done | Confirmed. runs/N2fix/pod/cause_counts_v2.json, from N2's stored generations: B6 curated: all 7,072 attempts share a reasoning signature (inferred from signatures: raw text is stored for 56 of 7,072 attempts, all 56 the empty think block); 22,579 of 24,752 same-item same-signature pairs (all pairs, no length condition) have identical answers; 720 of 884 items have one distinct answer text (736 by extracted candidate, see "Two counts of one distinct answer"). B6 retrieved: 22,195 / 24,752, 700 items. B0 0.42% share a reasoning signature (15 pairs, 0 identical answers), B1 0.54% (19 pairs, 0). Adapter stored and matching: sha256 0beabcac... for ~/n2/g1/adapters/qwen3-1.7b/adapter_model.safetensors and its epoch_2 copy (sha256sum on the pod, 2026-12-26), mtime 22:40:02Z = N2 training end, as recorded in N_PLAN 2c.3 |
 | A2 amendment before the first new generation; everything else N2's | done | git log: e6847c2 N_PLAN 2c at 01:53:16 -0700 (08:53:16Z); first generation (pilot) started 08:58:14Z (runs/N2fix/pod/logs/queue.driver.log). Threshold 0.10, the 763 items (sets.json byte-identical), estimators, strict solved rule, bootstrap (seed 20261223) are N2's n2_report.py, run unchanged; adapter sha as above |
 | A3 G1 again with every breakdown beside N2 | done | Pooled +13.2 [10.6, 16.1], stage average +15.5 [12.3, 19.5]: pass (N2 +6.2 / +7.0, fail). Whole only +15.6, finer only +9.4 (N2 +9.1 / +1.4), each stage, pass@1, pass@8 and distinct answers per item, all beside N2's figures: sections Results and pass@1/pass@8 below (runs/N2fix/report.json, runs/N2fix/extras.json) |
-| A4 say plainly if B6's attempts are still mostly identical | done | They are not: mean distinct answers per item 1.19 -> 5.46 (curated), 1.24 -> 5.51 (retrieved); one-distinct items 736 -> 205 and 713 -> 209. 12.2% of same-item answer pairs are still identical, all after identical (empty) reasoning. So N2's G1 result does not stand; the corrected one replaces it |
+| A4 say plainly if B6's attempts are still mostly identical | done | They are not: mean distinct answers per item 1.19 -> 5.46 (curated), 1.24 -> 5.51 (retrieved); one-distinct items 736 -> 205 and 713 -> 209. Of the 205 and 209, 165 and 166 have no extractable candidate in any attempt (136 of each on iris-lean@w2), so about 40 (curated) and 43 (retrieved) items are genuinely repeated proofs (reports/findings_n2fix.json). Among same-item pairs in which both answers have at least 64 tokens, 12.2% are still identical (2,407 of 19,768 curated, 2,416 of 19,740 retrieved; pod/gens/*/repeat_guard.json), all after identical (empty) reasoning. So N2's G1 result does not stand; the corrected one replaces it |
 | A5 N2 unchanged, pointers, other runs listed | done | git diff main -- nsdt_fv/runs/N2 empty; pointer in reports/N2.md line 84 and reports/ISSUES.md item 79. Other runs (pod/other_runs_counts*.json): C3 B6 affected (134 / 137 of 160 items one distinct answer), not corrected here; C3 B0/B1 and C2s at most 0.62%, not affected; C2 kimina has no reasoning budget mode, not affected; N3 runs without thinking, not affected |
 | A6 recompute from committed outcomes; SHA256SUMS; GPU time | done | python3 nsdt_fv/g1fix/g1fix_report.py report and g1fix_extras.py read only committed runs/N2, runs/N2fix files; canary on N2's outcomes reproduces runs/N2/report.json exactly. sha256sum -c runs/N2fix/SHA256SUMS: OK. GPU time (queue.driver.log): pilot 4.8 min, B6 curated 56.6 min, B6 retrieved 67.8 min, total 2.15 GPU-hours on the RTX 3090 (cap 12). Checks ran on CPU |
 | U1 new run differs from N2 only in the seeds | done | git diff efef6bd 2afe63b -- c3_gen.py: only the second-request SamplingParams seed changes; answer_seed and reasoning_sha are recorded fields, and the guard only reads them (it never fired). Same adapter sha, N2's gcfg (seed 0, T 0.6, top-p 0.95, think 2048, cap, n 8), prompts, generation order, checker (canary 884/884 as N2) and report script |
-| U2 not only the helpful number | done | All four arms, all four contrasts, whole/finer/trivial strata, every stage, pass@1 and pass@8 are reported beside N2's, including what doesn't help: pass@1 is about unchanged, clean@w1 pass@1 fell, iris-lean@w2 is 0 for every arm, 12.2% identical answers remain, C3 is still uncorrected, one training seed |
+| U2 not only the helpful number | done | All four arms, all four contrasts, whole/finer/trivial strata, every stage, pass@1 and pass@8 are reported beside N2's, including what doesn't help: pass@1 is about unchanged, clean@w1 pass@1 fell, iris-lean@w2 is 0 for every arm (an extraction failure), 12.2% of pairs with both answers at least 64 tokens remain identical, C3 is still uncorrected, one training seed |
 
 Standing checks:
 
@@ -50,13 +50,13 @@ Standing checks:
 | trivial whole (18) | +11.1 [0, 27.8] | +9.8 [0, 23.2] | +5.6 / +6.3 |
 | trivial finer (103) | +15.5 [7.2, 25.0] | +11.0 [-2.2, 21.5] | +1.0 / -5.5 |
 
-Per stage (G1, pooled): capless-lean w1 +25.3, w2 +41.5; iris-lean w1 +26.7, w2 0 (no arm solves anything); clean w1 +4.3, w2 +6.2; lean-formal-reasoning-program w1 +8.8, w2 +11.1.
+Per stage (G1, pooled): capless-lean w1 +25.3, w2 +41.5; iris-lean w1 +26.7, w2 0 (an extraction failure in every arm, see Limits); clean w1 +4.3, w2 +6.2; lean-formal-reasoning-program w1 +8.8, w2 +11.1.
 
 A5 with the new B6 rows: ICC frozen 0.286 (unchanged), B6 0.417 (N2: 0.365), difference 0.347 (N2: 0.227).
 
 ## pass@1, pass@8 and distinct answers per item (N2 / new)
 
-From runs/N2fix/extras.json (nsdt_fv/g1fix/g1fix_extras.py; strict solved rule, unweighted item means, no bootstrap). B0 and B1 are N2's rows in both columns (2c.4). 'all' = the 884 generated items, 'combined' = the 763-item G1 set.
+From runs/N2fix/extras.json (nsdt_fv/g1fix/g1fix_extras.py; strict solved rule, unweighted item means, no bootstrap). B0 and B1 are N2's rows in both columns (2c.4). 'all' = the 884 generated items, 'combined' = the 763-item G1 set. Distinct answers count distinct extracted candidates: an attempt without an extractable candidate counts as one shared empty value, so 'one distinct answer' includes items where nothing was extracted in any attempt. After the fix that is 165 of B6 curated's 205 such items and 166 of B6 retrieved's 209 (136 each on iris-lean@w2), and all of B0's 137 and B1's 111 (reports/findings_n2fix.json).
 
 | arm | items | n | pass@1 % | pass@8 % | distinct answers (mean of 8) | items with one distinct answer |
 |---|---|---|---|---|---|---|
@@ -105,20 +105,33 @@ pass@1 barely moves for B6 (curated 11.3 -> 11.5 on all items; clean@w1 drops 2.
 
 ## Who else has the defect (counts only, pod/other_runs_counts*.json)
 
-- C3 B6 (qwen3-1.7b, both modes): 100% of attempts share reasoning; 2,781 / 2,823 identical same-reasoning pairs; 134 / 137 of 160 items have one distinct answer. Affected, not corrected here.
+- C3 B6 (qwen3-1.7b, both modes): 100% of attempts share a reasoning signature; 2,781 / 2,823 identical same-reasoning pairs; 134 / 137 of 160 items have one distinct answer. Affected, not corrected here.
 - C3 B0/B1, C2s (all models): at most 0.62% share reasoning and no item has one distinct answer. Not affected in practice.
 - C2 kimina-prover B0/B1: 90-93% share the reasoning signature, but 0 identical answers. These are non-reasoning outputs, so the signature is trivially shared. Not affected.
 
 ## Decisions taken inside the order
 
 - I kept B0/B1 by the 2% rule fixed in 2c.4 before generation. I didn't regenerate them.
-- B6 still produces empty reasoning with the fixed seed, so 12% identical answers remain. 2c.2 counts these as the model's own agreement, so they didn't stop the run.
+- B6 still produces empty reasoning with the fixed seed, so 12% of same-item pairs with both answers at least 64 tokens remain identical. 2c.2 counts these as the model's own agreement, so they didn't stop the run.
 
 ## Limits
 
 - One B6 training seed. The CIs cover sampling and items, not training.
-- iris-lean@w2 (136 parents) is unsolved by every arm. It lowers the stage average equally for all arms.
+- iris-lean@w2 (136 parents) is at zero for every arm, and that is an extraction failure, not a solving result: all 1,088 B6 attempts per mode end with no theorem in the Lean block, and 1,050 (B0) and 998 (B1) of 1,088 frozen attempts have no extractable candidate; the 38 and 90 extracted ones all fail (reports/findings_n2fix.json). It adds 0 to both sides of the stage average.
+- Shared reasoning is inferred from signatures (length, token count), not read from text: N2 stored raw text for 56 of 7,072 attempts per unit (pod/cause_counts_v2.json, stored_raw).
 - G1 compares regenerated B6 samples against N2's frozen-arm samples from a different date. Same code path except the seed, same checker; the checker canary matches N2's.
+
+## Two counts of one distinct answer (720/700 and 736/713)
+
+The two pairs count different things. 720 (curated) and 700 (retrieved) come from pod/cause_counts_v2.json (distinct_answers_hist), counted on the pod over N2's generated answers. 736 and 713 come from extras.json, which counts distinct extracted candidate hashes ('cand') in the committed outcomes; there every attempt without an extractable candidate has the same value (null), and answers that differ only outside the extracted proof give the same candidate. The second count therefore merges answers that the first keeps apart. B0 shows the difference plainly: by answer, 878 of its 884 items have 8 distinct answers and none has one; by candidate, 338 have 8 and 137 have one, all 137 without any extractable candidate (reports/findings_n2fix.json). The script that wrote cause_counts_v2.json is not committed, so its exact answer key (full text or a signature) is read from its field names and from this comparison, not from code.
+
+## Configuration of the run
+
+The per-unit generation configs (~/g1fix/cfg/<unit>.json on the pod, written by gcfg in nsdt_fv/g1fix/g1fix_queue.sh) are not committed. They are not on pop-os and are not among the files listed in runs/N2fix/pod_outputs.sha256, and the pod was not accessed for this revision, so they could not be committed here. Their content follows from gcfg in the committed script (model, N2's adapter, LoRA rank 32, n 8, temperature 0.6, top-p 0.95, think budget 2,048, max prompt tokens 4,096, chunk 32, seed 0, raw_every 16), except answer_budget, which gcfg reads on the pod from ~/c3/cap.json (6,144 by N_PLAN 2c.3).
+
+## Wording revision (t-2026-12-26-nsdt-fv-writeup-2)
+
+No figure was changed. Corrected: what 'one distinct answer' counts and how many such items are genuine repeats (Summary, A4, the pass@1 table note); iris-lean@w2 described as an extraction failure, not unsolved (Summary, U2, Results, Limits); the 64-token condition of 12.2% and of the ~90% (Summary, A4, U2, Decisions); shared reasoning stated as inferred from signatures (Summary, A1, Limits, other runs); the two counts 720/700 and 736/713 explained (section above); the run's configuration (section above). New counts come from reports/findings_n2fix.py, which reads only committed outcomes.
 
 ## Provenance
 
