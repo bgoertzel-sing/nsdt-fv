@@ -1,0 +1,76 @@
+{
+ "base": {
+  "jobs": 159,
+  "rows": 159,
+  "results": {
+   "baseline": {
+    "open": 150,
+    "closed": 9
+   }
+  },
+  "wall_s": 59.7,
+  "workers": 8,
+  "resumed": false,
+  "worker_errors": [],
+  "complete": true,
+  "repl_starts": 43,
+  "timeouts": 0,
+  "repl_crashes": 0,
+  "full_mode_files": 0,
+  "mem_restarts": 0,
+  "chunk_s": 289.3165943622589,
+  "prefix_error_rows": 2,
+  "full_mode_rows": 0,
+  "tactics": [
+   "rfl",
+   "simp",
+   "simp_all",
+   "omega",
+   "decide",
+   "grind",
+   "aesop"
+  ],
+  "budget_s": 30.0,
+  "t7_timeout_s": 120,
+  "cand_timeout_s": 300
+ },
+ "gt": {
+  "jobs": 823,
+  "rows": 823,
+  "results": {
+   "gt": {
+    "pass": 769,
+    "fail": 6
+   },
+   "cand": {
+    "pass": 35,
+    "fail": 13
+   }
+  },
+  "wall_s": 109.1,
+  "workers": 8,
+  "resumed": false,
+  "worker_errors": [],
+  "complete": true,
+  "repl_starts": 77,
+  "timeouts": 0,
+  "repl_crashes": 0,
+  "full_mode_files": 0,
+  "mem_restarts": 0,
+  "chunk_s": 525.3200283050537,
+  "prefix_error_rows": 9,
+  "full_mode_rows": 0,
+  "tactics": [
+   "rfl",
+   "simp",
+   "simp_all",
+   "omega",
+   "decide",
+   "grind",
+   "aesop"
+  ],
+  "budget_s": 30.0,
+  "t7_timeout_s": 120,
+  "cand_timeout_s": 300
+ }
+}

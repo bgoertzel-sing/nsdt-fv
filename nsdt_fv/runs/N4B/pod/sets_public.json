@@ -1,0 +1,2082 @@
+{
+ "stages": [
+  "lean4lean@n4b",
+  "FLT@n4b"
+ ],
+ "seed": 20261226,
+ "id_hash": "sha256(id)[:16]; id = <repo>@n4b:<declaration name>",
+ "items": [
+  {
+   "h": "550ffce05f9e9099",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 0
+  },
+  {
+   "h": "443d1dffdf177ee5",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 1
+  },
+  {
+   "h": "b212b9e089abdd5b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 2
+  },
+  {
+   "h": "986cdbb11b9784c7",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 3
+  },
+  {
+   "h": "4331813458edcf1d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 4
+  },
+  {
+   "h": "3aabf4c3fd7050ba",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 5
+  },
+  {
+   "h": "1ae85fe3072a6d55",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 6
+  },
+  {
+   "h": "92afe5bd04653210",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "fail",
+   "gt_axioms": null,
+   "gen_pos": 7
+  },
+  {
+   "h": "71361bae440f5042",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 8
+  },
+  {
+   "h": "2f03f0b2c199d912",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 9
+  },
+  {
+   "h": "771bc3e6732af38d",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 10
+  },
+  {
+   "h": "621ad35d5c599a81",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 11
+  },
+  {
+   "h": "4260866508acb4ad",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 12
+  },
+  {
+   "h": "e383a0afc2d1dba2",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 13
+  },
+  {
+   "h": "32bc5234c90a437d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 14
+  },
+  {
+   "h": "2062d0f688df9259",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 15
+  },
+  {
+   "h": "0310c18735358f03",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 16
+  },
+  {
+   "h": "9fed8643587b7c6d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 17
+  },
+  {
+   "h": "2388eff60cc320b1",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 18
+  },
+  {
+   "h": "dc782603da71a40b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 19
+  },
+  {
+   "h": "37ed61eecda842b5",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:3ae02f6efb020b31",
+    "propext"
+   ],
+   "gen_pos": 20
+  },
+  {
+   "h": "4ed7331447b519ff",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 21
+  },
+  {
+   "h": "8d1ffcb76278c037",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 22
+  },
+  {
+   "h": "a19046da9bec5934",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 23
+  },
+  {
+   "h": "7ea27a9b5aec782f",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 24
+  },
+  {
+   "h": "9f9b4abb0a4c44e4",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 25
+  },
+  {
+   "h": "f57c84e6b4516a1d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 26
+  },
+  {
+   "h": "012d4c45b026f2b8",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 27
+  },
+  {
+   "h": "c2b5ff3be1cb2e07",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 28
+  },
+  {
+   "h": "8e0c70d208cb6581",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "fail",
+   "gt_axioms": null,
+   "gen_pos": 29
+  },
+  {
+   "h": "f0fe707579d96a4d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 30
+  },
+  {
+   "h": "51ee905fcc757317",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
+   ],
+   "gen_pos": 31
+  },
+  {
+   "h": "279afc3f23928471",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 32
+  },
+  {
+   "h": "426e70ad2d1e9c14",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 33
+  },
+  {
+   "h": "961be1a7ed8a66c7",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 34
+  },
+  {
+   "h": "9676fc6ce48d8660",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 35
+  },
+  {
+   "h": "6c7514e5ed959d90",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 36
+  },
+  {
+   "h": "f6682e1234eb693d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 37
+  },
+  {
+   "h": "3a5f4a2f9c8eb03f",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 38
+  },
+  {
+   "h": "a99f351b3ed74f7e",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [],
+   "gen_pos": 39
+  },
+  {
+   "h": "8eb122799a711d42",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 40
+  },
+  {
+   "h": "c94c938d136cf494",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 41
+  },
+  {
+   "h": "6b7f69626f5385fb",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 42
+  },
+  {
+   "h": "d1b7b3ac2944d710",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 43
+  },
+  {
+   "h": "c41e894629daae21",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 44
+  },
+  {
+   "h": "fc07c80759d8883a",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 45
+  },
+  {
+   "h": "17a85e381f6ef995",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 46
+  },
+  {
+   "h": "af28e2449fa3622e",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 47
+  },
+  {
+   "h": "8790042745aea7b9",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 48
+  },
+  {
+   "h": "758e524acbd8b27a",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 49
+  },
+  {
+   "h": "c14f1ad01f7908a8",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 50
+  },
+  {
+   "h": "04ba59b30f383de9",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 51
+  },
+  {
+   "h": "eb3ddc009442fbff",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 52
+  },
+  {
+   "h": "5caf7d878f4e0591",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 53
+  },
+  {
+   "h": "9e71a7ac47fd31f9",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 54
+  },
+  {
+   "h": "b64bb6c6beddcb2c",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 55
+  },
+  {
+   "h": "1bb3079c2ed9fc61",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 56
+  },
+  {
+   "h": "3fa0a8cf0db67ea8",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 57
+  },
+  {
+   "h": "13a228e4250aedb5",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 58
+  },
+  {
+   "h": "fc481dfa0e4f0857",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 59
+  },
+  {
+   "h": "303581de324c20d1",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 60
+  },
+  {
+   "h": "0edded1054506c21",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 61
+  },
+  {
+   "h": "59a3d9b9c7b95900",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 62
+  },
+  {
+   "h": "a3035608165705c2",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 63
+  },
+  {
+   "h": "7dda0550e93ca5b4",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 64
+  },
+  {
+   "h": "0155e447ee9b0a22",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:574c576fdd904ee1",
+    "ax:7f0546c07829fc7f",
+    "ax:a001d7b38c4ef2c0",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
+   ],
+   "gen_pos": 65
+  },
+  {
+   "h": "b564adc1a9a00601",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 66
+  },
+  {
+   "h": "416eec7ca8a04727",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 67
+  },
+  {
+   "h": "4dde500ab9fdb03c",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 68
+  },
+  {
+   "h": "9231529c2955dcfa",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 69
+  },
+  {
+   "h": "07ac561848310131",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 70
+  },
+  {
+   "h": "eda99689a6ee5a03",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 71
+  },
+  {
+   "h": "f6abc415ce83deee",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 72
+  },
+  {
+   "h": "e1dfb31f64bc4760",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 73
+  },
+  {
+   "h": "b583eaf1429ba51d",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 74
+  },
+  {
+   "h": "5defa5d279761d79",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 75
+  },
+  {
+   "h": "db6adb314034658f",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 76
+  },
+  {
+   "h": "f03e56b769d54668",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 77
+  },
+  {
+   "h": "fef4f10ac15191b2",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 78
+  },
+  {
+   "h": "ceccf2aef679e4ee",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 79
+  },
+  {
+   "h": "3ba6d2e7277978c2",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 80
+  },
+  {
+   "h": "823b394a2cfd6826",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 81
+  },
+  {
+   "h": "347b5599470e052f",
+   "stage": "lean4lean@n4b",
+   "set": "excluded",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 82
+  },
+  {
+   "h": "058beaa2bc46615c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 83
+  },
+  {
+   "h": "8edd1956be402546",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 84
+  },
+  {
+   "h": "09866f108e84f517",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 85
+  },
+  {
+   "h": "acf6900341d5fc79",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 86
+  },
+  {
+   "h": "ffde953751923b98",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 87
+  },
+  {
+   "h": "b69e8d5872173274",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 88
+  },
+  {
+   "h": "012d8aa09479cffe",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 89
+  },
+  {
+   "h": "ffd469d64d063e8f",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 90
+  },
+  {
+   "h": "95a7eead18fd5eae",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 91
+  },
+  {
+   "h": "4938fa4ce27b1427",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 92
+  },
+  {
+   "h": "2d21d4bc6a5c7e77",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 93
+  },
+  {
+   "h": "537da032d16c6d2b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 94
+  },
+  {
+   "h": "2ab2c82f62e27658",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 95
+  },
+  {
+   "h": "242489709fe34290",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 96
+  },
+  {
+   "h": "6281bd7ec5878068",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 97
+  },
+  {
+   "h": "becc6f45201f28b2",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
+   ],
+   "gen_pos": 98
+  },
+  {
+   "h": "e0cee07c7cff88ef",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 99
+  },
+  {
+   "h": "8857dd4cde344a2f",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 100
+  },
+  {
+   "h": "05368260fb438849",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:b733503107c3cd86",
+    "propext"
+   ],
+   "gen_pos": 101
+  },
+  {
+   "h": "4d16d9d81d7594f4",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 102
+  },
+  {
+   "h": "f55ea65802638db4",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 103
+  },
+  {
+   "h": "c11b516ec995cf1d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 104
+  },
+  {
+   "h": "fa07cb8ab327ca39",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 105
+  },
+  {
+   "h": "5625caf6aba4f175",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 106
+  },
+  {
+   "h": "7830ad0e3d718137",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 107
+  },
+  {
+   "h": "9c25e325b76ec62b",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 108
+  },
+  {
+   "h": "83d1517c0bc685f6",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 109
+  },
+  {
+   "h": "7c73e0f81ac6a0aa",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 110
+  },
+  {
+   "h": "d2905f57cac1fb5f",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 111
+  },
+  {
+   "h": "5aeb6dc576eb2a92",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 112
+  },
+  {
+   "h": "0250b9944d18c19d",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 113
+  },
+  {
+   "h": "b6943fbd613d2929",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 114
+  },
+  {
+   "h": "824d9c6670aca72d",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 115
+  },
+  {
+   "h": "e0997ceeaee5e89c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 116
+  },
+  {
+   "h": "bc78e41f6a39268c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 117
+  },
+  {
+   "h": "9acf66c41a653a3c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 118
+  },
+  {
+   "h": "97a8cbdc8c5a0c83",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 119
+  },
+  {
+   "h": "2f5e911710d33603",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 120
+  },
+  {
+   "h": "9da3cbdd3955d84f",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 121
+  },
+  {
+   "h": "67750f1b7c02464f",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 122
+  },
+  {
+   "h": "8398313debc04ebf",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 123
+  },
+  {
+   "h": "ff3f3fa0433e380c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 124
+  },
+  {
+   "h": "5f7f13e238b2e68a",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 125
+  },
+  {
+   "h": "564c0b1623467c1e",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 126
+  },
+  {
+   "h": "e3c6876463d95306",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 127
+  },
+  {
+   "h": "d0a53a4fe625df91",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "fail",
+   "gt_axioms": null,
+   "gen_pos": 128
+  },
+  {
+   "h": "bc8ba8e98a4a18ea",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 129
+  },
+  {
+   "h": "a33d8d4a74a155b3",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 130
+  },
+  {
+   "h": "af95b962e1649c16",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 131
+  },
+  {
+   "h": "f827a8abaf0ee130",
+   "stage": "FLT@n4b",
+   "set": "trivial",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 132
+  },
+  {
+   "h": "6e9c6338784df094",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 133
+  },
+  {
+   "h": "f251d91b22c3e0f2",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 134
+  },
+  {
+   "h": "de945b5298cbaeb4",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 135
+  },
+  {
+   "h": "98ebd6fa5659f1d6",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 136
+  },
+  {
+   "h": "62a6c5adc1c24ee1",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 137
+  },
+  {
+   "h": "9ffaaf84b3d46166",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 138
+  },
+  {
+   "h": "92eff20d77b2cbcb",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 139
+  },
+  {
+   "h": "556c7a8b8b66555c",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 140
+  },
+  {
+   "h": "4ad02ba99ecdfe96",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:46489d4ba23aac00",
+    "propext"
+   ],
+   "gen_pos": 141
+  },
+  {
+   "h": "da9e3f809a722e5b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 142
+  },
+  {
+   "h": "f68a94e0e878ba6b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "ax:0433450d9618b186",
+    "ax:04a4d48fccf65bdd",
+    "ax:0696a2d75be8b8eb",
+    "ax:0b084176b763bd79",
+    "ax:1c7e72c25c06bc96",
+    "ax:370b10a7e87552cf",
+    "ax:3f27375cf601c882",
+    "ax:46489d4ba23aac00",
+    "ax:50af2d8bd5870b0f",
+    "ax:574c576fdd904ee1",
+    "ax:58d6116bb0e0d4b1",
+    "ax:609432f5c03873a3",
+    "ax:6201d206427cd39c",
+    "ax:6810f10b531dce02",
+    "ax:6ed02211e99fb54f",
+    "ax:718b680c37fa121b",
+    "ax:71e378ddbfbf783d",
+    "ax:7f0546c07829fc7f",
+    "ax:8bcc3501111b6070",
+    "ax:a001d7b38c4ef2c0",
+    "ax:a174dc9e729917d9",
+    "ax:aa503d908995ec4c",
+    "ax:b468eae773af9737",
+    "ax:ba709e6303328499",
+    "ax:cd36883dd82649b3",
+    "ax:d0513fdfb4e0b113",
+    "ax:d330007e8f86a805",
+    "ax:d3bf4723d1cc5bcd",
+    "ax:d40d2464420236cc",
+    "ax:e5706aa67f0abe8c",
+    "propext"
+   ],
+   "gen_pos": 143
+  },
+  {
+   "h": "9132d08347f0eb31",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 144
+  },
+  {
+   "h": "e50c2bcfddc592c8",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "propext"
+   ],
+   "gen_pos": 145
+  },
+  {
+   "h": "f711d06ed6898100",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 146
+  },
+  {
+   "h": "67f4f450da0f5b77",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 147
+  },
+  {
+   "h": "1db5d45bb48802fd",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 148
+  },
+  {
+   "h": "15a4b5b1b1486d14",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 149
+  },
+  {
+   "h": "9dd530086324ad29",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "not_strict",
+   "gt_result": "fail",
+   "gt_axioms": null,
+   "gen_pos": 150
+  },
+  {
+   "h": "74c9916778599457",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 151
+  },
+  {
+   "h": "ab7b0ddb38a3a35c",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 152
+  },
+  {
+   "h": "8d05209f55733729",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 153
+  },
+  {
+   "h": "fa654e685e2c2620",
+   "stage": "FLT@n4b",
+   "set": "gate",
+   "gt": "strict",
+   "gt_result": "pass",
+   "gt_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "gen_pos": 154
+  }
+ ],
+ "n_train": {
+  "lean4lean@n4b": 282,
+  "FLT@n4b": 338
+ },
+ "counts": {
+  "gate": {
+   "lean4lean@n4b": 69,
+   "FLT@n4b": 78
+  },
+  "trivial": {
+   "lean4lean@n4b": 0,
+   "FLT@n4b": 7
+  },
+  "excluded": {
+   "lean4lean@n4b": 1,
+   "FLT@n4b": 0
+  }
+ },
+ "frozen_utc": "2026-12-26T11:54:20Z",
+ "gen_order_sha256": "de31a906c532fb444761969c86c404bdc7993a91673a4955fb43043a9cf62a17",
+ "sets_json_sha256": "06d7a676b0e94b56a3e3adf561097795ff57c24f0dab227442926854db53f022"
+}

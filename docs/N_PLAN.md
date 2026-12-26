@@ -375,3 +375,66 @@ development repositories from VeriSoftBench's 23 only. For the forgetting test (
    that is a true F of about 5 points, which E3 (section 4a) detects with power >= 0.99 at 60 or more test items per stage,
    8 samples and two seeds (n4a/gain_sim.py, runs/N4A/gain). Below that, a null result says little about stability.
 6. **No full run before andy says go.** Step B is a CPU-prepared, GPU pilot of one or two stages (reports/N4A.md).
+
+## 7a. N4 step B: the pilot (order t-2026-12-26-nsdt-fv-n4b-pilot), committed before any N4B training or generation
+
+Approved by andy on 2026-12-26 as a small GPU pilot (at most 8 GPU-hours); everything stops after it until andy decides on
+the full stream. Written and committed after the CPU preparation (extraction, checker canary, baseline tactic run, leak
+guard) and before the first training step and the first generation of N4B: no N4B model output existed. Base: e4b9924
+(N4A revision 2; N4A not yet merged into main).
+
+1. **Items.** Two stages of section 7's stream, each the last name-level window of its repository (nsdt_fv/n4b/n4b_members.py
+   from N4A's committed histories; plan 5.2's split, the last 20% of the window's new names by entry date are test):
+   lean4lean@d0d21c1f (2026-08-29..2026-12-14, 18 commits, 352 new names: 282 wake / 70 test) and FLT@86225c8a
+   (2026-07-06..2026-12-21, 82 commits, 423: 338 / 85). Extraction (n4b/n4b_extract.py, on the pod at the window end
+   commits): the window scanner locates each name, C2's parser (c2_extract) cuts statement, proof and file prefix, and the
+   plan's Appendix A fallback extractor (N4A's port) confirms a Lean theorem and gives its project dependencies (C2's
+   curated context). Result: every member extracted, none dropped: lean4lean 352 (282 wake / 70 test), FLT 423 (338 / 85) (runs/N4B/pre/extract.json, item ids as hashes). Whole-proof items only: the finer obligations of N1 come from the ntp-toolkit
+   extraction, which does not build on these toolchains (N4A); a parent proof is therefore one item. **Shared keys:** step A
+   found none in these two repositories (runs/N4A/scan/{lean4lean,FLT}.json: vsb_key_overlap_total 0; the 4 keys step A
+   named are in LNSym and cslib), so nothing is removed. **Trivial** test items (closed by the plan's baseline tactic list
+   within 30 s, N2's checker) are set apart as a stratum, generated in every row and reported only; test items whose
+   ground-truth proof is identical to a training proof are excluded (C3's rule). **Gate items: lean4lean 69 (1 excluded, identical proof; 0 trivial), FLT 78 (7 trivial).** Frozen in
+   runs/N4B/sets_public.json (item hashes, sets, generation order; sha256 of the pod's sets.json in that file).
+2. **Model and recipe.** Qwen3-1.7B, arm B2 (sequential LoRA, curated context), N3's recipe (section 4a item 8)
+   unchanged: c3_train.py (r 32, alpha 64, dropout 0.05, all layers, lr 1e-4, 2 epochs, batch 2 x 8, max length 5,120,
+   no_think; second stage from the first stage's adapter); training records built as N2/N3's (both prompt variants,
+   c3_train.py draws one per example; L1-redacted prefixes; test declarations by statement only); generation with
+   c3_gen.py in N3's single-request mode without reasoning (temperature 0.6, top-p 0.95, answer cap ~/c3/cap.json), 8
+   samples, curated context, every test item of both stages in every row, in one seeded order (seed 20261226).
+3. **Orders.** Order 1: lean4lean, then FLT (training seed 1: 101, 102; generation seeds 101, 102). Order 2: FLT, then
+   lean4lean (training seed 2: 201, 202; generation seeds 201, 202). The frozen base row (generation seed 0) is generated
+   once on both test sets. Rows: base; per order r1 (after the first stage) and r2 (after the second). The first stage of
+   an order also teaches the answer format, so only the second stage's gain belongs to the stage; the two orders give one
+   such gain for each repository.
+4. **Measures.** Solved sample (**item rule**): checker pass, no sorry warning, and no axiom beyond the standard three
+   (propext, Classical.choice, Quot.sound) and those the item's own passing ground truth uses; no candidate, unchecked or
+   missing = failure. Reason, from the CPU canary (before any model output): lean4lean declares axioms and has sorried
+   lemmas, so 183 of its 282 wake and 21 of its 70 test ground truths (20 of its 69 gate items) pass the checker but use
+   further axioms (sorryAx or the repository's own axioms) and are unsolvable under N2/N3's strict rule; FLT's 423 ground truths all meet the
+   strict rule, so for FLT the two rules coincide. N2/N3's strict rule is reported beside (report_strict.json), and the
+   main figure without the gate items whose ground truth fails the strict rule. Canary (runs/N4B/pre/canary.json): 769
+   of 775 ground truths pass the checker; the 6 that do not (4 lean4lean test, 2 wake) fail with 'unexpected end of
+   input' where C2's parser cut the proof short (the statement is intact; these items stay in the gate with the standard
+   axioms only); the sorry, done and fresh-axiom negatives never meet the rule (36 of 36); the helper-lemma variant of the
+   ground truth passes wherever the ground truth passes (11 of 12; the 12th is one of the 6 cut proofs); baseline
+   canaries: the true statement closed, the false one not, in both stages. a(row, stage) = mean over the stage's gate items of the unbiased pass@4 from 8 samples,
+   1 - C(8 - c, 4) / C(8, 4). **Main figure:** the second stage's gain over the row just before it,
+   G_FLT = a(order 1 r2, FLT) - a(order 1 r1, FLT) and G_lean4lean = a(order 2 r2, lean4lean) - a(order 2 r1, lean4lean),
+   and their mean G; 95% percentile interval, bootstrap over parent proofs (= items) within stage, the same draw for every
+   row, 10,000 resamples, seed 20261226 (nsdt_fv/n4b/n4b_report.py). **Beside it:** own stage against the frozen base in
+   pass@8 (andy's measure) and pass@4, for each order; the first stage's gain (base -> r1); per row the share of items
+   with one distinct candidate among their 8 samples and the share of samples without a checkable theorem; the main figure
+   without the items whose ground truth fails the strict rule; the trivial stratum. **The first stage's score after the
+   second** (r2 minus r1 on the first stage) is reported and marked as no evidence about forgetting (one step, one seed).
+5. **Reading rule (fixed here).** "Enough" if the 95% interval of the mean G lies entirely above 10 points; "too little" if
+   it lies entirely below 10; otherwise "undecided". The report gives the figure and what a full stream could then detect
+   (step A's simulation, n4a/gain_sim.py, T = 10 and 60 test items per stage, at the point estimate and at both interval
+   ends, shares lost r = 1, 0.5, 0.25). A narrow or undecided result is not a go.
+6. **Cost.** GPU-hours of the full stream of step A (10 stages, two seeds, N3's design: base row, then per seed train
+   stage t and evaluate every stage j <= t + 1, 8 samples), and of the stream without raft-lean-squad and EquiVM, from the
+   pilot's measured unit times (s per sample for the base and adapter rows, s per training item). An 8B cost sketch
+   (GPU type, hours, today's rental price with its source; nothing rented) only if the reading is "too little" or
+   "undecided".
+7. **Limits of scope.** No held-out repository, no other model or arm, no full stream, no paid call; no source or proof text
+   of the two repositories in this repository (item ids appear only as sha256 prefixes).
