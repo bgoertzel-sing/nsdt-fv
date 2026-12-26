@@ -1,0 +1,4 @@
+2026-12-26T11:25:02Z n4b-start UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  71% started=2026-12-22T23:53:48Z 
+2026-12-26T11:25:23Z n4b-start UP ssh: connect to host jupyterhub.k8s.naint.tech port 2222: Connection timed out jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  71% started=2026-12-22T23:53:48Z 
+2026-12-26T11:55:34Z before-gpu UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  76% started=2026-12-22T23:53:48Z 
+2026-12-26T12:26:01Z check UP jupyter-asuarez--protohive-nsdt-fv---4b208764 NVIDIA GeForce RTX 3090  76% started=2026-12-22T23:53:48Z 

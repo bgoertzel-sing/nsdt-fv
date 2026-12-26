@@ -1,0 +1,38 @@
+{
+ "qwen3-1.7b__base__r0": {
+  "minutes": 38.99,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order1__s1-lean4lean__train": {
+  "minutes": 15.95,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order1__r1": {
+  "minutes": 16.28,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order1__s2-FLT__train": {
+  "minutes": 14.64,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order1__r2": {
+  "minutes": 17.93,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order2__s1-FLT__train": {
+  "minutes": 14.74,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order2__r1": {
+  "minutes": 23.95,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order2__s2-lean4lean__train": {
+  "minutes": 16.47,
+  "sessions": 1
+ },
+ "qwen3-1.7b__order2__r2": {
+  "minutes": 17.64,
+  "sessions": 1
+ }
+}

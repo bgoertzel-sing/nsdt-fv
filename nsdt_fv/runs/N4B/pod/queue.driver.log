@@ -1,0 +1,22 @@
+2026-12-26T11:55:45Z amendment commit 45d4dcb1f0296737aa6c68b8c4f9b9a6128a6248
+2026-12-26T11:55:45Z UNIT qwen3-1.7b__base__r0 start
+2026-12-26T12:34:44Z UNIT qwen3-1.7b__base__r0 end rc=0 missing=0 of 155
+2026-12-26T12:34:44Z UNIT qwen3-1.7b__order1__s1-lean4lean__train start
+2026-12-26T12:50:42Z UNIT qwen3-1.7b__order1__s1-lean4lean__train end rc=0
+2026-12-26T12:50:42Z UNIT qwen3-1.7b__order1__r1 start
+2026-12-26T13:06:59Z UNIT qwen3-1.7b__order1__r1 end rc=0 missing=0 of 155
+2026-12-26T13:06:59Z UNIT qwen3-1.7b__order1__s2-FLT__train start
+2026-12-26T13:21:38Z UNIT qwen3-1.7b__order1__s2-FLT__train end rc=0
+2026-12-26T13:21:38Z UNIT qwen3-1.7b__order1__r2 start
+2026-12-26T13:39:34Z UNIT qwen3-1.7b__order1__r2 end rc=0 missing=0 of 155
+2026-12-26T13:39:34Z order 1 done
+2026-12-26T13:39:35Z UNIT qwen3-1.7b__order2__s1-FLT__train start
+2026-12-26T13:54:19Z UNIT qwen3-1.7b__order2__s1-FLT__train end rc=0
+2026-12-26T13:54:19Z UNIT qwen3-1.7b__order2__r1 start
+2026-12-26T14:18:16Z UNIT qwen3-1.7b__order2__r1 end rc=0 missing=0 of 155
+2026-12-26T14:18:17Z UNIT qwen3-1.7b__order2__s2-lean4lean__train start
+2026-12-26T14:34:45Z UNIT qwen3-1.7b__order2__s2-lean4lean__train end rc=0
+2026-12-26T14:34:45Z UNIT qwen3-1.7b__order2__r2 start
+2026-12-26T14:52:24Z UNIT qwen3-1.7b__order2__r2 end rc=0 missing=0 of 155
+2026-12-26T14:52:24Z order 2 done
+2026-12-26T14:52:24Z queue done
