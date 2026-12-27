@@ -1,0 +1,18 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "train": "/workspace/n4c/prep/train_FLT.jsonl.gz",
+ "out_dir": "/workspace/n4c/run/adapters/order1/s2",
+ "init_adapter": "/workspace/n4c/run/adapters/order1/s1",
+ "no_think": true,
+ "r": 32,
+ "alpha": 64,
+ "layers_top_fraction": null,
+ "dropout": 0.05,
+ "lr": 0.0001,
+ "epochs": 2,
+ "max_seq": 5120,
+ "batch": 2,
+ "grad_accum": 8,
+ "dtype": "bfloat16",
+ "seed": 102
+}

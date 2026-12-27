@@ -1,0 +1,424 @@
+{
+ "n_gate": {
+  "lean4lean@n4b": 69,
+  "FLT@n4b": 78
+ },
+ "n_trivial": {
+  "lean4lean@n4b": 0,
+  "FLT@n4b": 7
+ },
+ "n_excluded": {
+  "lean4lean@n4b": 1,
+  "FLT@n4b": 0
+ },
+ "reps": 10000,
+ "seed": 20261226,
+ "incomplete_cells": [],
+ "solved_rule": "item",
+ "main_second_stage_gain_pass4": {
+  "FLT (order 1: after lean4lean -> after FLT)": [
+   0.27,
+   [
+    -3.02,
+    3.85
+   ]
+  ],
+  "lean4lean (order 2: after FLT -> after lean4lean)": [
+   1.22,
+   [
+    -1.28,
+    4.43
+   ]
+  ],
+  "mean": [
+   0.75,
+   [
+    -1.33,
+    3.06
+   ]
+  ]
+ },
+ "reading": "too little",
+ "accuracy": {
+  "base": {
+   "lean4lean@n4b": {
+    "pass4": 8.07,
+    "pass8": 11.59
+   },
+   "FLT@n4b": {
+    "pass4": 6.23,
+    "pass8": 7.69
+   }
+  },
+  "o1r1": {
+   "lean4lean@n4b": {
+    "pass4": 15.22,
+    "pass8": 15.94
+   },
+   "FLT@n4b": {
+    "pass4": 7.42,
+    "pass8": 7.69
+   }
+  },
+  "o1r2": {
+   "lean4lean@n4b": {
+    "pass4": 17.08,
+    "pass8": 17.39
+   },
+   "FLT@n4b": {
+    "pass4": 7.69,
+    "pass8": 7.69
+   }
+  },
+  "o2r1": {
+   "lean4lean@n4b": {
+    "pass4": 17.29,
+    "pass8": 17.39
+   },
+   "FLT@n4b": {
+    "pass4": 7.69,
+    "pass8": 7.69
+   }
+  },
+  "o2r2": {
+   "lean4lean@n4b": {
+    "pass4": 18.51,
+    "pass8": 20.29
+   },
+   "FLT@n4b": {
+    "pass4": 8.33,
+    "pass8": 8.97
+   }
+  }
+ },
+ "own_vs_base": {
+  "order 1 lean4lean (own row r1)": {
+   "pass8": [
+    4.35,
+    [
+     -2.9,
+     11.59
+    ]
+   ],
+   "pass4": [
+    7.14,
+    [
+     0.93,
+     13.77
+    ]
+   ]
+  },
+  "order 1 FLT (own row r2)": {
+   "pass8": [
+    0.0,
+    [
+     -3.85,
+     3.85
+    ]
+   ],
+   "pass4": [
+    1.47,
+    [
+     -1.19,
+     4.85
+    ]
+   ]
+  },
+  "order 2 FLT (own row r1)": {
+   "pass8": [
+    0.0,
+    [
+     -3.85,
+     3.85
+    ]
+   ],
+   "pass4": [
+    1.47,
+    [
+     -1.19,
+     4.85
+    ]
+   ]
+  },
+  "order 2 lean4lean (own row r2)": {
+   "pass8": [
+    8.7,
+    [
+     1.45,
+     15.94
+    ]
+   ],
+   "pass4": [
+    10.43,
+    [
+     3.62,
+     17.7
+    ]
+   ]
+  }
+ },
+ "first_stage_gain_pass4": {
+  "lean4lean (order 1, base -> after lean4lean)": [
+   7.14,
+   [
+    0.93,
+    13.77
+   ]
+  ],
+  "FLT (order 2, base -> after FLT)": [
+   1.47,
+   [
+    -1.19,
+    4.85
+   ]
+  ],
+  "mean": [
+   4.3,
+   [
+    0.88,
+    8.03
+   ]
+  ]
+ },
+ "first_stage_after_second_pass4": {
+  "lean4lean (order 1): after FLT minus after lean4lean": [
+   1.86,
+   [
+    -1.45,
+    6.21
+   ]
+  ],
+  "FLT (order 2): after lean4lean minus after FLT": [
+   0.64,
+   [
+    0.0,
+    1.92
+   ]
+  ],
+  "note": "one step, one training seed per order: no evidence about forgetting"
+ },
+ "cross_stage_before_training_pass4": {
+  "FLT after lean4lean minus base (order 1)": [
+   1.19,
+   [
+    -1.19,
+    4.12
+   ]
+  ],
+  "lean4lean after FLT minus base (order 2)": [
+   9.21,
+   [
+    2.69,
+    16.36
+   ]
+  ]
+ },
+ "one_distinct_candidate_share": {
+  "base": {
+   "lean4lean@n4b": 0.0,
+   "FLT@n4b": 0.0
+  },
+  "o1r1": {
+   "lean4lean@n4b": 0.129,
+   "FLT@n4b": 0.071
+  },
+  "o1r2": {
+   "lean4lean@n4b": 0.143,
+   "FLT@n4b": 0.094
+  },
+  "o2r1": {
+   "lean4lean@n4b": 0.129,
+   "FLT@n4b": 0.059
+  },
+  "o2r2": {
+   "lean4lean@n4b": 0.114,
+   "FLT@n4b": 0.059
+  }
+ },
+ "no_checkable_theorem_share": {
+  "base": {
+   "lean4lean@n4b": 0.161,
+   "FLT@n4b": 0.132
+  },
+  "o1r1": {
+   "lean4lean@n4b": 0.0,
+   "FLT@n4b": 0.001
+  },
+  "o1r2": {
+   "lean4lean@n4b": 0.0,
+   "FLT@n4b": 0.0
+  },
+  "o2r1": {
+   "lean4lean@n4b": 0.0,
+   "FLT@n4b": 0.0
+  },
+  "o2r2": {
+   "lean4lean@n4b": 0.0,
+   "FLT@n4b": 0.0
+  }
+ },
+ "gate_items_gt_not_strict": {
+  "lean4lean@n4b": 24,
+  "FLT@n4b": 0
+ },
+ "main_without_gt_failures": {
+  "n_gate": {
+   "lean4lean@n4b": 45,
+   "FLT@n4b": 78
+  },
+  "FLT": [
+   0.27,
+   [
+    -3.02,
+    3.85
+   ]
+  ],
+  "lean4lean": [
+   1.87,
+   [
+    -1.94,
+    6.79
+   ]
+  ],
+  "mean": [
+   1.07,
+   [
+    -1.47,
+    4.06
+   ]
+  ]
+ },
+ "trivial_pass4": {
+  "base": {
+   "lean4lean@n4b": null,
+   "FLT@n4b": 63.06
+  },
+  "o1r1": {
+   "lean4lean@n4b": null,
+   "FLT@n4b": 81.63
+  },
+  "o1r2": {
+   "lean4lean@n4b": null,
+   "FLT@n4b": 71.43
+  },
+  "o2r1": {
+   "lean4lean@n4b": null,
+   "FLT@n4b": 82.65
+  },
+  "o2r2": {
+   "lean4lean@n4b": null,
+   "FLT@n4b": 82.45
+  }
+ },
+ "gpu": {
+  "measured_minutes": {
+   "base": 26.98,
+   "o1r1": 31.48,
+   "o1r2": 21.06,
+   "o2r1": 44.94,
+   "o2r2": 35.57
+  },
+  "training_minutes": {
+   "qwen3-8b__order1__s1-lean4lean__train": 17.97,
+   "qwen3-8b__order1__s2-FLT__train": 20.49,
+   "qwen3-8b__order2__s1-FLT__train": 22.38,
+   "qwen3-8b__order2__s2-lean4lean__train": 29.0
+  },
+  "pilot_gpu_hours": 4.16,
+  "s_per_sample_base": 1.305,
+  "s_per_sample_adapter": 1.609,
+  "s_per_training_item_2_epochs": 4.347,
+  "full_stream": {
+   "T": 10,
+   "stages": [
+    "raft-lean-squad@ab7a184f",
+    "LNSym@9dbef107",
+    "EquiVM@85eef132",
+    "lean4lean@d0d21c1f",
+    "z-lean@534328c8",
+    "FLT@86225c8a",
+    "cedar-spec@031ba951",
+    "PhysLean@2fd49f9c",
+    "cslib@0cffa368",
+    "Foundation@f4a03bd8"
+   ],
+   "base_row_h": 3.03,
+   "per_seed_h": 29.25,
+   "two_seeds_total_h": 61.5
+  },
+  "full_stream_without_raft_EquiVM": {
+   "T": 8,
+   "stages": [
+    "LNSym@9dbef107",
+    "lean4lean@d0d21c1f",
+    "z-lean@534328c8",
+    "FLT@86225c8a",
+    "cedar-spec@031ba951",
+    "PhysLean@2fd49f9c",
+    "cslib@0cffa368",
+    "Foundation@f4a03bd8"
+   ],
+   "base_row_h": 2.35,
+   "per_seed_h": 19.52,
+   "two_seeds_total_h": 41.4
+  },
+  "design": "N3 design: frozen base row on every test item; per seed for t = 1..T train stage t, then row t on every stage j <= t + 1; 8 samples; trivial items included; est. obligations of runs/N4A/stream.json"
+ },
+ "detectable": {
+  "design": {
+   "T": 10,
+   "test_items_per_stage": 60,
+   "parents_per_stage": 30,
+   "reps": 500,
+   "seed": 20261226
+  },
+  "rows": [
+   {
+    "gain_pts": 0.75,
+    "r_lost": 1.0,
+    "true_F_pts": 0.78,
+    "power": 0.362,
+    "F_at_least_5": false
+   },
+   {
+    "gain_pts": 0.75,
+    "r_lost": 0.5,
+    "true_F_pts": 0.39,
+    "power": 0.08,
+    "F_at_least_5": false
+   },
+   {
+    "gain_pts": 0.75,
+    "r_lost": 0.25,
+    "true_F_pts": 0.2,
+    "power": 0.056,
+    "F_at_least_5": false
+   },
+   {
+    "gain_pts": -1.33,
+    "note": "no positive gain: nothing to lose"
+   },
+   {
+    "gain_pts": 3.06,
+    "r_lost": 1.0,
+    "true_F_pts": 3.16,
+    "power": 0.998,
+    "F_at_least_5": false
+   },
+   {
+    "gain_pts": 3.06,
+    "r_lost": 0.5,
+    "true_F_pts": 1.61,
+    "power": 0.812,
+    "F_at_least_5": false
+   },
+   {
+    "gain_pts": 3.06,
+    "r_lost": 0.25,
+    "true_F_pts": 0.81,
+    "power": 0.268,
+    "F_at_least_5": false
+   }
+  ]
+ }
+}

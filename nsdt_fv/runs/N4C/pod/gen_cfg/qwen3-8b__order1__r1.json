@@ -1,0 +1,22 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "lora": "/workspace/n4c/run/adapters/order1/s1",
+ "lora_rank": 64,
+ "prompts": "/workspace/n4c/prep/gen_order.jsonl.gz",
+ "out_dir": "/workspace/n4c/run/gens/qwen3-8b__order1__r1",
+ "n": 8,
+ "temperature": 0.6,
+ "top_p": 0.95,
+ "max_tokens": 6144,
+ "max_prompt_tokens": 4096,
+ "gpu_mem_util": 0.9,
+ "max_num_seqs": 128,
+ "dtype": "bfloat16",
+ "chunk": 64,
+ "seed": 101,
+ "raw_every": 64,
+ "lib_dir": "/workspace/n4c/code",
+ "enable_thinking": false,
+ "enforce_eager": true,
+ "merge_dir": "/workspace/n4c/run/merged/qwen3-8b__order1__r1"
+}

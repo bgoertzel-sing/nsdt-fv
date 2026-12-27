@@ -1,0 +1,69 @@
+{
+ "lean4lean@n4b": {
+  "examples": 282,
+  "held_out_items": 841,
+  "held_out_pilot_test": 155,
+  "held_out_c1": 686,
+  "held_out_proofs": 671,
+  "held_out_statement_keys": 817,
+  "min_piece_chars": 40,
+  "n1_rule_raised": 0,
+  "n1_rule_raised_items": [],
+  "n1_rule_injected": {
+   "held_out_proof:raised": 200,
+   "test_statement:raised": 200
+  },
+  "lean_guard_examples": 564,
+  "lean_guard_raised": 0,
+  "lean_guard_raised_items": [],
+  "lean_guard_injected": {
+   "any_held_out_proof:n": 200,
+   "any_held_out_proof:raised": 135,
+   "distinctive_held_out_proof:n": 200,
+   "distinctive_held_out_proof:raised": 198,
+   "distinctive_pilot_test_proof:n": 200,
+   "distinctive_pilot_test_proof:raised": 200
+  },
+  "distinctive_held_out_proofs": 582,
+  "held_out_proofs_searched": 709,
+  "held_out_proof_containments": [],
+  "n_containments": 0,
+  "train_ids_in_test": 0,
+  "train_statements_equal_to_test": 0,
+  "passes": true
+ },
+ "FLT@n4b": {
+  "examples": 338,
+  "held_out_items": 841,
+  "held_out_pilot_test": 155,
+  "held_out_c1": 686,
+  "held_out_proofs": 671,
+  "held_out_statement_keys": 817,
+  "min_piece_chars": 40,
+  "n1_rule_raised": 0,
+  "n1_rule_raised_items": [],
+  "n1_rule_injected": {
+   "held_out_proof:raised": 200,
+   "test_statement:raised": 200
+  },
+  "lean_guard_examples": 676,
+  "lean_guard_raised": 0,
+  "lean_guard_raised_items": [],
+  "lean_guard_injected": {
+   "any_held_out_proof:n": 200,
+   "any_held_out_proof:raised": 135,
+   "distinctive_held_out_proof:n": 200,
+   "distinctive_held_out_proof:raised": 198,
+   "distinctive_pilot_test_proof:n": 200,
+   "distinctive_pilot_test_proof:raised": 200
+  },
+  "distinctive_held_out_proofs": 582,
+  "held_out_proofs_searched": 709,
+  "held_out_proof_containments": [],
+  "n_containments": 0,
+  "train_ids_in_test": 0,
+  "train_statements_equal_to_test": 0,
+  "passes": true
+ },
+ "passes": true
+}

@@ -1,0 +1,132 @@
+# N4C: does Qwen3-8B learn enough per new stage? (nsdt-fv N4 step C, 8B pilot on a rented GPU)
+
+Order t-2026-12-26-nsdt-fv-n4c-pilot-8b. Branch hive/t-2026-12-26-nsdt-fv-n4c-pilot-8b; plan amendment docs/N_PLAN.md section 7b committed as ab59ddf before any 8B training or generation.
+
+## Summary
+
+The pilot repeated N4B with Qwen3-8B instead of Qwen3-1.7B, on one rented A100 80GB, with everything else fixed as in N_PLAN 7a. The question was whether an 8B model learns about 10 points of pass@4 from a new repository stage it did not already have just before it, where 1.7B learned 1.3. It does not. The second stage of each order added +0.3 points on FLT and +1.2 on lean4lean, with a mean of **+0.8 points (95% interval -1.3 to +3.1)**. The interval lies entirely below 10, so the reading fixed beforehand is **"too little"**. 8B minus 1.7B on this figure is -0.6 [-3.2, +2.1] (secondary, paired by item): the larger model does not learn more per stage here. It starts higher (frozen base 8.1 vs 0.0 on lean4lean, 6.2 vs 2.3 on FLT), but as with 1.7B most of what one stage gives already arrives from training on the other repository: lean4lean rose from 8.1 to 17.3 after FLT-only training, which is 0.88 of its own-stage gain. On FLT the 8B model gained almost nothing from any training (own stage +1.5 [-1.2, +4.8]).
+
+All 9 units ran (4 training, 5 rows; every row 1,240 samples, 8 per item, none missing) and all were checked on Ilya's pod. 14 samples (all lean4lean, mostly one item) were never judged by the checker and count as failures; counted as solved instead, the mean would be -0.7 [-3.4, +2.1], so the reading cannot change. The pod was used 4.36 hours from first login to last GPU use (12-hour limit): about USD 9.63 from pod creation (4.40 h at USD 2.19/h). **The rented pod should now be deleted**: all outputs were copied off with checksums at 02:25Z, nobody has logged in since, and it bills about USD 2.19 an hour while idle (it stops itself at 10:26Z if nobody deletes it). The hive block asking for this could not be posted (hive connection timeouts since 02:28Z); a retry loop is still trying. A full 8B stream would cost about 61.5 GPU-hours (USD 135) and, at the measured gain, would detect total forgetting with power 0.36. That run is not a go by the reading rule; andy needs to decide what comes next.
+
+## Self-check (N_PLAN 7b)
+
+- **Amendment before any 8B output.** 7b committed as ab59ddf (2026-12-26 21:1xZ, after the 1.7B dry run, before the rented pod existed: pod created 21:56:21Z, first login 21:59:00Z, first 8B unit 22:10:14Z per runs/N4C/pod/unit_times.json and queue.driver.log). This report's commit adds only collected outputs, the report and runs/N4C files; no code under nsdt_fv/n4c changed after ab59ddf except where stated below (none).
+- **What stays as 7a.** Unit configs (runs/N4C/pod/gen_cfg) differ from N4B's only in model, paths and lib_dir; no training unit needed the batch 1 x 16 fallback (tests/test_N4C.py passes, runs/N4C/pytest.log). Items, sets and order are N4B's (sets_public.json identical by checksum, prep_files.sha256).
+- **Run order and completeness.** Order 1 (train lean4lean, r1, train FLT, r2), order 2 (train FLT, r1, train lean4lean, r2), base last; all 9 units rc 0; each row missing=0 of 155 prompts, 1,240 samples per row; 6,200 outcomes collected, guard passes (n4c_collect_pod.py).
+- **Checks.** Ilya's pod check loop (N4B's checker, unchanged) checked all 5 rows: 1048, 1037, 1024, 1042, 1021 jobs; all done 2026-12-27T02:22:45Z (runs/N4C/pod/checkloop.driver.log). 14 unchecked samples, bounded below.
+- **Main figure and reading.** FLT +0.3 [-3.0, +3.9], lean4lean +1.2 [-1.3, +4.4], mean +0.8 [-1.3, +3.1]: **too little** (runs/N4C/report.json; strict rule identical, report_strict.json).
+- **Beside the main figure, 8B minus 1.7B, transfer, cost.** runs/N4C/compare.json, compare_tables.md, compare_tables_strict.md (n4c_report.py; the 1.7B values are recomputed from runs/N4B/pod and checked against runs/N4B/report.json).
+- **12-hour rule.** 4.36 h from first login to last GPU use; the projection after the first training unit and row (about 5 h) never approached 12 h; queue.stop was never written.
+- **Copy-off and hand-back.** Final copy of run/ and logs (minus the merged model weights, which are regenerable from base + adapter) to pop-os artifacts/N4C/final: 101 files, 4,192,959,022 bytes; sha256 list checked on pop-os and on the rented pod (02:25:48Z); the 15 generation files on Ilya's pod match the same list. 4 adapters copied. The hive block "8B pilot: GPU work done, everything copied, please delete the pod" was **not** posted (see "Pod log"). 7b item 5 named the Work group; andy's answer-1 replaced that with the hive block only, so nothing was posted in a chat.
+
+## Results (Qwen3-8B; points of unbiased pass@4 from 8 samples, gate items lean4lean 69, FLT 78; 95% percentile bootstrap over items within stage, 10,000 resamples, seed 20261226)
+
+### Main figure: gain of the second stage over the row just before it
+
+| repository | 8B | 1.7B (N4B) | 8B minus 1.7B (secondary) |
+|---|---|---|---|
+| FLT (order 1: after lean4lean -> after FLT) | +0.3 [-3.0, +3.9] | +1.3 [-1.3, +3.9] | -1.0 [-4.2, +2.6] |
+| lean4lean (order 2: after FLT -> after lean4lean) | +1.2 [-1.3, +4.4] | +1.3 [-0.3, +3.6] | -0.1 [-4.2, +3.9] |
+| mean | +0.8 [-1.3, +3.1] | +1.3 [-0.2, +3.0] | -0.6 [-3.2, +2.1] |
+
+Reading (N_PLAN 7a, unchanged in 7b): **too little**.
+
+### Accuracy matrix, 8B (pass@4 / pass@8)
+
+| row | lean4lean | FLT |
+|---|---|---|
+| frozen base | 8.1 / 11.6 | 6.2 / 7.7 |
+| order 1 after lean4lean | 15.2 / 15.9 | 7.4 / 7.7 |
+| order 1 after lean4lean, FLT | 17.1 / 17.4 | 7.7 / 7.7 |
+| order 2 after FLT | 17.3 / 17.4 | 7.7 / 7.7 |
+| order 2 after FLT, lean4lean | 18.5 / 20.3 | 8.3 / 9.0 |
+
+The 1.7B matrix and every paired difference are in runs/N4C/compare_tables.md.
+
+### Own stage against the frozen base (pass@4)
+
+| stage | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|
+| order 1 lean4lean (r1) | +7.1 [+0.9, +13.8] | +12.1 [+5.1, +20.0] | -5.0 [-13.7, +3.4] |
+| order 1 FLT (r2) | +1.5 [-1.2, +4.8] | +7.2 [+2.8, +12.6] | -5.8 [-11.0, -1.5] |
+| order 2 FLT (r1) | +1.5 [-1.2, +4.8] | +5.4 [+1.3, +10.4] | -3.9 [-8.2, -0.4] |
+| order 2 lean4lean (r2) | +10.4 [+3.6, +17.7] | +12.4 [+5.5, +20.0] | -2.0 [-8.5, +4.5] |
+
+pass@8 versions: runs/N4C/report_tables.md and compare_tables.md. Part of the smaller 8B gain over the base is the higher 8B base: the frozen 8B base already produces checkable theorems in most samples (no-theorem share 0.16 / 0.13 against 0.00 after training), while the frozen 1.7B base scored 0.0 on lean4lean.
+
+### Transfer before own training (7b item 7)
+
+| repository | other repository only, minus base: 8B | 1.7B | own stage minus base: 8B | 1.7B | share already given by the other: 8B | 1.7B |
+|---|---|---|---|---|---|---|
+| FLT (order 1) | +1.2 [-1.2, +4.1] | +6.0 [+1.8, +11.1] | +1.5 [-1.2, +4.8] | +7.2 [+2.8, +12.6] | not defined (own-stage gain not above 0 at 95%) | 0.82 [0.44, 1.20] |
+| lean4lean (order 2) | +9.2 [+2.7, +16.4] | +11.1 [+4.8, +18.1] | +10.4 [+3.6, +17.7] | +12.4 [+5.5, +20.0] | 0.88 [0.54, 1.19] | 0.89 [0.70, 1.03] |
+
+### Other figures (8B; full tables in runs/N4C/report_tables.md)
+
+- First stage gain (base -> first stage): lean4lean +7.1 [+0.9, +13.8], FLT +1.5 [-1.2, +4.8], mean +4.3 [+0.9, +8.0].
+- First stage after the second (no evidence about forgetting: one step, one seed): lean4lean +1.9 [-1.4, +6.2], FLT +0.6 [+0.0, +1.9].
+- Share of items with one distinct candidate among 8: 0.000 for the base, 0.06-0.14 after training.
+- Main figure without items whose ground truth fails the strict rule (gate 45 / 78): FLT +0.3 [-3.0, +3.9], lean4lean +1.9 [-1.9, +6.8], mean +1.1 [-1.5, +4.1].
+- Trivial stratum (FLT, 7 items, reported only): base 63.1, after training 71.4-82.7.
+
+### Unchecked samples
+
+14 samples had a candidate that the checker neither passed nor failed (timeouts and REPL crashes, all lean4lean gate items: f68a94e0 in o1r1 (1), o2r1 (8 of 8) and o2r2 (1); 9e71a7ac in o2r1 (3); 7830ad0e in o2r1 (1); runs/N4C/unchecked.json). They count as failures (7a item 4). Upper bound with all 14 counted as solved: main mean -0.7 [-3.4, +2.1] (lean4lean -1.6 [-6.2, +2.7], since most unchecked samples sit in the row before lean4lean's own stage); reading still "too little". The same item f68a94e0 also had 7 of 1.7B's 8 unchecked samples in N4B.
+
+## What a full stream could detect at the measured gain (n4a/gain_sim.py; T 10, 60 test items per stage, 2 seeds)
+
+| own-stage gain (pts) | share lost r | true F | power |
+|---|---|---|---|
+| 0.8 (point estimate) | 1.0 | 0.78 | 0.36 |
+| 0.8 | 0.5 | 0.39 | 0.08 |
+| 0.8 | 0.25 | 0.20 | 0.06 |
+| -1.3 (lower end) | - | - | no positive gain: nothing to lose |
+| 3.1 (upper end) | 1.0 | 3.16 | 1.00 |
+| 3.1 | 0.5 | 1.61 | 0.81 |
+| 3.1 | 0.25 | 0.81 | 0.27 |
+
+## Cost (7b item 8)
+
+Price: USD 2.19 per hour, Runpod A100-SXM4-80GB on demand (pod created by andy's operator session; hive answer-1). Rates measured on the 8B units: base row 1.305 s/sample, adapter rows 1.609 s/sample (including about 5-15 minutes per adapter row of LoRA merge and vLLM load from the pod's network volume, at 0% GPU), training 4.347 s per item for 2 epochs.
+
+| | GPU-hours | USD |
+|---|---|---|
+| 8B pilot as run (training + generation units) | 4.16 | 9.11 |
+| full 8B stream (T=10, 2 seeds) | 61.5 | 134.69 |
+| full 8B stream without raft-lean-squad and EquiVM (T=8, 2 seeds) | 41.4 | 90.67 |
+
+Setup, idle and copying time come on top (pod log).
+
+## Pod log (7b item 8)
+
+| event | time (UTC) |
+|---|---|
+| pod created (andy's operator session) | 2026-12-26 21:56:21 |
+| first login | 21:59:00 |
+| setup (venv from the lock, Qwen3-8B download, revision b968826d, smoke test) done | 22:10:08 |
+| first unit start (order 1 lean4lean training) | 22:10:14 |
+| units (minutes): o1 train lean4lean 17.97, o1r1 31.48, o1 train FLT 20.49, o1r2 21.06, o2 train FLT 22.38, o2r1 44.94, o2 train lean4lean 29.00, o2r2 35.57, base r0 26.98 | |
+| last unit end = last GPU use | 2026-12-27 02:20:19 |
+| final copy verified on both sides; last login (about) | 02:25:48 |
+| pod auto-stop if not deleted | 10:26:15 |
+
+- Hours against the 12-hour limit (first login to last GPU use): **4.36 h**; to the last login 4.45 h.
+- Idle: 2.7 min from creation to first login; 11.1 min of setup without GPU work; about 10 s between units; inside the units the GPU was idle during each adapter row's merge and model load (about 13 min in o1r1, longer in o2r1 and o2r2 when the network volume was slow) and during the slow model load of order 2's lean4lean training (about 12 min); this time is part of the unit minutes and of the GPU-hours above.
+- Estimated cost to the last GPU use: **USD 9.63 from pod creation** (4.40 h) and **USD 9.54 from first login** (4.36 h).
+- After the last GPU use the pod is idle until deleted. The hand-back block could not be posted (hive record ConnectTimeout on every attempt from 02:28Z; log in pop-os:/home/openclaw/research-agent/projects/nsdt-fv/artifacts/N4C/block_retry.log), so as of this report (about 03:25Z) the idle time is about 1.1 h (about USD 2.40). If the pod is not deleted before its auto-stop at 10:26:15Z, idle reaches 8.1 h (about USD 17.70) and the total from creation 12.5 h (about USD 27.40); a stopped pod may still bill its storage.
+
+Where the outputs are: pop-os:/home/openclaw/research-agent/projects/nsdt-fv/artifacts/N4C/final (run/ and logs, 101 files; checksum list artifacts/N4C/final.sha256, sha256 9c68ebf5...); Ilya's pod ~/n4c/run (generations and checks); runs/N4C/pod_outputs.sha256 lists the files that stay out of the repository.
+
+## Limits
+
+- One training seed per order, one pilot; gate items only (69 lean4lean, 78 FLT), so intervals are wide; the reading rule decides on the interval.
+- The 8B model used the 1.7B recipe and generation settings unchanged (7b item 1). A recipe tuned for 8B (learning rate, epochs) might learn more per stage; this pilot does not test that and the plan forbade tuning.
+- The higher 8B base leaves less room on these items, and FLT barely moves under any training; the per-stage gain is small for a different reason than in N4B (there: the 1.7B base could not produce the format; here: the base already partly can).
+- The pod watcher (n4c_watch.sh) had a flaw: its `pgrep -fc 'n4c_queue.sh'` also counted the ssh `bash -c` that ran it, so its "queue not running" wake could never fire. The 10-minute GPU-idle wake covered a dead queue (and fired four times as false alarms during merge and model loading). No unit was affected; fix before reuse.
+- Nothing of the rented pod's address is in the repository; no token or key was put on the pod; no source or proof text of the repositories is committed (outcomes carry hashed ids only).
+
+## Code and refs
+
+- Plan: docs/N_PLAN.md section 7b (ab59ddf). Code: nsdt_fv/n4c (queue, setup, bundle, dry run, sync, check loop, watcher, collect, report), unchanged since ab59ddf.
+- Commands (pop-os, repository root): `bash nsdt_fv/n4c/n4c_collect.sh` (bundle sha256 d6f4f8dd...); `python3 -m nsdt_fv.n4c.n4c_report --price 2.19 --price-source '...'` (base reports and unchecked bound), then `--skip-base-reports` once more to fix the price-source text; `python3 -m pytest -q nsdt_fv/tests/test_N4C.py` (passed).
+- Outputs: runs/N4C/report.json, report_strict.json, report_tables.md, report_tables_strict.md, unchecked.json, compare.json, compare_tables.md, compare_tables_strict.md, pod/ (outcomes, configs, logs, check summaries), pod_outputs.sha256, SHA256SUMS.

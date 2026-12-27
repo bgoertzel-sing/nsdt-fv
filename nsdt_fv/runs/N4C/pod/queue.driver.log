@@ -1,0 +1,22 @@
+2026-12-26T22:10:13Z amendment commit ab59ddf5129d36db44b307f0b3301b0401fdad39 model Qwen/Qwen3-8B cap 6144
+2026-12-26T22:10:14Z UNIT qwen3-8b__order1__s1-lean4lean__train start
+2026-12-26T22:28:12Z UNIT qwen3-8b__order1__s1-lean4lean__train end rc=0
+2026-12-26T22:28:12Z UNIT qwen3-8b__order1__r1 start
+2026-12-26T22:59:42Z UNIT qwen3-8b__order1__r1 end rc=0 missing=0 of 155
+2026-12-26T22:59:44Z UNIT qwen3-8b__order1__s2-FLT__train start
+2026-12-26T23:20:14Z UNIT qwen3-8b__order1__s2-FLT__train end rc=0
+2026-12-26T23:20:14Z UNIT qwen3-8b__order1__r2 start
+2026-12-26T23:41:18Z UNIT qwen3-8b__order1__r2 end rc=0 missing=0 of 155
+2026-12-26T23:41:20Z order 1 done
+2026-12-26T23:41:20Z UNIT qwen3-8b__order2__s1-FLT__train start
+2026-12-27T00:03:43Z UNIT qwen3-8b__order2__s1-FLT__train end rc=0
+2026-12-27T00:03:44Z UNIT qwen3-8b__order2__r1 start
+2026-12-27T00:48:41Z UNIT qwen3-8b__order2__r1 end rc=0 missing=0 of 155
+2026-12-27T00:48:42Z UNIT qwen3-8b__order2__s2-lean4lean__train start
+2026-12-27T01:17:43Z UNIT qwen3-8b__order2__s2-lean4lean__train end rc=0
+2026-12-27T01:17:43Z UNIT qwen3-8b__order2__r2 start
+2026-12-27T01:53:18Z UNIT qwen3-8b__order2__r2 end rc=0 missing=0 of 155
+2026-12-27T01:53:19Z order 2 done
+2026-12-27T01:53:19Z UNIT qwen3-8b__base__r0 start
+2026-12-27T02:20:19Z UNIT qwen3-8b__base__r0 end rc=0 missing=0 of 155
+2026-12-27T02:20:19Z queue done
