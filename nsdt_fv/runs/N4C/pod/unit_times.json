@@ -1,0 +1,56 @@
+{
+ "qwen3-8b__order1__s1-lean4lean__train": {
+  "minutes": 17.97,
+  "sessions": 1,
+  "first_start": 1798323014,
+  "last_end": 1798324093
+ },
+ "qwen3-8b__order1__r1": {
+  "minutes": 31.48,
+  "sessions": 1,
+  "first_start": 1798324093,
+  "last_end": 1798325982
+ },
+ "qwen3-8b__order1__s2-FLT__train": {
+  "minutes": 20.49,
+  "sessions": 1,
+  "first_start": 1798325985,
+  "last_end": 1798327214
+ },
+ "qwen3-8b__order1__r2": {
+  "minutes": 21.06,
+  "sessions": 1,
+  "first_start": 1798327214,
+  "last_end": 1798328478
+ },
+ "qwen3-8b__order2__s1-FLT__train": {
+  "minutes": 22.38,
+  "sessions": 1,
+  "first_start": 1798328481,
+  "last_end": 1798329824
+ },
+ "qwen3-8b__order2__r1": {
+  "minutes": 44.94,
+  "sessions": 1,
+  "first_start": 1798329824,
+  "last_end": 1798332521
+ },
+ "qwen3-8b__order2__s2-lean4lean__train": {
+  "minutes": 29.0,
+  "sessions": 1,
+  "first_start": 1798332523,
+  "last_end": 1798334263
+ },
+ "qwen3-8b__order2__r2": {
+  "minutes": 35.57,
+  "sessions": 1,
+  "first_start": 1798334264,
+  "last_end": 1798336398
+ },
+ "qwen3-8b__base__r0": {
+  "minutes": 26.98,
+  "sessions": 1,
+  "first_start": 1798336400,
+  "last_end": 1798338019
+ }
+}

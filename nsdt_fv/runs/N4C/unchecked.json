@@ -1,0 +1,985 @@
+{
+ "definition": "unchecked = a sample with a candidate whose checker result is neither pass nor fail",
+ "n_unchecked": 14,
+ "cells": [
+  {
+   "unit": "qwen3-8b__order1__r1",
+   "h": "f68a94e0e878ba6b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "unchecked": 1,
+   "distinct_unchecked_candidates": 1,
+   "results": {
+    "timeout": 1
+   },
+   "checked_samples": 7,
+   "checked_solved": 0
+  },
+  {
+   "unit": "qwen3-8b__order2__r1",
+   "h": "7830ad0e3d718137",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "unchecked": 1,
+   "distinct_unchecked_candidates": 1,
+   "results": {
+    "timeout": 1
+   },
+   "checked_samples": 7,
+   "checked_solved": 0
+  },
+  {
+   "unit": "qwen3-8b__order2__r1",
+   "h": "9e71a7ac47fd31f9",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "unchecked": 3,
+   "distinct_unchecked_candidates": 3,
+   "results": {
+    "prefix_crash": 1,
+    "prefix_timeout": 2
+   },
+   "checked_samples": 5,
+   "checked_solved": 0
+  },
+  {
+   "unit": "qwen3-8b__order2__r1",
+   "h": "f68a94e0e878ba6b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "unchecked": 8,
+   "distinct_unchecked_candidates": 8,
+   "results": {
+    "prefix_timeout": 8
+   },
+   "checked_samples": 0,
+   "checked_solved": 0
+  },
+  {
+   "unit": "qwen3-8b__order2__r2",
+   "h": "f68a94e0e878ba6b",
+   "stage": "lean4lean@n4b",
+   "set": "gate",
+   "unchecked": 1,
+   "distinct_unchecked_candidates": 1,
+   "results": {
+    "timeout": 1
+   },
+   "checked_samples": 7,
+   "checked_solved": 0
+  }
+ ],
+ "bound": "upper_bound = every unchecked sample counted as solved (n4b_report.py unchanged, run on a modified copy of the outcomes, same seed and resamples); reported = N_PLAN 7a item 4 (unchecked = failure), identical to the committed report",
+ "rule_item": {
+  "reported": {
+   "main_second_stage_gain_pass4": {
+    "FLT (order 1: after lean4lean -> after FLT)": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean (order 2: after FLT -> after lean4lean)": [
+     1.22,
+     [
+      -1.28,
+      4.43
+     ]
+    ],
+    "mean": [
+     0.75,
+     [
+      -1.33,
+      3.06
+     ]
+    ]
+   },
+   "accuracy": {
+    "base": {
+     "lean4lean@n4b": {
+      "pass4": 8.07,
+      "pass8": 11.59
+     },
+     "FLT@n4b": {
+      "pass4": 6.23,
+      "pass8": 7.69
+     }
+    },
+    "o1r1": {
+     "lean4lean@n4b": {
+      "pass4": 15.22,
+      "pass8": 15.94
+     },
+     "FLT@n4b": {
+      "pass4": 7.42,
+      "pass8": 7.69
+     }
+    },
+    "o1r2": {
+     "lean4lean@n4b": {
+      "pass4": 17.08,
+      "pass8": 17.39
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r1": {
+     "lean4lean@n4b": {
+      "pass4": 17.29,
+      "pass8": 17.39
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r2": {
+     "lean4lean@n4b": {
+      "pass4": 18.51,
+      "pass8": 20.29
+     },
+     "FLT@n4b": {
+      "pass4": 8.33,
+      "pass8": 8.97
+     }
+    }
+   },
+   "own_vs_base": {
+    "order 1 lean4lean (own row r1)": {
+     "pass8": [
+      4.35,
+      [
+       -2.9,
+       11.59
+      ]
+     ],
+     "pass4": [
+      7.14,
+      [
+       0.93,
+       13.77
+      ]
+     ]
+    },
+    "order 1 FLT (own row r2)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 FLT (own row r1)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 lean4lean (own row r2)": {
+     "pass8": [
+      8.7,
+      [
+       1.45,
+       15.94
+      ]
+     ],
+     "pass4": [
+      10.43,
+      [
+       3.62,
+       17.7
+      ]
+     ]
+    }
+   },
+   "first_stage_gain_pass4": {
+    "lean4lean (order 1, base -> after lean4lean)": [
+     7.14,
+     [
+      0.93,
+      13.77
+     ]
+    ],
+    "FLT (order 2, base -> after FLT)": [
+     1.47,
+     [
+      -1.19,
+      4.85
+     ]
+    ],
+    "mean": [
+     4.3,
+     [
+      0.88,
+      8.03
+     ]
+    ]
+   },
+   "first_stage_after_second_pass4": {
+    "lean4lean (order 1): after FLT minus after lean4lean": [
+     1.86,
+     [
+      -1.45,
+      6.21
+     ]
+    ],
+    "FLT (order 2): after lean4lean minus after FLT": [
+     0.64,
+     [
+      0.0,
+      1.92
+     ]
+    ],
+    "note": "one step, one training seed per order: no evidence about forgetting"
+   },
+   "cross_stage_before_training_pass4": {
+    "FLT after lean4lean minus base (order 1)": [
+     1.19,
+     [
+      -1.19,
+      4.12
+     ]
+    ],
+    "lean4lean after FLT minus base (order 2)": [
+     9.21,
+     [
+      2.69,
+      16.36
+     ]
+    ]
+   },
+   "main_without_gt_failures": {
+    "n_gate": {
+     "lean4lean@n4b": 45,
+     "FLT@n4b": 78
+    },
+    "FLT": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean": [
+     1.87,
+     [
+      -1.94,
+      6.79
+     ]
+    ],
+    "mean": [
+     1.07,
+     [
+      -1.47,
+      4.06
+     ]
+    ]
+   },
+   "reading": "too little"
+  },
+  "upper_bound": {
+   "main_second_stage_gain_pass4": {
+    "FLT (order 1: after lean4lean -> after FLT)": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean (order 2: after FLT -> after lean4lean)": [
+     -1.57,
+     [
+      -6.21,
+      2.69
+     ]
+    ],
+    "mean": [
+     -0.65,
+     [
+      -3.42,
+      2.05
+     ]
+    ]
+   },
+   "accuracy": {
+    "base": {
+     "lean4lean@n4b": {
+      "pass4": 8.07,
+      "pass8": 11.59
+     },
+     "FLT@n4b": {
+      "pass4": 6.23,
+      "pass8": 7.69
+     }
+    },
+    "o1r1": {
+     "lean4lean@n4b": {
+      "pass4": 15.94,
+      "pass8": 17.39
+     },
+     "FLT@n4b": {
+      "pass4": 7.42,
+      "pass8": 7.69
+     }
+    },
+    "o1r2": {
+     "lean4lean@n4b": {
+      "pass4": 17.08,
+      "pass8": 17.39
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r1": {
+     "lean4lean@n4b": {
+      "pass4": 20.81,
+      "pass8": 21.74
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r2": {
+     "lean4lean@n4b": {
+      "pass4": 19.23,
+      "pass8": 21.74
+     },
+     "FLT@n4b": {
+      "pass4": 8.33,
+      "pass8": 8.97
+     }
+    }
+   },
+   "own_vs_base": {
+    "order 1 lean4lean (own row r1)": {
+     "pass8": [
+      5.8,
+      [
+       -1.45,
+       13.04
+      ]
+     ],
+     "pass4": [
+      7.87,
+      [
+       1.45,
+       14.6
+      ]
+     ]
+    },
+    "order 1 FLT (own row r2)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 FLT (own row r1)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 lean4lean (own row r2)": {
+     "pass8": [
+      10.14,
+      [
+       2.9,
+       18.84
+      ]
+     ],
+     "pass4": [
+      11.16,
+      [
+       4.35,
+       18.43
+      ]
+     ]
+    }
+   },
+   "first_stage_gain_pass4": {
+    "lean4lean (order 1, base -> after lean4lean)": [
+     7.87,
+     [
+      1.45,
+      14.6
+     ]
+    ],
+    "FLT (order 2, base -> after FLT)": [
+     1.47,
+     [
+      -1.19,
+      4.85
+     ]
+    ],
+    "mean": [
+     4.67,
+     [
+      1.21,
+      8.47
+     ]
+    ]
+   },
+   "first_stage_after_second_pass4": {
+    "lean4lean (order 1): after FLT minus after lean4lean": [
+     1.14,
+     [
+      -2.48,
+      5.59
+     ]
+    ],
+    "FLT (order 2): after lean4lean minus after FLT": [
+     0.64,
+     [
+      0.0,
+      1.92
+     ]
+    ],
+    "note": "one step, one training seed per order: no evidence about forgetting"
+   },
+   "cross_stage_before_training_pass4": {
+    "FLT after lean4lean minus base (order 1)": [
+     1.19,
+     [
+      -1.19,
+      4.12
+     ]
+    ],
+    "lean4lean after FLT minus base (order 2)": [
+     12.73,
+     [
+      5.38,
+      20.7
+     ]
+    ]
+   },
+   "main_without_gt_failures": {
+    "n_gate": {
+     "lean4lean@n4b": 45,
+     "FLT@n4b": 78
+    },
+    "FLT": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean": [
+     1.87,
+     [
+      -1.94,
+      6.79
+     ]
+    ],
+    "mean": [
+     1.07,
+     [
+      -1.47,
+      4.06
+     ]
+    ]
+   },
+   "reading": "too little"
+  }
+ },
+ "rule_strict": {
+  "reported": {
+   "main_second_stage_gain_pass4": {
+    "FLT (order 1: after lean4lean -> after FLT)": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean (order 2: after FLT -> after lean4lean)": [
+     1.22,
+     [
+      -1.28,
+      4.43
+     ]
+    ],
+    "mean": [
+     0.75,
+     [
+      -1.33,
+      3.06
+     ]
+    ]
+   },
+   "accuracy": {
+    "base": {
+     "lean4lean@n4b": {
+      "pass4": 6.94,
+      "pass8": 10.14
+     },
+     "FLT@n4b": {
+      "pass4": 6.23,
+      "pass8": 7.69
+     }
+    },
+    "o1r1": {
+     "lean4lean@n4b": {
+      "pass4": 13.77,
+      "pass8": 14.49
+     },
+     "FLT@n4b": {
+      "pass4": 7.42,
+      "pass8": 7.69
+     }
+    },
+    "o1r2": {
+     "lean4lean@n4b": {
+      "pass4": 15.63,
+      "pass8": 15.94
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r1": {
+     "lean4lean@n4b": {
+      "pass4": 15.84,
+      "pass8": 15.94
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r2": {
+     "lean4lean@n4b": {
+      "pass4": 17.06,
+      "pass8": 18.84
+     },
+     "FLT@n4b": {
+      "pass4": 8.33,
+      "pass8": 8.97
+     }
+    }
+   },
+   "own_vs_base": {
+    "order 1 lean4lean (own row r1)": {
+     "pass8": [
+      4.35,
+      [
+       -2.9,
+       11.59
+      ]
+     ],
+     "pass4": [
+      6.83,
+      [
+       0.62,
+       13.46
+      ]
+     ]
+    },
+    "order 1 FLT (own row r2)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 FLT (own row r1)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 lean4lean (own row r2)": {
+     "pass8": [
+      8.7,
+      [
+       1.45,
+       15.94
+      ]
+     ],
+     "pass4": [
+      10.12,
+      [
+       3.42,
+       17.39
+      ]
+     ]
+    }
+   },
+   "first_stage_gain_pass4": {
+    "lean4lean (order 1, base -> after lean4lean)": [
+     6.83,
+     [
+      0.62,
+      13.46
+     ]
+    ],
+    "FLT (order 2, base -> after FLT)": [
+     1.47,
+     [
+      -1.19,
+      4.85
+     ]
+    ],
+    "mean": [
+     4.15,
+     [
+      0.71,
+      7.89
+     ]
+    ]
+   },
+   "first_stage_after_second_pass4": {
+    "lean4lean (order 1): after FLT minus after lean4lean": [
+     1.86,
+     [
+      -1.45,
+      6.21
+     ]
+    ],
+    "FLT (order 2): after lean4lean minus after FLT": [
+     0.64,
+     [
+      0.0,
+      1.92
+     ]
+    ],
+    "note": "one step, one training seed per order: no evidence about forgetting"
+   },
+   "cross_stage_before_training_pass4": {
+    "FLT after lean4lean minus base (order 1)": [
+     1.19,
+     [
+      -1.19,
+      4.12
+     ]
+    ],
+    "lean4lean after FLT minus base (order 2)": [
+     8.9,
+     [
+      2.38,
+      16.05
+     ]
+    ]
+   },
+   "main_without_gt_failures": {
+    "n_gate": {
+     "lean4lean@n4b": 45,
+     "FLT@n4b": 78
+    },
+    "FLT": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean": [
+     1.87,
+     [
+      -1.94,
+      6.79
+     ]
+    ],
+    "mean": [
+     1.07,
+     [
+      -1.47,
+      4.06
+     ]
+    ]
+   },
+   "reading": "too little"
+  },
+  "upper_bound": {
+   "main_second_stage_gain_pass4": {
+    "FLT (order 1: after lean4lean -> after FLT)": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean (order 2: after FLT -> after lean4lean)": [
+     -1.57,
+     [
+      -6.21,
+      2.69
+     ]
+    ],
+    "mean": [
+     -0.65,
+     [
+      -3.42,
+      2.05
+     ]
+    ]
+   },
+   "accuracy": {
+    "base": {
+     "lean4lean@n4b": {
+      "pass4": 6.94,
+      "pass8": 10.14
+     },
+     "FLT@n4b": {
+      "pass4": 6.23,
+      "pass8": 7.69
+     }
+    },
+    "o1r1": {
+     "lean4lean@n4b": {
+      "pass4": 14.49,
+      "pass8": 15.94
+     },
+     "FLT@n4b": {
+      "pass4": 7.42,
+      "pass8": 7.69
+     }
+    },
+    "o1r2": {
+     "lean4lean@n4b": {
+      "pass4": 15.63,
+      "pass8": 15.94
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r1": {
+     "lean4lean@n4b": {
+      "pass4": 19.36,
+      "pass8": 20.29
+     },
+     "FLT@n4b": {
+      "pass4": 7.69,
+      "pass8": 7.69
+     }
+    },
+    "o2r2": {
+     "lean4lean@n4b": {
+      "pass4": 17.78,
+      "pass8": 20.29
+     },
+     "FLT@n4b": {
+      "pass4": 8.33,
+      "pass8": 8.97
+     }
+    }
+   },
+   "own_vs_base": {
+    "order 1 lean4lean (own row r1)": {
+     "pass8": [
+      5.8,
+      [
+       -1.45,
+       13.04
+      ]
+     ],
+     "pass4": [
+      7.56,
+      [
+       1.14,
+       14.39
+      ]
+     ]
+    },
+    "order 1 FLT (own row r2)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 FLT (own row r1)": {
+     "pass8": [
+      0.0,
+      [
+       -3.85,
+       3.85
+      ]
+     ],
+     "pass4": [
+      1.47,
+      [
+       -1.19,
+       4.85
+      ]
+     ]
+    },
+    "order 2 lean4lean (own row r2)": {
+     "pass8": [
+      10.14,
+      [
+       2.9,
+       18.84
+      ]
+     ],
+     "pass4": [
+      10.85,
+      [
+       4.04,
+       18.1
+      ]
+     ]
+    }
+   },
+   "first_stage_gain_pass4": {
+    "lean4lean (order 1, base -> after lean4lean)": [
+     7.56,
+     [
+      1.14,
+      14.39
+     ]
+    ],
+    "FLT (order 2, base -> after FLT)": [
+     1.47,
+     [
+      -1.19,
+      4.85
+     ]
+    ],
+    "mean": [
+     4.51,
+     [
+      1.03,
+      8.31
+     ]
+    ]
+   },
+   "first_stage_after_second_pass4": {
+    "lean4lean (order 1): after FLT minus after lean4lean": [
+     1.14,
+     [
+      -2.48,
+      5.59
+     ]
+    ],
+    "FLT (order 2): after lean4lean minus after FLT": [
+     0.64,
+     [
+      0.0,
+      1.92
+     ]
+    ],
+    "note": "one step, one training seed per order: no evidence about forgetting"
+   },
+   "cross_stage_before_training_pass4": {
+    "FLT after lean4lean minus base (order 1)": [
+     1.19,
+     [
+      -1.19,
+      4.12
+     ]
+    ],
+    "lean4lean after FLT minus base (order 2)": [
+     12.42,
+     [
+      5.07,
+      20.29
+     ]
+    ]
+   },
+   "main_without_gt_failures": {
+    "n_gate": {
+     "lean4lean@n4b": 45,
+     "FLT@n4b": 78
+    },
+    "FLT": [
+     0.27,
+     [
+      -3.02,
+      3.85
+     ]
+    ],
+    "lean4lean": [
+     1.87,
+     [
+      -1.94,
+      6.79
+     ]
+    ],
+    "mean": [
+     1.07,
+     [
+      -1.47,
+      4.06
+     ]
+    ]
+   },
+   "reading": "too little"
+  }
+ }
+}

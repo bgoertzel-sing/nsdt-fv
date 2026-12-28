@@ -1,0 +1,2 @@
+2026-12-26T21:11:51Z memguard start pid 1182971 limit_kb 16777216
+2026-12-27T00:57:50Z killed repl pid 1249978 rss_kb 17114056 etimes 63 /home/jovyan/n4b/repl/v4.36.0/.lake/build/bin/repl cg_current 25187889152 checking check/qwen3-8b__order2__r1/jobs.jsonl 
