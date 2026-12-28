@@ -19,7 +19,9 @@ per-sample outcomes only.
    share of samples without a checkable theorem (per row and stage, all items; descriptive, as in N4B), the main figure
    without the gate items whose ground truth fails the strict rule (paired bootstrap like 3, but with N4B's draw for this
    subset, seed 20261227), and the trivial stratum (pass@4, reported only). The 1.7B values are checked against
-   runs/N4B/report*.json.
+   runs/N4B/report*.json. Each 8B minus 1.7B difference in these tables is paired by item with a 95% percentile
+   interval (bootstrap over items within stage, one draw for both models: seed 20261228 over all items for the two
+   shares, seed 20261229 over the trivial items) and marked secondary (review 2).
 Writes runs/N4C/compare.json, compare_tables.md and compare_tables_strict.md.
 """
 import argparse
@@ -173,21 +175,41 @@ def compare(rule, reps):
     allids = {st: [h for h, x in items.items() if x['stage'] == st] for st in STAGES}
     info = {'8b': cand_info(N4C / 'pod', U8), '1.7b': cand_info(N4B / 'pod', U17)}
 
-    def beside(f):
-        """f(model) -> {row: {stage: value}}; 8B, 1.7B and 8B minus 1.7B per row and stage (points only)"""
+    def beside(f, vec, ids, seed, nd):
+        """f(model) -> {row: {stage: value}}: each model's point, computed as in N4B (so the 1.7B side equals N4B's
+        committed value). vec(model, row, h) -> the item's contribution to that figure, in its units (the figure is
+        the mean over the items ids[stage]). 8B minus 1.7B: point from the unrounded means and a 95% percentile interval,
+        paired by item: bootstrap over items within stage, reps resamples, one draw (seed) shared by both models."""
         v = {k: f(k) for k in M}
-        return {r: {st: {'8b': v['8b'][r][st], '1.7b': v['1.7b'][r][st],
-                         '8b_minus_1.7b': None if v['8b'][r][st] is None else round(v['8b'][r][st] - v['1.7b'][r][st], 3)}
-                     for st in STAGES} for r in keys}
+        rng = np.random.default_rng(seed)
+        dd = {st: rng.integers(0, len(ids[st]), size=(reps, len(ids[st]))) if ids[st] else None for st in STAGES}
+
+        def diff(r, st):
+            if not ids[st]:
+                return None
+            x = {k: np.array([float(vec(k, r, h)) for h in ids[st]]) for k in M}
+            pt = x['8b'].mean() - x['1.7b'].mean()
+            bs = x['8b'][dd[st]].mean(1) - x['1.7b'][dd[st]].mean(1)
+            return [round(float(pt), nd), [round(float(np.percentile(bs, 2.5)), nd), round(float(np.percentile(bs, 97.5)), nd)]]
+        return {r: {st: {'8b': v['8b'][r][st], '1.7b': v['1.7b'][r][st], '8b_minus_1.7b': diff(r, st)}
+                    for st in STAGES} for r in keys}
     out['one_distinct_candidate_share'] = beside(lambda k: {r: {st: round(float(np.mean([info[k][0][(r, h)] for h in allids[st]])), 3)
-                                                                for st in STAGES} for r in keys})
+                                                                for st in STAGES} for r in keys},
+                                                 lambda k, r, h: info[k][0][(r, h)], allids, R.SEED + 2, 3)
     out['no_checkable_theorem_share'] = beside(lambda k: {r: {st: round(sum(info[k][1][(r, h)] for h in allids[st]) / (8 * len(allids[st])), 3)
-                                                              for st in STAGES} for r in keys})
+                                                              for st in STAGES} for r in keys},
+                                               lambda k, r, h: info[k][1][(r, h)] / 8, allids, R.SEED + 2, 3)
     cc = {'8b': c8, '1.7b': c17}
     triv = {st: sorted([h for h, x in items.items() if x['stage'] == st and x['set'] == 'trivial'],
                        key=lambda h: items[h]['gen_pos']) for st in STAGES}
     out['trivial_pass4'] = beside(lambda k: {r: {st: round(100 * float(np.mean([R.COMB[cc[k][(r, h)]] for h in triv[st]])), 2)
-                                                 if triv[st] else None for st in STAGES} for r in keys})
+                                                 if triv[st] else None for st in STAGES} for r in keys},
+                                  lambda k, r, h: 100 * R.COMB[cc[k][(r, h)]], triv, R.SEED + 3, 2)
+    out['secondary_differences_of_other_figures'] = (
+        '8b_minus_1.7b of one_distinct_candidate_share, no_checkable_theorem_share and trivial_pass4: paired by item, '
+        f'95% percentile interval, bootstrap over items within stage, {reps} resamples, one draw shared by both models '
+        f'(seed {R.SEED + 2} over all items for the two shares, seed {R.SEED + 3} over the trivial items); secondary '
+        '(7b item 7). The per-model shares stay descriptive points, as in N4B.')
     keep = {st: [i for i, h in enumerate(by[st]) if items[h]['gt'] == 'strict'] for st in STAGES}
     MK = {k: {st: (M[k][st][0][:, keep[st]], M[k][st][1][:, keep[st]]) for st in STAGES} for k in M}
     dk = {st: np.random.default_rng(R.SEED + 1).integers(0, len(keep[st]), size=(reps, len(keep[st]))) for st in STAGES}
@@ -243,11 +265,13 @@ def tables(cmp_, rep, cost):
                             ('Share of samples without a checkable theorem (all items; descriptive)',
                              'no_checkable_theorem_share', '{:.3f}'),
                             ('Trivial stratum, pass@4 (reported only)', 'trivial_pass4', '{:.2f}')):
-        T += ['', f'## {title}', '', '| row | stage | 8B | 1.7B | 8B minus 1.7B |', '|---|---|---|---|---|']
+        T += ['', f'## {title}', '', '| row | stage | 8B | 1.7B | 8B minus 1.7B (secondary, paired by item, 95% interval) |',
+              '|---|---|---|---|---|']
         for r, v in cmp_[key].items():
             for st, x in v.items():
                 cells = ['-' if x[c] is None else fmt.format(x[c]) for c in ('8b', '1.7b')]
-                d = '-' if x['8b_minus_1.7b'] is None else ('{:+' + fmt[2:]).format(x['8b_minus_1.7b'])
+                y, sf = x['8b_minus_1.7b'], '{:+' + fmt[2:]
+                d = '-' if y is None else f"{sf.format(y[0])} [{sf.format(y[1][0])}, {sf.format(y[1][1])}]"
                 T.append(f"| {R.ROWS[r]} | {st.split('@')[0]} | {cells[0]} | {cells[1]} | {d} |")
     m = cmp_['main_without_gt_failures_pass4']
     T += ['', f"## Main figure without the gate items whose ground truth fails the strict rule (gate {m['n_gate'][L]} / "

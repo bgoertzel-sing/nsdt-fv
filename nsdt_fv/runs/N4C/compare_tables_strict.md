@@ -78,48 +78,48 @@ Reading by 7a's rule (8B): **too little**.
 
 ## Share of items with one distinct candidate among 8 (all items; descriptive)
 
-| row | stage | 8B | 1.7B | 8B minus 1.7B |
+| row | stage | 8B | 1.7B | 8B minus 1.7B (secondary, paired by item, 95% interval) |
 |---|---|---|---|---|
-| frozen base | lean4lean | 0.000 | 0.000 | +0.000 |
-| frozen base | FLT | 0.000 | 0.012 | -0.012 |
-| order 1 after lean4lean | lean4lean | 0.129 | 0.014 | +0.115 |
-| order 1 after lean4lean | FLT | 0.071 | 0.024 | +0.047 |
-| order 1 after lean4lean, FLT | lean4lean | 0.143 | 0.014 | +0.129 |
-| order 1 after lean4lean, FLT | FLT | 0.094 | 0.035 | +0.059 |
-| order 2 after FLT | lean4lean | 0.129 | 0.014 | +0.115 |
-| order 2 after FLT | FLT | 0.059 | 0.024 | +0.035 |
-| order 2 after FLT, lean4lean | lean4lean | 0.114 | 0.029 | +0.085 |
-| order 2 after FLT, lean4lean | FLT | 0.059 | 0.012 | +0.047 |
+| frozen base | lean4lean | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| frozen base | FLT | 0.000 | 0.012 | -0.012 [-0.035, +0.000] |
+| order 1 after lean4lean | lean4lean | 0.129 | 0.014 | +0.114 [+0.043, +0.200] |
+| order 1 after lean4lean | FLT | 0.071 | 0.024 | +0.047 [+0.000, +0.106] |
+| order 1 after lean4lean, FLT | lean4lean | 0.143 | 0.014 | +0.129 [+0.057, +0.214] |
+| order 1 after lean4lean, FLT | FLT | 0.094 | 0.035 | +0.059 [+0.000, +0.118] |
+| order 2 after FLT | lean4lean | 0.129 | 0.014 | +0.114 [+0.043, +0.200] |
+| order 2 after FLT | FLT | 0.059 | 0.024 | +0.035 [+0.000, +0.082] |
+| order 2 after FLT, lean4lean | lean4lean | 0.114 | 0.029 | +0.086 [+0.029, +0.157] |
+| order 2 after FLT, lean4lean | FLT | 0.059 | 0.012 | +0.047 [+0.012, +0.094] |
 
 ## Share of samples without a checkable theorem (all items; descriptive)
 
-| row | stage | 8B | 1.7B | 8B minus 1.7B |
+| row | stage | 8B | 1.7B | 8B minus 1.7B (secondary, paired by item, 95% interval) |
 |---|---|---|---|---|
-| frozen base | lean4lean | 0.161 | 0.189 | -0.028 |
-| frozen base | FLT | 0.132 | 0.149 | -0.017 |
-| order 1 after lean4lean | lean4lean | 0.000 | 0.000 | +0.000 |
-| order 1 after lean4lean | FLT | 0.001 | 0.000 | +0.001 |
-| order 1 after lean4lean, FLT | lean4lean | 0.000 | 0.000 | +0.000 |
-| order 1 after lean4lean, FLT | FLT | 0.000 | 0.000 | +0.000 |
-| order 2 after FLT | lean4lean | 0.000 | 0.000 | +0.000 |
-| order 2 after FLT | FLT | 0.000 | 0.000 | +0.000 |
-| order 2 after FLT, lean4lean | lean4lean | 0.000 | 0.000 | +0.000 |
-| order 2 after FLT, lean4lean | FLT | 0.000 | 0.000 | +0.000 |
+| frozen base | lean4lean | 0.161 | 0.189 | -0.029 [-0.082, +0.023] |
+| frozen base | FLT | 0.132 | 0.149 | -0.016 [-0.069, +0.037] |
+| order 1 after lean4lean | lean4lean | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 1 after lean4lean | FLT | 0.001 | 0.000 | +0.001 [+0.000, +0.004] |
+| order 1 after lean4lean, FLT | lean4lean | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 1 after lean4lean, FLT | FLT | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 2 after FLT | lean4lean | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 2 after FLT | FLT | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 2 after FLT, lean4lean | lean4lean | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
+| order 2 after FLT, lean4lean | FLT | 0.000 | 0.000 | +0.000 [+0.000, +0.000] |
 
 ## Trivial stratum, pass@4 (reported only)
 
-| row | stage | 8B | 1.7B | 8B minus 1.7B |
+| row | stage | 8B | 1.7B | 8B minus 1.7B (secondary, paired by item, 95% interval) |
 |---|---|---|---|---|
 | frozen base | lean4lean | - | - | - |
-| frozen base | FLT | 63.06 | 65.10 | -2.04 |
+| frozen base | FLT | 63.06 | 65.10 | -2.04 [-18.98, +11.02] |
 | order 1 after lean4lean | lean4lean | - | - | - |
-| order 1 after lean4lean | FLT | 81.63 | 49.80 | +31.83 |
+| order 1 after lean4lean | FLT | 81.63 | 49.80 | +31.84 [+7.35, +61.22] |
 | order 1 after lean4lean, FLT | lean4lean | - | - | - |
-| order 1 after lean4lean, FLT | FLT | 71.43 | 54.08 | +17.35 |
+| order 1 after lean4lean, FLT | FLT | 71.43 | 54.08 | +17.35 [+0.00, +45.92] |
 | order 2 after FLT | lean4lean | - | - | - |
-| order 2 after FLT | FLT | 82.65 | 61.22 | +21.43 |
+| order 2 after FLT | FLT | 82.65 | 61.22 | +21.43 [+3.06, +50.00] |
 | order 2 after FLT, lean4lean | lean4lean | - | - | - |
-| order 2 after FLT, lean4lean | FLT | 82.45 | 55.92 | +26.53 |
+| order 2 after FLT, lean4lean | FLT | 82.45 | 55.92 | +26.53 [+1.22, +56.53] |
 
 ## Main figure without the gate items whose ground truth fails the strict rule (gate 45 / 78; N4B's draw for this subset, the same for both models)
 

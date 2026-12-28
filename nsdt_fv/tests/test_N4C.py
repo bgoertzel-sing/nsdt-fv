@@ -66,6 +66,11 @@ def test_other_figures_beside_1_7b():
                 for st, x in v.items():
                     assert x['1.7b'] == n4b[key][r][st], (rule, key, r, st)
                     assert set(x) == {'8b', '1.7b', '8b_minus_1.7b'}
+                    d = x['8b_minus_1.7b']    # paired by item, with a 95% interval (review 2)
+                    if x['8b'] is None:
+                        assert d is None
+                    else:
+                        assert len(d) == 2 and len(d[1]) == 2 and d[1][0] <= d[0] <= d[1][1], (rule, key, r, st, d)
         m = c['main_without_gt_failures_pass4']
         assert m['n_gate'] == n4b['main_without_gt_failures']['n_gate']
         for k in ('FLT', 'lean4lean', 'mean'):
