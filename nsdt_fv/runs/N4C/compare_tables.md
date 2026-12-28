@@ -76,9 +76,62 @@ Reading by 7a's rule (8B): **too little**.
 | FLT (order 1) | +1.2 [-1.2, +4.1] | +6.0 [+1.8, +11.1] | +1.5 [-1.2, +4.8] | +7.2 [+2.8, +12.6] | not defined: the own-stage gain over the base is not above 0 at 95% | 0.82 [0.44, 1.20] |
 | lean4lean (order 2) | +9.2 [+2.7, +16.4] | +11.1 [+4.8, +18.1] | +10.4 [+3.6, +17.7] | +12.4 [+5.5, +20.0] | 0.88 [0.54, 1.19] | 0.89 [0.70, 1.03] |
 
+## Share of items with one distinct candidate among 8 (all items; descriptive)
+
+| row | stage | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|---|
+| frozen base | lean4lean | 0.000 | 0.000 | +0.000 |
+| frozen base | FLT | 0.000 | 0.012 | -0.012 |
+| order 1 after lean4lean | lean4lean | 0.129 | 0.014 | +0.115 |
+| order 1 after lean4lean | FLT | 0.071 | 0.024 | +0.047 |
+| order 1 after lean4lean, FLT | lean4lean | 0.143 | 0.014 | +0.129 |
+| order 1 after lean4lean, FLT | FLT | 0.094 | 0.035 | +0.059 |
+| order 2 after FLT | lean4lean | 0.129 | 0.014 | +0.115 |
+| order 2 after FLT | FLT | 0.059 | 0.024 | +0.035 |
+| order 2 after FLT, lean4lean | lean4lean | 0.114 | 0.029 | +0.085 |
+| order 2 after FLT, lean4lean | FLT | 0.059 | 0.012 | +0.047 |
+
+## Share of samples without a checkable theorem (all items; descriptive)
+
+| row | stage | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|---|
+| frozen base | lean4lean | 0.161 | 0.189 | -0.028 |
+| frozen base | FLT | 0.132 | 0.149 | -0.017 |
+| order 1 after lean4lean | lean4lean | 0.000 | 0.000 | +0.000 |
+| order 1 after lean4lean | FLT | 0.001 | 0.000 | +0.001 |
+| order 1 after lean4lean, FLT | lean4lean | 0.000 | 0.000 | +0.000 |
+| order 1 after lean4lean, FLT | FLT | 0.000 | 0.000 | +0.000 |
+| order 2 after FLT | lean4lean | 0.000 | 0.000 | +0.000 |
+| order 2 after FLT | FLT | 0.000 | 0.000 | +0.000 |
+| order 2 after FLT, lean4lean | lean4lean | 0.000 | 0.000 | +0.000 |
+| order 2 after FLT, lean4lean | FLT | 0.000 | 0.000 | +0.000 |
+
+## Trivial stratum, pass@4 (reported only)
+
+| row | stage | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|---|
+| frozen base | lean4lean | - | - | - |
+| frozen base | FLT | 63.06 | 65.10 | -2.04 |
+| order 1 after lean4lean | lean4lean | - | - | - |
+| order 1 after lean4lean | FLT | 81.63 | 49.80 | +31.83 |
+| order 1 after lean4lean, FLT | lean4lean | - | - | - |
+| order 1 after lean4lean, FLT | FLT | 71.43 | 54.08 | +17.35 |
+| order 2 after FLT | lean4lean | - | - | - |
+| order 2 after FLT | FLT | 82.65 | 61.22 | +21.43 |
+| order 2 after FLT, lean4lean | lean4lean | - | - | - |
+| order 2 after FLT, lean4lean | FLT | 82.45 | 55.92 | +26.53 |
+
+## Main figure without the gate items whose ground truth fails the strict rule (gate 45 / 78; N4B's draw for this subset, the same for both models)
+
+| repository | 8B | 1.7B | 8B minus 1.7B (secondary) |
+|---|---|---|---|
+| FLT | +0.3 [-3.0, +3.9] | +1.3 [-1.3, +3.9] | -1.0 [-4.2, +2.6] |
+| lean4lean | +1.9 [-1.9, +6.8] | +2.0 [-0.5, +5.5] | -0.2 [-6.5, +5.8] |
+| mean | +1.1 [-1.5, +4.1] | +1.7 [-0.2, +3.8] | -0.6 [-4.2, +2.9] |
+
 ## Cost of the 8B stream at the measured times
 
-Price used: USD 2.19 per GPU-hour (Runpod A100-SXM4-80GB on demand, USD 2.19/h for pod mp5pmwpkdf2out (hive answer-1)). GPU-hours from the measured 8B unit times; setup, idle and copying time on a rented pod come on top (pod log).
+Price used: USD 2.19 per GPU-hour (Runpod A100-SXM4-80GB on demand, USD 2.19/h for the rented pod (hive answer-1)). GPU-hours from the measured 8B unit times; setup, idle and copying time on a rented pod come on top (pod log).
 
 | | GPU-hours | USD |
 |---|---|---|

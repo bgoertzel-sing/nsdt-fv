@@ -10,16 +10,16 @@ All 9 units ran (4 training, 5 rows; every row 1,240 samples, 8 per item, none m
 
 ## Self-check (order: A1-A9, U1-U3)
 
-- **A1 done.** 7b committed as ab59ddf at 2026-12-26 21:11:44Z, before the first 8B unit (22:10:14Z, runs/N4C/pod/unit_times.json); `git diff --stat ab59ddf HEAD -- nsdt_fv/n4c docs nsdt_fv/tests` prints nothing. Config diff against N4B: tests/test_N4C.py::test_unit_configs_differ_only_in_model_paths_batch and ::test_queue_settings_identical_to_n4b pass (only model, paths, lib_dir differ; no batch fallback used).
+- **A1 done.** 7b committed as ab59ddf at 2026-12-26 21:11:44Z, before the first 8B unit (22:10:14Z, runs/N4C/pod/unit_times.json); `git diff --stat ab59ddf be7a17c -- nsdt_fv/n4c docs nsdt_fv/tests` prints nothing (the run and the first result). After review 1, two reporting-only changes were made, after all outcomes were in: nsdt_fv/n4c/n4c_report.py now also puts four of N4B's tables beside the 1.7B figure (7b item 7 already asked for them) and refuses a price-source text naming the pod; tests/test_N4C.py gained two tests for that. Nothing that decides items, settings, the main figure or the reading changed; report.json, report_strict.json and unchecked.json came out byte-identical. Config diff against N4B: tests/test_N4C.py::test_unit_configs_differ_only_in_model_paths_batch and ::test_queue_settings_identical_to_n4b pass (only model, paths, lib_dir differ; no batch fallback used).
 - **A2 done.** "Main figure" table: FLT +0.3 [-3.0, +3.9], lean4lean +1.2 [-1.3, +4.4], mean +0.8 [-1.3, +3.1]; reading "too little" (runs/N4C/report.json, report_strict.json).
-- **A3 done.** Accuracy matrix, own stage, transfer and other figures, each beside 1.7B; 8B minus 1.7B paired by item with intervals, marked secondary (runs/N4C/compare.json, compare_tables.md, compare_tables_strict.md).
+- **A3 done.** Accuracy matrix, own stage, first stage gain, first stage after the second, transfer, and (since review 1) the distinct-candidate and no-theorem shares, the main figure without the strict-rule gate failures and the trivial stratum, each beside 1.7B in runs/N4C/compare.json, compare_tables.md, compare_tables_strict.md and in this report ("Other figures"); 8B minus 1.7B paired by item, with intervals where N4B gave intervals, marked secondary. The 1.7B side of every table is asserted equal to runs/N4B/report*.json by n4c_report.py and by tests/test_N4C.py::test_other_figures_beside_1_7b.
 - **A4 done.** "Transfer before own training" table: lean4lean 0.88 [0.54, 1.19] of its own-stage gain already after FLT only; FLT share not defined (own-stage gain not above 0).
 - **A5 done.** Every row 1,240 samples (155 prompts x 8, missing=0 in each unit log); 14 unchecked samples listed (runs/N4C/unchecked.json), counted as failures, upper bound -0.7 [-3.4, +2.1], reading unchanged.
 - **A6 done.** "Pod log": first login 21:59:00Z, each unit's minutes (start/end in runs/N4C/pod/unit_times.json), last GPU use 02:20:19Z, idle times, 4.36 h against 12, cost: final USD 28.28 from Runpod (about 9.6 to last GPU use, about 17.7 idle to auto-stop, rest disk and small items), terminated about 19:50Z 2026-12-27.
 - **A7 done.** "Cost" table: full 8B stream 61.5 GPU-h (USD 134.69), without raft-lean-squad and EquiVM 41.4 GPU-h (USD 90.67), from measured rates; detection table (power 0.36 for total forgetting at the measured gain).
 - **A8 done.** Results recomputed from the committed per-sample outcomes in a clean worktree of this commit (`python3 -m nsdt_fv.n4c.n4c_report --price 2.19 ...`, outputs identical, see the result report); `sha256sum -c runs/N4C/SHA256SUMS` OK; full test suite `python3 -m pytest -q` passes.
 - **A9 done.** artifacts/N4C/final.sha256 (101 files: 5 rows of samples, 4 adapters, logs) checked rc 0 on pop-os and on the rented pod by 02:25:48Z on 2026-12-27; no "done" was posted before 2026-12-28 (hive unreachable). Second copy on vm3 (andy's host session) passes the same 101 checksums.
-- **U1 not hit.** Items, settings and the reading rule are fixed in ab59ddf (before any 8B outcome); nothing under nsdt_fv/n4c, docs or tests changed since (diff above).
+- **U1 not hit.** Items, settings and the reading rule are fixed in ab59ddf (before any 8B outcome); docs is unchanged since, and the only later code change is the reporting addition of review 1 (A1 row), which leaves the main figure, its reading and every N4B-code output byte-identical.
 - **U2 not hit.** The result is worded "too little" by the 7a rule; the full stream is stated as not a go and left to andy.
 - **U3 partly hit, stated plainly.** The pod did sit idle 8.1 h (02:20Z to the 10:26Z auto-stop) without andy being told by me: the hand-back was ready at about 02:30Z, but pop-os's Tailscale key had expired at 02:17:48Z, so no hive post got through (144 tries logged in artifacts/N4C/block_retry.log). The auto-stop bounded the idle time; andy then had the pod terminated. This is reported, not hidden.
 
@@ -76,13 +76,46 @@ pass@8 versions: runs/N4C/report_tables.md and compare_tables.md. Part of the sm
 | FLT (order 1) | +1.2 [-1.2, +4.1] | +6.0 [+1.8, +11.1] | +1.5 [-1.2, +4.8] | +7.2 [+2.8, +12.6] | not defined (own-stage gain not above 0 at 95%) | 0.82 [0.44, 1.20] |
 | lean4lean (order 2) | +9.2 [+2.7, +16.4] | +11.1 [+4.8, +18.1] | +10.4 [+3.6, +17.7] | +12.4 [+5.5, +20.0] | 0.88 [0.54, 1.19] | 0.89 [0.70, 1.03] |
 
-### Other figures (8B; full tables in runs/N4C/report_tables.md)
+### Other figures, each beside the 1.7B figure (item rule; the strict-rule versions and the pass@8 rows are in runs/N4C/compare_tables_strict.md and compare_tables.md)
 
-- First stage gain (base -> first stage): lean4lean +7.1 [+0.9, +13.8], FLT +1.5 [-1.2, +4.8], mean +4.3 [+0.9, +8.0].
-- First stage after the second (no evidence about forgetting: one step, one seed): lean4lean +1.9 [-1.4, +6.2], FLT +0.6 [+0.0, +1.9].
-- Share of items with one distinct candidate among 8: 0.000 for the base, 0.06-0.14 after training.
-- Main figure without items whose ground truth fails the strict rule (gate 45 / 78): FLT +0.3 [-3.0, +3.9], lean4lean +1.9 [-1.9, +6.8], mean +1.1 [-1.5, +4.1].
-- Trivial stratum (FLT, 7 items, reported only): base 63.1, after training 71.4-82.7.
+First stage gain (base -> first stage) and the first stage after the second (no evidence about forgetting: one step, one seed), pass@4:
+
+| | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|
+| first stage gain, lean4lean (order 1) | +7.1 [+0.9, +13.8] | +12.1 [+5.1, +20.0] | -5.0 [-13.7, +3.4] |
+| first stage gain, FLT (order 2) | +1.5 [-1.2, +4.8] | +5.4 [+1.3, +10.4] | -3.9 [-8.2, -0.4] |
+| first stage after the second, lean4lean (order 1) | +1.9 [-1.4, +6.2] | -0.5 [-3.5, +2.7] | +2.4 [-2.5, +8.7] |
+| first stage after the second, FLT (order 2) | +0.6 [+0.0, +1.9] | +0.9 [-0.6, +3.1] | -0.3 [-2.6, +1.9] |
+
+Main figure without the gate items whose ground truth fails the strict rule (gate 45 / 78; N4B's draw for this subset, the same for both models), pass@4:
+
+| repository | 8B | 1.7B | 8B minus 1.7B (secondary) |
+|---|---|---|---|
+| FLT | +0.3 [-3.0, +3.9] | +1.3 [-1.3, +3.9] | -1.0 [-4.2, +2.6] |
+| lean4lean | +1.9 [-1.9, +6.8] | +2.0 [-0.5, +5.5] | -0.2 [-6.5, +5.8] |
+| mean | +1.1 [-1.5, +4.1] | +1.7 [-0.2, +3.8] | -0.6 [-4.2, +2.9] |
+
+Per row (all items; descriptive, as in N4B): share of items with one distinct candidate among 8, and share of samples without a checkable theorem; 8B / 1.7B (8B minus 1.7B):
+
+| row | one distinct: lean4lean | FLT | no checkable theorem: lean4lean | FLT |
+|---|---|---|---|---|
+| frozen base | 0.000 / 0.000 (+0.000) | 0.000 / 0.012 (-0.012) | 0.161 / 0.189 (-0.028) | 0.132 / 0.149 (-0.017) |
+| order 1 after lean4lean | 0.129 / 0.014 (+0.115) | 0.071 / 0.024 (+0.047) | 0.000 / 0.000 (+0.000) | 0.001 / 0.000 (+0.001) |
+| order 1 after lean4lean, FLT | 0.143 / 0.014 (+0.129) | 0.094 / 0.035 (+0.059) | 0.000 / 0.000 (+0.000) | 0.000 / 0.000 (+0.000) |
+| order 2 after FLT | 0.129 / 0.014 (+0.115) | 0.059 / 0.024 (+0.035) | 0.000 / 0.000 (+0.000) | 0.000 / 0.000 (+0.000) |
+| order 2 after FLT, lean4lean | 0.114 / 0.029 (+0.085) | 0.059 / 0.012 (+0.047) | 0.000 / 0.000 (+0.000) | 0.000 / 0.000 (+0.000) |
+
+Trivial stratum (FLT only, 7 items; lean4lean has none), pass@4, reported only:
+
+| row | 8B | 1.7B | 8B minus 1.7B |
+|---|---|---|---|
+| frozen base | 63.06 | 65.10 | -2.04 |
+| order 1 after lean4lean | 81.63 | 49.80 | +31.83 |
+| order 1 after lean4lean, FLT | 71.43 | 54.08 | +17.35 |
+| order 2 after FLT | 82.65 | 61.22 | +21.43 |
+| order 2 after FLT, lean4lean | 82.45 | 55.92 | +26.53 |
+
+After training, the 8B model more often repeats one candidate across all 8 samples (0.06-0.14 of items against 0.01-0.04 for 1.7B); both frozen bases fail to produce a checkable theorem in a similar share of samples (0.13-0.19), and no trained row does. On the trivial FLT items the trained 8B rows score 17-32 points above 1.7B's.
 
 ### Unchecked samples
 
@@ -142,10 +175,10 @@ Where the outputs are: pop-os:/home/openclaw/research-agent/projects/nsdt-fv/art
 - The 8B model used the 1.7B recipe and generation settings unchanged (7b item 1). A recipe tuned for 8B (learning rate, epochs) might learn more per stage; this pilot does not test that and the plan forbade tuning.
 - The higher 8B base leaves less room on these items, and FLT barely moves under any training; the per-stage gain is small for a different reason than in N4B (there: the 1.7B base could not produce the format; here: the base already partly can).
 - The pod watcher (n4c_watch.sh) had a flaw: its `pgrep -fc 'n4c_queue.sh'` also counted the ssh `bash -c` that ran it, so its "queue not running" wake could never fire. The 10-minute GPU-idle wake covered a dead queue (and fired four times as false alarms during merge and model loading). No unit was affected; fix before reuse.
-- Nothing of the rented pod's address is in the repository; no token or key was put on the pod; no source or proof text of the repositories is committed (outcomes carry hashed ids only).
+- Nothing of the rented pod's address, port or id is in the repository (the id had slipped into the price-source text of compare.json and compare_tables*.md; removed in review round 1, and n4c_report.py and a test now refuse it; it remains in the earlier commits 10b9607-be7a17c of this unmerged branch, so a squash merge would keep it out of main's history); no token or key was put on the pod; no source or proof text of the repositories is committed (outcomes carry hashed ids only).
 
 ## Code and refs
 
-- Plan: docs/N_PLAN.md section 7b (ab59ddf). Code: nsdt_fv/n4c (queue, setup, bundle, dry run, sync, check loop, watcher, collect, report), unchanged since ab59ddf.
-- Commands (pop-os, repository root): `bash nsdt_fv/n4c/n4c_collect.sh` (bundle sha256 d6f4f8dd...); `python3 -m nsdt_fv.n4c.n4c_report --price 2.19 --price-source '...'` (base reports and unchecked bound), then `--skip-base-reports` once more to fix the price-source text; `python3 -m pytest -q nsdt_fv/tests/test_N4C.py` (passed).
+- Plan: docs/N_PLAN.md section 7b (ab59ddf). Code: nsdt_fv/n4c (queue, setup, bundle, dry run, sync, check loop, watcher, collect, report), unchanged since ab59ddf except n4c_report.py's reporting addition in review round 1 (see A1).
+- Commands (pop-os, repository root): `bash nsdt_fv/n4c/n4c_collect.sh` (bundle sha256 d6f4f8dd...); `python3 -m nsdt_fv.n4c.n4c_report --price 2.19 --price-source 'Runpod A100-SXM4-80GB on demand, USD 2.19/h for the rented pod (hive answer-1)'` (one full run regenerates every file under runs/N4C except pod/ and popos/); `python3 -m pytest -q` (full suite).
 - Outputs: runs/N4C/report.json, report_strict.json, report_tables.md, report_tables_strict.md, unchecked.json, compare.json, compare_tables.md, compare_tables_strict.md, pod/ (outcomes, configs, logs, check summaries), pod_outputs.sha256, SHA256SUMS.

@@ -15,6 +15,11 @@ per-sample outcomes only.
 4. Transfer before own training (7b item 7): per repository, the gain over the frozen base after training only on the
    other repository, the gain after its own stage, and the share of the second already given by the first.
 5. Cost (7b item 8): 8B pilot GPU-hours and the full 8B stream from n4b_report's 'gpu' section, in dollars at --price.
+6. N4B's other figures, each beside the 1.7B figure (7b item 7): share of items with one distinct candidate among 8 and
+   share of samples without a checkable theorem (per row and stage, all items; descriptive, as in N4B), the main figure
+   without the gate items whose ground truth fails the strict rule (paired bootstrap like 3, but with N4B's draw for this
+   subset, seed 20261227), and the trivial stratum (pass@4, reported only). The 1.7B values are checked against
+   runs/N4B/report*.json.
 Writes runs/N4C/compare.json, compare_tables.md and compare_tables_strict.md.
 """
 import argparse
@@ -22,6 +27,7 @@ import contextlib
 import gzip
 import io
 import json
+import re
 import sys
 from collections import defaultdict
 
@@ -77,6 +83,23 @@ def counts(pod, units, rule):
     return sets, items, cnt
 
 
+def cand_info(pod, units):
+    """per (row, item): one distinct candidate among the samples; samples without a candidate (+ missing ones), as in
+    n4b_report"""
+    per = defaultdict(list)
+    for line in gzip.open(pod / 'outcomes.jsonl.gz', 'rt'):
+        r = json.loads(line)
+        per[(r['unit'], r['h'])].append(r)
+    items = [x['h'] for x in json.loads((pod / 'sets_public.json').read_text())['items']]
+    one, no = {}, {}
+    for key, u in units.items():
+        for h in items:
+            rs = per.get((u, h), [])
+            one[(key, h)] = len({r['cand'] for r in rs if r.get('cand')}) == 1
+            no[(key, h)] = sum(1 for r in rs if not r.get('cand')) + max(0, 8 - len(rs))
+    return one, no
+
+
 def compare(rule, reps):
     sets, items, c8 = counts(N4C / 'pod', U8, rule)
     sets17, _, c17 = counts(N4B / 'pod', U17, rule)
@@ -98,16 +121,18 @@ def compare(rule, reps):
             return {st: (m[st][0].mean(1), m[st][1].mean(1)) for st in STAGES}
         return {st: (m[st][0][:, d[st]].mean(1), m[st][1][:, d[st]].mean(1)) for st in STAGES}
 
-    def boot(fn, k):
-        return np.array([fn(means(M[k], {s: draws[s][b] for s in STAGES})) for b in range(reps)])
+    def boot(fn, k, MM=None, dd=None):
+        MM, dd = MM or M, dd or draws
+        return np.array([fn(means(MM[k], {s: dd[s][b] for s in STAGES})) for b in range(reps)])
 
     def civ(pt, x):
         return [round(100 * pt, 2), [round(100 * float(np.percentile(x, 2.5)), 2), round(100 * float(np.percentile(x, 97.5)), 2)]]
 
-    def stat(fn):
+    def stat(fn, MM=None, dd=None):
         """fn(means) -> value; 8B, 1.7B and their difference, each with a 95% percentile interval, one shared draw"""
-        pts = {k: float(fn(means(M[k]))) for k in M}
-        bs = {k: boot(fn, k) for k in M}
+        MM = MM or M
+        pts = {k: float(fn(means(MM[k]))) for k in MM}
+        bs = {k: boot(fn, k, MM, dd) for k in MM}
         return {'8b': civ(pts['8b'], bs['8b']), '1.7b': civ(pts['1.7b'], bs['1.7b']),
                 '8b_minus_1.7b': civ(pts['8b'] - pts['1.7b'], bs['8b'] - bs['1.7b'])}
 
@@ -144,6 +169,30 @@ def compare(rule, reps):
                 d[f'share_{k}'] = 'not defined: the own-stage gain over the base is not above 0 at 95%'
         tr[name] = d
     out['transfer_before_own_training_pass4'] = tr
+    # N4B's other figures beside the 1.7B figure (7b item 7)
+    allids = {st: [h for h, x in items.items() if x['stage'] == st] for st in STAGES}
+    info = {'8b': cand_info(N4C / 'pod', U8), '1.7b': cand_info(N4B / 'pod', U17)}
+
+    def beside(f):
+        """f(model) -> {row: {stage: value}}; 8B, 1.7B and 8B minus 1.7B per row and stage (points only)"""
+        v = {k: f(k) for k in M}
+        return {r: {st: {'8b': v['8b'][r][st], '1.7b': v['1.7b'][r][st],
+                         '8b_minus_1.7b': None if v['8b'][r][st] is None else round(v['8b'][r][st] - v['1.7b'][r][st], 3)}
+                     for st in STAGES} for r in keys}
+    out['one_distinct_candidate_share'] = beside(lambda k: {r: {st: round(float(np.mean([info[k][0][(r, h)] for h in allids[st]])), 3)
+                                                                for st in STAGES} for r in keys})
+    out['no_checkable_theorem_share'] = beside(lambda k: {r: {st: round(sum(info[k][1][(r, h)] for h in allids[st]) / (8 * len(allids[st])), 3)
+                                                              for st in STAGES} for r in keys})
+    cc = {'8b': c8, '1.7b': c17}
+    triv = {st: sorted([h for h, x in items.items() if x['stage'] == st and x['set'] == 'trivial'],
+                       key=lambda h: items[h]['gen_pos']) for st in STAGES}
+    out['trivial_pass4'] = beside(lambda k: {r: {st: round(100 * float(np.mean([R.COMB[cc[k][(r, h)]] for h in triv[st]])), 2)
+                                                 if triv[st] else None for st in STAGES} for r in keys})
+    keep = {st: [i for i, h in enumerate(by[st]) if items[h]['gt'] == 'strict'] for st in STAGES}
+    MK = {k: {st: (M[k][st][0][:, keep[st]], M[k][st][1][:, keep[st]]) for st in STAGES} for k in M}
+    dk = {st: np.random.default_rng(R.SEED + 1).integers(0, len(keep[st]), size=(reps, len(keep[st]))) for st in STAGES}
+    out['main_without_gt_failures_pass4'] = {'n_gate': {st: len(keep[st]) for st in STAGES}, 'FLT': stat(gF, MK, dk),
+                                             'lean4lean': stat(gL, MK, dk), 'mean': stat(lambda m: (gF(m) + gL(m)) / 2, MK, dk)}
     return out
 
 
@@ -189,6 +238,23 @@ def tables(cmp_, rep, cost):
         T.append(f"| {k} | {ci(d['after_other_only_minus_base']['8b'])} | {ci(d['after_other_only_minus_base']['1.7b'])} | "
                  f"{ci(d['after_own_stage_minus_base']['8b'])} | {ci(d['after_own_stage_minus_base']['1.7b'])} | "
                  f"{share(d['share_8b'])} | {share(d['share_1.7b'])} |")
+    for title, key, fmt in (('Share of items with one distinct candidate among 8 (all items; descriptive)',
+                             'one_distinct_candidate_share', '{:.3f}'),
+                            ('Share of samples without a checkable theorem (all items; descriptive)',
+                             'no_checkable_theorem_share', '{:.3f}'),
+                            ('Trivial stratum, pass@4 (reported only)', 'trivial_pass4', '{:.2f}')):
+        T += ['', f'## {title}', '', '| row | stage | 8B | 1.7B | 8B minus 1.7B |', '|---|---|---|---|---|']
+        for r, v in cmp_[key].items():
+            for st, x in v.items():
+                cells = ['-' if x[c] is None else fmt.format(x[c]) for c in ('8b', '1.7b')]
+                d = '-' if x['8b_minus_1.7b'] is None else ('{:+' + fmt[2:]).format(x['8b_minus_1.7b'])
+                T.append(f"| {R.ROWS[r]} | {st.split('@')[0]} | {cells[0]} | {cells[1]} | {d} |")
+    m = cmp_['main_without_gt_failures_pass4']
+    T += ['', f"## Main figure without the gate items whose ground truth fails the strict rule (gate {m['n_gate'][L]} / "
+          f"{m['n_gate'][F]}; N4B's draw for this subset, the same for both models)", '',
+          '| repository | 8B | 1.7B | 8B minus 1.7B (secondary) |', '|---|---|---|---|']
+    for k in ('FLT', 'lean4lean', 'mean'):
+        T.append(f"| {k} | {ci(m[k]['8b'])} | {ci(m[k]['1.7b'])} | {ci(m[k]['8b_minus_1.7b'])} |")
     T += ['', '## Cost of the 8B stream at the measured times', '',
           f"Price used: USD {cost['price_per_gpu_hour']:.2f} per GPU-hour ({cost['price_source']}). {cost['note']}.", '',
           '| | GPU-hours | USD |', '|---|---|---|']
@@ -202,9 +268,11 @@ def main():
     ap.add_argument('--reps', type=int, default=10000)
     ap.add_argument('--sim-reps', type=int, default=500)
     ap.add_argument('--price', type=float, default=2.09)
-    ap.add_argument('--price-source', default='Runpod on-demand A100 80GB, see reports/N4C.md')
+    ap.add_argument('--price-source', default='Runpod on-demand A100 80GB, see reports/N4C.md')   # no pod id, address or port
     ap.add_argument('--skip-base-reports', action='store_true', help='reuse runs/N4C/report*.json and unchecked.json')
     a = ap.parse_args()
+    assert not re.search(r'\bpod\s+[a-z0-9]{8,}\b|\d+\.\d+\.\d+\.\d+|:\d{2,5}\b', a.price_source), \
+        'the price source must not name the pod id, an address or a port'
     pod = N4C / 'pod'
     if not a.skip_base_reports:
         with slug(S8), contextlib.redirect_stdout(io.StringIO()):
@@ -228,6 +296,14 @@ def main():
             assert v['1.7b'][0] == want[0], ('1.7B point differs', rule, k)
             if a.reps == committed['reps']:
                 assert v['1.7b'] == want, ('1.7B interval differs', rule, k)
+        for key in ('one_distinct_candidate_share', 'no_checkable_theorem_share', 'trivial_pass4'):
+            for r, v in c[key].items():
+                for st, x in v.items():
+                    assert x['1.7b'] == committed[key][r][st], ('1.7B value differs', rule, key, r, st)
+        for k in ('FLT', 'lean4lean', 'mean'):
+            want = committed['main_without_gt_failures'][k]
+            got = c['main_without_gt_failures_pass4'][k]['1.7b']
+            assert got[0] == want[0] and (a.reps != committed['reps'] or got == want), ('1.7B subset figure differs', rule, k)
         res[rule] = c
     gp = rep['gpu']
     rows = {'8B pilot as run (training + generation units)': gp['pilot_gpu_hours'],
