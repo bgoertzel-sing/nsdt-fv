@@ -146,16 +146,11 @@
   [
    "real",
    "Iris.BI.sep_elim_l",
-   "proof fails"
-  ],
-  [
-   "real",
-   "Iris.Tests.cases.disjunction",
    null
   ],
   [
    "real",
-   "Iris.Tests.split.sep_left_all",
+   "Iris.Tests.cases.disjunction",
    null
   ]
  ]

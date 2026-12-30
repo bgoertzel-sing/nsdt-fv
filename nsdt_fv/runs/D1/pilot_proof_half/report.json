@@ -28,8 +28,8 @@
  "need_each_stage": 35,
  "complete": false,
  "verdict": "none: run not complete",
- "gpu_hours": 2.6168272727065616e-05,
- "accepted_per_gpu_hour": 38214.214993476,
+ "gpu_hours": 2.6299192363189325e-05,
+ "accepted_per_gpu_hour": 38023.9813523585,
  "definitions": {
   "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",
   "attempt": "one sampled proof completion for a statement that passed all statement filters; at most 4 per statement, all 4 are generated",
