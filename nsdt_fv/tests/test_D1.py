@@ -204,6 +204,13 @@ def test_proof_with_commands_or_sorry_is_rejected():
         assert F.check_proof(lean, 'theorem d1_dream : 1 = 1', bad, {})
 
 
+def test_proof_by_cases_starts_on_its_own_line():
+    seen = []
+    F.check_proof(FakeLean(lambda t: seen.append(t)), 'theorem d1_dream : p → q', '| a => x\n  | b => y', {})
+    F.check_proof(FakeLean(lambda t: seen.append(t)), 'theorem d1_dream : p', ':= h', {})
+    assert seen == ['theorem d1_dream : p → q\n| a => x\n  | b => y\n', 'theorem d1_dream : p := h\n']
+
+
 def test_config_is_locked(tmp_path):
     cfg = Q.load_config()
     p, s = cfg['pilot'], cfg['step0']

@@ -300,7 +300,8 @@ def check_proof(lean, stmt, proof, texts):
     """None if the kernel accepts the proof without sorry, on the standard axioms, using no test theorem."""
     if BANNED.search(proof) or COMMAND.search(proof):
         return 'proof: banned word'
-    text = f'{stmt} {proof}\n'
+    # as n2_check: a proof by cases (`| a => ..`) starts on its own line, or Lean rejects the later cases
+    text = stmt + (' ' if proof.startswith(':=') else '\n') + proof + '\n'
     r = lean(text, T_PROOF)
     if not r['ok']:
         return 'proof fails'
