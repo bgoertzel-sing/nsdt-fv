@@ -2,10 +2,11 @@
 the view or its records, and are chosen by seed, not by hand. Any miss raises CanaryMiss: the run is refused."""
 import random
 import re
+from pathlib import Path
 
 from . import filters as F
 from . import leak as K
-from .view import HELD, X, locate, module_files, signature
+from .view import HELD, X, locate, module_files, place, signature
 
 
 class CanaryMiss(RuntimeError):
@@ -14,10 +15,8 @@ class CanaryMiss(RuntimeError):
 
 def raw_theorems(snap_dir, snapshot_id, manifest):
     """{id: (decl, split, statement, proof, rel, start)} read from the raw source."""
-    mf, by = {k: str(v) for k, v in module_files(snap_dir).items()}, {}
-    for r in manifest:
-        if r['snapshot_id'] == snapshot_id and r['module'] in mf:
-            by.setdefault(mf[r['module']], []).append(r)
+    mf = {k: str(v) for k, v in module_files(snap_dir).items()}
+    by, _ = place(Path(snap_dir), [r for r in manifest if r['snapshot_id'] == snapshot_id], mf)
     out = {}
     for rel, rows in by.items():
         text, want = (snap_dir / rel).read_text(encoding='utf-8', errors='replace'), {}

@@ -6,7 +6,7 @@ import sys
 import pytest
 
 pytest.importorskip('rank_bm25')
-from nsdt_fv.d1 import common as Q, filters as F, leak as K, lookup as U, prompts as P, run_pilot as R, view as V
+from nsdt_fv.d1 import canary as C, common as Q, filters as F, leak as K, lookup as U, prompts as P, run_pilot as R, view as V
 from nsdt_fv.d1 import run_step0 as S0
 from nsdt_fv.data.extract import sha256
 
@@ -78,6 +78,26 @@ def test_view_refuses_what_it_cannot_locate(toy):
     bad2 = dict(bad, decl='Toy.nowhere.base')
     with pytest.raises(V.ViewError):
         V.build_view(d, 'toy@w1', [man[0], bad2])
+
+
+def test_obligation_in_a_file_at_another_path_is_located_and_cut(toy):
+    """clean@w2: the benchmark's build puts SourceSinkPath.lean in the root, the task file names Clean.Utils.SourceSinkPath."""
+    d, man, v0 = toy
+    moved = [dict(m, module='Toy.Utils.A') for m in man]
+    v = V.build_view(d, 'toy@w1', moved)
+    assert v['files'] == v0['files'] and v['texts'] == v0['texts'] and not v['missing'] and not v['absent']
+    assert 'toy:Toy.secret_sum' in v['removed'] and 'toy:Toy.secret_sum' in C.raw_theorems(d, 'toy@w1', moved)
+    by_name = V.build_view(d, 'toy@w1', [dict(moved[0], statement_sha256='0' * 64), moved[1]])
+    assert by_name['by_name'] == ['toy:Toy.secret_sum'] and 'secret' not in by_name['files']['Toy/A.lean']
+
+
+def test_obligation_without_a_module_file_present_refuses_not_in_snapshot_is_absent(toy):
+    d, man, _ = toy
+    lost = dict(man[1], id='x', module='Toy.Utils.A', statement_sha256='0' * 64)
+    with pytest.raises(V.ViewError):                       # `base` is in the snapshot, under a name that locates nothing
+        V.build_view(d, 'toy@w1', [man[0], dict(lost, decl='Toy.nowhere.base')])
+    v = V.build_view(d, 'toy@w1', [man[0], dict(lost, decl='Toy.not_in_any_file')])
+    assert v['absent'] == ['x'] and v['missing'] == []
 
 
 def test_leak_a_b(toy):
