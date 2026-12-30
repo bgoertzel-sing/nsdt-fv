@@ -1,0 +1,158 @@
+{
+ "prompt": "planted proof and statement refused, clean prompts pass",
+ "prompt_embedded": "embedded proofs planted in file and lookup parts refused",
+ "dream": [
+  [
+   "renamed",
+   "Capless.Typed.letex_inv'",
+   "L-c equal Capless.Typed.letex_inv'"
+  ],
+  [
+   "cites",
+   "Capless.Typed.letex_inv'",
+   "L-e uses Capless.Typed.letex_inv'"
+  ],
+  [
+   "flipped",
+   "Capless.CBound.crename_rename_comm",
+   "L-c restates Capless.CBound.crename_rename_comm"
+  ]
+ ],
+ "filter": [
+  [
+   "trivial",
+   "(n : Nat) : n = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a = b) : b = a",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(n : Nat) : n + 0 = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   ": 2 + 2 = 4",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a < b) : a ≤ b",
+   "trivial: grind"
+  ],
+  [
+   "trivial",
+   "(p q : Prop) (h : p ∧ q) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : p) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+   "trivial: grind"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : 1 < 0) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(xs : List Nat) : xs ++ [] = xs",
+   "trivial: simp"
+  ],
+  [
+   "copy",
+   "Capless.EType.weaken_ex",
+   "trivial: rfl"
+  ],
+  [
+   "copy",
+   "Capless.TBinding.trename_id",
+   "duplicate: one existing theorem closes it"
+  ],
+  [
+   "copy",
+   "Capless.TBinding.tweaken_bound",
+   "trivial: rfl"
+  ],
+  [
+   "copy",
+   "Capless.CSubtyp.lweaken",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Capless.Typed.lweaken",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Capless.SType.dealias_label_inj",
+   "duplicate: one existing theorem closes it"
+  ],
+  [
+   "copy",
+   "Capless.SType.dealias_label_inj'",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Capless.Context.label_tbound_inv'",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Capless.Typed.app_inv",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Capless.Term.open_weaken_ext",
+   "duplicate: one existing theorem closes it"
+  ],
+  [
+   "real",
+   "Capless.TBinding.trename_id",
+   "proof fails"
+  ],
+  [
+   "real",
+   "Capless.CSubtyp.lweaken",
+   null
+  ],
+  [
+   "real",
+   "Capless.SType.dealias_label_inj'",
+   null
+  ],
+  [
+   "real",
+   "Capless.Term.open_weaken_ext",
+   null
+  ],
+  [
+   "real",
+   "Capless.WellScoped.subset",
+   "proof fails"
+  ],
+  [
+   "real",
+   "Capless.Typed.bindc_inv'",
+   null
+  ],
+  [
+   "real",
+   "Capless.CaptureSet.cweaken1_cweaken",
+   null
+  ]
+ ]
+}

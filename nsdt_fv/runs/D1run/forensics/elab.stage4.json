@@ -1,0 +1,3606 @@
+{
+ "stage": 4,
+ "env_probe_before": {
+  "ok": true,
+  "errors": []
+ },
+ "env_probe_after": {
+  "ok": true,
+  "errors": []
+ },
+ "seconds": 41,
+ "kinds_by_seed": {
+  "1": {
+   "parse error": 160,
+   "cannot infer / stuck metavariables": 8,
+   "other Lean error": 123,
+   "type mismatch": 2,
+   "invalid field / dot notation": 25,
+   "unknown identifier or constant": 13,
+   "failed to synthesize instance": 29,
+   "tactic failed": 4
+  },
+  "2": {
+   "parse error": 184,
+   "other Lean error": 103,
+   "failed to synthesize instance": 16,
+   "invalid field / dot notation": 21,
+   "cannot infer / stuck metavariables": 9,
+   "unknown identifier or constant": 12,
+   "tactic failed": 1,
+   "type mismatch": 2
+  }
+ },
+ "kinds": {
+  "parse error": 344,
+  "cannot infer / stuck metavariables": 17,
+  "other Lean error": 226,
+  "type mismatch": 4,
+  "invalid field / dot notation": 46,
+  "unknown identifier or constant": 25,
+  "failed to synthesize instance": 45,
+  "tactic failed": 5
+ },
+ "per_key": {
+  "clean@w1|s1|p0000|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} application type mismatch\n  KeccakRow F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0001|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 28} typeclass instance problem is stuck, it is often due to metavariables\n  Field (F ?m.95)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0001|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} application type mismatch\n  main input\nargument\n  input\nhas type\n  Inputs (F p) : Type\nbut is expected to have type\n  Var Inputs (F ?m.656) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0001|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {SubcircuitHasCarryIn : Sort u_1} → SubcircuitHasCarryIn",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0002|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'FlatOperation.d1_dream' is not a proposition\n  {F : Type} → [Field F] → Environment F → List (FlatOperation F) → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0002|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 68} application type mismatch\n  @size l\nargument\n  l\nhas type\n  List (FlatOperation F) : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0003|0": {
+   "kind": "type mismatch",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) theta_c_loop\nargument\n  theta_c_loop\nhas type\n  ∀ (state : Vector ℕ 25),\n    Specs.Keccak256.theta_c state =\n      Vector.mapFinRange 5 fun i =>\n        state[5 * ↑i] ^^^ state[5 * ↑i + 1] ^^^ state[5 * ↑i + 2] ^^^ state[5 * ↑i + ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0003|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) circuit\nargument\n  circuit\nhas type\n  FormalCircuit (F ?m.100) KeccakState KeccakRow : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.89 ?m.88 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0003|2": {
+   "kind": "type mismatch",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) theta_c_loop\nargument\n  theta_c_loop\nhas type\n  ∀ (state : Vector ℕ 25),\n    Specs.Keccak256.theta_c state =\n      Vector.mapFinRange 5 fun i =>\n        state[5 * ↑i] ^^^ state[5 * ↑i + 1] ^^^ state[5 * ↑i + 2] ^^^ state[5 * ↑i + ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0004|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 48} invalid field 'val', the environment does not contain 'Nat.val'\n  x + 1\nhas type\n  ℕ",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0004|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 55} application type mismatch\n  Vector F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type ?u.14 : Type (?u.14 + 1)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0004|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 53} type mismatch\n  eval env ?m.302\nhas type\n  ?m.19 (F p) : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0004|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 71} application type mismatch\n  Soundness (F p) witness\nargument\n  witness\nhas type\n  (Environment (F ?m.37) → F ?m.37) → Circuit (F ?m.37) (Boolean (F ?m.37)) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.18 ?m.17 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0005|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  Soundness (F p) Inputs\nargument\n  Inputs\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.97 ?m.96 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0005|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  Soundness (F p) (varFromOffset Inputs)\nargument\n  varFromOffset Inputs\nhas type\n  ℕ → Var Inputs ?m.117 : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.97 ?m.96 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0005|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  Soundness (F p) fun x => True\nargument\n  fun x => True\nhas type\n  ?m.117 → Prop : Sort (max 1 ?u.116)\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.97 ?m.96 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0005|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} application type mismatch\n  @Soundness ?m.1578 ?m.1579 ?m.1580 ?m.1581 F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0006|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 3} function expected at\n  eval_output\nterm has type\n  ?m.94",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0006|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 63} function expected at\n  F\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0006|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} application type mismatch\n  eval x\nargument\n  x\nhas type\n  Expression (F p) : Type\nbut is expected to have type\n  Environment ?m.666 : Type",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0006|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 21} application type mismatch\n  @Circuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0007|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] → {W : ℕ+} → [inst_1 : Field F] → TableContext W S F → CellOffset W S → TableContext W S F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0008|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0008|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0008|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0008|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0009|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0009|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0009|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} unexpected token ':='; expected '[MOD' or '[ZMOD'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0009|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0010|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 64} failed to synthesize\n  HXor UInt64 (U64 (F p)) ?m.2868\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0012|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 37} type mismatch\n  toBits n (ZMod.val x)\nhas type\n  Vector ℕ n : Type\nbut is expected to have type\n  Vector (F ?m.47) n : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0012|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 37} failed to synthesize\n  LT (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0012|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 54} invalid field 'val', the environment does not contain 'Vector.val'\n  fieldToBits n x\nhas type\n  Vector (F p) n",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0013|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Not.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → U64 (F p) → U64 (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0013|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Not.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → U64 (F p) → U64 (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0015|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 37} application type mismatch\n  x.value\nargument\n  x\nhas type\n  U64 ℕ : Type\nbut is expected to have type\n  U64 (F ?m.1292) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0015|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 42} application type mismatch\n  rotRight64_bytes x\nargument\n  x\nhas type\n  U64 ℕ : Type\nbut is expected to have type\n  Vector ℕ 8 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0015|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 25} type mismatch\n  rotRight64_bytes ?m.1299 o\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  U64 ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0015|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 25} type mismatch\n  rotRight64_bytes x.toLimbs o\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  U64 ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0016|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 3, 'column': 4} typeclass instance problem is stuck, it is often due to metavariables\n  Field ?m.325",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0016|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  Field (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0016|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  Field (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0016|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 41} invalid argument name 'p' for function",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0017|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0017|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0017|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  IO Unit → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0017|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0018|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.1287)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0018|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.1287)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0018|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown constant 'Gadgets.Keccak256.KeccakState.normalized'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0019|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 53} invalid field notation, type is not of the form (C ...) where C is a constant\n  rot32_bytes i0\nhas type\n  Var U32 (F ?m.52) → Circuit (F ?m.52) (Var U32 (F ?m.52))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0019|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0019|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 53} function expected at\n  rot32_bytes_computableWitnesses'\nterm has type\n  ?m.69",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0020|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → Var BLAKE3State (F p) → Circuit (F p) (Var BLAKE3State (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0020|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → Var BLAKE3State (F p) → Circuit (F p) (Var BLAKE3State (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0020|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → {state : Var BLAKE3State (F p)} → Circuit (F p) (Var BLAKE3State (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0020|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → Circuit (F p) (Var BLAKE3State (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0021|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 50} function expected at\n  elaborated\nterm has type\n  ElaboratedCircuit (F ?m.1301) KeccakState KeccakState",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0021|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} function expected at\n  elaborated\nterm has type\n  ElaboratedCircuit (F ?m.1294) KeccakState KeccakState",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0021|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 63} application type mismatch\n  Soundness (F p) state\nargument\n  state\nhas type\n  KeccakState (F p) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1283 ?m.1282 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0021|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 63} application type mismatch\n  Soundness (F p) state\nargument\n  state\nhas type\n  KeccakState (F p) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1283 ?m.1282 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0022|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  Json\nterm has type\n  ?m.6",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0022|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 43} application type mismatch\n  Row n\nargument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0022|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0022|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Json",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0023|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 37} invalid field 'length', the environment does not contain 'Vector.length'\n  as.vars\nhas type\n  Vector (Cell ?m.60 ?m.61) as.offset",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0023|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Std.HashMap ℕ ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0023|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 47} invalid field 'length', the environment does not contain 'Vector.length'\n  as.vars\nhas type\n  Vector (Cell W S) as.offset",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0023|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {S : Type → Type} → {W : ℕ+} → [inst : ProvableType S] → Cell W S → Std.HashMap ℕ ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0024|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 4, 'column': 36} unexpected token ':='; expected ')', ',' or ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0024|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 4, 'column': 36} unexpected token ':='; expected ')', ',' or ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0025|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 23} application type mismatch\n  Row F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0025|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 24} application type mismatch\n  Row F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0025|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32Inductive.d1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0027|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → U64 (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0028|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 44} application type mismatch\n  @circuit ?m.1137 ?m.1138 xs\nargument\n  xs\nhas type\n  Vector (Expression F) n : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0028|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 44} application type mismatch\n  @circuit ?m.1137 ?m.1138 xs\nargument\n  xs\nhas type\n  Vector (Expression F) n : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0028|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 77} application type mismatch\n  Circuit F (ProvablePair α α)\nargument\n  ProvablePair α α\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0029|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 18} application type mismatch\n  ElaboratedCircuit.main input\nargument\n  input\nhas type\n  α F : Type\nbut is expected to have type\n  Var α F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0029|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field 'proverEnvironment', the environment does not contain 'Prod.proverEnvironment'\n  (circuit.name, ?m.118)\nhas type\n  String × ?m.59",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0029|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 78} application type mismatch\n  FlatOperation.dynamicWitnesses ⋯\nargument\n  circuit.computableWitnesses\nhas type\n  circuit.ComputableWitnesses : Prop\nbut is expected to have type\n  List (FlatOperation F) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0029|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 30} application type mismatch\n  proverEnvironment circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.72 ?m.74 ?m.75 → FormalCircuit ?m.72 ?m.74 ?m.75 : Type\nbut is expected to have type\n  LookupCircuit (Expression F) ?m.48 ?m.49 : Type",
+   "n_errors": 4
+  },
+  "clean@w1|s1|p0030|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 31} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0030|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} type mismatch\n  toString\nhas type\n  ?m.40 → String : Type ?u.39\nbut is expected to have type\n  Json : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0030|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 14} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0030|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 14} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0031|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} application type mismatch\n  Expression F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0031|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0031|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0031|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0032|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 80} unknown constant 'U32.ofNat'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0032|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation32.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 32 → ℕ → U32 (Expression (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0032|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 6, 'column': 10} invalid field 'x4', the environment does not contain 'U32.x4'\n  x\nhas type\n  U32 (F p)",
+   "n_errors": 8
+  },
+  "clean@w1|s1|p0032|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 53} application type mismatch\n  Soundness (F p) (rot32 offset)\nargument\n  rot32 offset\nhas type\n  Var U32 (F ?m.1306) → Circuit (F ?m.1306) (Var U32 (F ?m.1306)) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1295 ?m.1294 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0033|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Environment F → List (Operation F) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0033|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Environment F → List (Operation F) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0033|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Environment F → List (Operation F) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0033|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Environment F → List (Operation F) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0034|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0034|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0034|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.ByteDecomposition.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 8 → F p → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0035|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 25} application type mismatch\n  rot64_bits offset input\nargument\n  input\nhas type\n  U64 (F p) : Type\nbut is expected to have type\n  Var U64 (F ?m.1497) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0035|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 102} application type mismatch\n  elaborated α\nargument\n  α\nhas type\n  TypeMap : Type 1\nbut is expected to have type\n  Fin 8 : Type",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0035|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 50} unexpected token ':='; expected '|'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0035|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64Bits.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 8 → ElaboratedCircuit (F p) U64 U64",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0036|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 27} type mismatch\n  Expression.eval env x\nhas type\n  F : Type\nbut is expected to have type\n  ((x : Environment F) → ?m.791 x) → ?m.791 env : Sort (imax (imax 1 ?u.38) ?u.38)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0036|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Expression F → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0036|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0036|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0037|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Xor64.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → Var Inputs (F p) → Circuit (F p) (Var U64 (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0037|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 58} application type mismatch\n  Soundness (F p) Inputs\nargument\n  Inputs\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.92 ?m.91 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0037|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Xor64.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → Var Inputs (F p) → Circuit (F p) (Var U64 (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0037|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 25} application type mismatch\n  main Inputs\nargument\n  Inputs\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  Var Inputs (F ?m.88) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0038|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 35} function expected at\n  output\nterm has type\n  ?m.92",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0038|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.Copy.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalCircuit (F p) U64 U64",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0038|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.Copy.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalCircuit (F p) U64 U64",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0039|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  TacticM (List Lean.Expr)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0039|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Expr → TacticM (List Lean.Expr)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0039|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 20} function expected at\n  maxMatchingHyp\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0039|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Expr → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0041|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 33} function expected at\n  SubcircuitsConsistent\nterm has type\n  ?m.26",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0041|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 87} invalid field 'localLength', the environment does not contain 'U64.localLength'\n  input\nhas type\n  U64 (F p)",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0041|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 33} typeclass instance problem is stuck, it is often due to metavariables\n  Field (F ?m.26)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0041|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 39} invalid field notation, type is not of the form (C ...) where C is a constant\n  circuit\nhas type\n  Fin 8 → FormalCircuit (F ?m.161) U64 U64",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0043|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 25} type mismatch\n  rotRight32_bytes ?m.1299 o\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  U32 ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0043|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 75} application type mismatch\n  rotRight32_bytes x\nargument\n  x\nhas type\n  U32 ℕ : Type\nbut is expected to have type\n  Vector ℕ 4 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0043|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 25} type mismatch\n  rotRight32_bytes ?m.1299 o\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  U32 ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0043|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 25} type mismatch\n  rotRight32_bytes ?m.1299 o\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  U32 ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0044|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Permutation.d1_dream' is not a proposition\n  Vector ℕ 25 → Vector ℕ 25 → Vector ℕ 25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0045|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 4
+  },
+  "clean@w1|s1|p0045|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0045|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 9} application type mismatch\n  eval env\nargument\n  env\nhas type\n  Environment (F p) → F p : Type\nbut is expected to have type\n  Environment ?m.646 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0045|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0046|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 76} unexpected token ')'; expected ':=', 'where' or '|'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0047|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0047|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0047|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0047|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0048|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 41} application type mismatch\n  FormalCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0048|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 41} application type mismatch\n  FormalCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0049|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 32} failed to synthesize\n  HPow Type ℕ Type\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0050|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} type mismatch\n  decomposeNat x\nhas type\n  U32 (F ?m.91) : Type\nbut is expected to have type\n  U32 ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0050|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 41} failed to synthesize\n  LT (U32 ℕ)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0050|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 42} invalid field 'valueNat', the environment does not contain 'Nat.valueNat'\n  x\nhas type\n  ℕ",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0050|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 42} invalid field 'valueNat', the environment does not contain 'Nat.valueNat'\n  x\nhas type\n  ℕ",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0051|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 20} unexpected token ','; expected '}'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0051|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 20} unexpected token ','; expected '}'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0051|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 51} failed to synthesize\n  LT (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 4
+  },
+  "clean@w1|s1|p0051|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 24} type expected, got\n  (Inputs : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0052|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 28} invalid field 'map', the environment does not contain 'Gadgets.Addition8FullCarry.Inputs.map'\n  x\nhas type\n  Inputs F",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0052|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  eval env ?m.118\nhas type\n  ?m.100 F : Type\nbut is expected to have type\n  F × F × F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0052|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  eval env ?m.118\nhas type\n  ?m.100 F : Type\nbut is expected to have type\n  F × F × F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0052|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 48} function expected at\n  Inputs x\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0053|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 36} invalid field notation, function 'Circuit.constant_output' does not have argument with type (Circuit ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0053|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0053|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 65} application type mismatch\n  Inhabited α\nargument\n  α\nhas type\n  TypeMap : Type 1\nbut is expected to have type\n  Sort ?u.35 : Type ?u.35",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0054|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ExplicitCircuits add32_full",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0054|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ExplicitCircuits add32_full",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0056|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 29} function expected at\n  Contains\nterm has type\n  ?m.136",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0056|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 28} function expected at\n  Contains\nterm has type\n  ?m.136",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0056|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 25} application type mismatch\n  Row F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0056|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 37} function expected at\n  row\nterm has type\n  ?m.148",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0057|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 23} invalid field 'Normalized', the environment does not contain 'Gadgets.Addition32Full.Inputs.Normalized'\n  x\nhas type\n  Inputs (F p)",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0057|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 11} unexpected token; expected ')', ',' or ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0057|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32Full.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0057|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 11} application type mismatch\n  U32 F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0058|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize\n  ProvableType α\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0058|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {α β : TypeMap} → [inst : ProvableType α] → [inst_1 : ProvableType β] → Vector F (size α + size β) → α F × β F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0058|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {α β : TypeMap} → [inst : ProvableType α] → [inst_1 : ProvableType β] → Vector F (size α + size β) → α F × β F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0058|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize\n  ProvableType α\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0059|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'ElaboratedCircuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : TypeMap} → [inst_1 : ProvableType α] → [inst_2 : ProvableType β] → ElaboratedCircuit F β α → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0059|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'ElaboratedCircuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : TypeMap} → [inst_1 : ProvableType α] → [inst_2 : ProvableType β] → ElaboratedCircuit F β α → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0059|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'ElaboratedCircuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : TypeMap} → [inst_1 : ProvableType α] → [inst_2 : ProvableType β] → ElaboratedCircuit F β α → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0060|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} application type mismatch\n  Var KeccakState.Normalized\nargument\n  KeccakState.Normalized\nhas type\n  KeccakState (F ?m.122) → Prop : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0060|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0060|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0060|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0061|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci8Table.d1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0061|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} function expected at\n  n\nterm has type\n  ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0062|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32.d1_dream' is not a proposition\n  RowType (CellOffset 2 RowType)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0062|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32.d1_dream' is not a proposition\n  RowType (CellOffset 2 RowType)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0063|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 55} invalid constructor ⟨...⟩, expected type must be an inductive type \n  ?m.25 (Vector ?m.24 ?m.26)",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0063|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 74} application type mismatch\n  mapMonad v.get\nargument\n  v.get\nhas type\n  Fin n → M α : Type ?u.30\nbut is expected to have type\n  Vector (?m.42 ?m.41) ?m.43 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0063|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 85} application type mismatch\n  map (fun a => M a) v\nargument\n  v\nhas type\n  Vector (M α) n : Type\nbut is expected to have type\n  Vector Type ?m.60 : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0064|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaD.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → ElaboratedCircuit (F p) KeccakRow KeccakRow",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0064|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaD.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → ElaboratedCircuit (F p) KeccakRow KeccakRow",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0064|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaD.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → ElaboratedCircuit (F p) KeccakRow KeccakRow",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0065|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 91} application type mismatch\n  eval (x.add y)\nargument\n  x.add y\nhas type\n  Expression F : Type\nbut is expected to have type\n  Environment ?m.35 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0066|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 29} failed to synthesize\n  Membership (F p) Type\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0066|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 30} failed to synthesize\n  LT (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0066|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 42} failed to synthesize\n  LE (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0067|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 27} application type mismatch\n  @Circuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0067|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown constant 'Circuit.soundness'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0067|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown constant 'Circuit.Soundness'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0067|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 2} unknown constant 'Circuit.soundness'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0068|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0068|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0068|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0068|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 28} function expected at\n  P\nterm has type\n  ?m.25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0069|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 53} application type mismatch\n  @Circuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0069|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} application type mismatch\n  @Condition F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0069|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 40} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0069|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} application type mismatch\n  @Condition F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0070|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 31} application type mismatch\n  Inputs F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0070|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 31} application type mismatch\n  Inputs F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0071|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 79} function expected at\n  subcircuitsConsistent\nterm has type\n  ?m.95",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0071|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} →\n        {circuit : α → Circuit F β} → (a : α) → [explicit : ExplicitCircuits circuit] → ExplicitCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0071|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} →\n        (circuit : α → Circuit F β) → (a : α) → [explicit : ExplicitCircuits circuit] → ExplicitCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0071|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 23} application type mismatch\n  ExplicitCircuits.localLength Gadgets.Addition32Full.add32_full a\nargument\n  a\nhas type\n  α : Type\nbut is expected to have type\n  Var Gadgets.Addition32Full.Inputs (_root_.F pBabybear) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0072|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} function expected at\n  row\nterm has type\n  ?m.91",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0073|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} →\n        {m : ℕ} →\n          [inst_1 : Inhabited β] →\n            [inst_2 : Inhabited α] →\n              Vector α m →\n                β →\n                  (body",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0073|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} →\n        {m : ℕ} →\n          [inst_1 : Inhabited β] →\n            [inst_2 : Inhabited α] →\n              Vector α m →\n                β →\n                  (body",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0073|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 2} expected '{' or indented tactic sequence",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0073|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} →\n        (m : ℕ) →\n          [inst_1 : Inhabited β] →\n            [inst_2 : Inhabited α] →\n              Vector α m →\n                β →\n                  (body",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0074|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Theta.d1_dream' is not a proposition\n  {p : ℕ} →\n    [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p) → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0074|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Theta.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0074|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Theta.d1_dream' is not a proposition\n  {p : ℕ} →\n    [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p) → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0076|0": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 17} failed to infer binder type\nwhen the resulting type of a declaration is explicitly provided, all holes (e.g., `_`) in the header are resolved before the declaration body is processed",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0076|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0076|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0076|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0077|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0077|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0077|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0078|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 79} invalid field 'arity', the environment does not contain 'FlatOperation.arity'\n  row\nhas type\n  FlatOperation ?m.47",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0078|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 43} invalid field notation, function 'FlatOperation.localLength' does not have argument with type (FlatOperation ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0078|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [Field F] → FlatOperation F → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0078|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [Field F] → FlatOperation F → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0079|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 61} application type mismatch\n  Specs.Keccak256.theta_c rhs\nargument\n  rhs\nhas type\n  Vector ℕ 5 : Type\nbut is expected to have type\n  Vector ℕ 25 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0079|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0080|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0080|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 2} expected '{' or indented tactic sequence",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0080|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 57} failed to synthesize\n  HMul (F p) (F p) (Expression ?m.25)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0081|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0082|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 41} application type mismatch\n  FormalCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0082|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 2} unknown constant 'Circuit.computableWitnesses'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0082|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 2} unknown constant 'Circuit.computableWitnesses'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0083|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'TableConstraint.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0083|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'TableConstraint.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0083|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'TableConstraint.d1_dream' is not a proposition\n  {F : Type} → {S : Type → Type} → [ProvableType S] → [Field F] → {W : ℕ+} → Var S F → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0084|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 21} type expected, got\n  (ByteLessThanTwoPower : Fin 9 → Table (F ?m.133) field)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0084|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 33} failed to synthesize\n  Membership (F p) (Fin 9 → Table (F ?m.278) field)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0084|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 39} unknown identifier 'two_exponent.val'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0084|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 25} invalid field 'length', the environment does not contain 'Fin.length'\n  two_exponent\nhas type\n  Fin 9",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0085|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 25} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0085|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0085|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0085|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 25} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0087|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Xor32.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0087|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0087|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0087|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0088|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 78} application type mismatch\n  fieldFromBits bits\nargument\n  bits\nhas type\n  Vector (Expression (F p)) n : Type\nbut is expected to have type\n  Vector (F ?m.18) ?m.20 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0088|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Utils.Bits.d1_dream' is not a proposition\n  {p : ℕ} → [prime : Fact (Nat.Prime p)] → {n : ℕ} → Vector (Expression (F p)) n → Expression (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0088|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Utils.Bits.d1_dream' is not a proposition\n  {p : ℕ} → [prime : Fact (Nat.Prime p)] → {n : ℕ} → Vector (Expression (F p)) n → Expression (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0088|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 64} invalid field 'val', the environment does not contain 'Expression.val'\n  fieldFromBitsExpr bits\nhas type\n  Expression (F p)",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0089|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 4} application type mismatch\n  U64.Normalized x\nargument\n  x\nhas type\n  Var U64 (F p) : Type\nbut is expected to have type\n  U64 (F ?m.93) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0089|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 19} application type mismatch\n  not64_bytewise x\nargument\n  x\nhas type\n  ℕ : Type\nbut is expected to have type\n  Var U64 (F ?m.242) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0089|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 21} unexpected token ':'; expected ':=', 'where' or '|'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0089|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 65} application type mismatch\n  not64_bytewise x.Normalized\nargument\n  x.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  Var U64 (F ?m.98) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0091|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 15} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0091|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0091|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 15} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0091|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64.Theorems.d1_dream' is not a proposition\n  Vector ℕ 8 → ℕ → Vector ℕ 8",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0092|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 27} application type mismatch\n  RowType F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0092|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {p_babybear : ℕ} → RowType (F p_babybear)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0092|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Contains\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0093|0": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 27} failed to infer binder type\nwhen the resulting type of a declaration is explicitly provided, all holes (e.g., `_`) in the header are resolved before the declaration body is processed",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0093|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → String → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0093|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0094|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.KeccakInductive.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → InductiveTable (F p) KeccakState KeccakBlock",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0094|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.KeccakInductive.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → InductiveTable (F p) KeccakState KeccakBlock",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0094|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.KeccakInductive.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → InductiveTable (F p) KeccakState KeccakBlock",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0095|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0095|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0095|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0096|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → BLAKE3State (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0096|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → BLAKE3State (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0096|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0096|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → BLAKE3State (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0097|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 84} unexpected token '='; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0097|1": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 27} failed to prove index is valid, possible solutions:\n  - Use `have`-expressions to prove the index is valid\n  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid\n  - Use `a[i]?` notation instead, result is a",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0097|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  Vector (Fin 25) 25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0098|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0098|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0098|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0098|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0099|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → {α : Type} → TableConstraint W S F α → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0099|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → {α : Type} → TableConstraint W S F α → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0099|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → TableConstraint W S F Unit → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0099|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → TableConstraint W S F Unit → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0100|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {State Input : TypeMap} →\n        [inst : ProvableType State] →\n          [inst_1 : ProvableType Input] → {N : ℕ} → TraceOfLength F (ProvablePair State Input) N → List (Input ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0100|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {State Input : TypeMap} →\n        [inst : ProvableType State] →\n          [inst_1 : ProvableType Input] → {N : ℕ} → TraceOfLength F (ProvablePair State Input) N → List (Input ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0100|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {State Input : TypeMap} →\n        [inst : ProvableType State] →\n          [inst_1 : ProvableType Input] → {N : ℕ} → TraceOfLength F (ProvablePair State Input) N → List (Input ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0100|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [Field F] →\n      {State Input : TypeMap} →\n        [inst : ProvableType State] →\n          [inst_1 : ProvableType Input] → {N : ℕ} → TraceOfLength F (ProvablePair State Input) N → List (Input ",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0101|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32Inductive.d1_dream' is not a proposition\n  ℕ → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0101|1": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 17} failed to infer binder type\nwhen the resulting type of a declaration is explicitly provided, all holes (e.g., `_`) in the header are resolved before the declaration body is processed",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0101|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32Inductive.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → ℕ → Row (F p) → ℕ → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0101|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 24} type expected, got\n  (formalTable i : FormalTable (F ?m.104) (ProvablePair Row unit))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0102|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 68} function expected at\n  elaborated\nterm has type\n  ElaboratedCircuit (F ?m.1387) Input KeccakState",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0102|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 52} function expected at\n  circuit\nterm has type\n  FormalCircuit (F ?m.1479) Input KeccakState",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0102|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.AbsorbBlock.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 64 → ElaboratedCircuit (F p) Input KeccakState",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0103|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64.d1_dream' is not a proposition\n  {p : ℕ} →\n    [Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 64 → ℕ → U64 (F p) → U64 (Expression (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0103|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  @Circuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0103|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 78} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.1299)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0103|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 64 → ℕ → U64 (Expression (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0104|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 4, 'column': 6} invalid field 'soundness', the environment does not contain 'Circuit.soundness'\n  main input\nhas type\n  Circuit ?m.172 Unit",
+   "n_errors": 4
+  },
+  "clean@w1|s1|p0104|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 75} failed to synthesize\n  Membership ?m.859 (Var α F × Var α F)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0104|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 47} application type mismatch\n  @elaborated ?m.1710 ?m.1711 input\nargument\n  input\nhas type\n  Var α F × Var α F : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s1|p0105|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 74} application type mismatch\n  eval (circuit.proverEnvironment input) (ElaboratedCircuit.main (const input) 0)\nargument\n  ElaboratedCircuit.main (const input) 0\nhas type\n  Var β F × List (Operation F) : Type\nbut is expected to have type\n  Var β F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0105|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 4} invalid field notation, type is not of the form (C ...) where C is a constant\n  circuit.constantOutput input\nhas type\n  β F",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0105|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 44} application type mismatch\n  eval env input\nargument\n  input\nhas type\n  α F : Type\nbut is expected to have type\n  Var β F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0106|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 31} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0106|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} type mismatch\n  toString\nhas type\n  ?m.40 → String : Type ?u.39\nbut is expected to have type\n  Json : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0106|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 14} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0106|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 14} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0107|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0107|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0107|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0107|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0109|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [Field F] → Environment F → Expression F → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0109|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Circuit.d1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Environment F → List (Operation F) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0110|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 38} type expected, got\n  (Var field : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0110|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.ByteDecomposition.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 8 → FormalCircuit (F p) field Outputs",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0110|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 38} type expected, got\n  (Var field : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0110|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.ByteDecomposition.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 8 → FormalCircuit (F p) field Outputs",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0112|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 31} invalid dotted identifier notation, unknown identifier `Circuit.opposite` from expected type\n  Circuit ?m.25 ℕ",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0112|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Field ?m.25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0112|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Field ?m.25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0112|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 27} invalid field 'localLength', the environment does not contain 'Prod.localLength'\n  getOffset n\nhas type\n  ℕ × List (Operation ?m.27)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0113|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Xor64.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → ElaboratedCircuit (F p) Inputs U64",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0113|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 2} function expected at\n  ComputableWitnesses'\nterm has type\n  ?m.92",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0113|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 51} application type mismatch\n  @Soundness ?m.90 ?m.91 ?m.92 ?m.93 F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0114|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 32} failed to synthesize\n  LT (U64 (F ?m.98))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0114|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 32} invalid field 'val', the environment does not contain 'U64.val'\n  fromUInt64 x\nhas type\n  U64 (F ?m.91)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0114|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 31} invalid field 'val', the environment does not contain 'U64.val'\n  fromUInt64 x\nhas type\n  U64 (F ?m.91)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0114|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 32} invalid field 'val', the environment does not contain 'U64.val'\n  fromUInt64 ↑↑x\nhas type\n  U64 (F ?m.98)",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0115|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Term → Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0115|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  TacticM Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0115|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  TacticM Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0115|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {Term : Sort u_1} → Term → TacticM Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0117|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0117|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0117|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0117|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0118|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0118|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Specs.Keccak256.d1_dream' is not a proposition\n  Vector ℕ 25 → UInt64 → Vector ℕ 25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0118|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Specs.Keccak256.d1_dream' is not a proposition\n  Vector ℕ 25 → UInt64 → Vector ℕ 25",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0118|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 19} invalid field 'Normalized', the environment does not contain 'Vector.Normalized'\n  iota state rc\nhas type\n  Vector ℕ 25",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0119|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 39} application type mismatch\n  rotRight32 xs\nargument\n  xs\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0119|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 39} application type mismatch\n  rotRight32 xs\nargument\n  xs\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0120|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Permutation.d1_dream' is not a proposition\n  {ComputableWitnesses : Sort u_1} → {ComputableWitnesses' : Sort u_2} → ComputableWitnesses → ComputableWitnesses'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0120|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 68} application type mismatch\n  Var β F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 5
+  },
+  "clean@w1|s1|p0120|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 40} application type mismatch\n  Var β F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0120|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} function expected at\n  ComputableWitnesses\nterm has type\n  ?m.1283",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0121|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  Byte F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0121|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 33} function expected at\n  mk\nterm has type\n  ?m.17",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0121|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  Variable F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0121|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 24} unknown constant 'F.mk'",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0122|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 76} unexpected token ')'; expected ':=', 'where' or '|'",
+   "n_errors": 2
+  },
+  "clean@w1|s1|p0122|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 16} application type mismatch\n  circuit.bind n\nargument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  α → Circuit F ?m.78 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0124|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 52} application type mismatch\n  Soundness (F p) (rot32_bits offset)\nargument\n  rot32_bits offset\nhas type\n  U32 (Expression (F ?m.1306)) → Circuit (F ?m.1306) (Var U32 (F ?m.1306)) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1295 ?m.1294 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s1|p0124|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 96} function expected at\n  spec_rot32_bits\nterm has type\n  ?m.1348",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0000|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} application type mismatch\n  Soundness (F p) (rot64_bits offset)\nargument\n  rot64_bits offset\nhas type\n  Var U64 (F ?m.1311) → Circuit (F ?m.1311) (Var U64 (F ?m.1311)) : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1295 ?m.1294 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0001|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State Input : TypeMap} →\n        [inst_1 : ProvableType State] →\n          [inst_2 : ProvableType Input] →\n            {table : InductiveTable F State Input} → TableCo",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0001|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State Input : TypeMap} →\n        [inst_1 : ProvableType State] →\n          [inst_2 : ProvableType Input] →\n            InductiveTable F State Input → TableConstraint 2",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0001|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State Input : TypeMap} →\n        [inst_1 : ProvableType State] →\n          [inst_2 : ProvableType Input] →\n            InductiveTable F State Input → TableConstraint 2",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0001|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State Input : TypeMap} →\n        [inst_1 : ProvableType State] →\n          [inst_2 : ProvableType Input] →\n            InductiveTable F State Input → TableConstraint 2",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0002|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 76} failed to synthesize\n  ProvableType (Prod (Var Expression F))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0002|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 64} failed to synthesize\n  Membership ?m.77 (Var (ProvablePair α α) F)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0002|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 47} application type mismatch\n  @elaborated ?m.1204 ?m.1205 input\nargument\n  input\nhas type\n  Var α F × Var α F : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0002|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 34} application type mismatch\n  ConstraintsHold.Soundness env (ElaboratedCircuit.main ?m.145)\nargument\n  ElaboratedCircuit.main ?m.145\nhas type\n  Circuit ?m.127 (Var unit ?m.127) : Type\nbut is expected to have type\n  List (Operation F) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0003|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 32} invalid field 'val', the environment does not contain 'U64.val'\n  fromUInt64 x\nhas type\n  U64 (F ?m.91)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0003|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 31} invalid field 'val', the environment does not contain 'U64.val'\n  fromUInt64 x\nhas type\n  U64 (F ?m.91)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0003|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 61} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.233)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0003|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 32} failed to synthesize\n  LT (U64 (F ?m.91))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0004|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} function expected at\n  main\nterm has type\n  ?m.1299",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0004|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 71} function expected at\n  main\nterm has type\n  ?m.1300",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0004|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 2, 'column': 22} invalid occurrence of `·` notation, it must be surrounded by parentheses (e.g. `(· + 1)`)",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0005|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci8Table.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → SingleRowConstraint RowType (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0005|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 19} type expected, got\n  (RowType : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0005|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 19} type expected, got\n  (RowType : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0006|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0007|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} application type mismatch\n  mapFinRange create\nargument\n  create\nhas type\n  Fin n → α : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0007|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} function expected at\n  create\nterm has type\n  ?m.35",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0007|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 63} function expected at\n  create\nterm has type\n  ?m.35",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0007|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} function expected at\n  create\nterm has type\n  ?m.35",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0008|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 63} invalid field notation, function 'Vector.mapRange' does not have argument with type (Vector ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0009|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 21} application type mismatch\n  Function.eval env\nargument\n  env\nhas type\n  Environment F : Type\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0009|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 41} application type mismatch\n  ProvableVector α\nargument\n  α\nhas type\n  Type : Type 1\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0009|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 13} invalid field 'type', the environment does not contain 'FlatOperation.type'\n  op\nhas type\n  FlatOperation F",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0009|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 22} application type mismatch\n  @size op\nargument\n  op\nhas type\n  FlatOperation F : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0010|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 90} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0010|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 76} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0010|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 76} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0010|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Permutation.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0011|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.BLAKE3.Permute.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → FormalCircuit (F p) BLAKE3State BLAKE3State",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0011|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 114} unexpected token '→'; expected ','",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0011|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 86} application type mismatch\n  @Subcircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0012|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} application type mismatch\n  x.Normalized\nargument\n  x\nhas type\n  U32 ℕ : Type\nbut is expected to have type\n  U32 (F ?m.250) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0012|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 33} application type mismatch\n  x.Normalized\nargument\n  x\nhas type\n  U32 ℕ : Type\nbut is expected to have type\n  U32 (F ?m.92) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0012|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} application type mismatch\n  x.Normalized\nargument\n  x\nhas type\n  U32 ℕ : Type\nbut is expected to have type\n  U32 (F ?m.92) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0012|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} application type mismatch\n  x.valueNat\nargument\n  x\nhas type\n  U32 (F p) : Type\nbut is expected to have type\n  U32 ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0013|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 53} unknown constant 'Gadgets.Xor64.Inputs.UsesLocalWitnesses'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0013|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} application type mismatch\n  Inputs F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0013|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 9} unexpected token ':'; expected ':=', 'where' or '|'",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0014|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 51} unexpected token '`'; expected ')', ',' or ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0014|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 52} function expected at\n  fib32json\nterm has type\n  Lean.Json",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0015|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {M : TypeMap} → NonEmptyProvableType M",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0016|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 19} application type mismatch\n  not64_bytewise x\nargument\n  x\nhas type\n  ℕ : Type\nbut is expected to have type\n  Var U64 (F ?m.242) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0016|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 4} application type mismatch\n  U64.Normalized (not64_bytewise x)\nargument\n  not64_bytewise x\nhas type\n  Var U64 (F p) : Type\nbut is expected to have type\n  U64 (F ?m.136) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0016|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 65} application type mismatch\n  not64_bytewise x.Normalized\nargument\n  x.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  Var U64 (F ?m.97) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0016|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} application type mismatch\n  U64.Normalized x\nargument\n  x\nhas type\n  Var U64 (F p) : Type\nbut is expected to have type\n  U64 (F ?m.93) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0017|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 40} application type mismatch\n  ExplicitCircuit (circuit a)\nargument\n  circuit a\nhas type\n  Var field (_root_.F pBabybear) × List (Operation (_root_.F pBabybear)) : Type\nbut is expected to have type\n  Circuit ?m.28 ?m.30 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0017|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 68} application type mismatch\n  ExplicitCircuit (circuit a)\nargument\n  circuit a\nhas type\n  Var field (_root_.F pBabybear) × List (Operation (_root_.F pBabybear)) : Type\nbut is expected to have type\n  Circuit ?m.38 ?m.40 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0017|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} application type mismatch\n  Var β\nargument\n  β\nhas type\n  Type : Type 1\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0017|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} application type mismatch\n  circuit a\nargument\n  a\nhas type\n  α : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0018|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0018|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0018|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0018|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} → [inst : Field F] → Circuit F (Variable F)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0019|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 53} invalid argument name 'state' for function",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0020|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 52} function expected at\n  circuit\nterm has type\n  FormalCircuit (F ?m.1655) Input KeccakState",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0020|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.AbsorbBlock.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 64 → ElaboratedCircuit (F p) Input KeccakState",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0020|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} application type mismatch\n  (main input).operations rc\nargument\n  rc\nhas type\n  UInt64 : Type\nbut is expected to have type\n  optParam ℕ 0 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0021|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Circuit (F p) Inputs\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0021|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  FormalCircuit (F pBabybear) U32 U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0021|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 16} function expected at\n  circuit init\nterm has type\n  Var field (F pBabybear) × List (Operation (F pBabybear))",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0023|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Theta.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0024|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [Fact (p > 2 ^ 16 + 2 ^ 8)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0024|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [Fact (p > 2 ^ 16 + 2 ^ 8)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0024|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [Fact (p > 2 ^ 16 + 2 ^ 8)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0024|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 49} failed to synthesize\n  OfNat (KeccakState (F ?m.1285)) 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  KeccakState (F ?m.1285)\ndue to the absence of the instance above\n\nAdditional diagnostic information may be",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0025|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0025|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0025|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Chi.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var KeccakState (F p) → Circuit (F p) (Var KeccakState (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0025|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  (Vector.get state ↑i).Normalized\nargument\n  Vector.get state ↑i\nhas type\n  U64 (Expression (F p)) : Type\nbut is expected to have type\n  U64 (F ?m.164) : Type",
+   "n_errors": 9
+  },
+  "clean@w1|s2|p0026|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 99} application type mismatch\n  proverEnvironment circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.110 ?m.112 ?m.113 → FormalCircuit ?m.110 ?m.112 ?m.113 : Type\nbut is expected to have type\n  LookupCircuit ?m.88 ?m.90 ?m.91 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0026|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 20} application type mismatch\n  circuit.soundness fun env => eval env\nargument\n  fun env => eval env\nhas type\n  (env : Environment ?m.97) → Var (?m.116 env) ?m.97 → ?m.116 env ?m.97 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0026|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 30} application type mismatch\n  proverEnvironment circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.72 ?m.74 ?m.75 → FormalCircuit ?m.72 ?m.74 ?m.75 : Type\nbut is expected to have type\n  LookupCircuit (Expression F) ?m.48 ?m.49 : Type",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0026|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 20} application type mismatch\n  proverEnvironment circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.47 ?m.49 ?m.50 → FormalCircuit ?m.47 ?m.49 ?m.50 : Type\nbut is expected to have type\n  LookupCircuit ?m.41 ?m.43 ?m.44 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0027|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] → [inst_1 : Field F] → {W : ℕ+} → TableConstraint W S F Unit → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0027|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → TableConstraint W S F Unit → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0027|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → TableConstraint W S F Unit → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0027|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      {W : ℕ+} → [inst : ProvableType S] → [inst_1 : Field F] → {tc : TableConstraint W S F Unit} → Array F → Array F",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0028|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} → {circuit : α → Circuit F β} → ConstantCircuits circuit → (a : α) → ConstantCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0028|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} → {circuit : α → Circuit F β} → ConstantCircuits circuit → (a : α) → ConstantCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0028|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} → {circuit : α → Circuit F β} → ConstantCircuits circuit → (a : α) → ConstantCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0028|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : Type} → {circuit : α → Circuit F β} → ConstantCircuits circuit → (a : α) → ConstantCircuit (circuit a)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0030|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} application type mismatch\n  @Condition F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0030|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 40} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0030|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} application type mismatch\n  @Condition F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0030|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 40} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0031|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} application type mismatch\n  Prod (splitTwoBytes i < 256)\nargument\n  splitTwoBytes i < 256\nhas type\n  Prop : Type\nbut is expected to have type\n  Type ?u.68 : Type (?u.68 + 1)",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0032|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 65} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0033|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaD.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → FormalCircuit (F p) KeccakRow KeccakRow",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0033|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) circuit\nargument\n  circuit\nhas type\n  FormalCircuit (F ?m.1292) KeccakRow KeccakRow : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1281 ?m.1280 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0033|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) circuit\nargument\n  circuit\nhas type\n  FormalCircuit (F ?m.1292) KeccakRow KeccakRow : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1281 ?m.1280 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0034|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 51} application type mismatch\n  KeccakRow F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0035|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → String → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0035|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  ℕ → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0035|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 73} application type mismatch\n  TraceOfLength F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0036|0": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 17} failed to infer binder type\nwhen the resulting type of a declaration is explicitly provided, all holes (e.g., `_`) in the header are resolved before the declaration body is processed",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0036|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} failed to synthesize\n  OfNat Type 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Type\ndue to the absence of the instance above\n\nAdditional diagnostic information may be available using the `set_option diagnos",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0036|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 24} type expected, got\n  (formalTable i : FormalTable (F ?m.104) (ProvablePair Row unit))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0036|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 44} unknown constant 'FormalTable.lookup'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0037|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0037|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0037|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0037|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Trace.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {P : Trace F S → Sort u_1} →\n          P (<+>) →\n            ((row : Row F S) → P (<+> +> row)) →\n              ((curr next : Row F S) → (rest",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0038|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 26} type expected, got\n  (F : ℕ → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0038|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 23} type expected, got\n  (Inputs : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0038|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} application type mismatch\n  Inputs F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0038|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 29} unknown identifier 'Addition8.soundness'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0039|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  Field (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0039|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  Field (F p)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0039|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 41} invalid argument name 'p' for function",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0039|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'fib_relation_babybear.soundness'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0040|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32Full.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var Inputs (F p) → Circuit (F p) (Var Outputs (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0040|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} function expected at\n  Circuit (F p) (Var Outputs (F p))\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0040|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32Full.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → Var Inputs (F p) → Circuit (F p) (Var Outputs (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0040|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} function expected at\n  Circuit (F p) (Var Outputs (F p))\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0041|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'ElaboratedCircuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : TypeMap} → [inst_1 : ProvableType α] → [inst_2 : ProvableType β] → ElaboratedCircuit F β α → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0041|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'ElaboratedCircuit.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {α β : TypeMap} → [inst_1 : ProvableType α] → [inst_2 : ProvableType β] → ElaboratedCircuit F β α → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0042|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  Variable F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0042|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} application type mismatch\n  Byte F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0042|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 24} unknown constant 'F.mk'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0042|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  Variable F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0043|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 49} application type mismatch\n  Soundness (F p) circuit\nargument\n  circuit\nhas type\n  Fin 8 → FormalCircuit (F ?m.37) U64 U64 : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.26 ?m.25 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0043|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 64} unexpected token; expected ':=', 'where' or '|'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0043|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 77} type mismatch\n  circuit off\nhas type\n  FormalCircuit (F ?m.115) U64 U64 : Type\nbut is expected to have type\n  Subcircuit (F ?m.100) 0 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0043|3": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 2, 'column': 2} typeclass instance problem is stuck, it is often due to metavariables\n  Field (F ?m.26)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0044|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 86} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0044|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 86} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0044|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 33} function expected at\n  main\nterm has type\n  ?m.131",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0044|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 86} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0045|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  circuit.forAll n prop\nhas type\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0045|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  circuit.forAll n prop\nhas type\n  Prop",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0045|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 69} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0046|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0046|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0046|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0046|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0048|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci32.d1_dream' is not a proposition\n  RowType (CellOffset 2 RowType)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0049|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} application type mismatch\n  theta_c roundConstants\nargument\n  roundConstants\nhas type\n  Vector UInt64 24 : Type\nbut is expected to have type\n  Vector ℕ 25 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0049|1": {
+   "kind": "type mismatch",
+   "first_error": "{'line': 1, 'column': 66} type mismatch\n  state[0] ^^^ state[1] ^^^ state[2] ^^^ state[3] ^^^ state[4] ^^^ state[5] ^^^ state[6] ^^^ state[7] ^^^ state[8] ^^^\n                                  state[9] ^^^\n                                state[10] ^^^\n                              state[11] ^^^\n    ",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0049|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 22} function expected at\n  rotate\nterm has type\n  ?m.20",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0050|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 42} invalid field notation, type is not of the form (C ...) where C is a constant\n  assumptions input\nhas type\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0050|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 89} typeclass instance problem is stuck, it is often due to metavariables\n  OfNat (?m.1060 ?m.702) 1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  ?m.1060 ?m.702\ndue to the absence of the instance above",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0050|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0050|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 42} type expected, got\n  ((x, y, carry_in) : ?m.96 × ?m.111 × ?m.126)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0051|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 46} application type mismatch\n  Soundness (F p) fun x => x\nargument\n  fun x => x\nhas type\n  ?m.25 → ?m.25 : Sort ?u.24\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.20 ?m.19 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0051|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 43} application type mismatch\n  Boolean p\nargument\n  p\nhas type\n  ℕ : Type\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0051|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 34} application type mismatch\n  Var (ProvableVector α n) F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0051|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 2, 'column': 25} type expected, got\n  (x : ℕ)",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0052|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0052|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 33} invalid field 'toElaboratedCircuit', the environment does not contain 'FormalCircuit.toElaboratedCircuit'\n  circuit off\nhas type\n  FormalCircuit (F ?m.26) U32 U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0053|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0053|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 51} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0053|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0053|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0054|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 33} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (?m.160 > 512)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0054|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 33} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (?m.160 > 512)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0054|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 33} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (?m.160 > 512)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0055|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 33} function expected at\n  contains_iff\nterm has type\n  ?m.228",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0055|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 28} function expected at\n  contains_iff\nterm has type\n  ?m.136",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0055|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 46} unknown identifier 'two_exponent.val'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0055|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0056|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} application type mismatch\n  Circuit (F p) KeccakState\nargument\n  KeccakState\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0056|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} application type mismatch\n  Circuit (F p) KeccakState\nargument\n  KeccakState\nhas type\n  Type → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0056|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 49} application type mismatch\n  Soundness (F p) (circuit rc)\nargument\n  circuit rc\nhas type\n  FormalCircuit (F ?m.1294) KeccakState KeccakState : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.1283 ?m.1282 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0056|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.KeccakRound.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → FormalCircuit (F p) KeccakState KeccakState",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0057|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} type mismatch\n  toString\nhas type\n  ?m.40 → String : Type ?u.39\nbut is expected to have type\n  Json : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0057|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 27} application type mismatch\n  ToJson fun x => Expression F → F\nargument\n  fun x => Expression F → F\nhas type\n  ?m.69 → Type : Sort (max 2 ?u.68)\nbut is expected to have type\n  Type ?u.67 : Type (?u.67 + 1)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0057|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 29} failed to synthesize\n  ProvableType Expression\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0057|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 24} failed to synthesize\n  Field x\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0058|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 26} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0058|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 34} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0058|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 37} failed to synthesize\n  ProvableType RowType\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0058|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Addition8.d1_dream' is not a proposition\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0059|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 24} unexpected token '<'; expected ':=', 'where' or '|'",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0060|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 73} function expected at\n  numAux\nterm has type\n  ?m.90",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0060|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'TableConstraint.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} → [inst : ProvableType S] → {W : ℕ+} → [inst_1 : Field F] → {α : Type} → TableConstraint W S F α",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0060|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'TableConstraint.d1_dream' is not a proposition\n  {F : Type} →\n    {S : Type → Type} →\n      [inst : ProvableType S] →\n        {W : ℕ+} → [inst_1 : Field F] → {α : Type} → TableConstraint W S F α → CellAssignment W S",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0060|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 56} type expected, got\n  (W : ℕ+)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0061|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} application type mismatch\n  circuit32 input\nargument\n  input\nhas type\n  Var Inputs (F p) : Type\nbut is expected to have type\n  Var Inputs (F pBabybear) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0062|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0062|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0062|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0064|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 43} unexpected token ':'; expected ':=', 'where' or '|'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0064|1": {
+   "kind": "type mismatch",
+   "first_error": "{'line': 1, 'column': 44} type mismatch\n  {\n    toArray :=\n      #[4132823147, 2420086736, 1951041921, 2483382132, 1478626316, 2397174491, 1858261849, 1494602388, 4275385857,\n        3719915132, 3025089236, 897128991, 1111177342, 4132823147, 2420086736, 1951041921, 2483382132, 1478626316,\n        23",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0064|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Specs.BLAKE3.Tests.d1_dream' is not a proposition\n  Vector ℕ 16",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0066|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 29} application type mismatch\n  @Soundness ?m.93 ?m.94 ?m.95 ?m.96 F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0066|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 7, 'column': 2} expected '{' or indented tactic sequence",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0067|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Field ?m.700",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0067|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field 'forEach', the environment does not contain 'Vector.forEach'\n  Vector.cons x xs\nhas type\n  Vector α (?m.680 + 1)",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0067|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 20} invalid field notation, function 'constant_output' does not have argument with type (Circuit ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 6
+  },
+  "clean@w1|s2|p0067|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 2} failed to synthesize\n  Inhabited α\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0068|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Field ?m.84",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0069|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 3, 'column': 9} type expected, got\n  (F : ℕ → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0069|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.And.And8.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0069|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 35} unknown identifier 'x.val'",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0069|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0070|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} application type mismatch\n  @Soundness ?m.177 ?m.178 ?m.179 ?m.180 (range_check n)\nargument\n  range_check n\nhas type\n  2 ^ n < ?m.181 → FormalAssertion (F ?m.181) field : Type\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0070|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 56} unexpected token ':='; expected '[MOD' or '[ZMOD'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0070|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 2} function expected at\n  range_check n hn\nterm has type\n  FormalAssertion (F p) field",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0070|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 85} invalid field 'assumptions', the environment does not contain 'F.assumptions'\n  x\nhas type\n  F p",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0071|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.KeccakInductive.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0071|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 32} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.1360)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0071|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 19} typeclass instance problem is stuck, it is often due to metavariables\n  Fact (Nat.Prime ?m.1287)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0071|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.KeccakInductive.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → KeccakState (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0072|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Expr → List Lean.Expr",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0072|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 186} unexpected token '=>'; expected ','",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0072|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Expr → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0072|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 20} function expected at\n  forallE\nterm has type\n  ?m.4",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0073|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 39} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0073|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 15} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0073|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} application type mismatch\n  rotRight64 xs\nargument\n  xs\nhas type\n  Vector ℕ 8 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0073|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64.Theorems.d1_dream' is not a proposition\n  Vector ℕ 8 → ℕ → Vector ℕ 8",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0074|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} application type mismatch\n  rotRight32 xs\nargument\n  xs\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0074|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 39} application type mismatch\n  rotRight32 xs\nargument\n  xs\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0074|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 57} unknown constant 'U32.ofLimbs'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0074|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 39} application type mismatch\n  rotRight32 xs\nargument\n  xs\nhas type\n  Vector ℕ 4 : Type\nbut is expected to have type\n  ℕ : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0075|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0075|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} unexpected token ','; expected ')'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0075|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Xor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → RawTable (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0076|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 102} application type mismatch\n  elaborated α\nargument\n  α\nhas type\n  TypeMap : Type 1\nbut is expected to have type\n  Fin 8 : Type",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0076|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 28} application type mismatch\n  f i\nargument\n  i\nhas type\n  α : Sort ?u.1296\nbut is expected to have type\n  Fin n : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0076|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation64Bits.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 8 → ElaboratedCircuit (F p) U64 U64",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0076|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 5} function expected at\n  elaborated ↑n\nterm has type\n  ElaboratedCircuit (F ?m.1721) U64 U64",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0077|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State : TypeMap} →\n        [inst_1 : ProvableType State] →\n          {Input : TypeMap} → [inst_2 : ProvableType Input] → State F → SingleRowConstraint (ProvablePair St",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0077|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State : TypeMap} →\n        [inst_1 : ProvableType State] →\n          (Input : TypeMap) → [inst_2 : ProvableType Input] → State F → SingleRowConstraint (ProvablePair St",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0077|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State : TypeMap} →\n        [inst_1 : ProvableType State] →\n          (Input : TypeMap) → [inst_2 : ProvableType Input] → State F → SingleRowConstraint (ProvablePair St",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0077|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'InductiveTable.d1_dream' is not a proposition\n  {F : Type} →\n    [inst : Field F] →\n      {State : TypeMap} →\n        [inst_1 : ProvableType State] →\n          (Input : TypeMap) → [inst_2 : ProvableType Input] → State F → SingleRowConstraint (ProvablePair St",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0079|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.AssertNormalized.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalAssertion (F p) U64",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0079|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.AssertNormalized.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalAssertion (F p) U64",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0079|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.AssertNormalized.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalAssertion (F p) U64",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0079|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'U64.AssertNormalized.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [p_large_enough : Fact (p > 512)] → FormalAssertion (F p) U64",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0080|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 65} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0081|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Tables.Fibonacci8Table.d1_dream' is not a proposition\n  ℕ → ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0081|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} function expected at\n  n\nterm has type\n  ℕ",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0081|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} unexpected token '<;>'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0082|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0082|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 31} application type mismatch\n  assumptions state.value\nargument\n  state.value\nhas type\n  Vector ℕ 25 : Type\nbut is expected to have type\n  KeccakState (F ?m.98) : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0083|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 49} unknown identifier 'as.push'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0083|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} application type mismatch\n  Iff v.ToPush\nargument\n  v.ToPush\nhas type\n  Type : Type 1\nbut is expected to have type\n  Prop : Type",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0083|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} type mismatch\n  v\nhas type\n  Vector α (n + 1) : Type\nbut is expected to have type\n  v.ToPush : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0084|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 58} invalid field 'toNat', the environment does not contain 'Vector.toNat'\n  bits\nhas type\n  Vector ℕ n",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0084|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 48} invalid field 'toBits', the environment does not contain 'Nat.toBits'\n  x\nhas type\n  ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0084|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} type mismatch\n  x\nhas type\n  ℕ : Type\nbut is expected to have type\n  Vector ℕ n : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0084|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 37} application type mismatch\n  toBits n (x + y) = toBits n x ++ toBits n y\nargument\n  toBits n x ++ toBits n y\nhas type\n  Vector ℕ (n + n) : outParam Type\nbut is expected to have type\n  Vector ℕ n : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0085|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} type mismatch\n  ops\nhas type\n  Operations ?m.27 : Type\nbut is expected to have type\n  List (FlatOperation ?m.27) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0085|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 73} type mismatch\n  ops\nhas type\n  Operations F : Type\nbut is expected to have type\n  List (FlatOperation F) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0085|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 58} invalid field 'toFlat', the environment does not contain 'Operation.toFlat'\n  op\nhas type\n  Operation F",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0086|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.Permutation.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → ℕ → ℕ → Var KeccakState (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0087|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} application type mismatch\n  @ElaboratedCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0087|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 32} application type mismatch\n  BLAKE3State F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0087|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} application type mismatch\n  @ElaboratedCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0088|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} application type mismatch\n  U32 x\nargument\n  x\nhas type\n  BitVec 32 : Type\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0088|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  (T : Type) → [DecidableEq T] → U32 T → U32 T",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0088|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 24} type expected, got\n  (U32 : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0089|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0089|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 11} application type mismatch\n  U64 F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0089|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0089|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0090|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 39} type expected, got\n  (Row : Type → (S : Type → Type) → [ProvableType S] → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0090|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 57} function expected at\n  fib8\nterm has type\n  ?m.14",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0090|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  Lean.Json",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0090|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 29} unexpected token; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0092|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} application type mismatch\n  Environment F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0092|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} function expected at\n  SubcircuitSoundness\nterm has type\n  ?m.92",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0093|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 35} application type mismatch\n  Var β\nargument\n  β\nhas type\n  Type : Type 1\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0093|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 40} application type mismatch\n  Circuit F α\nargument\n  α\nhas type\n  TypeMap : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0093|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 40} invalid field notation, type is not of the form (C ...) where C is a constant\n  fun a => pure (f a)\nhas type\n  α → Circuit F β",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0094|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 49} type mismatch\n  varFromOffset α offset\nhas type\n  Var α ?m.51 : Type\nbut is expected to have type\n  α F : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0094|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 27} application type mismatch\n  @computeValueFromOffset ?m.35 env\nargument\n  env\nhas type\n  Environment F : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0096|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.AbsorbBlock.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 2 ^ 16 + 2 ^ 8)] → Input (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0097|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Circuit (F p) Inputs\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0097|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  FormalCircuit (F pBabybear) U32 U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0099|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 48} application type mismatch\n  @ElaboratedCircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0099|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  main\nterm has type\n  ?m.1285",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0099|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 9} application type mismatch\n  theta state\nargument\n  state\nhas type\n  KeccakState (F p) : Type\nbut is expected to have type\n  Var KeccakState (F ?m.1282) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0099|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 3} function expected at\n  main\nterm has type\n  ?m.1283",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0100|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 15} function expected at\n  rotRight64\nterm has type\n  ?m.1695",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0100|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  Vector ℕ 8 → ℕ → Vector (Fin 25) 25",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0100|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.RhoPi.d1_dream' is not a proposition\n  Vector (Fin 64) 25",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0101|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 76} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0101|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 76} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0101|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 76} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0102|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 86} application type mismatch\n  toTable circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.117 ?m.119 ?m.120 → FormalCircuit ?m.117 ?m.119 ?m.120 : Type\nbut is expected to have type\n  LookupCircuit ?m.91 ?m.93 ?m.94 : Type",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0103|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 106} type mismatch\n  (init_row, n)\nhas type\n  Row F S × ℕ : Type\nbut is expected to have type\n  Array (Array F) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0103|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 106} unknown constant 'Array.ofSize'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0103|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 65} function expected at\n  Witnesses\nterm has type\n  ?m.62",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0103|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 107} failed to synthesize\n  HAppend (Array F) (Array ℕ) (Array (Array F))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0105|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 40} invalid field 'val', the environment does not contain 'Nat.val'\n  rotRight64 x offset\nhas type\n  ℕ",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0106|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0106|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 39} type mismatch\n  KeccakState.value\nhas type\n  KeccakState (F ?m.96) → Vector ℕ 25 : Type\nbut is expected to have type\n  KeccakBlock (F ?m.94) → Vector ℕ RATE : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0106|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 44} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0108|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Rotation32.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → Fin 32 → Var U32 (F p) → Circuit (F p) (Var U32 (F p))",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0108|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 20} application type mismatch\n  U32.value x\nargument\n  x\nhas type\n  Var U32 (F p) : Type\nbut is expected to have type\n  U32 (F ?m.1300) : Type",
+   "n_errors": 5
+  },
+  "clean@w1|s2|p0108|2": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 65} invalid field 'soundness', the environment does not contain 'Var.soundness'\n  x\nhas type\n  Var U32 (F p)",
+   "n_errors": 4
+  },
+  "clean@w1|s2|p0108|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 66} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0109|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaD.d1_dream' is not a proposition\n  {p : ℕ} →\n    [inst : Fact (Nat.Prime p)] →\n      [p_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)] → ElaboratedCircuit (F p) KeccakRow KeccakRow",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0109|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  ComputableWitnesses'\nterm has type\n  ?m.1281",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0109|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 91} function expected at\n  elaborated\nterm has type\n  ElaboratedCircuit (F ?m.1384) KeccakRow KeccakRow",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0110|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0110|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0110|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0110|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Keccak256.ThetaXor.d1_dream' is not a proposition\n  {p : ℕ} → [Fact (Nat.Prime p)] → [Fact (p > 512)] → Inputs (F p) → KeccakState (F p) → Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0111|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0111|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  IO Unit → IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0111|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 31} unknown identifier 'steps_str.toNat'",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0111|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  IO Unit",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0112|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  FormalTable (F p) Row\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0112|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Table (F p) Row\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0112|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Table (F p) Row\nterm has type\n  Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0112|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 24} invalid field 'assumption', the environment does not contain 'InductiveTable.assumption'\n  table\nhas type\n  InductiveTable (F ?m.115) Row unit",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0114|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 20} unexpected token ','; expected '}'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0114|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition8.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → FormalCircuit (F p) Inputs field",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0114|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 24} unexpected token ','; expected '}'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0114|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 32} type expected, got\n  (Inputs : Type → Type)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0115|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {p_babybear : ℕ} → RowType (F p_babybear)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0115|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'd1_dream' is not a proposition\n  {p_babybear : ℕ} → RowType (F p_babybear)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0115|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  Contains\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0116|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} function expected at\n  main\nterm has type\n  ?m.97",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0116|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 60} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0117|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 4} function expected at\n  SubcircuitSoundness\nterm has type\n  ?m.66",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0117|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 15} type mismatch\n  circuit\nhas type\n  Circuit (_root_.F pBabybear) (Var field (_root_.F pBabybear)) : Type\nbut is expected to have type\n  FormalCircuit F β α : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0117|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 4, 'column': 2} expected '{' or indented tactic sequence",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0118|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 36} application type mismatch\n  @varFromOffset F offset\nargument\n  offset\nhas type\n  ℕ : Type\nbut is expected to have type\n  TypeMap : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0118|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 35} invalid field 'val', the environment does not contain 'Expression.val'\n  b.var\nhas type\n  Expression (F p)",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0118|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 2} failed to synthesize\n  ProvableType byte\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0118|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 22} application type mismatch\n  @varFromOffset F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0119|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 81} type mismatch\n  h\nhas type\n  input.Normalized : Prop\nbut is expected to have type\n  Prop : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0119|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 61} failed to synthesize\n  OfNat ((F p → Bool) → Bool) 256\nnumerals are polymorphic in Lean, but the numeral `256` cannot be used in a context where the expected type is\n  (F p → Bool) → Bool\ndue to the absence of the instance above\n\nAdditional diagnostic information may be ava",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0119|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 4} invalid field notation, type is not of the form (C ...) where C is a constant\n  assumptions input\nhas type\n  Prop",
+   "n_errors": 2
+  },
+  "clean@w1|s2|p0120|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} function expected at\n  ComputableWitnesses\nterm has type\n  ?m.45",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0120|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 62} function expected at\n  localLength\nterm has type\n  ?m.53",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0120|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 75} function expected at\n  localLength\nterm has type\n  ?m.49",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0120|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 75} function expected at\n  localLength\nterm has type\n  ?m.49",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0121|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  circuit.forAll n prop\nhas type\n  Prop",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0122|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → FormalCircuit (F p) Inputs U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0122|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 35} application type mismatch\n  Soundness (F p) circuit\nargument\n  circuit\nhas type\n  FormalCircuit (F ?m.100) Inputs U32 : Type\nbut is expected to have type\n  ElaboratedCircuit (F p) ?m.89 ?m.88 : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0122|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → FormalCircuit (F p) Inputs U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0122|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {p : ℕ} → [inst : Fact (Nat.Prime p)] → [Fact (p > 512)] → FormalCircuit (F p) Inputs U32",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0123|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 60} unexpected token ':='; expected ':'",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0123|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 61} failed to synthesize\n  LT (U32 (Expression (F ?m.1326)))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0123|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 21} type mismatch\n  rotRight32 x.value (↑offset * 8)\nhas type\n  ℕ : Type\nbut is expected to have type\n  U32 (Expression (F ?m.1299)) : Type",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0123|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} application type mismatch\n  @Circuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+   "n_errors": 3
+  },
+  "clean@w1|s2|p0124|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 19} failed to synthesize\n  Field (RowType (F p))\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "clean@w1|s2|p0124|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 41} failed to synthesize\n  Field row\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 2
+  }
+ }
+}

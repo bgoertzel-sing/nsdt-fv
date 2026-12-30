@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4838.45it/s]
+prompt canary lean-formal-reasoning-program@w1: embedded proofs planted in file and lookup parts refused
+stage 2: done, 0.000 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4280.63it/s]
+prompt canary iris-lean@w1: embedded proofs planted in file and lookup parts refused
+stage 3: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4541.12it/s]
+prompt canary clean@w1: embedded proofs planted in file and lookup parts refused
+stage 4: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4664.53it/s]
+prompt canary capless-lean@w2: embedded proofs planted in file and lookup parts refused
+stage 5: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4453.84it/s]
+prompt canary lean-formal-reasoning-program@w2: embedded proofs planted in file and lookup parts refused
+stage 6: done, 0.001 GPU-hours so far
+Traceback (most recent call last):
+  File "/home/jovyan/d1/nsdt_fv/d1/run_step0.py", line 223, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/jovyan/d1/nsdt_fv/d1/run_step0.py", line 215, in main
+    dict(gen=cmd_gen, jobs=cmd_jobs, report=cmd_report)[a.cmd](a, cfg)
+  File "/home/jovyan/d1/nsdt_fv/d1/run_step0.py", line 84, in cmd_gen
+    prompts, texts = stage_prompts(j, snap, sid, a.snapshots, manifest, deps, a.embed)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jovyan/d1/nsdt_fv/d1/run_step0.py", line 34, in stage_prompts
+    v = V.build_view(d, snap, manifest)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jovyan/d1/nsdt_fv/d1/view.py", line 460, in build_view
+    raise ViewError(f'{snapshot_id}: {len(missing)} obligations not located: {missing[:5]}')
+nsdt_fv.d1.view.ViewError: clean@w2: 8 obligations not located: ['clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Utils.StateTransition.size_removeCycle_lt', 'clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Utils.StateTransition.acyclic_has_leaf_aux', 'clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Utils.StateTransition.path_with_back_edge_creates_cycle', 'clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Utils.StateTransition.acyclic_containsPath_nodup', 'clean@a134f91ff48ac6d85c9c8d90c64048244cdb6bff:Utils.StateTransition.acyclic_run_has_path_from_source_to_sink']

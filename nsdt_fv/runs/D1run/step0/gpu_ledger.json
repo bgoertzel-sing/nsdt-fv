@@ -1,0 +1,30 @@
+{
+ "seconds": 7560.001720843371,
+ "units": {
+  "step0.stage2.s1.P": 198.54528044210747,
+  "step0.stage2.s1.H": 263.94008753215894,
+  "step0.stage2.s1.H_curated": 194.3888538721949,
+  "step0.stage2.s2.P": 195.0938366050832,
+  "step0.stage2.s2.H": 200.1426500142552,
+  "step0.stage2.s2.H_curated": 194.65196567308158,
+  "step0.stage3.s1.P": 382.42413174314424,
+  "step0.stage3.s1.H": 384.67273364029825,
+  "step0.stage3.s1.H_curated": 384.21059544198215,
+  "step0.stage3.s2.P": 379.73306107195094,
+  "step0.stage3.s2.H": 383.5146578932181,
+  "step0.stage3.s2.H_curated": 377.4720125021413,
+  "step0.stage4.s1.P": 385.48831488518044,
+  "step0.stage4.s1.H": 445.14527289988473,
+  "step0.stage4.s1.H_curated": 394.67035547597334,
+  "step0.stage4.s2.P": 447.91557356202975,
+  "step0.stage4.s2.H": 488.42378320125863,
+  "step0.stage4.s2.H_curated": 432.36995848314837,
+  "step0.stage5.s1.P": 212.31377326790243,
+  "step0.stage5.s1.H": 215.2472221646458,
+  "step0.stage5.s1.H_curated": 210.5931062218733,
+  "step0.stage5.s2.P": 213.61603367095813,
+  "step0.stage5.s2.H": 236.40247746137902,
+  "step0.stage5.s2.H_curated": 229.59475471032783,
+  "step0.stage6.s1.P": 109.43122840719298
+ }
+}

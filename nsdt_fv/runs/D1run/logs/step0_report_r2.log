@@ -1,0 +1,55 @@
+{
+ "stub": false,
+ "complete": false,
+ "unchecked_candidates": 3005,
+ "items": 234,
+ "solved_percent": {
+  "P": 1.2820512820512822,
+  "H": 0.6410256410256411,
+  "H_curated": 1.2820512820512822
+ },
+ "H-P all": {
+  "items": 234,
+  "modules": 46,
+  "difference": -0.6410256410256411,
+  "low": -2.4541134466458816,
+  "high": 0.3058103975535168
+ },
+ "H-P without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": -0.3875968992248062,
+  "low": -2.054895245769541,
+  "high": 1.1111111111111112
+ },
+ "H_curated-P all": {
+  "items": 234,
+  "modules": 46,
+  "difference": 0.0,
+  "low": -1.829268292682927,
+  "high": 0.9523809523809523
+ },
+ "H_curated-P without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": 0.0,
+  "low": -0.9868421052631579,
+  "high": 1.1494252873563218
+ },
+ "H_curated-H all": {
+  "items": 234,
+  "modules": 46,
+  "difference": 0.6410256410256411,
+  "low": 0.0,
+  "high": 1.060686653771759
+ },
+ "H_curated-H without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": 0.3875968992248062,
+  "low": 0.0,
+  "high": 1.1278195488721805
+ },
+ "checker_canary_problems": [],
+ "verdict": "none: run not complete"
+}

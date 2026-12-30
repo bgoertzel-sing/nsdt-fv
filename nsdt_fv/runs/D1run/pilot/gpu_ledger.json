@@ -1,0 +1,15 @@
+{
+ "seconds": 3169.5655302507803,
+ "units": {
+  "pilot.stage3.s1.conj": 699.165410688147,
+  "pilot.stage3.s1.proof": 186.12170468084514,
+  "pilot.stage3.s2.conj": 542.6420422508381,
+  "pilot.stage3.s2.proof": 47.18356511881575,
+  "pilot.stage4.s1.conj": 444.9169802349061,
+  "pilot.stage4.s1.proof": 197.49339978815988,
+  "pilot.stage4.s2.conj": 369.92385072866455,
+  "pilot.stage4.s2.proof": 239.41144932899624,
+  "pilot.stage5.s1.conj": 364.35638645803556,
+  "pilot.stage5.s2.conj": 78.35074097337201
+ }
+}

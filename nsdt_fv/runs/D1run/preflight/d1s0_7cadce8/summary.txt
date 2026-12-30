@@ -1,0 +1,26 @@
+== c0_commit start 2026-12-30T10:11:02Z: cat COMMIT; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader
+== c0_commit rc=0 secs=0
+== c1_config start 2026-12-30T10:11:02Z: (cd nsdt_fv/d1 && sha256sum -c CONFIG.sha256)
+== c1_config rc=0 secs=0
+== c2_pytest start 2026-12-30T10:11:02Z: PYTHONPATH=$PYTHONPATH:$HOME/d1/pytest_shim $PY -m pytest -q -p no:cacheprovider nsdt_fv/tests/test_D1.py
+== c2_pytest rc=0 secs=24
+== c3_adapters start 2026-12-30T10:11:26Z: grep adapter_model nsdt_fv/runs/N3/pod_outputs.sha256 | sha256sum -c
+== c3_adapters rc=0 secs=19
+== c8_evidence start 2026-12-30T10:11:45Z: (cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS)
+== c8_evidence rc=0 secs=0
+== c7_gtcheck start 2026-12-30T10:11:45Z: python3 nsdt_fv/n2/n2_check.py --jobs ~/n2/prep/gt_jobs.jsonl --out ~/d1s0/dry_gtcheck --workers 8
+== c7_gtcheck rc=0 secs=261
+== c4_dry3 start 2026-12-30T10:16:06Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1s0/dry3 --snapshots ~/d1/snap --answer-cap 6144 --stub --limit 8 --stages 3 --lean repl
+== c4_dry3 rc=0 secs=70
+== c4_dry4 start 2026-12-30T10:17:16Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1s0/dry4 --snapshots ~/d1/snap --answer-cap 6144 --stub --limit 8 --stages 4 --lean repl
+== c4_dry4 rc=0 secs=380
+== c4_dry5 start 2026-12-30T10:23:36Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1s0/dry5 --snapshots ~/d1/snap --answer-cap 6144 --stub --limit 8 --stages 5 --lean repl
+== c4_dry5 rc=0 secs=84
+PILOTCHECKSDONE
+== c6_step0gen start 2026-12-30T10:25:00Z: $S gen --root ~/d1s0/dry0 --stub --snapshots ~/d1/snap --answer-cap 6144 --obligations ~/c1/stream/obligations.jsonl
+== c6_step0gen rc=0 secs=510
+== c6_step0jobs start 2026-12-30T10:33:30Z: $S jobs --root ~/d1s0/dry0 --stub
+== c6_step0jobs rc=0 secs=0
+== c6_step0report start 2026-12-30T10:33:30Z: $S report --root ~/d1s0/dry0 --stub
+== c6_step0report rc=0 secs=1
+ALLDONE

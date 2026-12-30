@@ -1,0 +1,8 @@
+memguard.sh n2_check.py n3_c3export.py n3_checkloop.sh n3_prep.py n3_queue.sh n3_units.py 
+lean-formal-reasoning-program@w1 | /home/jovyan/c0/repl/lean-formal-reasoning-program/.lake/build/bin/repl | oleans 35 | import Frap.RedBlack | rc 0 | 7s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+iris-lean@w1 | /home/jovyan/c1/repl/v4.6.0-rc1/.lake/build/bin/repl | oleans 58 | import Iris.BI.BIBase | rc 0 | 4s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+clean@w1 | /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl | oleans 91 | import Clean.Utils.Rotation | rc 0 | 29s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+capless-lean@w2 | /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl | oleans 74 | import Capless.Subst.Basic | rc 0 | 23s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+lean-formal-reasoning-program@w2 | /home/jovyan/c0/repl/lean-formal-reasoning-program/.lake/build/bin/repl | oleans 58 | import Frap.RedBlack | rc 0 | 3s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+clean@w2 | /home/jovyan/c0/repl/clean/.lake/build/bin/repl | oleans 121 | import Clean.Utils.Rotation | rc 0 | 38s | {"messages":  [{"severity": "info",    "pos": {"line": 2, "column": 0},    "endPos": {"line": 2, "column": 5},    "data": "2"}],  "env": 0}  
+rc=0

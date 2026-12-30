@@ -1,0 +1,22 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "lora": "/home/jovyan/n3/run/adapters/seed2/s05",
+ "lora_rank": 64,
+ "prompts": "/home/jovyan/d1s0/step0/prompts/step0.stage5.s2.H_curated.jsonl.gz",
+ "out_dir": "/home/jovyan/d1s0/step0/gens/step0.stage5.s2.H_curated",
+ "n": 8,
+ "seed": 205,
+ "temperature": 0.6,
+ "top_p": 0.95,
+ "max_tokens": 6144,
+ "max_prompt_tokens": 4096,
+ "enable_thinking": false,
+ "gpu_mem_util": 0.9,
+ "max_num_seqs": 128,
+ "dtype": "bfloat16",
+ "chunk": 64,
+ "raw_every": 64,
+ "lib_dir": "/home/jovyan/d1s0/nsdt_fv/c2",
+ "enforce_eager": true,
+ "merge_dir": "/home/jovyan/d1s0/step0/merged/step0.stage5.s2.H_curated"
+}

@@ -1,0 +1,20 @@
+== base model files
+622329984 /home/jovyan/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/model-00002-of-00002.safetensors
+3441185608 /home/jovyan/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/model-00001-of-00002.safetensors
+== bge files
+231508 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/vocab.txt
+711396 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json
+743 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json
+366 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json
+133466304 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/model.safetensors
+125 /home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5/snapshots/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/special_tokens_map.json
+qwen config qwen3 28 tok 151669
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 33/199 [00:00<00:00, 329.04it/s]Loading weights:  49%|████▊     | 97/199 [00:00<00:00, 479.87it/s]Loading weights:  95%|█████████▌| 190/199 [00:00<00:00, 669.94it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 629.80it/s]
+bge ok dim 384
+lean-formal-reasoning-program@w1 | toolchain leanprover/lean4:v4.9.0-rc2 | repl /home/jovyan/c0/repl/lean-formal-reasoning-program/.lake/build/bin/repl | oleans 35 | import  | 0s | timeout: failed to run command ‘lake’: No such file or directory
+iris-lean@w1 | toolchain leanprover/lean4:v4.6.0-rc1 | repl /home/jovyan/c1/repl/v4.6.0-rc1/.lake/build/bin/repl | oleans 58 | import  | 0s | timeout: failed to run command ‘lake’: No such file or directory
+clean@w1 | toolchain leanprover/lean4:v4.20.1 | repl /home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl | oleans 91 | import Clean | 0s | timeout: failed to run command ‘lake’: No such file or directory
+capless-lean@w2 | toolchain leanprover/lean4:v4.21.0 | repl /home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl | oleans 74 | import Capless | 0s | timeout: failed to run command ‘lake’: No such file or directory
+lean-formal-reasoning-program@w2 | toolchain leanprover/lean4:v4.9.0-rc2 | repl /home/jovyan/c0/repl/lean-formal-reasoning-program/.lake/build/bin/repl | oleans 58 | import  | 0s | timeout: failed to run command ‘lake’: No such file or directory
+clean@w2 | toolchain leanprover/lean4:v4.24.0 | repl /home/jovyan/c0/repl/clean/.lake/build/bin/repl | oleans 121 | import Clean.Tables.KeccakInductive | 0s | timeout: failed to run command ‘lake’: No such file or directory
+rc=0

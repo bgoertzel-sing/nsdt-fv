@@ -1,0 +1,981 @@
+{
+ "stage3": {
+  "snapshot": "iris-lean@w1",
+  "proposals": 1000,
+  "sum_check": 1000,
+  "seed_mismatch": 0,
+  "parse_disagree": 0,
+  "losses_by_seed": {
+   "1": {
+    "no single theorem statement": 297,
+    "duplicate: one existing theorem closes it": 28,
+    "does not elaborate": 105,
+    "kept": 6,
+    "no constant new in the stage": 41,
+    "duplicate of a snapshot theorem": 4,
+    "L-c restates Iris.OFE.Contractive.succ": 3,
+    "L-c not decided (failed control)": 10,
+    "duplicate of a dream": 5,
+    "L-c a test theorem follows from it: Iris.BI.affinely_intro": 1
+   },
+   "2": {
+    "duplicate of a snapshot theorem": 17,
+    "does not elaborate": 121,
+    "duplicate: one existing theorem closes it": 40,
+    "no single theorem statement": 239,
+    "kept": 14,
+    "duplicate of a dream": 8,
+    "no constant new in the stage": 49,
+    "L-c a test theorem follows from it: Iris.BI.or_symm": 1,
+    "L-c not decided (failed control)": 6,
+    "L-c restates Iris.OFE.Contractive.succ": 3,
+    "L-c a test theorem follows from it: Iris.OFE.Dist.distLater": 2
+   }
+  },
+  "losses_total": {
+   "no single theorem statement": 536,
+   "duplicate: one existing theorem closes it": 68,
+   "does not elaborate": 226,
+   "kept": 20,
+   "no constant new in the stage": 90,
+   "duplicate of a snapshot theorem": 21,
+   "L-c restates Iris.OFE.Contractive.succ": 6,
+   "L-c not decided (failed control)": 16,
+   "duplicate of a dream": 13,
+   "L-c a test theorem follows from it: Iris.BI.affinely_intro": 1,
+   "L-c a test theorem follows from it: Iris.BI.or_symm": 1,
+   "L-c a test theorem follows from it: Iris.OFE.Dist.distLater": 2
+  },
+  "no_single_theorem_kinds": {
+   "instance instead of theorem, the seed declaration re-stated": 48,
+   "def instead of theorem, the seed declaration re-stated": 168,
+   "code block without a declaration": 20,
+   "cut off at the token limit": 136,
+   "abbrev instead of theorem, the seed declaration re-stated": 36,
+   "several declarations (theorem)": 16,
+   "class instead of theorem, the seed declaration re-stated": 105,
+   "inductive instead of theorem, the seed declaration re-stated": 4,
+   "def instead of theorem": 3
+  },
+  "seed_declaration_kinds": {
+   "instance": 88,
+   "def": 560,
+   "inductive": 72,
+   "abbrev": 36,
+   "structure": 20,
+   "class": 224
+  },
+  "finish": {
+   "stop": 864,
+   "length": 136
+  },
+  "answer_tokens_mean": 931.6,
+  "prompt_tokens_mean": 1919.5,
+  "elab_env_probe": [
+   true,
+   true
+  ],
+  "elab_rechecked": 226,
+  "elab_kinds_forensics": {
+   "parse error": 129,
+   "failed to synthesize instance": 32,
+   "other Lean error": 53,
+   "unknown identifier or constant": 1,
+   "invalid field / dot notation": 3,
+   "cannot infer / stuck metavariables": 7,
+   "tactic failed": 1
+  },
+  "elab_kinds_reclassified": {
+   "other Lean error": 77,
+   "function expected / too many arguments": 51,
+   "failed to synthesize instance": 32,
+   "syntax error": 26,
+   "type mismatch": 23,
+   "stuck metavariables / cannot infer": 7,
+   "antiquotation ($x) in the statement": 5,
+   "invalid field / dot notation": 3,
+   "unknown identifier or constant": 1,
+   "tactic failed": 1
+  },
+  "no_single_theorem_seed_restated": 361,
+  "proof_attempts": 80,
+  "proof_env_probe": [
+   true,
+   true
+  ],
+  "proof_kinds_forensics": {
+   "parse error": 17,
+   "cut off at the token limit; Lean: parse error": 1,
+   "unknown identifier or constant": 8,
+   "tactic failed": 46,
+   "other Lean error": 2,
+   "no proof text (sorry or axiom)": 1,
+   "failed to synthesize instance": 4,
+   "unsolved goals": 1
+  },
+  "proof_kinds_reclassified": {
+   "tactic failed": 46,
+   "type mismatch": 15,
+   "unknown identifier or constant": 8,
+   "failed to synthesize instance": 4,
+   "syntax error": 2,
+   "other Lean error": 2,
+   "cut off at the token limit; syntax error": 1,
+   "no proof text (sorry or axiom)": 1,
+   "unsolved goals": 1
+  },
+  "proof_passes_on_recheck": 0,
+  "canary": {
+   "trivial": [
+    [
+     "(n : Nat) : n = n",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a = b) : b = a",
+     "trivial: simp_all"
+    ],
+    [
+     "(n : Nat) : n + 0 = n",
+     "trivial: rfl"
+    ],
+    [
+     ": 2 + 2 = 4",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a < b) : a ≤ b",
+     "trivial: omega"
+    ],
+    [
+     "(p q : Prop) (h : p ∧ q) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(p : Prop) (h : p) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+     "trivial: omega"
+    ],
+    [
+     "(p : Prop) (h : 1 < 0) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(xs : List Nat) : xs ++ [] = xs",
+     "trivial: simp"
+    ]
+   ],
+   "trivial_caught": 10,
+   "copy": [
+    [
+     "Iris.BI.imp_intro'",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.BI.and_symm",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.ProofMode.false_elim_spatial",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.Tests.exact.def_eq",
+     "trivial: simp"
+    ],
+    [
+     "Iris.BI.or_eq_ite",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.BI.or_mono_r",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.Tests.cases.and_persistent_left",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.BI.absorbinglyIf_sep_lr",
+     "duplicate: one existing theorem closes it"
+    ],
+    [
+     "Iris.ProofMode.imp_intro_intuitionistic",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Iris.BI.bigOp_and_nil",
+     "duplicate of a snapshot theorem"
+    ]
+   ],
+   "copy_caught": 10,
+   "real_n": 7,
+   "real_refused_in_run": 2,
+   "real_refused_again": 2,
+   "real": [
+    {
+     "decl": "Iris.BI.or_eq_ite",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Iris.ProofMode.imp_intro_intuitionistic",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Iris.BI.pure_sep",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Iris.BI.intuitionistically_elim",
+     "in_run": "L-e uses Iris.BI.and_comm",
+     "again": "L-e uses Iris.BI.and_comm"
+    },
+    {
+     "decl": "Iris.BI.persistently_and_intuitionistically_sep_l",
+     "in_run": "L-e uses Iris.BI.and_comm",
+     "again": "L-e uses Iris.BI.and_comm"
+    },
+    {
+     "decl": "Iris.BI.sep_elim_l",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Iris.Tests.cases.disjunction",
+     "in_run": null,
+     "again": null
+    }
+   ],
+   "real_same_on_recheck": true,
+   "dream": [
+    [
+     "renamed",
+     "Iris.BI.intuitionisticallyIf_flag_mono",
+     "L-c equal Iris.BI.intuitionisticallyIf_flag_mono"
+    ],
+    [
+     "cites",
+     "Iris.BI.intuitionisticallyIf_flag_mono",
+     "L-e uses Iris.BI.intuitionisticallyIf_flag_mono"
+    ],
+    [
+     "flipped",
+     "Iris.BI.affinely_sep_persistently",
+     "L-c restates Iris.BI.affinely_sep_persistently"
+    ]
+   ],
+   "dream_caught": 3
+  },
+  "stage_info": {
+   "snapshot": "iris-lean@w1",
+   "view": {
+    "obligations": 533,
+    "held_removed": 107,
+    "wake_sorry": 426,
+    "other_sorry": 4,
+    "repeated_proofs": 0,
+    "embedded": {
+     "by": 36,
+     "body": 187,
+     "field": 0,
+     "comment": 0
+    },
+    "commented_proofs": 0,
+    "commented_by": 0,
+    "same_statement_removed": 0,
+    "citations_replaced": 1
+   },
+   "tactics": [
+    [
+     "rfl",
+     "simp",
+     "simp_all",
+     "decide",
+     "omega"
+    ],
+    "std_exact?",
+    [
+     "_root_.Iris.BI.BIBase.BiEntails.symm",
+     "_root_.Iris.OFE.Dist.symm"
+    ]
+   ],
+   "lc_named": 107,
+   "lc_tests": 107,
+   "lc_unnamed": [],
+   "self_closing": [
+    "Iris.BI.intuitionisticallyIf_false'",
+    "Iris.BI.intuitionistically_def"
+   ],
+   "new_declarations": 712
+  }
+ },
+ "stage4": {
+  "snapshot": "clean@w1",
+  "proposals": 1000,
+  "sum_check": 1000,
+  "seed_mismatch": 0,
+  "parse_disagree": 0,
+  "losses_by_seed": {
+   "1": {
+    "no single theorem statement": 45,
+    "does not elaborate": 364,
+    "kept": 28,
+    "L-c restates Circuit.instLawfulMonad": 3,
+    "duplicate of a snapshot theorem": 13,
+    "duplicate: one existing theorem closes it": 29,
+    "L-c a test theorem follows from it: Utils.Bits.fieldFromBits_eval": 1,
+    "duplicate of a dream": 14,
+    "no constant new in the stage": 2,
+    "L-c a test theorem follows from it: ByteUtils.floorDiv256_bool": 1
+   },
+   "2": {
+    "does not elaborate": 348,
+    "duplicate of a snapshot theorem": 15,
+    "duplicate: one existing theorem closes it": 24,
+    "no single theorem statement": 64,
+    "kept": 29,
+    "duplicate of a dream": 9,
+    "L-c a test theorem follows from it: Utils.Bits.fromBits_toBits": 1,
+    "L-c restates ByteUtils.splitTwoBytes_concatTwoBytes": 1,
+    "no constant new in the stage": 5,
+    "L-c a test theorem follows from it: ByteUtils.mod256_lt": 1,
+    "L-c restates Circuit.instLawfulMonad": 2,
+    "L-c a test theorem follows from it: Circuit.instLawfulMonad": 1
+   }
+  },
+  "losses_total": {
+   "no single theorem statement": 109,
+   "does not elaborate": 712,
+   "kept": 57,
+   "L-c restates Circuit.instLawfulMonad": 5,
+   "duplicate of a snapshot theorem": 28,
+   "duplicate: one existing theorem closes it": 53,
+   "L-c a test theorem follows from it: Utils.Bits.fieldFromBits_eval": 1,
+   "duplicate of a dream": 23,
+   "no constant new in the stage": 7,
+   "L-c a test theorem follows from it: ByteUtils.floorDiv256_bool": 1,
+   "L-c a test theorem follows from it: Utils.Bits.fromBits_toBits": 1,
+   "L-c restates ByteUtils.splitTwoBytes_concatTwoBytes": 1,
+   "L-c a test theorem follows from it: ByteUtils.mod256_lt": 1,
+   "L-c a test theorem follows from it: Circuit.instLawfulMonad": 1
+  },
+  "no_single_theorem_kinds": {
+   "structure instead of theorem": 4,
+   "several declarations (theorem)": 13,
+   "def instead of theorem, the seed declaration re-stated": 49,
+   "cut off at the token limit": 14,
+   "structure instead of theorem, the seed declaration re-stated": 11,
+   "instance instead of theorem, the seed declaration re-stated": 11,
+   "banned word in the signature": 1,
+   "def instead of theorem": 2,
+   "class instead of theorem, the seed declaration re-stated": 4
+  },
+  "seed_declaration_kinds": {
+   "structure": 52,
+   "instance": 84,
+   "def": 844,
+   "inductive": 12,
+   "class": 8
+  },
+  "finish": {
+   "stop": 986,
+   "length": 14
+  },
+  "answer_tokens_mean": 153.8,
+  "prompt_tokens_mean": 2296.5,
+  "elab_env_probe": [
+   true,
+   true
+  ],
+  "elab_rechecked": 712,
+  "elab_kinds_forensics": {
+   "parse error": 344,
+   "cannot infer / stuck metavariables": 17,
+   "other Lean error": 226,
+   "type mismatch": 4,
+   "invalid field / dot notation": 46,
+   "unknown identifier or constant": 25,
+   "failed to synthesize instance": 45,
+   "tactic failed": 5
+  },
+  "elab_kinds_reclassified": {
+   "statement is not a proposition": 205,
+   "type mismatch": 185,
+   "syntax error": 94,
+   "function expected / too many arguments": 63,
+   "failed to synthesize instance": 48,
+   "invalid field / dot notation": 46,
+   "unknown identifier or constant": 26,
+   "other Lean error": 22,
+   "stuck metavariables / cannot infer": 18,
+   "tactic failed": 5
+  },
+  "no_single_theorem_seed_restated": 75,
+  "proof_attempts": 228,
+  "proof_env_probe": [
+   true,
+   true
+  ],
+  "proof_kinds_forensics": {
+   "tactic failed": 59,
+   "unsolved goals": 23,
+   "invalid field / dot notation": 9,
+   "parse error": 89,
+   "unknown identifier or constant": 19,
+   "cut off at the token limit; Lean: parse error": 8,
+   "other Lean error": 12,
+   "type mismatch": 1,
+   "cut off at the token limit; Lean: tactic failed": 1,
+   "cut off at the token limit; Lean: unknown identifier or constant": 1,
+   "no proof text (sorry or axiom)": 5,
+   "refused by the run: proof: banned word": 1
+  },
+  "proof_kinds_reclassified": {
+   "tactic failed": 59,
+   "type mismatch": 47,
+   "syntax error": 36,
+   "unsolved goals": 23,
+   "unknown identifier or constant": 20,
+   "other Lean error": 13,
+   "invalid field / dot notation": 9,
+   "cut off at the token limit; syntax error": 6,
+   "no proof text (sorry or axiom)": 5,
+   "function expected / too many arguments": 3,
+   "cut off at the token limit; other Lean error": 2,
+   "statement is not a proposition": 2,
+   "cut off at the token limit; tactic failed": 1,
+   "cut off at the token limit; unknown identifier or constant": 1,
+   "refused by the run: proof: banned word": 1
+  },
+  "proof_passes_on_recheck": 0,
+  "canary": {
+   "trivial": [
+    [
+     "(n : Nat) : n = n",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a = b) : b = a",
+     "trivial: simp_all"
+    ],
+    [
+     "(n : Nat) : n + 0 = n",
+     "trivial: rfl"
+    ],
+    [
+     ": 2 + 2 = 4",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a < b) : a ≤ b",
+     "trivial: grind"
+    ],
+    [
+     "(p q : Prop) (h : p ∧ q) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(p : Prop) (h : p) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+     "trivial: grind"
+    ],
+    [
+     "(p : Prop) (h : 1 < 0) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(xs : List Nat) : xs ++ [] = xs",
+     "trivial: simp"
+    ]
+   ],
+   "trivial_caught": 10,
+   "copy": [
+    [
+     "Gadgets.Keccak256.Permutation.soundness",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "ProvableType.varFromOffset_fieldPair",
+     "trivial: rfl"
+    ],
+    [
+     "Vector.getElem_mapFinRange",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "FlatOperation.localLength_cons",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Circuit.FoldlM.foldlAcc_zero",
+     "trivial: rfl"
+    ],
+    [
+     "Fin.foldl_const_succ",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "U64.value_fromUInt64",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "ByteUtils.byte_sum_le_bound",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Gadgets.Keccak256.ThetaXor.theta_xor_loop",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Circuit.ConstraintsHold.completeness_iff_forAll",
+     "duplicate of a snapshot theorem"
+    ]
+   ],
+   "copy_caught": 10,
+   "real_n": 6,
+   "real_refused_in_run": 1,
+   "real_refused_again": 1,
+   "real": [
+    {
+     "decl": "Gadgets.Keccak256.Permutation.soundness",
+     "in_run": "proof: non-standard axiom",
+     "again": "proof: non-standard axiom"
+    },
+    {
+     "decl": "FlatOperation.localLength_cons",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Fin.foldl_const_succ",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "U64.value_fromUInt64",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Gadgets.Keccak256.ThetaXor.theta_xor_loop",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Circuit.ConstraintsHold.completeness_iff_forAll",
+     "in_run": null,
+     "again": null
+    }
+   ],
+   "real_same_on_recheck": true,
+   "dream": [
+    [
+     "renamed",
+     "Utils.Rotation.rotRight32_off_mod_32",
+     "L-c equal Utils.Rotation.rotRight32_off_mod_32"
+    ],
+    [
+     "flipped",
+     "Utils.Rotation.rotRight32_off_mod_32",
+     "L-c restates Utils.Rotation.rotRight32_off_mod_32"
+    ],
+    [
+     "cites",
+     "Utils.Rotation.rotRight32_off_mod_32",
+     "L-e uses Utils.Rotation.rotRight32_off_mod_32"
+    ]
+   ],
+   "dream_caught": 3
+  },
+  "stage_info": {
+   "snapshot": "clean@w1",
+   "view": {
+    "obligations": 419,
+    "held_removed": 84,
+    "wake_sorry": 333,
+    "other_sorry": 32,
+    "repeated_proofs": 0,
+    "embedded": {
+     "by": 177,
+     "body": 18,
+     "field": 3,
+     "comment": 0
+    },
+    "commented_proofs": 0,
+    "commented_by": 0,
+    "same_statement_removed": 1,
+    "citations_replaced": 4
+   },
+   "tactics": [
+    [
+     "rfl",
+     "simp",
+     "simp_all",
+     "grind",
+     "aesop",
+     "decide",
+     "omega"
+    ],
+    "exact?",
+    []
+   ],
+   "lc_named": 84,
+   "lc_tests": 84,
+   "lc_unnamed": [],
+   "self_closing": [],
+   "new_declarations": 960
+  }
+ },
+ "stage5": {
+  "snapshot": "capless-lean@w2",
+  "proposals": 1000,
+  "sum_check": 1000,
+  "seed_mismatch": 0,
+  "parse_disagree": 0,
+  "losses_by_seed": {
+   "1": {
+    "no single theorem statement": 448,
+    "L-c restates Capless.FinFun.ext_zero": 5,
+    "does not elaborate": 40,
+    "no constant new in the stage": 7
+   },
+   "2": {
+    "no single theorem statement": 441,
+    "does not elaborate": 45,
+    "no constant new in the stage": 14
+   }
+  },
+  "losses_total": {
+   "no single theorem statement": 889,
+   "L-c restates Capless.FinFun.ext_zero": 5,
+   "does not elaborate": 85,
+   "no constant new in the stage": 21
+  },
+  "no_single_theorem_kinds": {
+   "def instead of theorem, the seed declaration re-stated": 567,
+   "inductive instead of theorem, the seed declaration re-stated": 295,
+   "def instead of theorem": 20,
+   "cut off at the token limit": 3,
+   "several declarations (theorem)": 4
+  },
+  "seed_declaration_kinds": {
+   "def": 652,
+   "inductive": 348
+  },
+  "finish": {
+   "stop": 997,
+   "length": 3
+  },
+  "answer_tokens_mean": 98.8,
+  "prompt_tokens_mean": 2674.1,
+  "elab_env_probe": [
+   true,
+   true
+  ],
+  "elab_rechecked": 85,
+  "elab_kinds_forensics": {
+   "parse error": 29,
+   "unknown identifier or constant": 42,
+   "other Lean error": 8,
+   "invalid field / dot notation": 4,
+   "failed to synthesize instance": 2
+  },
+  "elab_kinds_reclassified": {
+   "unknown identifier or constant": 42,
+   "type mismatch": 23,
+   "statement is not a proposition": 8,
+   "function expected / too many arguments": 6,
+   "invalid field / dot notation": 4,
+   "failed to synthesize instance": 2
+  },
+  "no_single_theorem_seed_restated": 862,
+  "canary": {
+   "trivial": [
+    [
+     "(n : Nat) : n = n",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a = b) : b = a",
+     "trivial: simp_all"
+    ],
+    [
+     "(n : Nat) : n + 0 = n",
+     "trivial: rfl"
+    ],
+    [
+     ": 2 + 2 = 4",
+     "trivial: rfl"
+    ],
+    [
+     "(a b : Nat) (h : a < b) : a ≤ b",
+     "trivial: grind"
+    ],
+    [
+     "(p q : Prop) (h : p ∧ q) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(p : Prop) (h : p) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+     "trivial: grind"
+    ],
+    [
+     "(p : Prop) (h : 1 < 0) : p",
+     "trivial: simp_all"
+    ],
+    [
+     "(xs : List Nat) : xs ++ [] = xs",
+     "trivial: simp"
+    ]
+   ],
+   "trivial_caught": 10,
+   "copy": [
+    [
+     "Capless.EType.weaken_ex",
+     "trivial: rfl"
+    ],
+    [
+     "Capless.TBinding.trename_id",
+     "duplicate: one existing theorem closes it"
+    ],
+    [
+     "Capless.TBinding.tweaken_bound",
+     "trivial: rfl"
+    ],
+    [
+     "Capless.CSubtyp.lweaken",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Capless.Typed.lweaken",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Capless.SType.dealias_label_inj",
+     "duplicate: one existing theorem closes it"
+    ],
+    [
+     "Capless.SType.dealias_label_inj'",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Capless.Context.label_tbound_inv'",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Capless.Typed.app_inv",
+     "duplicate of a snapshot theorem"
+    ],
+    [
+     "Capless.Term.open_weaken_ext",
+     "duplicate: one existing theorem closes it"
+    ]
+   ],
+   "copy_caught": 10,
+   "real_n": 7,
+   "real_refused_in_run": 2,
+   "real_refused_again": 2,
+   "real": [
+    {
+     "decl": "Capless.TBinding.trename_id",
+     "in_run": "proof fails",
+     "again": "proof fails"
+    },
+    {
+     "decl": "Capless.CSubtyp.lweaken",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Capless.SType.dealias_label_inj'",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Capless.Term.open_weaken_ext",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Capless.WellScoped.subset",
+     "in_run": "proof fails",
+     "again": "proof fails"
+    },
+    {
+     "decl": "Capless.Typed.bindc_inv'",
+     "in_run": null,
+     "again": null
+    },
+    {
+     "decl": "Capless.CaptureSet.cweaken1_cweaken",
+     "in_run": null,
+     "again": null
+    }
+   ],
+   "real_same_on_recheck": true,
+   "dream": [
+    [
+     "renamed",
+     "Capless.Typed.letex_inv'",
+     "L-c equal Capless.Typed.letex_inv'"
+    ],
+    [
+     "cites",
+     "Capless.Typed.letex_inv'",
+     "L-e uses Capless.Typed.letex_inv'"
+    ],
+    [
+     "flipped",
+     "Capless.CBound.crename_rename_comm",
+     "L-c restates Capless.CBound.crename_rename_comm"
+    ]
+   ],
+   "dream_caught": 3
+  },
+  "stage_info": {
+   "snapshot": "capless-lean@w2",
+   "view": {
+    "obligations": 285,
+    "held_removed": 105,
+    "wake_sorry": 180,
+    "other_sorry": 158,
+    "repeated_proofs": 2,
+    "embedded": {
+     "by": 57,
+     "body": 0,
+     "field": 1,
+     "comment": 1
+    },
+    "commented_proofs": 1,
+    "commented_by": 0,
+    "same_statement_removed": 0,
+    "citations_replaced": 37
+   },
+   "tactics": [
+    [
+     "rfl",
+     "simp",
+     "simp_all",
+     "grind",
+     "aesop",
+     "decide",
+     "omega"
+    ],
+    "exact?",
+    []
+   ],
+   "lc_named": 105,
+   "lc_tests": 105,
+   "lc_unnamed": [],
+   "self_closing": [
+    "Capless.SType.rename_label"
+   ],
+   "new_declarations": 234
+  }
+ },
+ "report": {
+  "stub": false,
+  "limit": null,
+  "stages": {
+   "3": {
+    "proposals": 1000,
+    "passed_statement_filters": 20,
+    "attempts": 80,
+    "proved_statements": 0,
+    "over_shape_cap": 0,
+    "accepted": 0,
+    "statement_losses": {
+     "no single theorem statement": 536,
+     "duplicate": 68,
+     "does not elaborate": 226,
+     "kept": 20,
+     "no constant new in the stage": 90,
+     "duplicate of a snapshot theorem": 21,
+     "L-c restates Iris.OFE.Contractive.succ": 6,
+     "L-c not decided (failed control)": 16,
+     "duplicate of a dream": 13,
+     "L-c a test theorem follows from it": 4
+    },
+    "attempt_losses": {
+     "proof fails": 79,
+     "proof: sorry or axiom": 1
+    },
+    "yield_per_1000": 0.0
+   },
+   "4": {
+    "proposals": 1000,
+    "passed_statement_filters": 57,
+    "attempts": 228,
+    "proved_statements": 0,
+    "over_shape_cap": 0,
+    "accepted": 0,
+    "statement_losses": {
+     "no single theorem statement": 109,
+     "does not elaborate": 712,
+     "kept": 57,
+     "L-c restates Circuit.instLawfulMonad": 5,
+     "duplicate of a snapshot theorem": 28,
+     "duplicate": 53,
+     "L-c a test theorem follows from it": 5,
+     "duplicate of a dream": 23,
+     "no constant new in the stage": 7,
+     "L-c restates ByteUtils.splitTwoBytes_concatTwoBytes": 1
+    },
+    "attempt_losses": {
+     "proof fails": 222,
+     "proof: sorry or axiom": 5,
+     "proof: banned word": 1
+    },
+    "yield_per_1000": 0.0
+   },
+   "5": {
+    "proposals": 1000,
+    "passed_statement_filters": 0,
+    "attempts": 0,
+    "proved_statements": 0,
+    "over_shape_cap": 0,
+    "accepted": 0,
+    "statement_losses": {
+     "no single theorem statement": 889,
+     "L-c restates Capless.FinFun.ext_zero": 5,
+     "does not elaborate": 85,
+     "no constant new in the stage": 21
+    },
+    "attempt_losses": {},
+    "yield_per_1000": 0.0
+   }
+  },
+  "pooled_yield": 0.0,
+  "need": 70,
+  "need_each_stage": 35,
+  "complete": true,
+  "verdict": "stop",
+  "stages_below": [
+   3,
+   4,
+   5
+  ],
+  "gpu_hours": 0.8804348695141057,
+  "accepted_per_gpu_hour": 0.0,
+  "definitions": {
+   "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",
+   "attempt": "one sampled proof completion for a statement that passed all statement filters; at most 4 per statement, all 4 are generated",
+   "accepted_dream": "a distinct statement (canonical form) that passed every statement filter and leakage rule and has at least one attempt the kernel accepts without sorry, on standard axioms only, using no test theorem; a statement counts once however many attempts pass",
+   "yield": "accepted dreams per 1,000 proposals",
+   "pooling": "proposals and accepted dreams are summed over the training seeds of a stage, then over stages; duplicates are removed across seeds within a stage before counting"
+  }
+ }
+}
