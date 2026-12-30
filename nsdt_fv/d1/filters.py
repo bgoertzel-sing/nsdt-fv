@@ -106,21 +106,41 @@ def elaborates(lean, stmt, new_names):
     names = constants(r['output'])
     if not r['ok'] or names is None:
         raise ToolMissing('constants of a statement not read: ' + ' '.join(r['errors'])[:200])
-    if not set(names) & set(new_names):
+    # a constructor, field or recursor counts for its parent declaration
+    if not any('.'.join(n.split('.')[:k]) in new_names for n in names for k in range(1, n.count('.') + 2)):
         return 'no constant new in the stage'
     return None
 
 
-# prints the constants of a declaration's type or proof term, one per line
-CONSTS = ('open Lean Elab Command in\n#eval show CommandElabM Unit from do\n  let some c := (← getEnv).find? '
-          '((← getCurrNamespace) ++ `{name}) | throwError "no constant"\n'
-          '  let e := {field}\n'
-          '  logInfo ("D1CONSTS " ++ String.intercalate " " (e.getUsedConstants.toList.map toString) ++ " D1END")\n')
+# prints the constants of d1_dream's type or proof term, following the helper lemmas Lean makes itself (d1_dream.*)
+CONSTS = """open Lean Elab Command in
+#eval show CommandElabM Unit from do
+  let env ← getEnv
+  let root := (← getCurrNamespace) ++ `{name}
+  let some c0 := env.find? root | throwError "no constant"
+  let some e0 := {field} | throwError "no proof term"
+  let mut todo := [e0]
+  let mut seen : NameSet := {{}}
+  for _ in [0:100000] do
+    match todo with
+    | [] => break
+    | e :: rest =>
+      todo := rest
+      for m in e.getUsedConstants do
+        unless seen.contains m do
+          seen := seen.insert m
+          if root.isPrefixOf m then
+            if let some c := env.find? m then
+              todo := c.type :: (c.value?.getD c.type) :: todo
+  unless todo.isEmpty do throwError "too many constants"
+  logInfo ("D1CONSTS " ++ String.intercalate " " (seen.toList.map toString) ++ " D1END")
+"""
 
 
 def consts_cmd(field):
-    """field: 'type' or 'value'."""
-    e = 'c.type' if field == 'type' else 'c.value?.getD c.type'
+    """field: 'type' or 'value' (the proof term; an error if Lean doesn't give it)."""
+    # no short names like `pure` in CONSTS: a project's open namespaces can redefine them (Iris.BI does)
+    e = 'some c0.type' if field == 'type' else 'c0.value?'
     return CONSTS.format(name=NAME, field=e)
 
 
@@ -274,6 +294,8 @@ def check_proof(lean, stmt, proof, texts):
         return 'proof: axioms not read'
     r = lean(text + consts_cmd('value'), T_PROOF)
     names = constants(r['output'])
-    if not r['ok'] or names is None:
-        return 'proof: constants not read'
+    if undecided(r):
+        return 'proof: constants not read (Lean timeout or crash)'
+    if not r['ok'] or names is None:        # the proof itself passed, so the reading command is broken: refuse the run
+        raise ToolMissing('constants of a proof not read: ' + ' '.join(r['errors'])[:200])
     return K.uses_test(names, texts)

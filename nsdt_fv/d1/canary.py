@@ -111,7 +111,9 @@ TRIVIAL = ('(n : Nat) : n = n', '(a b : Nat) (h : a = b) : b = a', '(n : Nat) : 
 def filter_canary(statement_filter, proof_filter, raw, elaborates, seed=0, n_copy=10, n_real=5):
     """Section 6: 10 trivial statements and 10 renamed or flipped project theorems rejected, 5 real non-trivial project
     theorems (not in the stage's snapshot list given to the filter) with their proofs accepted.
-    statement_filter(stmt, leave_out) and proof_filter(stmt, proof, leave_out) return a reason or None."""
+    statement_filter(stmt, item) = the trivial and duplicate filters only (a rejection for another reason, such as naming no
+    new constant, would hide a broken filter); proof_filter(stmt, proof, item) = trivial + proof check just before the
+    theorem. item: the raw_theorems tuple, or None. Both return a reason or None."""
     rng, log = random.Random(seed), []
     for t in TRIVIAL:
         why = statement_filter(f'theorem {F.NAME} {t}', None)
@@ -119,19 +121,19 @@ def filter_canary(statement_filter, proof_filter, raw, elaborates, seed=0, n_cop
     pool = [raw[i] for i in sorted(raw) if raw[i][1] == 'wake']
     rng.shuffle(pool)
     copies = 0
-    for k, (decl, _, stmt, _, _, _) in enumerate(pool):
-        s = as_dream(stmt)
+    for item in pool:
+        decl, s = item[0], as_dream(item[2])
         t = s and ((flip(s) if copies % 2 else None) or rename(s))
-        if copies < n_copy and t and elaborates(t):
-            log.append(('copy', decl, statement_filter(t, None)))
+        if copies < n_copy and t and elaborates(t, item):
+            log.append(('copy', decl, statement_filter(t, item)))
             copies += 1
     missed = [x for x in log if not x[2]]
     if missed or copies < n_copy:
         raise CanaryMiss(f'filter canary: {copies} copies planted, not rejected: {missed[:3]}')
     real = 0
-    for decl, _, stmt, proof, _, _ in pool:
-        s = as_dream(stmt)
-        if real < n_real and s and len(proof) > 80 and elaborates(s) and proof_filter(s, proof, decl) is None:
+    for item in pool:
+        decl, proof, s = item[0], item[3], as_dream(item[2])
+        if real < n_real and s and len(proof) > 80 and elaborates(s, item) and proof_filter(s, proof, item) is None:
             real += 1
             log.append(('real', decl, None))
     if real < n_real:

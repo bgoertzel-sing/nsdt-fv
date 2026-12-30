@@ -27,6 +27,7 @@ DECL_LINE = re.compile(r'^[ \t]*(?:/--|@\[|(?:(?:private|protected|noncomputable
 HELD = ('test', 'benchmark')
 SORRY = ':= by\n  sorry'
 REMOVED = 'removed_theorem'
+MARK = re.compile('\x00(\\d+)\x00')       # where a test theorem was cut; taken out again at the end
 MIN_PROOF = 40          # design rule L-a
 
 
@@ -165,7 +166,7 @@ def drop_mentions(files, texts):
         cuts = [(_with_leading_docs(text, d['start']), d['end']) for d in X.parse_file(text, rel)[1]
                 if d['kind'] in ('theorem', 'instance', 'example') and signature(d['thm_stmt']) in sigs]
         for a, z in sorted(cuts, reverse=True):
-            text = text[:a] + text[z:]
+            text = text[:a] + ''.join(m.group(0) for m in MARK.finditer(text[a:z])) + text[z:]
         same += len(cuts)
         files[rel] = text
     kept = {d['name'] for rel, t in files.items() for d in X.parse_file(t, rel)[1] if d['name']} - names
@@ -198,6 +199,7 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
     rows = [m for m in manifest if m['snapshot_id'] == snapshot_id]
     if not rows:
         raise ViewError(f'no obligations for {snapshot_id}')
+    order = {r['id']: k for k, r in enumerate(rows)}
     mf = {k: str(v) for k, v in module_files(snap_dir).items()}
     by_file, missing = {}, []
     for r in rows:
@@ -227,9 +229,10 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
                 by_name.append(r['id'])
                 texts[r['id']] = dict(decl=r['decl'], split=r['split'], statement=same[0]['thm_stmt'],
                                       proof=same[0]['ground_truth_proof'] or '')
-                for d in same:
+                for n_same, d in enumerate(same):
                     if r['split'] in HELD:
-                        edits.append((_with_leading_docs(text, d['start']), d['end'], ''))
+                        edits.append((_with_leading_docs(text, d['start']), d['end'],
+                                      '' if n_same else f'\x00{order[r["id"]]}\x00'))
                     else:
                         edits.append((d['start'] + len(d['thm_stmt']), d['end'], ' ' + SORRY + '\n'))
                 if r['split'] in HELD:
@@ -240,7 +243,7 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
             spans[r['id']] = (rel, s, b, e)
             texts[r['id']] = dict(decl=r['decl'], split=r['split'], statement=text[s:b], proof=text[b:e])
             if r['split'] in HELD:
-                edits.append((_with_leading_docs(text, s), e, ''))
+                edits.append((_with_leading_docs(text, s), e, f'\x00{order[r["id"]]}\x00'))
                 removed.append(r['id'])
                 counts['held_removed'] += 1
             else:
@@ -258,6 +261,7 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
         out, pos = [], 0
         for a, z, rep in sorted(edits):
             if a < pos:
+                out += [m.group(0) for m in MARK.finditer(rep)]
                 if z > pos:            # overlapping cuts: keep removing, never restore text
                     pos = z
                 continue
@@ -271,6 +275,13 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
         files[rel], k = scrub(files[rel], proofs)
         counts['repeated_proofs'] += k
     counts['same_statement_removed'], counts['citations_replaced'] = drop_mentions(files, texts)
+    positions = {}
+    for rel, text in files.items():
+        parts = MARK.split(text)
+        files[rel], at = ''.join(parts[::2]), 0
+        for k in range(1, len(parts), 2):
+            at += len(parts[k - 1])
+            positions[rows[int(parts[k])]['id']] = (rel, at)
     # an obligation is `absent`, not missing, if its short name occurs in no file of the finished view (its file is not
     # in this snapshot, or it is a helper inside a proof that was removed)
     ids, allv = {r['id']: r for r in rows}, '\n'.join(files.values())
@@ -278,4 +289,4 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
     missing = [i for i in missing if i not in absent]
     if missing and not allow_missing:
         raise ViewError(f'{snapshot_id}: {len(missing)} obligations not located: {missing[:5]}')
-    return dict(files=files, missing=missing, absent=absent, texts=texts, removed=removed, by_name=by_name, counts=counts, spans=spans)
+    return dict(files=files, missing=missing, absent=absent, texts=texts, positions=positions, removed=removed, by_name=by_name, counts=counts, spans=spans)

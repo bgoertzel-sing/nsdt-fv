@@ -1,4 +1,4 @@
-"""D1: the filters' `lean` callback by plain `lean` on a file: raw source up to the seed's end + the text to check.
+"""D1: the filters' `lean` callback by plain `lean` on a file: header (leanenv.header) + scope + the text to check.
 Slow (the prefix is elaborated every time) but needs only a built project; used for the tests on vm3. The pod uses N2's
 Repl, which keeps the prefix environment."""
 import os
@@ -13,9 +13,16 @@ MSG = re.compile(r'^(?:[^\n:]*):(\d+):(\d+): (error|warning|info|information): ?
 
 class LeanFile:
     def __init__(self, project, prefix, lake='lake', mem_mb=1900):
-        self.project, self.prefix, self.lake, self.mem = Path(project), prefix.rstrip() + '\n\n', lake, mem_mb
-        self.first = self.prefix.count('\n')             # line k of the checked text is file line first + k
+        self.project, self.header, self.lake, self.mem = Path(project), prefix.rstrip(), lake, mem_mb
+        self.set_scope('')
         self.calls = 0
+
+    def set_scope(self, text):
+        self.prefix = self.header + '\n' + text.rstrip() + '\n\n'
+        self.first = self.prefix.count('\n')             # line k of the checked text is file line first + k
+
+    def close(self):
+        pass
 
     def __call__(self, text, timeout):
         self.calls += 1
