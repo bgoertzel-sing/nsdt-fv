@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """D1run: step 0 numbers per stage, from the committed gens and check rows, with run_step0's own functions (same cell rule,
 same 'solved', same bootstrap). Offline, CPU only. Writes <root>/report_per_stage.json.
+Intervals 'by module' are run_step0.interval as in the report; 'by theorem' is the same bootstrap with each item its own cluster.
 (The pod copy, scripts/pod/step0_perstage.py, is the same code with the pod's path.)
   python3 nsdt_fv/runs/D1run/scripts/step0_per_stage.py --root <step0 dir>      (from the repository root)"""
 import argparse, json, sys
@@ -26,7 +27,14 @@ for u in S.units(root):
 seeds, arms = c['training_seeds'], c['arms']
 have = sorted({(j, i) for j, i, _, _ in cell if all((j, i, s, x) in cell for s in seeds for x in arms)})
 mean = lambda j, i, arm: sum(cell[(j, i, s, arm)] for s in seeds) / len(seeds)  # noqa: E731
-out = dict(unchecked_candidates=missing, items_complete=len(have), stages={})
+out = dict(unchecked_candidates=missing, items_complete=len(have), pooled={}, stages={})
+excl = c['exclude_check']
+for lab, keep in (('all', have), ('without ' + ','.join(excl), [(j, i) for j, i in have if stages[j - 1] not in excl])):
+    for name, x, y in (('H-P', 'H', 'P'), ('H_curated-P', 'H_curated', 'P'), ('H_curated-H', 'H_curated', 'H')):
+        d = [mean(j, i, x) - mean(j, i, y) for j, i in keep]
+        out['pooled'][f'{name} {lab}'] = dict(
+            by_module=S.interval(d, [j for j, _ in keep], [module[i] for _, i in keep], c['bootstrap_draws'], c['bootstrap_seed']),
+            by_theorem=S.interval(d, [j for j, _ in keep], [i for _, i in keep], c['bootstrap_draws'], c['bootstrap_seed']))
 for j in sorted(ids):
     keep = [(jj, i) for jj, i in have if jj == j]
     st = dict(snapshot=stages[j - 1], items_planned=len(ids[j]), items_complete=len(keep),
@@ -34,8 +42,10 @@ for j in sorted(ids):
     if keep:
         st['solved_percent'] = {x: 100 * sum(mean(jj, i, x) for jj, i in keep) / len(keep) for x in arms}
         for name, x, y in (('H-P', 'H', 'P'), ('H_curated-P', 'H_curated', 'P'), ('H_curated-H', 'H_curated', 'H')):
-            st[name] = S.interval([mean(jj, i, x) - mean(jj, i, y) for jj, i in keep], [jj for jj, _ in keep],
-                                  [module[i] for _, i in keep], c['bootstrap_draws'], c['bootstrap_seed'])
+            d = [mean(jj, i, x) - mean(jj, i, y) for jj, i in keep]
+            st[name] = S.interval(d, [jj for jj, _ in keep], [module[i] for _, i in keep], c['bootstrap_draws'], c['bootstrap_seed'])
+            st[name + ' by theorem'] = S.interval(d, [jj for jj, _ in keep], [i for _, i in keep], c['bootstrap_draws'],
+                                                  c['bootstrap_seed'])
     out['stages'][str(j)] = st
 S.Q.write_json(root / 'report_per_stage.json', out)
 print(json.dumps(out, indent=1))

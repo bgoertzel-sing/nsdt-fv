@@ -1,4 +1,4 @@
-81f4fccb824c4bd4491b76705427a99db0a64fd758fb39891626b30c9026f090  ./REPORT.md
+244e5c255b637185f592fb168515e67cbf62c00e2f07a086fee86a293f6b8ea8  ./REPORT.md
 9375825e098a8e30092d0466e100a0cbbfa67a8af2275e2f3cb65f23fdf8d189  ./forensics/canary.stage3.json
 71fbc42cadb0c00211b3cd6ff785703ac1f7692394405d2efd1c52e91ed145a4  ./forensics/canary.stage4.json
 10f0b40822b27756fa1b6b3ac9a0e43c540d71c91ced169dfa2569fb74e33fbc  ./forensics/canary.stage5.json
@@ -228,7 +228,7 @@ dd06f760b22e82d2ba143e87a82cef9b63d76b16bfccff140a72c03a0adc7af3  ./scripts/pod/
 e87f2f272ce92357210ba8a5bef6fa08dda7259e0bcb21744825095e1669d0d4  ./scripts/pod/venv312.sh
 6174f51f150cad3a2d8b8dce3dbd48426e8f3d7f8ddb8367974a4580ccbf5ad4  ./scripts/popos/forensics_summary.py
 fa01ee6177492aabb27d9571c8d51df1f64933ce40ff3256b9790a0f48d08491  ./scripts/popos/pj.sh
-bb8606705ce7f62f2239ce89dcd29bbac89810f242df1188ebe96e18c350c617  ./scripts/step0_per_stage.py
+fa6663705cd4973aaf7a9f11172e559e202e3dd6a2aa71542bbb622e24337e74  ./scripts/step0_per_stage.py
 1d10dc8c284a52ac1a738171ded7c1c1e2822cd3c6ef38dfbb08f0a4b325907f  ./step0/RUN_KIND
 6f9acb6d151913aa6f1b73096284b9b82272187b109b2e145d28cbec51176b90  ./step0/cfg/step0.stage2.s1.H.json
 4698e516ec95f1933213c68f88fe1750e8ba5b45ea1151d821afd2007b8e8cf8  ./step0/cfg/step0.stage2.s1.H_curated.json
@@ -376,5 +376,5 @@ d8e6ebd438e8091b43762beed99cba67a291ce9ff37ff41774e6928adf175170  ./step0/prompt
 8dbfb407e9c9e633cfd322b6713b289417f84e6a57a5f7028d8d679a289c4520  ./step0/prompts/step0.stage6.s1.P.jsonl.gz
 0af28584d46240376bffb74bf3f9f73300836a6aabc68fca4b16c1653d35b52b  ./step0/prompts/step0.stage6.s1.P.sha256
 ebca476c13af556ce2c91a2a023e9eb27ed97fe61bdd0ff12475f42deb8ab75f  ./step0/report.json
-0ecfaecb0f6b326364f838181dee1cd3c64953e20412050feb7df498277a75c6  ./step0/report_per_stage.json
+bf819e2afa53ac0cadb04ebcefce394b545004c811d8a6947a5894ff851b9c82  ./step0/report_per_stage.json
 fd824fb139343ccdd1837f3240770ac41ecb6ab7d00aaec5c47b18f1edf76cc2  ./step0_clean_w2/Clean_sha256.txt

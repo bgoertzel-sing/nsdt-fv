@@ -114,7 +114,10 @@ CPU part ran on stages 2-5: 234 of 296 items, 11,232 samples, 6,601 distinct can
 | 5 capless-lean@w2 | 39 | 0.00 | 2.56 | 6.41 | +2.56 [0.0, 5.71] | +6.41 [0.0, 12.5] | +3.85 [0.0, 7.41] |
 
 Percent of items solved (mean over the 2 training seeds; an item counts as solved by a seed if any of its 8 samples passes).
-The intervals are the design's module-clustered bootstrap. H minus P is not above 0 with or without iris-lean@w1, so on
+The intervals in the table are by module, using the design's module-clustered bootstrap.
+The same bootstrap by theorem (each item its own cluster) gives: H-P -0.64 [-2.56, 1.07] over stages 2-5 and
+-0.39 [-3.10, 2.33] without iris-lean@w1; H_curated-P +0.64 [-1.50, 2.78] and +1.16 [-1.94, 4.26]; H_curated-H
++1.28 [0.21, 2.56] and +1.55 [0.00, 3.49]. The per-stage intervals by theorem are in step0/report_per_stage.json. H minus P is not above 0 with or without iris-lean@w1, so on
 these stages the design's go rule is not met. This is not a verdict, because the run is incomplete. Per-stage numbers are in
 step0/report_per_stage.json.
 Limits: 581 of the 6,601 candidates were not checked, because their file prefix timed out under load (counted unsolved; stage
