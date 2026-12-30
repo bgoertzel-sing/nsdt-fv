@@ -1,0 +1,4 @@
+{"key": "iris-lean@w1|s1|p0000|0|0", "reason": "proof fails", "proof": ":= by\n  exact wrong"}
+{"key": "iris-lean@w1|s1|p0000|0|1", "reason": "proof: sorry or axiom", "proof": null}
+{"key": "iris-lean@w1|s1|p0000|0|2", "reason": "L-e uses Iris.BI.and_comm", "proof": ":= by\n  have h := @_root_.Iris.BI.and_comm\n  exact Iris.BI.sep_assoc.2.trans (Iris.BI.sep_symm.trans (Iris.BI.sep_mono_r Iris.BI.sep_symm))"}
+{"key": "iris-lean@w1|s1|p0000|0|3", "reason": null, "proof": ":= Iris.BI.sep_assoc.2.trans (Iris.BI.sep_symm.trans (Iris.BI.sep_mono_r Iris.BI.sep_symm))"}

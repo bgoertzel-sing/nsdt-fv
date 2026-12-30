@@ -1,0 +1,6 @@
+lean-formal-reasoning-program@w1 {'obligations': 87, 'held_removed': 17, 'wake_sorry': 70, 'other_sorry': 72, 'repeated_proofs': 1, 'same_statement_removed': 2, 'citations_replaced': 10} absent 0 | L-a ok | L-b {}
+iris-lean@w1 {'obligations': 533, 'held_removed': 107, 'wake_sorry': 426, 'other_sorry': 4, 'repeated_proofs': 0, 'same_statement_removed': 0, 'citations_replaced': 19} absent 0 | L-a ok | L-b {}
+clean@w1 {'obligations': 419, 'held_removed': 84, 'wake_sorry': 333, 'other_sorry': 32, 'repeated_proofs': 0, 'same_statement_removed': 1, 'citations_replaced': 25} absent 2 | L-a ok | L-b {}
+capless-lean@w2 {'obligations': 285, 'held_removed': 105, 'wake_sorry': 180, 'other_sorry': 158, 'repeated_proofs': 2, 'same_statement_removed': 0, 'citations_replaced': 79} absent 0 | L-a ok | L-b {}
+lean-formal-reasoning-program@w2 {'obligations': 97, 'held_removed': 36, 'wake_sorry': 61, 'other_sorry': 231, 'repeated_proofs': 0, 'same_statement_removed': 11, 'citations_replaced': 13} absent 0 | L-a ok | L-b {}
+clean@w2 {'obligations': 318, 'held_removed': 107, 'wake_sorry': 203, 'other_sorry': 351, 'repeated_proofs': 8, 'same_statement_removed': 47, 'citations_replaced': 60} absent 8 | L-a ok | L-b {}

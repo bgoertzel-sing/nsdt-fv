@@ -1,0 +1,40 @@
+{
+ "stub": true,
+ "limit": 8,
+ "stages": {
+  "3": {
+   "proposals": 16,
+   "passed_statement_filters": 1,
+   "attempts": 4,
+   "proved_statements": 1,
+   "over_shape_cap": 0,
+   "accepted": 1,
+   "statement_losses": {
+    "kept": 1,
+    "duplicate": 8,
+    "duplicate of a dream": 7
+   },
+   "attempt_losses": {
+    "proof fails": 1,
+    "proof: sorry or axiom": 1,
+    "L-e uses Iris.BI.and_comm": 1,
+    "passes": 1
+   },
+   "yield_per_1000": 62.5
+  }
+ },
+ "pooled_yield": 62.5,
+ "need": 70,
+ "need_each_stage": 35,
+ "complete": false,
+ "verdict": "none: run not complete",
+ "gpu_hours": 2.6168272727065616e-05,
+ "accepted_per_gpu_hour": 38214.214993476,
+ "definitions": {
+  "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",
+  "attempt": "one sampled proof completion for a statement that passed all statement filters; at most 4 per statement, all 4 are generated",
+  "accepted_dream": "a distinct statement (canonical form) that passed every statement filter and leakage rule and has at least one attempt the kernel accepts without sorry, on standard axioms only, using no test theorem; a statement counts once however many attempts pass",
+  "yield": "accepted dreams per 1,000 proposals",
+  "pooling": "proposals and accepted dreams are summed over the training seeds of a stage, then over stages; duplicates are removed across seeds within a stage before counting"
+ }
+}

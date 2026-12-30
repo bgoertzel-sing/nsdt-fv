@@ -1,0 +1,92 @@
+{
+ "prompt": "planted proof and statement refused, clean prompts pass",
+ "dream": [
+  [
+   "renamed",
+   "Iris.BI.intuitionisticallyIf_flag_mono",
+   "L-c equal Iris.BI.intuitionisticallyIf_flag_mono"
+  ],
+  [
+   "cites",
+   "Iris.BI.intuitionisticallyIf_flag_mono",
+   "L-e uses Iris.BI.intuitionisticallyIf_flag_mono"
+  ],
+  [
+   "flipped",
+   "Iris.BI.affinely_sep_persistently",
+   "L-c restates Iris.BI.affinely_sep_persistently"
+  ]
+ ],
+ "filter": [
+  [
+   "trivial",
+   "(n : Nat) : n = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a = b) : b = a",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(n : Nat) : n + 0 = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   ": 2 + 2 = 4",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a < b) : a ≤ b",
+   "trivial: omega"
+  ],
+  [
+   "trivial",
+   "(p q : Prop) (h : p ∧ q) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : p) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+   "trivial: omega"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : 1 < 0) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(xs : List Nat) : xs ++ [] = xs",
+   "trivial: simp"
+  ],
+  [
+   "copy",
+   "Iris.BI.imp_intro'",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.BI.and_symm",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "real",
+   "Iris.BI.or_eq_ite",
+   null
+  ],
+  [
+   "real",
+   "Iris.ProofMode.imp_intro_intuitionistic",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "snapshot": "iris-lean@w1",
+ "view": {
+  "obligations": 533,
+  "held_removed": 107,
+  "wake_sorry": 426,
+  "other_sorry": 4,
+  "repeated_proofs": 0,
+  "same_statement_removed": 0,
+  "citations_replaced": 19
+ },
+ "tactics": [
+  [
+   "rfl",
+   "simp",
+   "simp_all",
+   "decide",
+   "omega"
+  ],
+  "std_exact?",
+  [
+   "_root_.Iris.BI.BIBase.BiEntails.symm",
+   "_root_.Iris.OFE.Dist.symm"
+  ]
+ ],
+ "lc_named": 107,
+ "lc_tests": 107,
+ "lc_unnamed": [],
+ "self_closing": [
+  "Iris.BI.intuitionisticallyIf_false'",
+  "Iris.BI.intuitionistically_def"
+ ],
+ "new_declarations": 712
+}
