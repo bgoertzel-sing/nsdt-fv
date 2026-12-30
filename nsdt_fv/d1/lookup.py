@@ -79,9 +79,25 @@ class Lookup:
         return '\n\n'.join(out)
 
 
-def bge_embed(model='BAAI/bge-small-en-v1.5'):
-    """C2's embedding model and query instruction, on the CPU."""
-    from sentence_transformers import SentenceTransformer
-    m = SentenceTransformer(model, device='cpu')
+BGE = ('BAAI/bge-small-en-v1.5', '5c38ec7c405ec4b44b94cc5a9bb96e735b38267a')        # revision as in reports/N2.md
+
+
+def bge_embed(model=BGE, batch=64):
+    """C2's embedding model and query instruction, on the CPU, loaded as c2_embed.py does (transformers only; the pod has no
+    sentence_transformers): the first token's last hidden state, normalized, as the model's own 1_Pooling and 2_Normalize
+    configs say. Local files only and a fixed revision, so a missing or different model stops the run."""
+    import numpy as np
+    import torch
+    from transformers import AutoModel, AutoTokenizer
+    tok = AutoTokenizer.from_pretrained(model[0], revision=model[1], local_files_only=True)
+    m = AutoModel.from_pretrained(model[0], revision=model[1], local_files_only=True).to('cpu').float().eval()
     instr = 'Represent this sentence for searching relevant passages: '
-    return lambda texts, is_query: m.encode([instr + t if is_query else t for t in texts], normalize_embeddings=True)
+
+    @torch.no_grad()
+    def embed(texts, is_query):
+        texts, out = [instr + t if is_query else t for t in texts], []
+        for i in range(0, len(texts), batch):
+            b = tok(texts[i:i + batch], padding=True, truncation=True, max_length=512, return_tensors='pt')
+            out.append(torch.nn.functional.normalize(m(**b).last_hidden_state[:, 0], dim=-1).numpy())
+        return np.concatenate(out) if out else np.zeros((0, m.config.hidden_size), dtype=np.float32)
+    return embed

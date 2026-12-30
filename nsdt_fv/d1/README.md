@@ -73,14 +73,14 @@ Each is tested by the command named, before any GPU use. "Dry run" is the `--lea
 | `leanrepl.py` (N2's REPL) | untested, no REPL build here | dry run |
 | Filters, L-c, L-e and canaries on stages 4 and 5 | untested, only iris-lean@w1 (stage 3) was built here | dry run |
 | `grind`, `aesop` as triviality tactics | not available in Lean 4.6 (stage 3), so never run | dry run; `stage<j>.info.json` lists the tactics used |
-| Lookup with embeddings | untested, model not installed here (BM25 part tested) | dry run (embeddings are on unless `--no-embed`) |
+| Lookup with embeddings on the pod | tested here on the CPU with transformers 5.25.1; needs `BAAI/bge-small-en-v1.5` at revision 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a in the pod's cache | dry run (embeddings are on unless `--no-embed`) |
 | Adapter files | untested, not here | the `sha256sum -c` line above |
 | Step 0 curated context from `obligations.jsonl` | untested, file not here (stub used names found in the proofs) | `$S gen --root ~/d1/dry0 --stub --snapshots ~/c1/snap --answer-cap 6144 --obligations ~/c1/stream/obligations.jsonl` |
 | `n2_check.py` on step 0's jobs | unchanged N2 code, not run here | the `gt_jobs.jsonl` line, before the `gen` line |
 | `c3_gen.py` with these configs | unchanged C3 code, needs the GPU | first unit of the run; watch `logs/` |
 
 ## Dry-run evidence
-`runs/D1/` (stub model, real Lean, stage 3 only): `pilot_proof_half/` planted statements and proofs through the whole pilot, `pilot_full_canary/` the full-size canaries, `step0_stub/` all 296 items with invented check results, `resume.log`, `tryleak_final.log` (L-a and L-b on the six views), `f1count_before.log` and `f1count_after.log` (`by` blocks of 40+ characters left in non-theorem declarations of each view, before and after they were cut), `timing2.log`, `power_whole.log`. Yields and percentages in these files mean nothing. Check with `cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS`.
+`runs/D1/` (stub model, real Lean, stage 3 only): `pilot_proof_half/` planted statements and proofs through the whole pilot, `pilot_full_canary/` the full-size canaries, `step0_stub/` all 296 items with invented check results, `resume.log`, `tryleak_final.log` (L-a and L-b on the six views), `f1count_before.log` and `f1count_after.log` (`by` blocks of 40+ characters left in non-theorem declarations of each view, before and after they were cut), `timing3.log`, `embcheck.log` (the lookup's embeddings against the model's ONNX export, and on a real view), `power_whole.log`. Yields and percentages in these files mean nothing. Check with `cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS`.
 
 ## Power figures
 `python nsdt_fv/d1/power/power_whole.py` prints `whole ... power half 0.90` (about a minute, CPU).

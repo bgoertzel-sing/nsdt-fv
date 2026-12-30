@@ -165,6 +165,27 @@ def test_lookup_takes_statements_only(toy):
     assert not [i for i in L.retrieve('dbl', 'Toy/B.lean', 10**6) if L.decls[i]['rel'] == 'Toy/A.lean']
 
 
+def test_embeddings_need_transformers_only(toy, monkeypatch):
+    """The pod has no sentence_transformers. First-token pooling and unit length are what the model's own configs say."""
+    np, torch = pytest.importorskip('numpy'), pytest.importorskip('torch')
+    pytest.importorskip('transformers')
+    from huggingface_hub import try_to_load_from_cache
+    if not isinstance(try_to_load_from_cache(U.BGE[0], 'config.json', revision=U.BGE[1]), str):
+        pytest.skip('bge-small is not on this machine')
+    monkeypatch.setitem(sys.modules, 'sentence_transformers', None)
+    e = U.bge_embed(batch=2)
+    texts = ['theorem a : 1 + 1 = 2', 'theorem b (n : Nat) : n + 0 = n', 'def c : Nat := 3']
+    x = e(texts, False)
+    assert x.shape == (3, 384) and np.allclose(np.linalg.norm(x, axis=1), 1, atol=1e-5)
+    assert np.allclose(x[:1], e(texts[:1], False), atol=1e-4)          # padding in a batch changes nothing
+    assert not np.allclose(x, e(texts, True), atol=1e-2)               # queries carry the instruction
+    d, _, v = toy
+    L = U.Lookup(v['files'], d, e)
+    assert L.emb.shape == (len(L.decls), 384)
+    names = {L.decls[i]['name'] for i in L.retrieve('theorem x : dbl base = 6', 'Toy/A.lean', len(v['files']['Toy/A.lean']))}
+    assert {'Toy.dbl', 'Toy.base'} <= names and 'Toy.secret_sum' not in names
+
+
 def test_canonical_and_parse():
     p = F.parse_statement
     a, b = p('```lean4\ntheorem x (a b : Nat) (h : a < b) (k : b < 3) : a ≤ b := by\n  omega\n```'), \
