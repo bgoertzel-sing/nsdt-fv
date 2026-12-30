@@ -1,0 +1,7 @@
+code from this commit cuts non-theorem proofs: True
+after lean-formal-reasoning-program@w1 blocks 0 {} chars 0 cuts {'by': 0, 'body': 104, 'field': 0, 'comment': 0} []
+after iris-lean@w1 blocks 0 {} chars 0 cuts {'by': 36, 'body': 187, 'field': 0, 'comment': 0} []
+after clean@w1 blocks 7 {'def': 7} chars 351 cuts {'by': 177, 'body': 18, 'field': 3, 'comment': 0} ['Clean/Circuit/Loops.lean:208+1', 'Clean/Circuit/Loops.lean:212+1', 'Clean/Circuit/Operations.lean:260+3', 'Clean/Circuit/Operations.lean:260+5']
+after capless-lean@w2 blocks 0 {} chars 0 cuts {'by': 57, 'body': 0, 'field': 1, 'comment': 1} []
+after lean-formal-reasoning-program@w2 blocks 0 {} chars 0 cuts {'by': 1, 'body': 129, 'field': 0, 'comment': 0} []
+after clean@w2 blocks 6 {'def': 6} chars 246 cuts {'by': 330, 'body': 73, 'field': 12, 'comment': 0} ['Clean/Circuit/Loops.lean:209+1', 'Clean/Circuit/Loops.lean:213+1', 'Clean/Circuit/Operations.lean:260+3', 'Clean/Circuit/Operations.lean:260+5']

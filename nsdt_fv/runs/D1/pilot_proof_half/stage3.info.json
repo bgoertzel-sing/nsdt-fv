@@ -6,8 +6,16 @@
   "wake_sorry": 426,
   "other_sorry": 4,
   "repeated_proofs": 0,
+  "embedded": {
+   "by": 36,
+   "body": 187,
+   "field": 0,
+   "comment": 0
+  },
+  "commented_proofs": 0,
+  "commented_by": 0,
   "same_statement_removed": 0,
-  "citations_replaced": 19
+  "citations_replaced": 1
  },
  "tactics": [
   [

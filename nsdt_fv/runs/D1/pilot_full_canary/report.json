@@ -24,7 +24,7 @@
  "need_each_stage": 35,
  "complete": false,
  "verdict": "none: run not complete",
- "gpu_hours": 1.7595612961384985e-05,
+ "gpu_hours": 1.7440584488213064e-05,
  "accepted_per_gpu_hour": 0.0,
  "definitions": {
   "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",

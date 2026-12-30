@@ -1,5 +1,6 @@
 {
  "prompt": "planted proof and statement refused, clean prompts pass",
+ "prompt_embedded": "embedded proofs planted in file and lookup parts refused",
  "dream": [
   [
    "renamed",

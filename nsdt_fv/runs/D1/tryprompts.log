@@ -1,4 +1,4 @@
-3 iris-lean@w1 250 prompts 288 seed declarations | guard ok | canary caught both | 60 proof prompts ok 27s
-4 clean@w1 250 prompts 597 seed declarations | guard ok | canary caught both | 60 proof prompts ok 29s
-5 capless-lean@w2 250 prompts 73 seed declarations | guard ok | canary caught both | 60 proof prompts ok 39s
+3 iris-lean@w1 250 prompts 288 seed declarations | guard ok | canary: embedded proofs planted in file and lookup parts refused | 60 proof prompts ok 31s
+4 clean@w1 250 prompts 596 seed declarations | guard ok | canary: embedded proofs planted in file and lookup parts refused | 60 proof prompts ok 38s
+5 capless-lean@w2 250 prompts 73 seed declarations | guard ok | canary: embedded proofs planted in file and lookup parts refused | 60 proof prompts ok 48s
 PROMPTS DONE
