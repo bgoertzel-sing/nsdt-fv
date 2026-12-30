@@ -1,0 +1,16 @@
+results Counter({'fail': 60558, None: 11434, 'pass': 6888, 'prefix_timeout': 225, 'repl_crash': 28, 'prefix_crash': 10, 'timeout': 9})
+distinct checks 55668 mean s 0.2193657936336854 sum h 3.3921263888890083
+stage n  base prev after (pass@8, 2-seed mean)
+1 capless-lean@w1 99 12.1 12.1 24.2
+2 lean-formal-reasoning-program@w1 34 2.9 5.9 1.5
+3 iris-lean@w1 105 4.8 4.3 31.4
+4 clean@w1 184 1.1 3.5 4.1
+5 capless-lean@w2 65 13.8 32.3 40.8
+6 lean-formal-reasoning-program@w2 27 3.7 11.1 7.4
+7 iris-lean@w2 136 0.0 0.0 0.0
+8 clean@w2 113 1.8 3.5 4.4
+unmatched modules 0
+all 528 gain 6.34 ['296 clusters SE 1.23 CI 4.0..8.9', '66 clusters SE 3.34 CI 0.3..12.1'] power half 0.89 full 1.00
+whole 296 gain 9.63 ['296 clusters SE 1.82 CI 6.2..13.2', '66 clusters SE 5.42 CI -1.1..17.0'] power half 0.90 full 1.00
+finer 232 gain 2.16 ['83 clusters SE 1.33 CI -0.4..4.9', '36 clusters SE 1.11 CI 0.2..4.5'] power half 0.30 full 0.32
+whole no iris 191 gain 0.00 ['191 clusters SE 1.48 CI -2.9..2.9', '64 clusters SE 1.35 CI -2.8..2.6'] power half 0.07 full 0.03

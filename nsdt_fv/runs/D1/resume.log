@@ -1,0 +1,7 @@
+STOPPED: dry_resume/STOP exists: stopping before the next unit
+with STOP rc 3
+pooled yield 62.5; verdict: none: run not complete; GPU-hours 0.000
+resumed rc 0
+statements identical
+proofs identical
+RESUME DONE

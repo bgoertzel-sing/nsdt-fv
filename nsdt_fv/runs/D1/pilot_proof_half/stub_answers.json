@@ -1,0 +1,6 @@
+{"statements": ["theorem t [Iris.BI PROP] {P Q R : PROP} : Iris.BI.BIBase.Entails (Iris.BI.BIBase.sep P (Iris.BI.BIBase.sep Q R)) (Iris.BI.BIBase.sep R (Iris.BI.BIBase.sep Q P))",
+ "theorem t [Iris.BI PROP] {P Q : PROP} (h : Iris.BI.BIBase.Entails P Q) : Iris.BI.BIBase.Entails P Q",
+ "theorem t [Iris.BI PROP] {P Q : PROP} : Iris.BI.BIBase.Entails (Iris.BI.BIBase.sep P Q) (Iris.BI.BIBase.sep Q P)"],
+ "proofs": [":= by\n  exact wrong", ":= by\n  sorry",
+ ":= by\n  have h := @_root_.Iris.BI.and_comm\n  exact Iris.BI.sep_assoc.2.trans (Iris.BI.sep_symm.trans (Iris.BI.sep_mono_r Iris.BI.sep_symm))",
+ ":= Iris.BI.sep_assoc.2.trans (Iris.BI.sep_symm.trans (Iris.BI.sep_mono_r Iris.BI.sep_symm))"]}

@@ -1,0 +1,36 @@
+{
+ "stub": true,
+ "limit": 4,
+ "stages": {
+  "3": {
+   "proposals": 8,
+   "passed_statement_filters": 0,
+   "attempts": 0,
+   "proved_statements": 0,
+   "over_shape_cap": 0,
+   "accepted": 0,
+   "statement_losses": {
+    "no constant new in the stage": 2,
+    "duplicate of a snapshot theorem": 2,
+    "does not elaborate": 2,
+    "no single theorem statement": 2
+   },
+   "attempt_losses": {},
+   "yield_per_1000": 0.0
+  }
+ },
+ "pooled_yield": 0.0,
+ "need": 70,
+ "need_each_stage": 35,
+ "complete": false,
+ "verdict": "none: run not complete",
+ "gpu_hours": 1.7440584488213064e-05,
+ "accepted_per_gpu_hour": 0.0,
+ "definitions": {
+  "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",
+  "attempt": "one sampled proof completion for a statement that passed all statement filters; at most 4 per statement, all 4 are generated",
+  "accepted_dream": "a distinct statement (canonical form) that passed every statement filter and leakage rule and has at least one attempt the kernel accepts without sorry, on standard axioms only, using no test theorem; a statement counts once however many attempts pass",
+  "yield": "accepted dreams per 1,000 proposals",
+  "pooling": "proposals and accepted dreams are summed over the training seeds of a stage, then over stages; duplicates are removed across seeds within a stage before counting"
+ }
+}

@@ -1,0 +1,7 @@
+code from de234f4 cuts non-theorem proofs: False
+before lean-formal-reasoning-program@w1 blocks 35 {'example': 35} chars 3527 cuts None ['Frap/ADT.lean:75+0', 'Frap/ADT.lean:106+0', 'Frap/FirstOrder.lean:26+0', 'Frap/FirstOrder.lean:39+0']
+before iris-lean@w1 blocks 36 {'instance': 36} chars 4431 cuts None ['src/Iris/Instances/Classical/Instance.lean:32+5', 'src/Iris/Instances/Classical/Instance.lean:46+20', 'src/Iris/Instances/Classical/Instance.lean:46+25', 'src/Iris/Instances/Classical/Instance.lean:46+29']
+before clean@w1 blocks 152 {'class': 4, 'instance': 33, 'def': 113, 'example': 1, 'structure': 1} chars 29550 cuts None ['Clean/Circuit/Basic.lean:212+19', 'Clean/Circuit/Explicit.lean:11+12', 'Clean/Circuit/Explicit.lean:27+7', 'Clean/Circuit/Explicit.lean:71+14']
+before capless-lean@w2 blocks 10 {'def': 10} chars 2987 cuts None ['Capless/Basic.lean:35+0', 'Capless/Basic.lean:41+0', 'Capless/Subst/Basic.lean:334+3', 'Capless/Subst/Basic.lean:481+2']
+before lean-formal-reasoning-program@w2 blocks 42 {'example': 42} chars 3561 cuts None ['Frap/ADT.lean:75+0', 'Frap/ADT.lean:106+0', 'Frap/Exercises/SmallStep.lean:35+0', 'Frap/Exercises/SmallStep.lean:67+0']
+before clean@w2 blocks 273 {'def': 204, 'class': 4, 'instance': 55, 'example': 9, 'structure': 1} chars 64632 cuts None ['Clean/Circomlib/AliasCheck.lean:34+8', 'Clean/Circomlib/AliasCheck.lean:34+14', 'Clean/Circomlib/BinSum.lean:119+5', 'Clean/Circomlib/BinSum.lean:119+11']

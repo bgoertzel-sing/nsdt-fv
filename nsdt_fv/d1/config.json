@@ -1,0 +1,47 @@
+{
+ "comment": "D1 yield pilot and step 0 (dream-ahead design, sections 3, 5, 6). Sizes and stop rules are fixed here before any run; the run scripts refuse a config whose sha256 differs from CONFIG.sha256.",
+ "model": "Qwen/Qwen3-1.7B",
+ "sampling": {"temperature": 0.6, "top_p": 0.95, "max_prompt_tokens": 4096, "enable_thinking": false},
+ "definitions": {
+  "proposal": "one sampled conjecture completion, parsed or not; every one counts in the denominator",
+  "attempt": "one sampled proof completion for a statement that passed all statement filters; at most 4 per statement, all 4 are generated",
+  "accepted_dream": "a distinct statement (canonical form) that passed every statement filter and leakage rule and has at least one attempt the kernel accepts without sorry, on standard axioms only, using no test theorem; a statement counts once however many attempts pass",
+  "yield": "accepted dreams per 1,000 proposals",
+  "pooling": "proposals and accepted dreams are summed over the training seeds of a stage, then over stages; duplicates are removed across seeds within a stage before counting"
+ },
+ "pilot": {
+  "stages": [3, 4, 5],
+  "training_seeds": [1, 2],
+  "proposals_per_stage": 1000,
+  "proposals_per_stage_and_seed": 500,
+  "seed_declarations_per_prompt": 1,
+  "samples_per_prompt": 4,
+  "attempts_per_statement": 4,
+  "max_per_shape": 3,
+  "max_generations": 15000,
+  "max_gpu_hours": 2.0,
+  "need_pooled_yield": 70,
+  "need_stage_yield": 35,
+  "reader_sample": 60,
+  "reader_max_bad": 6,
+  "sample_seed": 20261230
+ },
+ "step0": {
+  "stages": [2, 3, 4, 5, 6, 8],
+  "training_seeds": [1, 2],
+  "samples_per_item": 8,
+  "arms": ["P", "H", "H_curated"],
+  "items": "whole theorems only (test_whole, 296 items); the finer items would take P and H alone to about 2.14 GPU-hours",
+  "H_curated": "H with its training context (curated) and the redacted file text; H on N3's own prompts is read from runs/N3/outcomes.jsonl.gz, no GPU",
+  "max_gpu_hours": 2.1,
+  "exclude_check": ["iris-lean@w1"],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261230
+ },
+ "lean": {
+  "comment": "imports the filter tactics need where Lean core lacks them",
+  "extra_imports": {"iris-lean@w1": ["Std.Tactic.Omega", "Std.Tactic.LibrarySearch", "Std.Tactic.Simpa"]},
+  "symm_lemmas": {"iris-lean@w1": ["_root_.Iris.BI.BIBase.BiEntails.symm", "_root_.Iris.OFE.Dist.symm"]}
+ },
+ "gpu_seconds_per_sample": 0.457
+}
