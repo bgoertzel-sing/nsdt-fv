@@ -1,0 +1,173 @@
+"""D1: filters for proposed statements and their proofs (design section 1, steps 3-5; order A4).
+
+Lean is reached only through `lean(decls, timeout) -> dict(ok, sorry, errors, output)`: elaborate the text in the
+environment just after the seed declaration. The production one wraps N2's Repl (run_pilot.py); tests pass a stub.
+Every filter returns None (keep) or a reason string; reasons are what the yield report counts.
+"""
+import re
+
+from . import leak as K
+from nsdt_fv.data.extract import find_body_start, statement_core
+
+TACTICS = ('rfl', 'simp', 'simp_all', 'grind', 'aesop', 'decide', 'omega')      # C1's baseline list
+STD_AXIOMS = {'propext', 'Classical.choice', 'Quot.sound'}
+NAME = 'd1_dream'
+MAX_PER_SHAPE = 3
+T_TACTIC, T_LOOKUP, T_PROOF = 30, 60, 300
+IDENT = re.compile(r"[^\W\d][\w'!?]*(?:\.[^\W\d][\w'!?]*)*")
+BANNED = re.compile(r"\b(sorry|admit|axiom|unsafe|macro|elab|syntax|notation|instance|import|set_option|native_decide)\b")
+
+
+def parse_statement(text):
+    """The model's output -> 'theorem d1_dream <binders> : <type>' or None. Exactly one theorem, no proof kept."""
+    m = re.search(r'```(?:lean4?)?\s*\n(.*?)```', text.split('</think>')[-1], re.S)
+    core = statement_core((m.group(1) if m else text.split('</think>')[-1]).strip())
+    m = re.match(r"theorem\s+[^\s:({\[⦃]+", core)
+    if not m or len(re.findall(r'^\s*(?:theorem|lemma|def|example)\b', core, re.M)) != 1:
+        return None
+    b = find_body_start(core, m.end())
+    sig = core[m.end():b].strip()          # b None: the model gave no body
+    if ':' not in sig or BANNED.search(sig):
+        return None
+    return f'theorem {NAME} {sig}'
+
+
+def binders(sig):
+    """Split '(a b : T) {c : U} : concl' -> ([(open, names, type)], conclusion)."""
+    out, i, pairs = [], 0, {'(': ')', '{': '}', '[': ']', '⦃': '⦄'}
+    while True:
+        while i < len(sig) and sig[i].isspace():
+            i += 1
+        if i >= len(sig) or sig[i] not in pairs:
+            break
+        o, d, j = sig[i], 0, i
+        while j < len(sig):
+            d += sig[j] in pairs
+            d -= sig[j] in pairs.values()
+            j += 1
+            if d == 0:
+                break
+        inner = sig[i + 1:j - 1]
+        names, sep, ty = inner.partition(':')
+        out.append((o, names.split() if sep else [], (ty if sep else inner).strip()))
+        i = j
+    return out, sig[i:].lstrip().removeprefix(':').strip()
+
+
+def canonical(stmt):
+    """Text normal form: one binder per variable, hypotheses sorted, bound variables numbered by first use. Reducible
+    unfolding is left to Lean (the lookup in `duplicate`)."""
+    sig = re.sub(r"^\s*theorem\s+[^\s:({\[⦃]+", '', statement_core(stmt)).strip()
+    bs, concl = binders(sig)
+    vars_ = {n for _, ns, _ in bs for n in ns} | {
+        n for m in re.finditer(r'(?:[∀∃λ]|\bfun\b)\s*([^,:=↦]+)', sig) for n in re.findall(r"[^\W\d][\w']*", m.group(1))}
+
+    def blank(s):
+        return ''.join(IDENT.sub(lambda m: '?' if m.group(0).split('.')[0] in vars_ else m.group(0), s).split())
+
+    hyps = sorted(((o, n, t) for o, ns, t in bs for n in (ns or [''])), key=lambda h: (h[0], blank(h[2])))
+    num = {}
+
+    def rename(s):
+        def f(m):
+            head, *rest = m.group(0).split('.')
+            if head in vars_:
+                head = num.setdefault(head, f'v{len(num)}')
+            return '.'.join([head] + rest)
+        return ''.join(IDENT.sub(f, s).split())
+
+    concl = rename(concl)
+    return concl + '|' + '|'.join(sorted(f'{o}{rename(n)}:{rename(t)}' for o, n, t in hyps))
+
+
+def shape(stmt):
+    """Constants kept, variables and numerals blanked."""
+    return re.sub(r'\d+', '#', re.sub(r'\bv\d+\b', '?', canonical(stmt)))
+
+
+def by(stmt, tac):
+    return f'{stmt} := by\n  {tac}\n'
+
+
+def closes(lean, stmt, tac, timeout):
+    r = lean(by(stmt, tac), timeout)
+    return r['ok'] and not r['sorry']
+
+
+def elaborates(lean, stmt, new_names):
+    r = lean(by(stmt, 'sorry'), T_TACTIC)
+    if not r['ok']:
+        return 'does not elaborate'
+    r = lean(by(stmt, 'sorry') + consts_cmd('type'), T_TACTIC)
+    if not set(r['output'].split()) & set(new_names):
+        return 'no constant new in the stage'
+    return None
+
+
+# prints the constants of a declaration's type or proof term, one per line
+CONSTS = ('open Lean Elab Command in\n#eval show CommandElabM Unit from do\n  let some c := (← getEnv).find? '
+          '((← getCurrNamespace) ++ `{name}) | throwError "no constant"\n'
+          '  let e := {field}\n'
+          '  logInfo (String.intercalate "\\n" (e.getUsedConstants.toList.map toString))\n')
+
+
+def consts_cmd(field):
+    """field: 'type' or 'value'."""
+    e = 'c.type' if field == 'type' else 'c.value?.getD c.type'
+    return CONSTS.format(name=NAME, field=e)
+
+
+def duplicate(lean, stmt, snapshot_canon, dream_canon):
+    c = canonical(stmt)
+    if c in snapshot_canon:
+        return 'duplicate of a snapshot theorem'
+    if c in dream_canon:
+        return 'duplicate of a dream'
+    for tac in ('intros; exact?', 'intros; symm; exact?'):
+        if closes(lean, stmt, tac, T_LOOKUP):
+            return 'duplicate: one existing theorem closes it'
+    return None
+
+
+def trivial(lean, stmt):
+    for t in TACTICS:
+        if closes(lean, stmt, t, T_TACTIC) or closes(lean, stmt, f'intros; {t}', T_TACTIC):
+            return f'trivial: {t}'
+    for t in TACTICS[1:]:
+        if closes(lean, stmt, f'intros; exfalso; {t}', T_TACTIC):
+            return f'contradictory hypotheses: {t}'
+    return None
+
+
+def lean_restates(lean):
+    """prove(goal, source) for leak.restates: is `goal` closed from `source` taken as an axiom?"""
+    def prove(goal, source):
+        src = re.sub(r"^(\s*theorem\s+)[^\s:({\[⦃]+", r'axiom d1_src', statement_core(source).strip(), count=1)
+        g = re.sub(r"^(\s*theorem\s+)[^\s:({\[⦃]+", r'theorem d1_goal', statement_core(goal).strip(), count=1)
+        r = lean(src + '\n' + by(g, 'intros; first | exact d1_src .. | simpa using d1_src .. | (symm; exact d1_src ..) '
+                                    '| (apply d1_src <;> assumption) | (symm; apply d1_src <;> assumption)'), T_LOOKUP)
+        return r['ok'] and not r['sorry']
+    return prove
+
+
+def check_proof(lean, stmt, proof, texts):
+    """None if the kernel accepts the proof without sorry, on the standard axioms, using no test theorem."""
+    if BANNED.search(proof):
+        return 'proof: banned word'
+    text = f'{stmt} {proof}\n'
+    r = lean(text, T_PROOF)
+    if not r['ok']:
+        return 'proof fails'
+    if r['sorry']:
+        return 'proof: sorry'
+    a = lean(text + f'#print axioms {NAME}\n', T_PROOF)['output']
+    m = re.search(r'depends on axioms: \[(.*?)\]', a, re.S)
+    if m:
+        if {x.strip() for x in m.group(1).split(',')} - STD_AXIOMS:
+            return 'proof: non-standard axiom'
+    elif 'does not depend on any axioms' not in a:
+        return 'proof: axioms not read'
+    r = lean(text + consts_cmd('value'), T_PROOF)
+    if not r['ok'] or not r['output'].strip():
+        return 'proof: constants not read'
+    return K.uses_test(r['output'].split(), texts)
