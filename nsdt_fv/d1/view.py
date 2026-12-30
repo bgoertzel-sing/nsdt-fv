@@ -8,6 +8,7 @@ obligation's statement and proof. A span is accepted only if both hashes match, 
   Prop instances listed in the manifest      the same as theorems
   proofs inside every other declaration      sorry (`redact_embedded`): each `by` block in code, bodies of examples and of
                                              instances/defs of a Prop class, and long terms given for a proof field
+An obligation whose recorded module has no file in the snapshot is searched in every file (`place`).
 An obligation whose hashes match nowhere is looked up by qualified name (listed in `by_name`); one found neither way is in `missing`; build_view refuses unless allow_missing.
 """
 import gzip
@@ -359,6 +360,37 @@ def redact_embedded(files):
     return n
 
 
+def place(snap_dir, rows, mf):
+    """-> ({file: [manifest rows]}, [ids without a file]). mf: {module: file}. A row belongs to the file of its recorded module.
+    If the snapshot has no such module, the declaration may still be there under another path (the benchmark's build puts
+    some files in the repository root), so it is searched in every file: by both hashes, then by qualified name."""
+    by_file, lost = {}, []
+    for r in rows:
+        if r['module'] in mf:
+            by_file.setdefault(mf[r['module']], []).append(r)
+        else:
+            lost.append(r)
+    if not lost:
+        return by_file, []
+    at, named = {}, {}
+    for rel in sorted(set(mf.values())):
+        text, want = (snap_dir / rel).read_text(encoding='utf-8', errors='replace'), {}
+        for r in lost:
+            want.setdefault(r['statement_sha256'], []).append(r)
+        for i in locate(text, want):
+            at.setdefault(i, rel)
+        for d in X.parse_file(text, rel)[1]:
+            named.setdefault(d['name'], rel)
+    missing = []
+    for r in lost:
+        rel = at.get(r['id']) or named.get(r['decl'].split('~')[0])
+        if rel is None:
+            missing.append(r['id'])
+        else:
+            by_file.setdefault(rel, []).append(r)
+    return by_file, missing
+
+
 def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
     """-> {'files': {rel: redacted text}, 'missing': [...], 'removed': [...], 'counts': {...}, 'spans': {...}}"""
     snap_dir = Path(snap_dir)
@@ -367,13 +399,7 @@ def build_view(snap_dir, snapshot_id, manifest, allow_missing=False):
         raise ViewError(f'no obligations for {snapshot_id}')
     order = {r['id']: k for k, r in enumerate(rows)}
     mf = {k: str(v) for k, v in module_files(snap_dir).items()}
-    by_file, missing = {}, []
-    for r in rows:
-        rel = mf.get(r['module'])
-        if rel is None:
-            missing.append(r['id'])
-        else:
-            by_file.setdefault(rel, []).append(r)
+    by_file, missing = place(snap_dir, rows, mf)
     files, spans, removed, by_name, texts = {}, {}, [], [], {}
     counts = dict(obligations=len(rows), held_removed=0, wake_sorry=0, other_sorry=0)
     for rel in sorted(set(mf.values())):
