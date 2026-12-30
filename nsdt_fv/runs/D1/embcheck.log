@@ -1,0 +1,9 @@
+python 3.12.16 torch 2.16.0+cpu transformers 5.25.1
+sentence_transformers absent, as on the pod
+model revision 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+
+docs (41, 384) norms 0.0 min cos to ONNX first token 1.0 | control, mean pooling: min cos 0.8429
+query (41, 384) norms 0.0 min cos to ONNX first token 1.0 | control, mean pooling: min cos 0.8608
+indexed (794, 384) 73s
+40 real queries; same list as BM25 alone: 0 | own statement ranked first by embeddings: 37
+EMBCHECK DONE

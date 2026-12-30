@@ -1,0 +1,11 @@
+import-only call 0.45s
+symm lemmas ['_root_.Iris.BI.BIBase.BiEntails.symm', '_root_.Iris.OFE.Dist.symm']
+kept elaborates None calls 2 1.0s, net of imports 0.1s
+kept restates None calls 3 3.4s, net of imports 2.1s
+kept duplicate None calls 4 5.0s, net of imports 3.2s
+kept trivial None calls 14 6.8s, net of imports 0.4s
+bad elaborates does not elaborate calls 1 0.5s, net of imports 0.0s
+trivial elaborates None calls 2 1.1s, net of imports 0.2s
+trivial restates None calls 3 2.9s, net of imports 1.5s
+trivial duplicate duplicate: one existing theorem closes it calls 1 0.5s, net of imports 0.0s
+DONE
