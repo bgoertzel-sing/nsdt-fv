@@ -190,9 +190,34 @@ def undecided(r):
     return any(e.startswith('timeout') or 'exit code' in e for e in r['errors'])
 
 
-def restates(lean_all, stmt, texts):
+def closed_from(lean_all, source, names):
+    """Test theorems Lean closes from `source` (a theorem called d1_dream, with its proof) by the L-c line.
+    -> (list, undecided?)"""
+    use = 'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)
+    back = [by(f'theorem {NAME}_b{k} : type_of% @_root_.{d}', use) for k, d in enumerate(names)]
+    r = lean_all(source + ''.join(back), T_PROOF)
+    bad, line, out = {e[0] for e in r.get('error_lines', [])}, source.count('\n') + 1, []
+    for d, b in zip(names, back):
+        n = b.count('\n')
+        if not bad & set(range(line, line + n)):
+            out.append(d)
+        line += n
+    return out, undecided(r)
+
+
+def self_closing(lean_all, texts):
+    """Test theorems that close from `True`, i.e. by definition: they would 'follow' from any dream, so the backward
+    direction of L-c leaves them out (text match and the forward direction still apply). Once per stage."""
+    names = [t['decl'].split('~')[0] for t in K.held(texts).values() if '«' not in t['decl']]
+    out, und = closed_from(lean_all, f'theorem {NAME} : True := trivial\n', names)
+    if und or (names and len(out) == len(names)):
+        raise ToolMissing('L-c baseline not measured')
+    return frozenset(out)
+
+
+def restates(lean_all, stmt, texts, skip_back=frozenset()):
     """L-c. Normalized match first; then Lean, both directions, against every test theorem of the stage in one call each.
-    lean_all: the environment with the whole project imported, so the real test constants are used. A test theorem Lean
+    skip_back: self_closing(...). lean_all: the environment with the whole project imported, so the real test constants are used. A test theorem Lean
     can't name there is compared by text only and counted by `lc_coverage`."""
     held = {t['decl'].split('~')[0]: t['statement'] for t in K.held(texts).values()}
     c = canonical(stmt)
@@ -211,23 +236,15 @@ def restates(lean_all, stmt, texts):
         return 'L-c not decided (Lean timeout or crash)'
     if r['ok'] and not r['sorry']:
         return 'L-c restates a test theorem'
-    back = [by(f'theorem {NAME}_b{k} : type_of% @_root_.{d}',
-               'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)) for k, d in enumerate(names)]
     # control: the statement must follow from itself by the same line
-    back.append(by(re.sub(rf'^theorem {NAME}\b', f'theorem {NAME}_ctl', stmt),
-                   'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)))
-    text = by(stmt, 'sorry') + ''.join(back)
-    r = lean_all(text, T_PROOF)
-    first = by(stmt, 'sorry').count('\n') + 1
-    size = [b.count('\n') for b in back]
-    bad, line = {e[0] for e in r.get('error_lines', [])}, first
-    if undecided(r) or bad & set(range(first + sum(size[:-1]), first + sum(size))):
-        return 'L-c not decided (Lean timeout, crash or failed control)'
-    for d, n in zip(names, size):
-        if not bad & set(range(line, line + n)):
-            return f'L-c a test theorem follows from it: {d}'
-        line += n
-    return None
+    ctl = by(re.sub(rf'^theorem {NAME}\b', f'theorem {NAME}_ctl', stmt),
+             'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE))
+    if not lean_all(by(stmt, 'sorry') + ctl, T_PROOF)['ok']:
+        return 'L-c not decided (failed control)'
+    got, und = closed_from(lean_all, by(stmt, 'sorry'), [d for d in names if d not in skip_back])
+    if und:
+        return 'L-c not decided (Lean timeout or crash)'
+    return f'L-c a test theorem follows from it: {got[0]}' if got else None
 
 
 def lc_coverage(lean_all, texts):
