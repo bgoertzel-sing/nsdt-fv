@@ -182,15 +182,60 @@ def trivial(lean, stmt, tactics=TACTICS):
     return None
 
 
-def lean_restates(lean):
-    """prove(goal, source) for leak.restates: is `goal` closed from `source` taken as an axiom?"""
-    def prove(goal, source):
-        src = re.sub(r"^(\s*theorem\s+)[^\s:({\[⦃]+", r'axiom d1_src', statement_core(source).strip(), count=1)
-        g = re.sub(r"^(\s*theorem\s+)[^\s:({\[⦃]+", r'theorem d1_goal', statement_core(goal).strip(), count=1)
-        r = lean(src + '\n' + by(g, 'intros; first | exact d1_src .. | simpa using d1_src .. | (symm; exact d1_src ..) '
-                                    '| (apply d1_src <;> assumption) | (symm; apply d1_src <;> assumption)'), T_LOOKUP)
-        return r['ok'] and not r['sorry']
-    return prove
+CLOSE = ('exact {t} ..', 'exact ({t} ..).symm', 'simpa using {t} ..', '(apply {t} <;> assumption)',
+         '(apply ({t} ..).symm <;> assumption)')
+
+
+def undecided(r):
+    return any(e.startswith('timeout') or 'exit code' in e for e in r['errors'])
+
+
+def restates(lean_all, stmt, texts):
+    """L-c. Normalized match first; then Lean, both directions, against every test theorem of the stage in one call each.
+    lean_all: the environment with the whole project imported, so the real test constants are used. A test theorem Lean
+    can't name there is compared by text only and counted by `lc_coverage`."""
+    held = {t['decl'].split('~')[0]: t['statement'] for t in K.held(texts).values()}
+    c = canonical(stmt)
+    for d, t in held.items():
+        if canonical(t) == c:
+            return f'L-c equal {d}'
+    names = [d for d in held if '«' not in d]
+    alts = ' | '.join(x.format(t='@_root_.' + d if x.startswith('exact {') else '_root_.' + d) for d in names for x in CLOSE)
+    if not names:
+        return None
+    # control: the same line with a goal `assumption` closes; if it fails, the line didn't parse and says nothing
+    if not closes(lean_all, f'theorem {NAME} (p : Prop) (h : p) : p', f'intros; first | assumption | {alts}', T_PROOF):
+        raise ToolMissing('the L-c check does not run here (is `simpa` imported?)')
+    r = lean_all(by(stmt, f'intros; first | {alts}'), T_PROOF)
+    if undecided(r):
+        return 'L-c not decided (Lean timeout or crash)'
+    if r['ok'] and not r['sorry']:
+        return 'L-c restates a test theorem'
+    back = [by(f'theorem {NAME}_b{k} : type_of% @_root_.{d}',
+               'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)) for k, d in enumerate(names)]
+    # control: the statement must follow from itself by the same line
+    back.append(by(re.sub(rf'^theorem {NAME}\b', f'theorem {NAME}_ctl', stmt),
+                   'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)))
+    text = by(stmt, 'sorry') + ''.join(back)
+    r = lean_all(text, T_PROOF)
+    first = by(stmt, 'sorry').count('\n') + 1
+    size = [b.count('\n') for b in back]
+    bad, line = {e[0] for e in r.get('error_lines', [])}, first
+    if undecided(r) or bad & set(range(first + sum(size[:-1]), first + sum(size))):
+        return 'L-c not decided (Lean timeout, crash or failed control)'
+    for d, n in zip(names, size):
+        if not bad & set(range(line, line + n)):
+            return f'L-c a test theorem follows from it: {d}'
+        line += n
+    return None
+
+
+def lc_coverage(lean_all, texts):
+    """Test theorems whose constant Lean finds -> (found, all names)."""
+    names = [t['decl'].split('~')[0] for t in K.held(texts).values()]
+    r = lean_all(''.join(f'#check @_root_.{n}\n' for n in names), T_PROOF)
+    bad = {e[0] for e in r.get('error_lines', [])}
+    return [n for k, n in enumerate(names, 1) if k not in bad], names
 
 
 def check_proof(lean, stmt, proof, texts):

@@ -14,7 +14,7 @@ MSG = re.compile(r'^(?:[^\n:]*):(\d+):(\d+): (error|warning|info|information): ?
 class LeanFile:
     def __init__(self, project, prefix, lake='lake', mem_mb=1900):
         self.project, self.prefix, self.lake, self.mem = Path(project), prefix.rstrip() + '\n\n', lake, mem_mb
-        self.first = self.prefix.count('\n') + 1         # first line of the checked text
+        self.first = self.prefix.count('\n')             # line k of the checked text is file line first + k
         self.calls = 0
 
     def __call__(self, text, timeout):
@@ -32,13 +32,14 @@ class LeanFile:
         finally:
             os.unlink(f.name)
         ms = list(MSG.finditer(out))
-        errs, sorry = [], False
+        errs, sorry, lines = [], False, []
         for m, nxt in zip(ms, ms[1:] + [None]):
             body = out[m.end():nxt.start() if nxt else len(out)].strip()
             if m.group(3) == 'error':
                 errs.append(f'{m.group(1)}: {body}')
+                lines.append((int(m.group(1)) - self.first, body[:200]))
             elif int(m.group(1)) >= self.first:
                 sorry |= m.group(3) == 'warning' and "declaration uses 'sorry'" in body
         if p.returncode and not errs:
             errs.append(f'lean exit code {p.returncode}: {out[-300:]}')
-        return dict(ok=not errs, sorry=sorry, errors=errs, output=out)      # some Lean versions print infos bare
+        return dict(ok=not errs, sorry=sorry, errors=errs, error_lines=lines, output=out)      # some Lean versions print infos bare
