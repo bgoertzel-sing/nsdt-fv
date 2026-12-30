@@ -113,11 +113,11 @@ def with_parts(i, text):
     return out
 
 
-def guard(prompts, texts, kept_names, scoring=None):
+def guard(prompts, texts, kept_names, embedded, scoring=None):
     """prompts: {id: messages}. L-a on all; L-b on dream prompts. scoring: {id: (decl, statement)} for prompts that must
     show their own target: the target is taken out before the L-b search, every other test theorem still counts."""
     flat = {i: text_of(m) for i, m in prompts.items()}
-    K.check_no_stage_proof(flat, texts)
+    K.check_no_stage_proof(flat, texts, embedded)
     hits = []
     for i, s in flat.items():
         t = texts

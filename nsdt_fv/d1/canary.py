@@ -5,7 +5,7 @@ import re
 
 from . import filters as F
 from . import leak as K
-from .view import HELD, locate, module_files, signature
+from .view import HELD, X, locate, module_files, signature
 
 
 class CanaryMiss(RuntimeError):
@@ -52,9 +52,22 @@ def flip(stmt):
     return None
 
 
-def prompt_canary(guard, prompts, raw, seed=0):
+def raw_embedded(snap_dir):
+    """[(where, declaration text)]: non-theorem declarations of the raw source with a `by` block of some length in the body."""
+    out = []
+    for rel in sorted({str(r) for r in module_files(snap_dir).values()}):
+        text = (snap_dir / rel).read_text(encoding='utf-8', errors='replace')
+        for d in X.parse_file(text, rel)[1]:
+            m = re.search(r':=\s*by\b(.*)', X.strip_comments(d['ground_truth_proof'] or ''), re.S)
+            if d['kind'] != 'theorem' and m and len(''.join(m.group(1).split())) >= 2 * K.MIN_PROOF:
+                out.append((f"{rel}:{d['line']}", text[d['start']:d['end']]))
+    return out
+
+
+def prompt_canary(guard, prompts, raw, snap_dir, seed=0):
     """L-a and L-b through the real guard: a clean set passes; a raw proof (re-wrapped, as a prompt would) and a raw test
-    statement planted in one real prompt are refused."""
+    statement planted in one real prompt are refused, and so is a raw non-theorem declaration with its proof, in the file part
+    and in the lookup part."""
     guard(prompts)
     rng, ids = random.Random(seed), sorted(prompts)
     test = sorted(i for i, t in raw.items() if t[1] in HELD)
@@ -70,6 +83,22 @@ def prompt_canary(guard, prompts, raw, seed=0):
         except K.Leak:
             continue
         raise CanaryMiss(f'planted test {what} of {i} not caught')
+    emb = raw_embedded(snap_dir)
+    if not emb:
+        return 'no embedded proof in this snapshot to plant'
+    for mark in ('```lean4\n', 'Relevant declarations (statements only):\n'):
+        (where, text), k = rng.choice(emb), rng.choice(ids)
+        bad = [dict(m) for m in prompts[k]]
+        if mark not in bad[-1]['content']:
+            raise CanaryMiss(f'no place to plant in {k}')
+        bad[-1]['content'] = bad[-1]['content'].replace(mark, mark + text + '\n\n', 1)
+        try:
+            guard({**prompts, k: bad})
+        except K.Leak as e:
+            if str(e).startswith('L-a'):
+                continue
+        raise CanaryMiss(f'planted embedded proof {where} not caught')
+    return 'embedded proofs planted in file and lookup parts refused'
 
 
 def dream_canary(lean_all, texts, raw, skip_back, seed=0, n=1, at=lambda item: None):

@@ -5,6 +5,7 @@ Run-level checks raise Leak (the run is refused); dream-level checks return a re
 import re
 
 from .view import HELD, MIN_PROOF, X, citations, signature  # view sets sys.path
+from .view import module_files as X_modules
 from nsdt_fv.data.extract import statement_core
 
 NGRAM, NEAR = 5, 0.8
@@ -27,10 +28,58 @@ def held(texts):
     return {i: t for i, t in texts.items() if t['split'] in HELD}
 
 
-def check_no_stage_proof(items, texts):
-    """L-a. items: {label: text}, every prompt."""
+def _to_unmatched_close(s):
+    """s up to the first closing bracket it didn't open: `norm_num) : Nat := ...` -> `norm_num`."""
+    depth = 0
+    for i, c in enumerate(s):
+        depth += (c in '([{⟨⦃') - (c in ')]}⟩⦄')
+        if depth < 0:
+            return s[:i]
+    return s
+
+
+def embedded_proofs(snap_dir):
+    """L-a, second source: {probe: 'file:line'} for every `by` block of the RAW snapshot, whatever declaration it is in. Read
+    line by line here, without the view's code, so an error in the view's cuts can't hide itself. A probe is the first 40
+    non-blank characters of a block (so a truncated entry still matches), with and without comments."""
+    out = {}
+    for rel in sorted({str(r) for r in X_modules(snap_dir).values()}):
+        raw = (snap_dir / rel).read_text(encoding='utf-8', errors='replace')
+        for text in (raw, X.strip_comments(raw)):
+            lines, code = text.split('\n'), X.strip_comments(raw).split('\n')
+            for k, l in enumerate(code):
+                for m in re.finditer(r"(?<![\w.'])(?:decreasing_)?by(?![\w'])", l):
+                    body = [lines[k][m.end():]]
+                    base = None if not l[m.end():].strip() else len(l) - len(l.lstrip()) + 1
+                    last = k
+                    for q in range(k + 1, len(lines)):
+                        if code[q].strip():
+                            ind = len(code[q]) - len(code[q].lstrip())
+                            base = max(ind, 1) if base is None else base
+                            if ind < base:
+                                break
+                            last = q
+                        body.append(lines[q])
+                    # a block that is only `sorry` holds no proof, and a comment after the block isn't part of it
+                    only = [l[m.end():]] + code[k + 1:last + 1]
+                    if squash(_to_unmatched_close('\n'.join(only))) == 'sorry':
+                        continue
+                    p = squash(_to_unmatched_close('\n'.join(body[:last - k + 1])))
+                    if len(p) >= MIN_PROOF:
+                        out.setdefault(p[:MIN_PROOF], f'{rel}:{k + 1}')
+    return out
+
+
+def check_no_stage_proof(items, texts, embedded):
+    """L-a. items: {label: text}, every prompt. embedded: embedded_proofs(snapshot dir), required so it can't be forgotten."""
     proofs = [(t['decl'], squash(t['proof'])) for t in texts.values() if len(norm(t['proof'])) >= MIN_PROOF]
-    hits = [(k, d) for k, s in items.items() for q in [squash(s)] for d, p in proofs if p in q]
+    hits = []
+    for k, s in items.items():
+        q, c = squash(s), squash(X.strip_comments(s))
+        # third form: a proof commented out with `--` on each line
+        u = squash('\n'.join(l.lstrip().lstrip('-') if l.lstrip().startswith('--') else l for l in s.split('\n')))
+        hits += [(k, d) for d, p in proofs if p in q or p in u]
+        hits += [(k, w) for p, w in embedded.items() if p in q or p in c or p in u]
     if hits:
         raise Leak(f'L-a: {len(hits)} stage proofs in prompts, first {hits[:3]}')
 

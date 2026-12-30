@@ -32,7 +32,8 @@ class Stage:
         self.dir = Path(a.snapshots) / self.snap
         self.view = V.build_view(self.dir, self.snap, manifest)
         self.texts, files = self.view['texts'], self.view['files']
-        K.check_no_stage_proof(files, self.texts)
+        self.embedded = K.embedded_proofs(self.dir)
+        K.check_no_stage_proof(files, self.texts, self.embedded)
         self.lookup = U.Lookup(files, self.dir, U.bge_embed() if a.embed else None)
         self.kept = {d['name'] for d in self.lookup.decls if d['name']}
         prev = self.repo + '@w1'
@@ -49,7 +50,7 @@ class Stage:
         self.scopes = {}
 
     def guard(self, prompts):
-        P.guard(prompts, self.texts, self.kept)
+        P.guard(prompts, self.texts, self.kept, self.embedded)
 
     def conjectures(self, seed):
         n = self.cfg['proposals_per_stage_and_seed'] // self.cfg['samples_per_prompt']
@@ -85,7 +86,7 @@ def make_lean(kind, st, cfg):
 def run_canaries(st, lean, prompts, tools, skip, n):
     """L-f and the filter canary through the functions the run uses."""
     log = {'prompt': 'planted proof and statement refused, clean prompts pass'}
-    C.prompt_canary(st.guard, prompts, st.raw, st.cfg['sample_seed'])
+    log['prompt_embedded'] = C.prompt_canary(st.guard, prompts, st.raw, st.dir, st.cfg['sample_seed'])
     def at(item):
         lean.set_scope(E.scope((st.dir / item[4]).read_text(encoding='utf-8', errors='replace'), item[5]) if item else '')
 

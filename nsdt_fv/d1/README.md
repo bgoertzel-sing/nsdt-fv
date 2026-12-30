@@ -9,6 +9,12 @@ Status: built and dry-run on vm3 with a stub model. **Neither run has been start
 - `leanfile.py` Lean on files (vm3), `leanrepl.py` N2's REPL (pod), `leanenv.py` imports and scope of a seed
 - `config.json` sizes and stop rules, locked by `CONFIG.sha256`; `power/` the design's power simulation
 
+## What the view cuts, and what L-a checks
+- **Cut:** proofs of test theorems and of every other theorem; every `by` block inside other declarations; bodies of examples and of instances/defs of a Prop class; values of 40+ characters given as terms for a field that some declaration of the project fills with `by`.
+- **Cut too, though not proofs:** data built with tactics (such as capless-lean's `FinFun.open`). The rule goes by syntax.
+- **Kept:** `by` defaults under 40 characters in a signature, and term proofs outside the cases above.
+- **L-a** searches every final prompt for test-theorem proofs, and for the start of each `by` block of 40+ characters read from the raw snapshot with separate code. It does not search for term proofs of other declarations.
+
 ## Definitions (also in `config.json`)
 - **Proposal:** one sampled conjecture completion, parsed or not. All count in the denominator.
 - **Attempt:** one sampled proof completion for a statement that passed every statement filter. Always 4 per statement.
@@ -74,7 +80,7 @@ Each is tested by the command named, before any GPU use. "Dry run" is the `--lea
 | `c3_gen.py` with these configs | unchanged C3 code, needs the GPU | first unit of the run; watch `logs/` |
 
 ## Dry-run evidence
-`runs/D1/` (stub model, real Lean, stage 3 only): `pilot_proof_half/` planted statements and proofs through the whole pilot, `pilot_full_canary/` the full-size canaries, `step0_stub/` all 296 items with invented check results, `resume.log`, `tryleak_final.log` (L-a and L-b on the six views), `timing2.log`, `power_whole.log`. Yields and percentages in these files mean nothing. Check with `cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS`.
+`runs/D1/` (stub model, real Lean, stage 3 only): `pilot_proof_half/` planted statements and proofs through the whole pilot, `pilot_full_canary/` the full-size canaries, `step0_stub/` all 296 items with invented check results, `resume.log`, `tryleak_final.log` (L-a and L-b on the six views), `f1count_before.log` and `f1count_after.log` (`by` blocks of 40+ characters left in non-theorem declarations of each view, before and after they were cut), `timing2.log`, `power_whole.log`. Yields and percentages in these files mean nothing. Check with `cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS`.
 
 ## Power figures
 `python nsdt_fv/d1/power/power_whole.py` prints `whole ... power half 0.90` (about a minute, CPU).

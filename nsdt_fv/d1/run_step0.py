@@ -32,7 +32,8 @@ def stage_prompts(j, snap, ids, snapshots, manifest, deps, embed):
     """-> {'lookup': {id: messages}, 'curated': {...}}, guarded. deps: {id: [project names]} for the curated arm only."""
     d = Path(snapshots) / snap
     v = V.build_view(d, snap, manifest)
-    K.check_no_stage_proof(v['files'], v['texts'])
+    emb = K.embedded_proofs(d)
+    K.check_no_stage_proof(v['files'], v['texts'], emb)
     L = U.Lookup(v['files'], d, U.bge_embed() if embed else None)
     module, kept = {str(r): m for m, r in V.module_files(d).items()}, {x['name'] for x in L.decls if x['name']}
     by_name = {}
@@ -50,9 +51,10 @@ def stage_prompts(j, snap, ids, snapshots, manifest, deps, embed):
                                          v['files'][rel][:pos])
     raw = C.raw_theorems(d, snap, manifest)
     for arm in out:
-        P.guard(out[arm], v['texts'], kept, scoring=target)
-    C.prompt_canary(lambda p: P.guard(p, v['texts'], kept, scoring=target), out['lookup'],
-                    {k: r for k, r in raw.items() if k not in ids or len(ids) > 1}, seed=j)
+        P.guard(out[arm], v['texts'], kept, emb, scoring=target)
+    said = C.prompt_canary(lambda p: P.guard(p, v['texts'], kept, emb, scoring=target), out['lookup'],
+                           {k: r for k, r in raw.items() if k not in ids or len(ids) > 1}, d, seed=j)
+    print(f'prompt canary {d.name}: {said}', flush=True)
     return out, v['texts']
 
 

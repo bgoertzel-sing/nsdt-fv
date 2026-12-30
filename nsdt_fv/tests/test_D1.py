@@ -83,11 +83,11 @@ def test_view_refuses_what_it_cannot_locate(toy):
 def test_leak_a_b(toy):
     texts = toy[2]['texts']
     clean = {'p': 'theorem wake_fact (a : Nat) (h : 0 < a) : 0 < dbl a := by sorry'}
-    K.check_no_stage_proof(clean, texts)
+    K.check_no_stage_proof(clean, texts, {})
     K.check_no_test_statement(clean, texts)
     for planted in ('unfold dbl;\n\n exact   Nat.lt_of_lt_of_le h (Nat.le_add_left a a)', 'unfold dbl; omega_nat_with_a_long_tail a b'):
         with pytest.raises(K.Leak):
-            K.check_no_stage_proof({'p': 'x := by ' + planted}, texts)
+            K.check_no_stage_proof({'p': 'x := by ' + planted}, texts, {})
     for planted in ('lemma other (a b : Nat) :\n    dbl (a + b)\n  = dbl a + dbl b := by sorry', '#check Toy.secret_sum',
                     'namespace Toy\nexample := secret_sum 1 2\nend Toy'):
         with pytest.raises(K.Leak):
@@ -104,11 +104,11 @@ def test_leak_d_e(toy):
 def test_guard_allows_only_the_scored_target(toy):
     texts, st = toy[2]['texts'], toy[2]['texts']['toy:Toy.secret_sum']['statement'].rstrip()
     m = {'i': P.proof_prompt('toy', 'Toy.A', st, '', 'import Toy.B')}
-    P.guard(m, texts, set(), scoring={'i': ('Toy.secret_sum', st)})
+    P.guard(m, texts, set(), {}, scoring={'i': ('Toy.secret_sum', st)})
     with pytest.raises(K.Leak):
-        P.guard(m, texts, set())
+        P.guard(m, texts, set(), {})
     with pytest.raises(K.Leak):
-        P.guard(m, texts, set(), scoring={'i': ('Toy.wake_fact', 'theorem w : True')})
+        P.guard(m, texts, set(), {}, scoring={'i': ('Toy.wake_fact', 'theorem w : True')})
 
 
 def test_guard_and_same_short_name_in_the_lookup(toy):
@@ -116,7 +116,7 @@ def test_guard_and_same_short_name_in_the_lookup(toy):
     texts, file = toy[2]['texts'], 'namespace Toy\ntheorem old_fact (n : Nat) : dbl n = n + n := by sorry'
 
     def go(ctx, file=file):
-        P.guard({'i': P.conjecture_prompt('toy', 'Toy.A', 'def dbl (n : Nat) : Nat := n + n', ctx, file)}, texts, set())
+        P.guard({'i': P.conjecture_prompt('toy', 'Toy.A', 'def dbl (n : Nat) : Nat := n + n', ctx, file)}, texts, set(), {})
     go('theorem secret_sum (x : Int) : x + 0 = x')
     go('structure Ok (n : Nat) where\n  other : Nat -- needed for secret_sum\n  secret_sum : n = n')
     go('/-- needed in the secret_sum proofs -/\ndef other (n : Nat) : Nat := n -- as secret_sum')
@@ -310,3 +310,161 @@ def test_no_training_code():
     for f in Q.HERE.glob('*.py'):
         t = f.read_text()
         assert 'c3_train' not in t and 'c2_train' not in t and 'optimizer' not in t, f.name
+
+
+E = """import Toy.B
+namespace Toy
+class Good (n : Nat) : Prop where
+  good : 0 < n
+
+def circuit (n : Nat) : Circuit n where
+  main := n + 1
+  size_eq := by simp only [first_secret_lemma, second_secret_lemma, third_secret_lemma]
+  soundness := by
+    intro a b
+    -- a remark
+    exact secret_step_one a (by omega) |>.trans (secret_step_two b)
+
+    exact secret_after_blank a b
+  output := n + 2
+
+def circuit2 (n : Nat) : Circuit n where
+  main := n + 3
+  soundness := (secret_term_step_one n).trans <| (secret_term_step_two n).trans secret_term_end
+  output := n + 4
+
+instance : Good 3 := .mk (Nat.lt_of_lt_of_le secret_instance_a secret_instance_b)
+
+instance good4 : Good 4 where
+  good := Nat.lt_of_lt_of_le secret_field_a secret_field_b
+
+example (a : Nat) : a = a := secret_example_term a
+
+def pair (n : Nat) : Fin 3 × Nat := (⟨n, by secret_inline_tactic; exact secret_inline_fact n⟩, n + 5)
+def after (n : Nat) : Nat := n + 6
+def dflt (n : Nat) (h : 0 < n := by norm_num) : Nat := n + 7
+end Toy
+"""
+
+
+def test_embedded_proofs_are_cut_and_the_rest_stays(tmp_path):
+    files = {'Toy/E.lean': E}
+    n = V.redact_embedded(files)
+    t = files['Toy/E.lean']
+    assert 'secret' not in t, t
+    for kept in ('main := n + 1', 'output := n + 2', 'main := n + 3', 'output := n + 4', 'n + 5)', 'def after (n : Nat) : Nat := n + 6',
+                 'good : 0 < n', 'instance : Good 3', 'example (a : Nat) : a = a', '(h : 0 < n := by norm_num) : Nat := n + 7', 'end Toy'):
+        assert kept in t, kept
+    assert n['by'] >= 3 and n['body'] == 3 and n['field'] == 1
+
+
+def test_l_a_sees_embedded_proofs_without_the_view(tmp_path):
+    d = tmp_path / 'toy@w1'
+    (d / 'Toy').mkdir(parents=True)
+    (d / 'lakefile.lean').write_text('import Lake\nopen Lake DSL\npackage toy\n@[default_target]\nlean_lib Toy\n')
+    (d / 'Toy.lean').write_text('import Toy.E\n')
+    (d / 'Toy/E.lean').write_text(E)
+    emb = K.embedded_proofs(d)
+    K.check_no_stage_proof({'p': 'def after (n : Nat) : Nat := n + 6'}, {}, emb)
+    i = E.index('def circuit')
+    for leaked in (E[i:i + 260], E[i:E.index('def circuit2')].replace('    -- a remark\n', ''), E[E.index('def pair'):]):
+        with pytest.raises(K.Leak):
+            K.check_no_stage_proof({'p': leaked}, {}, emb)
+
+
+def test_unbalanced_bracket_does_not_cut_the_rest_of_the_file():
+    files = {'Toy/F.lean': 'def f : Nat := by\n  secret_tactic "("\n  exact 1\n\ndef g : Nat := 2\n'}
+    V.redact_embedded(files)
+    assert 'secret' not in files['Toy/F.lean'] and 'def g : Nat := 2' in files['Toy/F.lean']
+
+
+def test_l_a_accepts_a_kept_default_in_a_signature(tmp_path):
+    d = tmp_path / 'toy@w1'
+    (d / 'Toy').mkdir(parents=True)
+    (d / 'lakefile.lean').write_text('import Lake\nopen Lake DSL\npackage toy\n@[default_target]\nlean_lib Toy\n')
+    (d / 'Toy.lean').write_text('import Toy.G\n')
+    src = 'def g (n : Nat) (h : 0 < n := by norm_num) : SomeLongResultType n (n + 1) (n + 2) :=\n  someLongDefinitionBody n\n'
+    (d / 'Toy/G.lean').write_text(src)
+    files = {'Toy/G.lean': src}
+    V.redact_embedded(files)
+    assert files['Toy/G.lean'] == src
+    K.check_no_stage_proof(files, {}, K.embedded_proofs(d))
+
+
+def test_decreasing_by_is_cut_and_l_a_sees_it(tmp_path):
+    d = tmp_path / 'toy@w1'
+    (d / 'Toy').mkdir(parents=True)
+    (d / 'lakefile.lean').write_text('import Lake\nopen Lake DSL\npackage toy\n@[default_target]\nlean_lib Toy\n')
+    (d / 'Toy.lean').write_text('import Toy.H\n')
+    src = ('def h (n : Nat) : Nat :=\n  if n = 0 then 0 else h (n / 2)\ntermination_by n\ndecreasing_by\n'
+           '  secret_tactic_one n\n  exact secret_lemma_two (Nat.pos_of_ne_zero (by assumption))\n\ndef k : Nat := 2\n')
+    (d / 'Toy/H.lean').write_text(src)
+    emb = K.embedded_proofs(d)
+    with pytest.raises(K.Leak):
+        K.check_no_stage_proof({'p': src}, {}, emb)
+    files = {'Toy/H.lean': src}
+    V.redact_embedded(files)
+    assert 'secret' not in files['Toy/H.lean'] and 'def k : Nat := 2' in files['Toy/H.lean']
+    K.check_no_stage_proof(files, {}, emb)
+
+
+def _toy(tmp_path, src):
+    d = tmp_path / 'toy@w1'
+    (d / 'Toy').mkdir(parents=True)
+    (d / 'lakefile.lean').write_text('import Lake\nopen Lake DSL\npackage toy\n@[default_target]\nlean_lib Toy\n')
+    (d / 'Toy.lean').write_text('import Toy.C\n')
+    (d / 'Toy/C.lean').write_text(src)
+    return d
+
+
+def test_commented_out_copy_of_a_cut_proof_is_cut(tmp_path):
+    p = 'simp [secretLemmaOne, secretLemmaTwo, secretLemmaThree]'
+    src = f'def a : 1 = 1 := by\n  {p}\n\n-- def b : 1 = 1 := by\n--   {p}\n\ndef c : Nat := 2\n'
+    emb = K.embedded_proofs(_toy(tmp_path, src))
+    commented = src[src.index('-- def b'):]
+    with pytest.raises(K.Leak):
+        K.check_no_stage_proof({'p': commented}, {}, emb)
+    # right after the proof the copy goes with the cut block (0 counted); further down scrub_comments has to find it (1)
+    code, copy = src[:src.index('-- def b')], src[src.index('-- def b'):src.index('def c')]
+    for text, n in ((src, 0), (code + copy + 'def c : Nat := 2\n\n' + copy, 1)):
+        files = {'Toy/C.lean': text}
+        assert V.redact_embedded(files)['comment'] == n
+        assert 'secret' not in files['Toy/C.lean'] and 'def c : Nat := 2' in files['Toy/C.lean']
+        K.check_no_stage_proof(files, {}, emb)
+
+
+def test_l_a_ignores_sorry_followed_by_a_comment_but_not_a_proof_with_one(tmp_path):
+    note = '/-\nexercise: a long remark that is well over forty characters in all\n-/\n'
+    assert K.embedded_proofs(_toy(tmp_path / 'x', f'example : 1 = 1 := by\n  sorry\n\n{note}')) == {}
+    src = f'example : 1 = 1 := by\n  exact secretLemmaOne (secretLemmaTwo secretLemmaThree)\n\n{note}'
+    with pytest.raises(K.Leak):
+        K.check_no_stage_proof({'p': src}, {}, K.embedded_proofs(_toy(tmp_path / 'y', src)))
+
+
+def test_proof_commented_out_line_by_line_is_cut_and_l_a_sees_it(tmp_path):
+    body = ['  intro secretOne secretTwo', '  exact secretLemma secretOne secretTwo secretThree']
+    src = ('def a : 1 = 1 := by\n' + '\n'.join(body) + '\n\n-- theorem b : 1 = 1 := by\n'
+           + '\n'.join('-- ' + l for l in body) + '\n\ndef c : Nat := 2\n')
+    emb = K.embedded_proofs(_toy(tmp_path, src))
+    commented = src[src.index('-- theorem b'):]
+    texts = {'t': dict(decl='t', split='wake', proof=':= by\n' + '\n'.join(body))}
+    for te, em in (({}, emb), (texts, {})):      # each source of L-a on its own
+        with pytest.raises(K.Leak):
+            K.check_no_stage_proof({'p': commented}, te, em)
+    files = {'Toy/C.lean': src}
+    V.redact_embedded(files)
+    assert 'secret' not in files['Toy/C.lean'] and 'def c : Nat := 2' in files['Toy/C.lean']
+    K.check_no_stage_proof(files, texts, emb)
+    files = {'Toy/C.lean': commented}
+    assert V.scrub_comments(files, [' '.join(texts['t']['proof'].split())]) == 1
+    assert 'secret' not in files['Toy/C.lean'] and 'def c : Nat := 2' in files['Toy/C.lean']
+
+
+def test_commented_out_variant_of_a_proof_is_cut():
+    src = ('-- a remark, proved by hand\n-- theorem f b\n--   : b = b := by\n--   intro secretOne\n--   constructor\n'
+           '--   . secretTwo\n-- end of remark\n\ndef c : Nat := 2 -- := by secret\n')
+    files = {'Toy/C.lean': src}
+    assert V.cut_line_comments(files) == 1
+    assert files['Toy/C.lean'] == ('-- a remark, proved by hand\n-- theorem f b\n--   : b = b := by sorry\n'
+                                   '-- end of remark\n\ndef c : Nat := 2 -- := by secret\n')
+    assert V.cut_line_comments(files) == 0
