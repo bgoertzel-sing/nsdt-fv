@@ -1,18 +1,12 @@
-
 prompt canary lean-formal-reasoning-program@w1: embedded proofs planted in file and lookup parts refused
 stage 2: done, 0.000 GPU-hours so far
-
 prompt canary iris-lean@w1: embedded proofs planted in file and lookup parts refused
 stage 3: done, 0.000 GPU-hours so far
-
 prompt canary clean@w1: embedded proofs planted in file and lookup parts refused
 stage 4: done, 0.001 GPU-hours so far
-
 prompt canary capless-lean@w2: embedded proofs planted in file and lookup parts refused
 stage 5: done, 0.001 GPU-hours so far
-
 prompt canary lean-formal-reasoning-program@w2: embedded proofs planted in file and lookup parts refused
 stage 6: done, 0.001 GPU-hours so far
-
 prompt canary clean@w2: embedded proofs planted in file and lookup parts refused
 stage 8: done, 0.001 GPU-hours so far

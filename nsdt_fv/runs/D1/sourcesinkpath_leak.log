@@ -1,0 +1,14 @@
+L-a on the view ok
+eight 8 removed 8 in texts 8 in raw_theorems 8
+proofs of the 8 in the view: 0 | statements in the view: 0
+row keys ['id', 'messages', 'n', 'thm_name']
+stage 8 prompts 276 | with a proof of the 8: 0 | naming one of the 8: 0
+size_removeCycle_lt proof: refused L-a statement: refused L-b
+acyclic_has_leaf_aux proof: refused L-a statement: refused L-b
+path_with_back_edge_creates_cycle proof: refused L-a statement: refused L-b
+acyclic_containsPath_nodup proof: refused L-a statement: refused L-b
+acyclic_run_has_path_from_source_to_sink proof: refused L-a statement: refused L-b
+exists_path_from_source_to_sink proof: refused L-a statement: refused L-b
+exists_smaller_run_with_same_netFlow proof: refused L-a statement: refused L-b
+acyclic_has_leaf proof: refused L-a statement: refused L-b
+LEAK8 DONE

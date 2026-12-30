@@ -310,6 +310,10 @@ choices are in CHANGES.md ("S3").
     one clean needs to compile at all is applied (Equality.lean's simps! attribute, c1/patch.clean@w2.sh); its other
     patches add files that are not part of commit c* (clean SourceSinkPath.lean, iris-lean DFrac.lean), so benchmark
     tasks on those theorems are not found in the extraction (they stay benchmark obligations from the task file).
+    Correction (2026-12-30): SourceSinkPath.lean is in the clean@w2 snapshot after all, in the repository root:
+    build_repo.sh copies the files of build_config/clean/ there, and runs/C1/extract/clean@w2/build_all.json lists the
+    module SourceSinkPath. The task file names it Clean.Utils.SourceSinkPath, so a lookup by module path misses it.
+    D1's view (d1/view.py) searches every file for such obligations.
 68. **ntp-toolkit does not build everywhere.** The toolkit imports Mathlib (iris-lean has none), its versions before
     v4.9.1 import Std (capless-lean@w1 uses Batteries), later ones use Lean API newer than v4.8, and from about v4.23
     full_proof_training_data/training_data import doc-gen4, which clean does not depend on; declarations needs doc-gen4
