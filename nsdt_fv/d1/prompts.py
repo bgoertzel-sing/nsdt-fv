@@ -61,11 +61,28 @@ FIELD = re.compile(r"^[ \t]+((?:[^\W\d][\w']*[ \t]+)*[^\W\d][\w']*)[ \t]*(?:[({\
 COMMENT = re.compile(r'/-(?:(?!/-|-/).)*-/|--[^\n]*', re.S)
 
 
+def _labels_out(e, short):
+    """Field labels of a structure value, blanked: `name args :=` at the start of an indented line, and the shorthand item
+    `name` directly inside `{ x with .., name, .. }`. A name used as a value, an argument or in a tuple stays."""
+    alt = '(?:' + '|'.join(map(re.escape, sorted(short))) + ')'
+    e = re.sub(r"^([ \t]+)" + alt + r"(?=(?:[ \t]+[\w']+)*[ \t]*:=)", r'\1lookup_field', e, flags=re.M)
+
+    def brace(m):
+        b = m.group(0)
+
+        def item(x):
+            before = b[:x.start()]
+            return x.group(0) if before.count('(') != before.count(')') else x.group(1) + 'lookup_field'
+        return re.sub(r"(,\s*)" + alt + r"(?=\s*[,}])", item, b)
+    return re.sub(r"\{[^{}⟨⟩\[\]]*\bwith\b[^{}⟨⟩\[\]]*\}", brace, e)
+
+
 def own_names_out(text, texts):
     """The lookup shows declarations without their namespace, so another module's `theorem soundness` would be read as the
     removed `soundness` of the file's namespace. The name a lookup entry declares is blanked before the name search, unless
     the entry states what a test theorem states or the name is written out as a test theorem's full name. In a structure or
-    class entry its field names are blanked too, comments included: there they mean the field. (Real uses of a removed
+    class entry its field names are blanked too, comments included: there they mean the field. In other
+    entries only field labels are blanked (`_labels_out`). (Real uses of a removed
     theorem were already replaced in the view, with the right namespace.) In comments of the
     lookup part a bare word such as `soundness` is prose; a dotted name there still counts, and so do a name after
     `theorem` or `lemma` and a test theorem that has no namespace. All other names, and everything outside the lookup part, are searched as they are. This text is for
@@ -78,6 +95,7 @@ def own_names_out(text, texts):
     ctx = text[a:b]
     held = [t for t in texts.values() if t['split'] in HELD]
     sigs, names = {K.signature(t['statement']) for t in held}, {t['decl'].split('~')[0] for t in held}
+    prose = {n.split('.')[-1] for n in names if '.' in n} - names
     for d in reversed(X.parse_file(ctx)[1]):
         if d['kind'] in ('structure', 'class'):
             e = ctx[d['start']:d['end']]
@@ -85,11 +103,12 @@ def own_names_out(text, texts):
             if fields:
                 e = re.sub(r"(?<![\w.'])(?:" + '|'.join(map(re.escape, sorted(fields))) + r")(?![\w'])", 'lookup_field', e)
                 ctx = ctx[:d['start']] + e + ctx[d['end']:]
+        elif prose:
+            ctx = ctx[:d['start']] + _labels_out(ctx[d['start']:d['end']], prose) + ctx[d['end']:]
         m = re.compile(r"\b(?:theorem|lemma|def|abbrev|instance|structure|class|inductive)\s+([^\s:({\[⦃]+)").search(
             ctx, d['start'])
         if m and m.group(1) not in names and K.signature(d['thm_stmt']) not in sigs:
             ctx = ctx[:m.start(1)] + 'lookup_entry' + ctx[m.end(1):]
-    prose = {n.split('.')[-1] for n in names if '.' in n} - names
     if prose:
         word = re.compile(r"(?<![\w'.])(?:" + '|'.join(map(re.escape, sorted(prose))) + r")(?![\w'.]*[\w'])")
 

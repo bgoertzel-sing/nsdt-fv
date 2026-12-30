@@ -133,6 +133,27 @@ def test_guard_and_same_short_name_in_the_lookup(toy):
         go('', file + '\ntheorem secret_sum (x : Int) : x + 0 = x')
 
 
+def test_field_labels_in_the_lookup_are_no_use_of_a_removed_theorem(toy):
+    texts, file = toy[2]['texts'], 'namespace Toy\ntheorem old_fact (n : Nat) : dbl n = n + n := by sorry'
+
+    def go(ctx):
+        P.guard({'i': P.conjecture_prompt('toy', 'Toy.A', 'def dbl (n : Nat) : Nat := n + n', ctx, file)}, texts, set(), {})
+    for ctx in ('def c : Ok where\n  main := 1\n  secret_sum := by sorry', 'def c : Ok where\n  secret_sum row := by sorry',
+                'def c : Ok := {\n  base with Spec := S (F:=F), secret_sum, other\n}'):
+        go(ctx)
+    for ctx in ('def c : Ok where\n  secret_sum := secret_sum 1 2', 'def c : Ok where\n  other := secret_sum',
+                'def c : Ok := {\n  base with other := secret_sum }', 'def c : Ok := {\n  base with other := (1, secret_sum, 2) }',
+                'def c : Ok := {\n  base with other := ⟨1, secret_sum, 2⟩ }', 'def c : Ok := {\n  base with Toy.secret_sum, other }',
+                'def c : Ok where\n  secret_sum := by sorry\n\ndef user := secret_sum 1 2'):
+        with pytest.raises(K.Leak):
+            go(ctx)
+
+
+def test_view_replaces_shorthand_use_of_a_removed_theorem():
+    text = 'namespace Toy\ndef c : Ok := {\n  base with Spec, secret_sum, other\n}\nend Toy\n'
+    assert [d for _, _, d in V.citations(text, {'Toy.secret_sum'}, set())] == ['Toy.secret_sum']
+
+
 def test_lookup_takes_statements_only(toy):
     d, _, v = toy
     L = U.Lookup(v['files'], d)
