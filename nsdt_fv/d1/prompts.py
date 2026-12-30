@@ -54,11 +54,16 @@ def text_of(messages):
 CTX = ('Relevant declarations (statements only):\n', '\n\nFile so far:\n')
 
 
+FIELD = re.compile(r"^[ \t]+((?:[^\W\d][\w']*[ \t]+)*[^\W\d][\w']*)[ \t]*(?:[({\[][^\n]*)?:(?!=)", re.M)
+
+
 def own_names_out(text, texts):
     """The lookup shows declarations without their namespace, so another module's `theorem soundness` would be read as the
     removed `soundness` of the file's namespace. The name a lookup entry declares is blanked before the name search, unless
-    the entry states what a test theorem states or the name is written out as a test theorem's full name. Names used
-    inside entries, and everything outside the lookup part, are searched as they are."""
+    the entry states what a test theorem states or the name is written out as a test theorem's full name. In a structure or
+    class entry its field names are blanked too, comments included: there they mean the field. (Real uses of a removed
+    theorem were already replaced in the view, with the right namespace.) All other names, and everything outside the
+    lookup part, are searched as they are."""
     a = text.find(CTX[0])
     b = text.find(CTX[1], a)
     if a < 0 or b < 0:
@@ -68,8 +73,14 @@ def own_names_out(text, texts):
     held = [t for t in texts.values() if t['split'] in HELD]
     sigs, names = {K.signature(t['statement']) for t in held}, {t['decl'].split('~')[0] for t in held}
     for d in reversed(X.parse_file(ctx)[1]):
+        if d['kind'] in ('structure', 'class'):
+            e = ctx[d['start']:d['end']]
+            fields = {n for f in FIELD.finditer(X.strip_comments(e)) for n in f.group(1).split()}
+            if fields:
+                e = re.sub(r"(?<![\w.'])(?:" + '|'.join(map(re.escape, sorted(fields))) + r")(?![\w'])", 'lookup_field', e)
+                ctx = ctx[:d['start']] + e + ctx[d['end']:]
         m = re.compile(r"\b(?:theorem|lemma|def|abbrev|instance|structure|class|inductive)\s+([^\s:({\[⦃]+)").search(
-            ctx, d['start'], d['end'])
+            ctx, d['start'])
         if m and m.group(1) not in names and K.signature(d['thm_stmt']) not in sigs:
             ctx = ctx[:m.start(1)] + 'lookup_entry' + ctx[m.end(1):]
     return text[:a] + ctx + text[b:]
