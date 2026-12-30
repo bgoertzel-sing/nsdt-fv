@@ -133,8 +133,10 @@ def constants(output):
 # a goal each tactic must close; one that can't is not usable in this project
 PROBES = {'rfl': '(n : Nat) : n = n', 'simp': '(n : Nat) : n + 0 = n', 'simp_all': '(a b : Nat) (h : a = b) : b = a',
           'grind': '(a b : Nat) (h : a = b) : b = a', 'aesop': '(p q : Prop) (h : p ∧ q) : q ∧ p', 'decide': ': 2 < 3',
-          'omega': '(a b : Nat) (h : a < b) : a ≤ b', 'exact?': '(a b : Nat) : a + b = b + a'}
-REQUIRED = ('rfl', 'simp', 'simp_all', 'decide', 'omega', 'exact?')
+          'omega': '(a b : Nat) (h : a < b) : a ≤ b'}
+REQUIRED = ('rfl', 'simp', 'simp_all', 'decide', 'omega')
+LOOKUPS = ('exact?', 'std_exact?')          # std4 of Lean 4.6 has the second name
+LOOKUP_GOAL = '(a b : Nat) : a + b = b + a'
 
 
 class ToolMissing(RuntimeError):
@@ -143,22 +145,25 @@ class ToolMissing(RuntimeError):
 
 def usable_tactics(lean, required=REQUIRED):
     """Known-answer check before any filtering: an unknown tactic would otherwise look like 'does not close'.
-    -> the usable triviality tactics; refuses the project if a required one fails its goal."""
+    -> (usable triviality tactics, lookup tactic); refuses the project if a required one fails its goal."""
     ok = {t for t, g in PROBES.items() if closes(lean, f'theorem {NAME} {g}', t, T_LOOKUP)}
     if set(required) - ok:
         raise ToolMissing(f'tactics not usable here: {sorted(set(required) - ok)}')
     if lean(by(f'theorem {NAME} : 1 = 2', 'rfl'), T_TACTIC)['ok']:
         raise ToolMissing('a false statement was accepted')
-    return tuple(t for t in TACTICS if t in ok)
+    look = next((t for t in LOOKUPS if closes(lean, f'theorem {NAME} {LOOKUP_GOAL}', t, T_LOOKUP)), None)
+    if look is None:
+        raise ToolMissing('no library lookup tactic is usable here')
+    return tuple(t for t in TACTICS if t in ok), look
 
 
-def duplicate(lean, stmt, snapshot_canon, dream_canon):
+def duplicate(lean, stmt, snapshot_canon, dream_canon, look='exact?'):
     c = canonical(stmt)
     if c in snapshot_canon:
         return 'duplicate of a snapshot theorem'
     if c in dream_canon:
         return 'duplicate of a dream'
-    for tac in ('intros; exact?', 'intros; symm; exact?'):
+    for tac in (f'intros; {look}', f'intros; symm; {look}'):
         if closes(lean, stmt, tac, T_LOOKUP):
             return 'duplicate: one existing theorem closes it'
     return None

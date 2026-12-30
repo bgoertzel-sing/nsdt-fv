@@ -12,7 +12,7 @@ MSG = re.compile(r'^(?:[^\n:]*):(\d+):(\d+): (error|warning|info|information): ?
 
 
 class LeanFile:
-    def __init__(self, project, prefix, lake='lake', mem_mb=4096):
+    def __init__(self, project, prefix, lake='lake', mem_mb=1900):
         self.project, self.prefix, self.lake, self.mem = Path(project), prefix.rstrip() + '\n\n', lake, mem_mb
         self.first = self.prefix.count('\n') + 1         # first line of the checked text
         self.calls = 0

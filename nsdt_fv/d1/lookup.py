@@ -21,8 +21,9 @@ def entry(d, limit=1200):
 
 
 class Lookup:
-    def __init__(self, files, snap_dir):
-        """files: build_view()['files']."""
+    def __init__(self, files, snap_dir, embed=None):
+        """files: build_view()['files']. embed(texts, is_query) -> normalized vectors (bge-small, as C2); None = BM25 only
+        (tests without the embedding model)."""
         from rank_bm25 import BM25Okapi
         self.files = files
         mods = {k: str(v) for k, v in module_files(snap_dir).items()}
@@ -31,6 +32,7 @@ class Lookup:
         self.docs = [d['name'] + ' ' + entry(d, 600) for d in self.decls]
         self.bm25 = BM25Okapi([L2.lex_tokens(t) for t in self.docs]) if self.docs else None
         self._closure = {}
+        self.embed, self.emb = embed, embed(self.docs, False) if embed and self.docs else None
 
     def closure(self, rel):
         if rel not in self._closure:
@@ -54,8 +56,14 @@ class Lookup:
         avail = [i for i in self.available(rel, pos) if self.decls[i]['name'] not in exclude]
         if not avail:
             return []
-        s = self.bm25.get_scores(L2.lex_tokens(statement))
-        return sorted(avail, key=lambda i: (-s[i], i))[:k]
+        rankings = [self.bm25.get_scores(L2.lex_tokens(statement))]
+        if self.emb is not None:
+            rankings.append(self.emb @ self.embed([statement], True)[0])
+        fused = dict.fromkeys(avail, 0.0)
+        for s in rankings:                              # reciprocal rank fusion, as C2's Retriever
+            for r, i in enumerate(sorted(avail, key=lambda i: (-s[i], i))):
+                fused[i] += 1.0 / (60 + r)
+        return sorted(avail, key=lambda i: (-fused[i], i))[:k]
 
     def render(self, idx, max_decls=30, max_chars=6000):
         """Definitions first, then theorems, each in source order (as C2's render_context)."""
@@ -69,3 +77,11 @@ class Lookup:
             out.append(e)
             used += len(e) + 2
         return '\n\n'.join(out)
+
+
+def bge_embed(model='BAAI/bge-small-en-v1.5'):
+    """C2's embedding model and query instruction, on the CPU."""
+    from sentence_transformers import SentenceTransformer
+    m = SentenceTransformer(model, device='cpu')
+    instr = 'Represent this sentence for searching relevant passages: '
+    return lambda texts, is_query: m.encode([instr + t if is_query else t for t in texts], normalize_embeddings=True)
