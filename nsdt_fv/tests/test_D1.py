@@ -111,6 +111,22 @@ def test_guard_allows_only_the_scored_target(toy):
         P.guard(m, texts, set(), scoring={'i': ('Toy.wake_fact', 'theorem w : True')})
 
 
+def test_guard_and_same_short_name_in_the_lookup(toy):
+    """Another module's theorem with a removed theorem's short name is no leak; the removed one, or a use of it, is."""
+    texts, file = toy[2]['texts'], 'namespace Toy\ntheorem old_fact (n : Nat) : dbl n = n + n := by sorry'
+
+    def go(ctx, file=file):
+        P.guard({'i': P.conjecture_prompt('toy', 'Toy.A', 'def dbl (n : Nat) : Nat := n + n', ctx, file)}, texts, set())
+    go('theorem secret_sum (x : Int) : x + 0 = x')
+    for ctx in ('theorem secret_sum (a b : Nat) : dbl (a + b) = dbl a + dbl b',
+                'theorem fine (a b : Nat) : dbl (a + b) = dbl a + dbl b', 'def user := secret_sum 1 2',
+                'theorem Toy.secret_sum (x : Int) : x + 0 = x'):
+        with pytest.raises(K.Leak):
+            go(ctx)
+    with pytest.raises(K.Leak):
+        go('', file + '\ntheorem secret_sum (x : Int) : x + 0 = x')
+
+
 def test_lookup_takes_statements_only(toy):
     d, _, v = toy
     L = U.Lookup(v['files'], d)

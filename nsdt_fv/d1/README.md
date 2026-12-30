@@ -73,6 +73,9 @@ Each is tested by the command named, before any GPU use. "Dry run" is the `--lea
 | `n2_check.py` on step 0's jobs | unchanged N2 code, not run here | the `gt_jobs.jsonl` line, before the `gen` line |
 | `c3_gen.py` with these configs | unchanged C3 code, needs the GPU | first unit of the run; watch `logs/` |
 
+## Dry-run evidence
+`runs/D1/` (stub model, real Lean, stage 3 only): `pilot_proof_half/` planted statements and proofs through the whole pilot, `pilot_full_canary/` the full-size canaries, `step0_stub/` all 296 items with invented check results, `resume.log`, `tryleak_final.log` (L-a and L-b on the six views), `timing2.log`, `power_whole.log`. Yields and percentages in these files mean nothing. Check with `cd nsdt_fv/runs/D1 && sha256sum -c SHA256SUMS`.
+
 ## Power figures
 `python nsdt_fv/d1/power/power_whole.py` prints `whole ... power half 0.90` (about a minute, CPU).
 

@@ -1,9 +1,10 @@
 """D1: prompts. Everything shown to a model comes from the redacted view; `guard` is run on the final messages, so a
 leak through any route (file prefix, lookup, seed) refuses the run."""
 import random
+import re
 
 from . import leak as K
-from .view import HELD  # view sets sys.path
+from .view import HELD, X  # view sets sys.path
 import c2_lib as L2  # noqa: E402
 
 CONJECTURE = 'Propose one new theorem in Lean 4 about the declaration below.'
@@ -50,16 +51,54 @@ def text_of(messages):
     return '\n'.join(m['content'] for m in messages)
 
 
+CTX = ('Relevant declarations (statements only):\n', '\n\nFile so far:\n')
+
+
+def own_names_out(text, texts):
+    """The lookup shows declarations without their namespace, so another module's `theorem soundness` would be read as the
+    removed `soundness` of the file's namespace. The name a lookup entry declares is blanked before the name search, unless
+    the entry states what a test theorem states or the name is written out as a test theorem's full name. Names used
+    inside entries, and everything outside the lookup part, are searched as they are."""
+    a = text.find(CTX[0])
+    b = text.find(CTX[1], a)
+    if a < 0 or b < 0:
+        return text
+    a += len(CTX[0])
+    ctx = text[a:b]
+    held = [t for t in texts.values() if t['split'] in HELD]
+    sigs, names = {K.signature(t['statement']) for t in held}, {t['decl'].split('~')[0] for t in held}
+    for d in reversed(X.parse_file(ctx)[1]):
+        m = re.compile(r"\b(?:theorem|lemma|def|abbrev|instance|structure|class|inductive)\s+([^\s:({\[⦃]+)").search(
+            ctx, d['start'], d['end'])
+        if m and m.group(1) not in names and K.signature(d['thm_stmt']) not in sigs:
+            ctx = ctx[:m.start(1)] + 'lookup_entry' + ctx[m.end(1):]
+    return text[:a] + ctx + text[b:]
+
+
+def with_parts(i, text):
+    """The prompt and, separately, its lookup part and each code block: read as one text, a declaration at the end of a part
+    would run on into the prose after it and a short test statement there would not be recognised."""
+    out = {i: text}
+    a = text.find(CTX[0])
+    b = text.find(CTX[1], a)
+    if 0 <= a < b:
+        out[f'{i} [lookup]'] = text[a + len(CTX[0]):b]
+    for k, m in enumerate(re.finditer(r'```lean4\n(.*?)\n```', text, re.S)):
+        out[f'{i} [block {k}]'] = m.group(1)
+    return out
+
+
 def guard(prompts, texts, kept_names, scoring=None):
     """prompts: {id: messages}. L-a on all; L-b on dream prompts. scoring: {id: (decl, statement)} for prompts that must
     show their own target: the target is taken out before the L-b search, every other test theorem still counts."""
     flat = {i: text_of(m) for i, m in prompts.items()}
     K.check_no_stage_proof(flat, texts)
+    flat = {i: own_names_out(s, texts) for i, s in flat.items()}
     if scoring is None:
-        K.check_no_test_statement(flat, texts, kept_names)
+        K.check_no_test_statement({k: s for i, t in flat.items() for k, s in with_parts(i, t).items()}, texts, kept_names)
         return
     for i, s in flat.items():
         decl, stmt = scoring[i]
         others = {k: t for k, t in texts.items() if t['split'] in HELD and t['decl'] != decl
                   and K.signature(t['statement']) != K.signature(stmt)}
-        K.check_no_test_statement({i: s.replace(stmt.rstrip(), '')}, others, kept_names)
+        K.check_no_test_statement(with_parts(i, s.replace(stmt.rstrip(), '')), others, kept_names)
