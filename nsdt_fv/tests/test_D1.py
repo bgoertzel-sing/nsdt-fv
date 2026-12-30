@@ -212,6 +212,28 @@ def test_yield_counts_and_stop_rules(tmp_path):
     assert R.verdict(per(200, 200, 200), c, False)['verdict'].startswith('none')
 
 
+def test_step0_needs_the_checker_canary(tmp_path):
+    f = tmp_path / 'rows.jsonl'
+    assert S0.checker_canary(f)
+    ok = dict(sorry=False, axioms=['propext'], axioms_error=None)
+    good = [dict(ok, job='gt|a', result='pass'), dict(ok, job='neg_sorry|a', result='pass', sorry=True),
+            dict(ok, job='neg_done|a', result='fail'), dict(ok, job='neg_axiom|a', result='pass', axioms=['cheat'])]
+    f.write_text('\n'.join(map(json.dumps, good)))
+    assert S0.checker_canary(f) == []
+    for k, change in ((0, dict(result='fail')), (1, dict(sorry=False)), (3, dict(axioms=[]))):
+        f.write_text('\n'.join(json.dumps(dict(r, **change) if i == k else r) for i, r in enumerate(good)))
+        assert S0.checker_canary(f) == [good[k]['job']]
+    f.write_text(json.dumps(good[0]))
+    assert len(S0.checker_canary(f)) == 3
+
+
+def test_step0_interval():
+    r = S0.interval([1, 1, 1, 1], [2, 2, 3, 3], ['a', 'b', 'c', 'c'], 200, 1)
+    assert (r['items'], r['modules'], r['difference'], r['low'], r['high']) == (4, 3, 100, 100, 100)
+    r = S0.interval([1, 0, 0, -1] * 5, [2] * 20, [str(k) for k in range(20)], 2000, 1)
+    assert r['low'] < 0 < r['high'] and r['difference'] == 0
+
+
 def test_no_training_code():
     for f in Q.HERE.glob('*.py'):
         t = f.read_text()

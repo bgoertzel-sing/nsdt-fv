@@ -106,7 +106,7 @@ def dream_canary(lean_all, texts, raw, skip_back, seed=0, n=1, at=lambda item: N
 
 TRIVIAL = ('(n : Nat) : n = n', '(a b : Nat) (h : a = b) : b = a', '(n : Nat) : n + 0 = n', ': 2 + 2 = 4',
            '(a b : Nat) (h : a < b) : a ≤ b', '(p q : Prop) (h : p ∧ q) : p', '(p : Prop) (h : p) : p',
-           '(a b c : Nat) (h : a < b) (k : b < c) : a < c', '(p : Prop) (h : 1 < 0) : p', '(l : List Nat) : l ++ [] = l')
+           '(a b c : Nat) (h : a < b) (k : b < c) : a < c', '(p : Prop) (h : 1 < 0) : p', '(xs : List Nat) : xs ++ [] = xs')
 
 
 def filter_canary(statement_filter, proof_filter, raw, elaborates, seed=0, n_copy=10, n_real=5):
@@ -117,6 +117,8 @@ def filter_canary(statement_filter, proof_filter, raw, elaborates, seed=0, n_cop
     theorem. item: the raw_theorems tuple, or None. Both return a reason or None."""
     rng, log = random.Random(seed), []
     for t in TRIVIAL:
+        if not elaborates(f'theorem {F.NAME} {t}', None):      # e.g. a project notation took a variable's name
+            raise CanaryMiss(f'filter canary: planted statement does not elaborate here: {t}')
         why = statement_filter(f'theorem {F.NAME} {t}', None)
         log.append(('trivial', t, why))
     pool = [raw[i] for i in sorted(raw) if raw[i][1] == 'wake']

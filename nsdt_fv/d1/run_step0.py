@@ -119,6 +119,21 @@ def solved(row):
             and set(row.get('axioms') or []) <= F.STD_AXIOMS)
 
 
+def checker_canary(path):
+    """N2's known answers through the checker (n2/prep/gt_jobs.jsonl): every human proof passes, no planted 'sorry', 'done'
+    or axiom case counts as solved. -> list of problems."""
+    if not Path(path).exists():
+        return ['checker canary not run']
+    rows = [json.loads(l) for l in open(path)]
+    kinds = {r['job'].split('|')[0] for r in rows}
+    out = [f'no {k} rows' for k in ('gt', 'neg_sorry', 'neg_done', 'neg_axiom') if k not in kinds]
+    for r in rows:
+        neg = r['job'].startswith('neg_')
+        if (neg and solved(r)) or (not neg and r['result'] != 'pass'):
+            out.append(r['job'])
+    return out
+
+
 def interval(diff, stage, cluster, draws, seed):
     """Mean difference in points, 95% bootstrap interval: clusters (modules) resampled within each stage."""
     import numpy as np
@@ -159,8 +174,10 @@ def cmd_report(a, cfg):
             if keep:
                 out[f'{name} {lab}'] = interval([mean(j, i, x) - mean(j, i, y) for j, i in keep], [j for j, _ in keep],
                                                 [module[i] for _, i in keep], c['bootstrap_draws'], c['bootstrap_seed'])
-    if a.stub or not complete:
-        out['verdict'] = 'none: ' + ('stub run' if a.stub else 'run not complete')
+    bad = [] if a.stub else checker_canary(root / 'check_gt' / 'rows.jsonl')
+    out['checker_canary_problems'] = bad[:20]
+    if a.stub or not complete or bad:
+        out['verdict'] = 'none: ' + ('stub run' if a.stub else 'checker canary failed' if bad else 'run not complete')
     else:
         out['verdict'] = 'go' if all(v['low'] > 0 for k, v in out.items() if k.startswith('H-P ')) else 'stop'
     Q.write_json(root / 'report.json', out)
