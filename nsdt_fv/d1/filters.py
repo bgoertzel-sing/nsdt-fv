@@ -177,13 +177,14 @@ def usable_tactics(lean, required=REQUIRED):
     return tuple(t for t in TACTICS if t in ok), look
 
 
-def duplicate(lean, stmt, snapshot_canon, dream_canon, look='exact?'):
+def duplicate(lean, stmt, snapshot_canon, dream_canon, look='exact?', symm=()):
+    """symm: the project's own symmetry lemmas (config: lean.symm_lemmas), for relations the `symm` tactic doesn't know."""
     c = canonical(stmt)
     if c in snapshot_canon:
         return 'duplicate of a snapshot theorem'
     if c in dream_canon:
         return 'duplicate of a dream'
-    for tac in (f'intros; {look}', f'intros; symm; {look}'):
+    for tac in (f'intros; {look}', f'intros; symm; {look}', *(f'intros; apply {x}; {look}' for x in symm)):
         if closes(lean, stmt, tac, T_LOOKUP):
             return 'duplicate: one existing theorem closes it'
     return None
@@ -202,27 +203,51 @@ def trivial(lean, stmt, tactics=TACTICS):
     return None
 
 
-CLOSE = ('exact {t} ..', 'exact ({t} ..).symm', 'simpa using {t} ..', '(apply {t} <;> assumption)',
-         '(apply ({t} ..).symm <;> assumption)')
+# `apply` comes first: when a hypothesis is missing, `exact t ..` logs an error and still ends `first`, which would hide the
+# alternatives after it. For the same reason every test theorem gets its own copy of the goal (closed_by).
+CLOSE = ('(apply {t} <;> assumption)', '(apply ({t} ..).symm <;> assumption)', 'exact {t} ..', 'exact ({t} ..).symm',
+         'simpa using {t} ..')
 
 
 def undecided(r):
     return any(e.startswith('timeout') or 'exit code' in e for e in r['errors'])
 
 
-def closed_from(lean_all, source, names):
-    """Test theorems Lean closes from `source` (a theorem called d1_dream, with its proof) by the L-c line.
-    -> (list, undecided?)"""
-    use = 'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE)
-    back = [by(f'theorem {NAME}_b{k} : type_of% @_root_.{d}', use) for k, d in enumerate(names)]
-    r = lean_all(source + ''.join(back), T_PROOF)
+def line_for(t):
+    return 'intros; first | ' + ' | '.join(x.format(t=t) for x in CLOSE)
+
+
+def which_close(lean_all, source, goals):
+    """goals: {label: (statement, tactic line)}, checked one by one after `source` in a single call.
+    -> (labels Lean closes, undecided?)"""
+    back = {d: by(st, tac) for d, (st, tac) in goals.items()}
+    r = lean_all(source + ''.join(back.values()), T_PROOF)
     bad, line, out = {e[0] for e in r.get('error_lines', [])}, source.count('\n') + 1, []
-    for d, b in zip(names, back):
+    for d, b in back.items():
         n = b.count('\n')
         if not bad & set(range(line, line + n)):
             out.append(d)
         line += n
     return out, undecided(r)
+
+
+def closed_from(lean_all, source, names):
+    """Test theorems Lean closes from `source` (a theorem called d1_dream, with its proof) by the L-c line."""
+    return which_close(lean_all, source, {d: (f'theorem {NAME}_b{k} : type_of% @_root_.{d}', line_for(NAME))
+                                          for k, d in enumerate(names)})
+
+
+def closed_by(lean_all, stmt, names):
+    """Test theorems from which Lean closes `stmt` by the L-c line. Controls: a goal its own hypothesis closes must be
+    closed, and `False` must not be."""
+    goals = {d: (re.sub(rf'^theorem {NAME}\b', f'theorem {NAME}_f{k}', stmt), line_for('_root_.' + d))
+             for k, d in enumerate(names)}
+    goals['+'] = (f'theorem {NAME}_c1 (p q : Prop) (h : q → p) (k : q) : p', line_for('h'))
+    goals['-'] = (f'theorem {NAME}_c2 (p : Prop) (h : p) : False', line_for('h'))
+    out, und = which_close(lean_all, '', goals)
+    if not und and ('+' not in out or '-' in out):
+        raise ToolMissing('the L-c check does not run here (is `simpa` imported?)')
+    return [d for d in out if d != '+'], und
 
 
 def self_closing(lean_all, texts):
@@ -245,20 +270,16 @@ def restates(lean_all, stmt, texts, skip_back=frozenset()):
         if canonical(t) == c:
             return f'L-c equal {d}'
     names = [d for d in held if '«' not in d]
-    alts = ' | '.join(x.format(t='@_root_.' + d if x.startswith('exact {') else '_root_.' + d) for d in names for x in CLOSE)
     if not names:
         return None
-    # control: the same line with a goal `assumption` closes; if it fails, the line didn't parse and says nothing
-    if not closes(lean_all, f'theorem {NAME} (p : Prop) (h : p) : p', f'intros; first | assumption | {alts}', T_PROOF):
-        raise ToolMissing('the L-c check does not run here (is `simpa` imported?)')
-    r = lean_all(by(stmt, f'intros; first | {alts}'), T_PROOF)
-    if undecided(r):
+    got, und = closed_by(lean_all, stmt, names)
+    if got:
+        return f'L-c restates {got[0]}'
+    if und:
         return 'L-c not decided (Lean timeout or crash)'
-    if r['ok'] and not r['sorry']:
-        return 'L-c restates a test theorem'
     # control: the statement must follow from itself by the same line
     ctl = by(re.sub(rf'^theorem {NAME}\b', f'theorem {NAME}_ctl', stmt),
-             'intros; first | ' + ' | '.join(x.format(t=NAME) for x in CLOSE))
+             line_for(NAME))
     if not lean_all(by(stmt, 'sorry') + ctl, T_PROOF)['ok']:
         return 'L-c not decided (failed control)'
     got, und = closed_from(lean_all, by(stmt, 'sorry'), [d for d in names if d not in skip_back])

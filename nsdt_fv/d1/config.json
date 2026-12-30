@@ -40,7 +40,8 @@
  },
  "lean": {
   "comment": "imports the filter tactics need where Lean core lacks them",
-  "extra_imports": {"iris-lean@w1": ["Std.Tactic.Omega", "Std.Tactic.LibrarySearch", "Std.Tactic.Simpa"]}
+  "extra_imports": {"iris-lean@w1": ["Std.Tactic.Omega", "Std.Tactic.LibrarySearch", "Std.Tactic.Simpa"]},
+  "symm_lemmas": {"iris-lean@w1": ["_root_.Iris.BI.BIBase.BiEntails.symm", "_root_.Iris.OFE.Dist.symm"]}
  },
  "gpu_seconds_per_sample": 0.457
 }

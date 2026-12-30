@@ -68,14 +68,14 @@ def cmd_gen(a, cfg):
     cmd = [HERE / 'stub_gen.py' if a.stub else HERE.parent / 'c3' / 'c3_gen.py']
     manifest = V.load_manifest()
     obs = {}
-    if not a.stub:
+    if a.obligations:
         for l in open(a.obligations):
             o = json.loads(l)
             obs[o['id']] = o['deps_project']
     for j, sid in ids.items():
         sid = sid[:a.limit] if a.limit else sid
         snap = stages[j - 1]
-        if a.stub:
+        if not a.obligations:                  # stub runs only, see main
             deps = raw_deps(V.build_view(Path(a.snapshots) / snap, snap, manifest)['texts'], sid)
         else:
             deps = {i: obs[i] for i in sid}
@@ -199,6 +199,8 @@ def main(argv=None):
     ap.add_argument('--stages', type=int, nargs='+', help='stub runs only')
     ap.add_argument('--lib-dir', default=str(HERE.parent / 'c2'))
     a = ap.parse_args(argv)
+    if a.cmd == 'gen' and not a.stub and not (a.obligations and a.adapters):
+        raise Q.Refused('--obligations and --adapters are required')
     if not a.stub and (a.limit or a.stages or not a.embed):
         raise Q.Refused('--limit, --stages and --no-embed are for stub runs only')
     cfg, root = Q.load_config(), Path(a.root)

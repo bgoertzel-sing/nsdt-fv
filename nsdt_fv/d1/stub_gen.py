@@ -1,7 +1,8 @@
 """D1: stand-in for c3/c3_gen.py in dry runs: same config file, same output files, no model and no GPU. It answers from
 prompt text alone. Conjecture prompts get, by sample number: a trivial theorem, a duplicate of a theorem in the prompt, a
 theorem about the seed, or no Lean block. Proof prompts get a wrong proof, then `by simp_all`, and so on. STUB_SLEEP adds
-seconds per prompt (budget test)."""
+seconds per prompt (budget test). STUB_ANSWERS names a json file {"statements": [...], "proofs": [...]} whose entries are
+used instead, in turn by sample number: known answers that take a dry run through the proof half."""
 import gzip
 import hashlib
 import json
@@ -18,7 +19,10 @@ import c2_lib as L2  # noqa: E402
 
 def answer(content, k, seed):
     fence = lambda s: f'<think>\n\n</think>\n\n```lean4\n{s}\n```'  # noqa: E731
+    given = json.load(open(os.environ['STUB_ANSWERS'])) if os.environ.get('STUB_ANSWERS') else None
     m = re.search(r'# Declaration:\n```lean4\n(.*?)\n```', content, re.S)
+    if m and given:
+        return fence(given['statements'][k % len(given['statements'])])
     if m:
         name = re.search(r'\b(?:def|abbrev|structure|class|inductive|instance)\s+([^\s:({\[]+)', m.group(1))
         name = name.group(1) if name else 'Nat'
@@ -29,6 +33,8 @@ def answer(content, k, seed):
                 fence(f'theorem t (h : {h} < {h + 1}) : Nonempty (Stub {name} {h})'),
                 'I could not think of one.'][k % 4]
     stmt = re.search(r'# Formal statement:\n```lean4\n(.*?) := by\n```', content, re.S).group(1)
+    if given:
+        return fence(f"{stmt} {given['proofs'][k % len(given['proofs'])]}")
     return fence(f'{stmt} := by\n  ' + ('exact wrong' if k % 2 == 0 else 'simp_all'))
 
 

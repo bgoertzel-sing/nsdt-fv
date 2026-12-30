@@ -150,6 +150,25 @@ def test_missing_tactic_refuses():
             F.usable_tactics(FakeLean(broken))
 
 
+def test_lc_reads_each_goal_separately():
+    """Each test theorem is its own goal, so an error on one can't hide another; the controls must hold."""
+    def lean(closing):
+        def call(text, timeout):
+            lines, bad = text.split('\n'), []
+            for k, l in enumerate(lines, 1):
+                if l.startswith('theorem') and not any(x in lines[k] or x in l for x in closing):
+                    bad.append((k + 1, 'error'))
+            return dict(ok=not bad, sorry=False, errors=['e'] * bool(bad), error_lines=bad, output='')
+        return call
+    st = 'theorem d1_dream (p q : Prop) (h : p) : q'
+    assert F.closed_by(lean(['T.two ', '_c1']), st, ['T.one', 'T.two', 'T.three']) == (['T.two'], False)
+    assert F.closed_by(lean(['_c1']), st, ['T.one', 'T.two']) == ([], False)
+    for broken in ([], ['theorem']):                    # nothing closes; everything closes, `False` included
+        with pytest.raises(F.ToolMissing):
+            F.closed_by(lean(broken), st, ['T.one'])
+    assert F.CLOSE[0].startswith('(apply')
+
+
 def test_proof_with_commands_or_sorry_is_rejected():
     lean = FakeLean(lambda t: True)
     for bad in (':= by sorry', ':= rfl\n#eval 1', ':= h\naxiom h : False', ':= by\n  native_decide'):

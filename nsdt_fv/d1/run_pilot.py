@@ -93,7 +93,7 @@ def run_canaries(st, lean, prompts, tools, skip, n):
 
     def statement_filter(s, item):
         at(item)
-        return F.trivial(lean, s, tools[0]) or F.duplicate(lean, s, st.canon, set(), tools[1])
+        return F.trivial(lean, s, tools[0]) or F.duplicate(lean, s, st.canon, set(), tools[1], tools[2])
 
     def proof_filter(s, proof, item):
         at(item)
@@ -114,14 +114,18 @@ def judge(st, lean, text, i, seen, tools, skip):
         return None, 'no single theorem statement'
     lean.set_scope(st.scope(i))
     why = F.elaborates(lean, s, st.new) or K.near_copy(s, st.texts) or F.restates(lean, s, st.texts, skip)
-    return s, why or F.duplicate(lean, s, st.canon, seen, tools[1]) or F.trivial(lean, s, tools[0])
+    return s, why or F.duplicate(lean, s, st.canon, seen, tools[1], tools[2]) or F.trivial(lean, s, tools[0])
 
 
 def run_stage(st, a, cfg, full, ledger, gen):
     root, c = Path(a.root), st.cfg
     lean = make_lean(a.lean, st, full)
     lean.set_scope('')
-    tools = F.usable_tactics(lean)
+    symm = full['lean']['symm_lemmas'].get(st.snap, [])
+    for x in symm:
+        if not lean(f'#check @{x}\n', F.T_LOOKUP)['ok']:
+            raise F.ToolMissing(f'symmetry lemma {x} not found')
+    tools = (*F.usable_tactics(lean), tuple(symm))
     skip = F.self_closing(lean, st.texts)
     found, names = F.lc_coverage(lean, st.texts)
     conj = {s: st.conjectures(s) for s in c['training_seeds']}
