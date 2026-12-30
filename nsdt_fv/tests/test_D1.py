@@ -169,6 +169,13 @@ def test_lc_reads_each_goal_separately():
     assert F.CLOSE[0].startswith('(apply')
 
 
+def test_contradictory_hypotheses_branch():
+    """The canary's contradictory plant is already closed by simp_all, so this branch is tested on its own."""
+    st = 'theorem d1_dream (p : Prop) (h : 1 < 0) : p'
+    assert F.trivial(FakeLean(lambda t: 'exfalso; omega' in t), st) == 'contradictory hypotheses: omega'
+    assert F.trivial(FakeLean(lambda t: False), st) is None
+
+
 def test_proof_with_commands_or_sorry_is_rejected():
     lean = FakeLean(lambda t: True)
     for bad in (':= by sorry', ':= rfl\n#eval 1', ':= h\naxiom h : False', ':= by\n  native_decide'):
@@ -212,6 +219,23 @@ def test_generation_resumes_and_refuses_changed_prompts(tmp_path):
     (tmp_path / 'STOP').write_text('')
     with pytest.raises(Q.Stopped):
         go(pr, led)
+
+
+def test_generator_gets_n3_settings_and_merged_model_is_deleted(tmp_path):
+    gen = tmp_path / 'gen.py'
+    gen.write_text('''import gzip, json, os, sys
+from pathlib import Path
+c = json.load(open(sys.argv[1]))
+assert os.environ['C2_REQUIRE_VLLM'] == '1' and c['lora'] and Path(c['merge_dir']).mkdir(parents=True) is None
+Path(c['out_dir']).mkdir(parents=True)
+with gzip.open(c['out_dir'] + '/chunk_00000.jsonl.gz', 'wt') as f:
+    for l in gzip.open(c['prompts'], 'rt'):
+        for k in range(c['n']):
+            f.write(json.dumps(dict(id=json.loads(l)['id'], k=k)) + chr(10))
+''')
+    out = Q.generate(tmp_path, 'u', {'i': ('t', [])}, 2, 1, tmp_path / 'adapter', Q.load_config(),
+                     Q.Ledger(tmp_path / 'l.json', 1), [gen], 64, tmp_path)
+    assert len(out) == 2 and (tmp_path / 'merged').is_dir() and not (tmp_path / 'merged' / 'u').exists()
 
 
 def test_yield_counts_and_stop_rules(tmp_path):

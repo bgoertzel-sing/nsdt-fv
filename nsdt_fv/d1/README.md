@@ -16,10 +16,11 @@ Status: built and dry-run on vm3 with a stub model. **Neither run has been start
 - **Yield:** accepted dreams per 1,000 proposals. **Pooled:** both training seeds of a stage are summed (duplicates removed across them), then stages 3, 4 and 5.
 
 ## Before the GPU part (pod, no GPU)
-Paths: snapshots `~/c1/snap`, adapters `~/n3/run/adapters`, code `~/d1/nsdt_fv` (this branch). `PY=~/c2/venv/bin/python`; run from `~/d1`.
+Paths: snapshots `~/c1/snap`, adapters `~/n3/run/adapters`, code `~/d1/nsdt_fv` (this branch). Run everything from `~/d1`, in one shell with these exports.
 ```
-export C1=~/c1 C0=~/c0 PYTHONPATH=~/d1/nsdt_fv/n2
-sha256sum -c nsdt_fv/d1/CONFIG.sha256 --status || (cd nsdt_fv/d1 && sha256sum -c CONFIG.sha256)
+PY=~/c2/venv/bin/python
+export C1=~/c1 C0=~/c0 HF_HOME=~/c2/hf PATH=~/.elan/bin:$PATH PYTHONPATH=~/d1/nsdt_fv/n2
+(cd nsdt_fv/d1 && sha256sum -c CONFIG.sha256)
 $PY -m pytest -q nsdt_fv/tests/test_D1.py
 grep adapter_model nsdt_fv/runs/N3/pod_outputs.sha256 | sha256sum -c
 for j in 3 4 5; do $PY nsdt_fv/d1/run_pilot.py --root ~/d1/dry$j --snapshots ~/c1/snap --answer-cap 6144 --stub --limit 8 --stages $j --lean repl; done

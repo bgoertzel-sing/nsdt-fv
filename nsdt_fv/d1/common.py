@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
 import signal
 import subprocess
 import sys
@@ -11,6 +12,11 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+
+
+# n3_queue.sh's settings; without C2_REQUIRE_VLLM a vLLM failure falls back to transformers and burns the GPU hours
+GEN_ENV = dict(C2_REQUIRE_VLLM='1', VLLM_USE_FLASHINFER_SAMPLER='0', VLLM_NO_USAGE_STATS='1', HF_HUB_OFFLINE='1',
+               TRANSFORMERS_OFFLINE='1', TOKENIZERS_PARALLELISM='false', PYTHONUNBUFFERED='1')
 
 
 class Refused(RuntimeError):
@@ -159,10 +165,11 @@ def generate(root, unit, prompts, n, seed, adapter, cfg, ledger, gen_cmd, answer
             c['merge_dir'] = str(root / 'merged' / unit)
         write_json(root / 'cfg' / f'{unit}.json', c)
         rc = ledger.run(unit, [sys.executable, *map(str, gen_cmd), str(root / 'cfg' / f'{unit}.json')],
-                        root / 'logs' / f'{unit}.log', need=missing * cfg['gpu_seconds_per_sample'])
+                        root / 'logs' / f'{unit}.log', need=missing * cfg['gpu_seconds_per_sample'], env={**os.environ, **GEN_ENV})
         got = read_samples(gens)
         if len(got) != len(rows) * n:
             raise RuntimeError(f'{unit}: {len(got)} of {len(rows) * n} samples (exit code {rc}); see logs/{unit}.log')
+        shutil.rmtree(root / 'merged' / unit, ignore_errors=True)       # the merged copy of base + adapter, several GB
     return read_samples(gens)
 
 

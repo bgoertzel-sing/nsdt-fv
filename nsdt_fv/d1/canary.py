@@ -136,9 +136,10 @@ def filter_canary(statement_filter, proof_filter, raw, elaborates, seed=0, n_cop
     real = 0
     for item in pool:
         decl, proof, s = item[0], item[3], as_dream(item[2])
-        if real < n_real and s and len(proof) > 80 and elaborates(s, item) and proof_filter(s, proof, item) is None:
-            real += 1
-            log.append(('real', decl, None))
+        if real < n_real and s and len(proof) > 80 and elaborates(s, item):
+            why = proof_filter(s, proof, item)              # rejected ones are logged too: many would mean a filter too strict
+            real += why is None
+            log.append(('real', decl, why))
     if real < n_real:
         raise CanaryMiss(f'filter canary: only {real} of {n_real} real theorems pass')
     return log
