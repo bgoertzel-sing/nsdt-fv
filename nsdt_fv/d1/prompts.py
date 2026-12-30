@@ -57,13 +57,19 @@ CTX = ('Relevant declarations (statements only):\n', '\n\nFile so far:\n')
 FIELD = re.compile(r"^[ \t]+((?:[^\W\d][\w']*[ \t]+)*[^\W\d][\w']*)[ \t]*(?:[({\[][^\n]*)?:(?!=)", re.M)
 
 
+# a comment with no other comment opening inside it, so an unclosed one can't swallow code
+COMMENT = re.compile(r'/-(?:(?!/-|-/).)*-/|--[^\n]*', re.S)
+
+
 def own_names_out(text, texts):
     """The lookup shows declarations without their namespace, so another module's `theorem soundness` would be read as the
     removed `soundness` of the file's namespace. The name a lookup entry declares is blanked before the name search, unless
     the entry states what a test theorem states or the name is written out as a test theorem's full name. In a structure or
     class entry its field names are blanked too, comments included: there they mean the field. (Real uses of a removed
-    theorem were already replaced in the view, with the right namespace.) All other names, and everything outside the
-    lookup part, are searched as they are."""
+    theorem were already replaced in the view, with the right namespace.) In comments of the
+    lookup part a bare word such as `soundness` is prose; a dotted name there still counts, and so do a name after
+    `theorem` or `lemma` and a test theorem that has no namespace. All other names, and everything outside the lookup part, are searched as they are. This text is for
+    the name search only; statements are searched in the unchanged prompt."""
     a = text.find(CTX[0])
     b = text.find(CTX[1], a)
     if a < 0 or b < 0:
@@ -83,6 +89,14 @@ def own_names_out(text, texts):
             ctx, d['start'])
         if m and m.group(1) not in names and K.signature(d['thm_stmt']) not in sigs:
             ctx = ctx[:m.start(1)] + 'lookup_entry' + ctx[m.end(1):]
+    prose = {n.split('.')[-1] for n in names if '.' in n} - names
+    if prose:
+        word = re.compile(r"(?<![\w'.])(?:" + '|'.join(map(re.escape, sorted(prose))) + r")(?![\w'.]*[\w'])")
+
+        def blank(m):
+            c = m.group(0)
+            return word.sub(lambda w: w.group(0) if re.search(r'\b(?:theorem|lemma|instance)\s+$', c[:w.start()]) else 'word', c)
+        ctx = COMMENT.sub(blank, ctx)
     return text[:a] + ctx + text[b:]
 
 
@@ -104,12 +118,16 @@ def guard(prompts, texts, kept_names, scoring=None):
     show their own target: the target is taken out before the L-b search, every other test theorem still counts."""
     flat = {i: text_of(m) for i, m in prompts.items()}
     K.check_no_stage_proof(flat, texts)
-    flat = {i: own_names_out(s, texts) for i, s in flat.items()}
-    if scoring is None:
-        K.check_no_test_statement({k: s for i, t in flat.items() for k, s in with_parts(i, t).items()}, texts, kept_names)
-        return
+    hits = []
     for i, s in flat.items():
-        decl, stmt = scoring[i]
-        others = {k: t for k, t in texts.items() if t['split'] in HELD and t['decl'] != decl
-                  and K.signature(t['statement']) != K.signature(stmt)}
-        K.check_no_test_statement(with_parts(i, s.replace(stmt.rstrip(), '')), others, kept_names)
+        t = texts
+        if scoring is not None:
+            decl, stmt = scoring[i]
+            t = {k: x for k, x in texts.items() if x['split'] in HELD and x['decl'] != decl
+                 and K.signature(x['statement']) != K.signature(stmt)}
+        for kind, text in (('statement', s), ('name', own_names_out(s, texts))):
+            if scoring is not None:
+                text = text.replace(scoring[i][1].rstrip(), '')
+            hits += [h for h in K.test_mentions(with_parts(i, text), t, kept_names) if h[2] == kind]
+    if hits:
+        raise K.Leak(f'L-b: {len(hits)} mentions of test theorems, first {hits[:3]}')

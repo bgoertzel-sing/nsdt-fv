@@ -119,7 +119,11 @@ def test_guard_and_same_short_name_in_the_lookup(toy):
         P.guard({'i': P.conjecture_prompt('toy', 'Toy.A', 'def dbl (n : Nat) : Nat := n + n', ctx, file)}, texts, set())
     go('theorem secret_sum (x : Int) : x + 0 = x')
     go('structure Ok (n : Nat) where\n  other : Nat -- needed for secret_sum\n  secret_sum : n = n')
-    for ctx in ('theorem secret_sum (a b : Nat) : dbl (a + b) = dbl a + dbl b',
+    go('/-- needed in the secret_sum proofs -/\ndef other (n : Nat) : Nat := n -- as secret_sum')
+    for ctx in ('/-- see Toy.secret_sum -/\ndef other (n : Nat) : Nat := n', '/-- open\ndef user := secret_sum 1 2\n/-- x -/\ndef o := 1',
+                '-- theorem secret_sum (a b : Nat) : dbl (a + b) = dbl a + dbl b\ndef o := 1',
+                '-- the lemma secret_sum says dbl (a + b) = dbl a + dbl b\ndef o := 1',
+                'theorem secret_sum (a b : Nat) : dbl (a + b) = dbl a + dbl b',
                 'theorem fine (a b : Nat) : dbl (a + b) = dbl a + dbl b', 'def user := secret_sum 1 2',
                 'theorem Toy.secret_sum (x : Int) : x + 0 = x', 'structure Bad (n : Nat) where\n  other : n = secret_sum',
                 'structure Ok where\n  secret_sum : Nat\n\ndef user := secret_sum 1 2'):
