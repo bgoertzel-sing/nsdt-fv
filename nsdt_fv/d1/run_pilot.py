@@ -3,7 +3,7 @@
 statement is kept, so a restart continues. Generation only: no training code.
 
   python run_pilot.py --root DIR --snapshots DIR --adapters DIR --answer-cap N --lean repl      (pod)
-  python run_pilot.py --root DIR --snapshots DIR --answer-cap N --stub [--limit K] [--lean file|stub]   (dry run, no GPU)
+  python run_pilot.py --root DIR --snapshots DIR --answer-cap N --stub [--limit K] --lean file   (dry run: no GPU, needs a built project)
 
 Order: canaries first (they refuse the run), then per stage and training seed: conjectures, statement filters, proofs, proof
 checks. report.json is rewritten after every stage; its verdict is only given for a complete, non-stub run."""
@@ -73,9 +73,6 @@ class Stage:
 
 
 def make_lean(kind, st, cfg):
-    if kind == 'stub':
-        from nsdt_fv.d1.stub_lean import StubLean
-        return StubLean()
     extra = cfg['lean']['extra_imports'].get(st.snap, [])
     head = E.header(st.dir, extra)
     if kind == 'file':
@@ -89,10 +86,10 @@ def run_canaries(st, lean, prompts, tools, skip, n):
     """L-f and the filter canary through the functions the run uses."""
     log = {'prompt': 'planted proof and statement refused, clean prompts pass'}
     C.prompt_canary(st.guard, prompts, st.raw, st.cfg['sample_seed'])
-    log['dream'] = C.dream_canary(lean, st.texts, st.raw, skip, st.cfg['sample_seed'])
-
     def at(item):
         lean.set_scope(E.scope((st.dir / item[4]).read_text(encoding='utf-8', errors='replace'), item[5]) if item else '')
+
+    log['dream'] = C.dream_canary(lean, st.texts, st.raw, skip, st.cfg['sample_seed'], at=at)
 
     def statement_filter(s, item):
         at(item)
@@ -239,7 +236,8 @@ def main(argv=None):
     ap.add_argument('--snapshots', required=True)
     ap.add_argument('--adapters')
     ap.add_argument('--answer-cap', type=int, required=True)
-    ap.add_argument('--lean', choices=('repl', 'file', 'stub'), default='repl')
+    ap.add_argument('--lean', choices=('repl', 'file'), default='repl',
+                    help='file: plain lean on files, slow, needs only a built project')
     ap.add_argument('--stub', action='store_true', help='stub model: no GPU, no verdict')
     ap.add_argument('--no-embed', dest='embed', action='store_false', help='stub runs only: BM25 without embeddings')
     ap.add_argument('--limit', type=int, help='stub runs only: proposals per stage and seed')
@@ -248,8 +246,8 @@ def main(argv=None):
     ap.add_argument('--gen-cmd', help='generator script (default: c3/c3_gen.py, or the stub)')
     ap.add_argument('--lib-dir', default=str(HERE.parent / 'c2'))
     a = ap.parse_args(argv)
-    if not a.stub and (a.limit or a.stages or a.lean == 'stub' or not a.embed or tuple(a.canary_sizes) != (10, 5)):
-        raise Q.Refused('--limit, --stages, --no-embed, --canary-sizes and --lean stub are for stub runs only')
+    if not a.stub and (a.limit or a.stages or not a.embed or tuple(a.canary_sizes) != (10, 5)):
+        raise Q.Refused('--limit, --stages, --no-embed, and --canary-sizes are for stub runs only')
     if not a.stub and not a.adapters:
         raise Q.Refused('--adapters is required')
     cfg = Q.load_config()

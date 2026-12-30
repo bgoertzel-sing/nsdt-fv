@@ -72,17 +72,18 @@ def prompt_canary(guard, prompts, raw, seed=0):
         raise CanaryMiss(f'planted test {what} of {i} not caught')
 
 
-def dream_canary(lean_all, texts, raw, skip_back, seed=0, n=1):
-    """L-c and L-e: n renamed test theorems, n flipped ones, one proof citing a test theorem."""
+def dream_canary(lean_all, texts, raw, skip_back, seed=0, n=1, at=lambda item: None):
+    """at(item) puts Lean in the scope of the item's place in its file. L-c and L-e: n renamed test theorems, n flipped ones, one proof citing a test theorem."""
     rng = random.Random(seed)
     test = [raw[i] for i in sorted(raw) if raw[i][1] in HELD]
     rng.shuffle(test)
     ok = lambda s: s and lean_all(F.by(s, 'sorry'), F.T_TACTIC)['ok']   # noqa: E731
     done, log = dict(renamed=0, flipped=0, cites=0), []
-    for decl, _, stmt, _, _, _ in test:
-        s = as_dream(stmt)
+    for item in test:
+        decl, s = item[0], as_dream(item[2])
         if not s:
             continue
+        at(item)
         for kind, t in (('renamed', rename(s)), ('flipped', flip(s))):
             if done[kind] < n and ok(t):
                 why = F.restates(lean_all, t, texts, skip_back)
