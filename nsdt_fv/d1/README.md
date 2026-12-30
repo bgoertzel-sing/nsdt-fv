@@ -51,10 +51,10 @@ Arms: P, H, and H with its curated training context. All three see the redacted 
 ## Expected time
 | Part | GPU | Lean (CPU, one process) |
 |---|---|---|
-| Pilot | at most 1.90 h (15,000 samples at N3's 0.457 s); limit 2.0 h, model loading included | at most about 4.2 h for the filters, plus about 0.7 h for proof checks |
+| Pilot | at most 1.90 h (15,000 samples at N3's 0.457 s); limit 2.0 h, model loading included | at most about 4.8 h for the filters, plus about 0.7 h for proof checks |
 | Step 0 | 1.80 h (14,208 samples); limit 2.1 h | about 0.9 h if every sample is a distinct candidate, less with 8 workers |
 
-- Filters: a statement that passes them all took 5.0 s of Lean time on iris-lean@w1 on vm3, imports excluded (21 calls). 4.2 h is 3,000 such statements; most proposals should drop out earlier. The design allowed 1.7 h.
+- Filters: a statement that passes them all took 5.8 s of Lean time on iris-lean@w1 on vm3, imports excluded (23 calls, `runs/D1/timing3.log`). 4.8 h is 3,000 such statements; most proposals should drop out earlier. The design allowed 1.7 h.
 - Proof checks use N3's 0.22 s per check. An attempt that passes takes three calls.
 - Stages 4 and 5 are unmeasured. Read the real pace from the dry run before starting.
 - The pilot alternates between GPU and Lean in one process, so the GPU sits idle during the Lean parts. Idle time isn't charged to the ledger, but a rented pod would bill it.
