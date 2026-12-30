@@ -1,0 +1,44 @@
+"""D1: the filters' `lean` callback by plain `lean` on a file: raw source up to the seed's end + the text to check.
+Slow (the prefix is elaborated every time) but needs only a built project; used for the tests on vm3. The pod uses N2's
+Repl, which keeps the prefix environment."""
+import os
+import re
+import signal
+import subprocess
+import tempfile
+from pathlib import Path
+
+MSG = re.compile(r'^(?:[^\n:]*):(\d+):(\d+): (error|warning|info|information): ?', re.M)
+
+
+class LeanFile:
+    def __init__(self, project, prefix, lake='lake', mem_mb=4096):
+        self.project, self.prefix, self.lake, self.mem = Path(project), prefix.rstrip() + '\n\n', lake, mem_mb
+        self.first = self.prefix.count('\n') + 1         # first line of the checked text
+        self.calls = 0
+
+    def __call__(self, text, timeout):
+        self.calls += 1
+        with tempfile.NamedTemporaryFile('w', suffix='.lean', delete=False, encoding='utf-8') as f:
+            f.write(self.prefix + text)
+        p = subprocess.Popen([self.lake, 'env', 'lean', '-j1', f'-M{self.mem}', f.name], cwd=self.project, text=True,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, start_new_session=True)
+        try:
+            out, _ = p.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            os.killpg(p.pid, signal.SIGKILL)
+            p.communicate()
+            return dict(ok=False, sorry=False, errors=['timeout'], output='')
+        finally:
+            os.unlink(f.name)
+        ms = list(MSG.finditer(out))
+        errs, sorry = [], False
+        for m, nxt in zip(ms, ms[1:] + [None]):
+            body = out[m.end():nxt.start() if nxt else len(out)].strip()
+            if m.group(3) == 'error':
+                errs.append(f'{m.group(1)}: {body}')
+            elif int(m.group(1)) >= self.first:
+                sorry |= m.group(3) == 'warning' and "declaration uses 'sorry'" in body
+        if p.returncode and not errs:
+            errs.append(f'lean exit code {p.returncode}: {out[-300:]}')
+        return dict(ok=not errs, sorry=sorry, errors=errs, output=out)      # some Lean versions print infos bare

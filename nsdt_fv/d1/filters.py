@@ -17,6 +17,10 @@ T_TACTIC, T_LOOKUP, T_PROOF = 30, 60, 300
 IDENT = re.compile(r"[^\W\d][\w'!?]*(?:\.[^\W\d][\w'!?]*)*")
 BANNED = re.compile(r"\b(sorry|admit|axiom|unsafe|macro|elab|syntax|notation|instance|import|set_option|native_decide)\b")
 
+# a proof may not contain further commands (they could print a forged answer or declare helpers)
+COMMAND = re.compile(r'#(?:eval|print|check|reduce|exit)\b|^\s*(?:end|namespace|section|open|theorem|lemma|def|abbrev|'
+                     r'example|attribute|variable|local|private|run_cmd)\b', re.M)
+
 
 def parse_statement(text):
     """The model's output -> 'theorem d1_dream <binders> : <type>' or None. Exactly one theorem, no proof kept."""
@@ -99,7 +103,10 @@ def elaborates(lean, stmt, new_names):
     if not r['ok']:
         return 'does not elaborate'
     r = lean(by(stmt, 'sorry') + consts_cmd('type'), T_TACTIC)
-    if not set(r['output'].split()) & set(new_names):
+    names = constants(r['output'])
+    if not r['ok'] or names is None:
+        raise ToolMissing('constants of a statement not read: ' + ' '.join(r['errors'])[:200])
+    if not set(names) & set(new_names):
         return 'no constant new in the stage'
     return None
 
@@ -108,13 +115,41 @@ def elaborates(lean, stmt, new_names):
 CONSTS = ('open Lean Elab Command in\n#eval show CommandElabM Unit from do\n  let some c := (← getEnv).find? '
           '((← getCurrNamespace) ++ `{name}) | throwError "no constant"\n'
           '  let e := {field}\n'
-          '  logInfo (String.intercalate "\\n" (e.getUsedConstants.toList.map toString))\n')
+          '  logInfo ("D1CONSTS " ++ String.intercalate " " (e.getUsedConstants.toList.map toString) ++ " D1END")\n')
 
 
 def consts_cmd(field):
     """field: 'type' or 'value'."""
     e = 'c.type' if field == 'type' else 'c.value?.getD c.type'
     return CONSTS.format(name=NAME, field=e)
+
+
+def constants(output):
+    """The names printed by consts_cmd, or None if it printed nothing."""
+    m = re.search(r'D1CONSTS (.*?) D1END', output, re.S)
+    return m.group(1).split() if m else None
+
+
+# a goal each tactic must close; one that can't is not usable in this project
+PROBES = {'rfl': '(n : Nat) : n = n', 'simp': '(n : Nat) : n + 0 = n', 'simp_all': '(a b : Nat) (h : a = b) : b = a',
+          'grind': '(a b : Nat) (h : a = b) : b = a', 'aesop': '(p q : Prop) (h : p ∧ q) : q ∧ p', 'decide': ': 2 < 3',
+          'omega': '(a b : Nat) (h : a < b) : a ≤ b', 'exact?': '(a b : Nat) : a + b = b + a'}
+REQUIRED = ('rfl', 'simp', 'simp_all', 'decide', 'omega', 'exact?')
+
+
+class ToolMissing(RuntimeError):
+    pass
+
+
+def usable_tactics(lean, required=REQUIRED):
+    """Known-answer check before any filtering: an unknown tactic would otherwise look like 'does not close'.
+    -> the usable triviality tactics; refuses the project if a required one fails its goal."""
+    ok = {t for t, g in PROBES.items() if closes(lean, f'theorem {NAME} {g}', t, T_LOOKUP)}
+    if set(required) - ok:
+        raise ToolMissing(f'tactics not usable here: {sorted(set(required) - ok)}')
+    if lean(by(f'theorem {NAME} : 1 = 2', 'rfl'), T_TACTIC)['ok']:
+        raise ToolMissing('a false statement was accepted')
+    return tuple(t for t in TACTICS if t in ok)
 
 
 def duplicate(lean, stmt, snapshot_canon, dream_canon):
@@ -129,11 +164,14 @@ def duplicate(lean, stmt, snapshot_canon, dream_canon):
     return None
 
 
-def trivial(lean, stmt):
-    for t in TACTICS:
+def trivial(lean, stmt, tactics=TACTICS):
+    """tactics: usable_tactics(lean). stmt must have passed `elaborates`."""
+    for t in tactics:
         if closes(lean, stmt, t, T_TACTIC) or closes(lean, stmt, f'intros; {t}', T_TACTIC):
             return f'trivial: {t}'
-    for t in TACTICS[1:]:
+    for t in tactics:
+        if t == 'rfl':
+            continue
         if closes(lean, stmt, f'intros; exfalso; {t}', T_TACTIC):
             return f'contradictory hypotheses: {t}'
     return None
@@ -152,7 +190,7 @@ def lean_restates(lean):
 
 def check_proof(lean, stmt, proof, texts):
     """None if the kernel accepts the proof without sorry, on the standard axioms, using no test theorem."""
-    if BANNED.search(proof):
+    if BANNED.search(proof) or COMMAND.search(proof):
         return 'proof: banned word'
     text = f'{stmt} {proof}\n'
     r = lean(text, T_PROOF)
@@ -168,6 +206,7 @@ def check_proof(lean, stmt, proof, texts):
     elif 'does not depend on any axioms' not in a:
         return 'proof: axioms not read'
     r = lean(text + consts_cmd('value'), T_PROOF)
-    if not r['ok'] or not r['output'].strip():
+    names = constants(r['output'])
+    if not r['ok'] or names is None:
         return 'proof: constants not read'
-    return K.uses_test(r['output'].split(), texts)
+    return K.uses_test(names, texts)
