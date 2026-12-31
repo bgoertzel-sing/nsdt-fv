@@ -17,6 +17,13 @@ RP.report(root, cfg, Q.Ledger(root / 'gpu_ledger.json', cfg['pilot']['max_gpu_ho
 same $T/pilot/report.json $D/pilot/report.json
 same $T/pilot/reader_sample.json $D/pilot/reader_sample.json
 python3 $D/scripts/popos/forensics_summary.py $D/forensics $D/pilot $T/summary.json > /dev/null; same $T/summary.json $D/forensics/summary.json
-python3 -c "import json; d=json.load(open('$D/forensics/pace.json')); print('pace: step0', d['step0']['samples'], 'samples', d['step0']['seconds'], 's =', d['step0']['s_per_sample'], 's/sample; planned', d['planned_s_per_sample'])"
+# review 1: timing rebuilt from gens, unit configs, prompts, ledgers and generator logs (not read from pace.json)
+python3 $D/scripts/pace_recompute.py $D $T/pace;                                      same $T/pace/pace.json $D/forensics/pace.json
+same $T/pace/overhead.json $D/forensics/overhead.json
+# review 1: proof text in the prompts sent (U2), rerun transitions, pooled rates and the two sensitivity checks
+python3 $D/scripts/prompt_proof_audit.py $D $T/prompt_proof_audit.json > /dev/null;  same $T/prompt_proof_audit.json $D/forensics/prompt_proof_audit.json
+python3 $D/scripts/compare_check_runs.py $D $T/check_rerun_diff.json > /dev/null;    same $T/check_rerun_diff.json $D/recover/check_rerun_diff.json
+python3 $D/scripts/step0_sensitivity.py --root $T/step0 --audit $T/prompt_proof_audit.json --resumed-from 3988 > /dev/null
+same $T/step0/report_sensitivity.json $D/step0/report_sensitivity.json
 (cd $D && sha256sum -c --quiet SHA256SUMS && echo "SHA256SUMS OK")
 rm -rf $T
