@@ -1,0 +1,17 @@
+== c1_config start 2026-12-30T08:23:29Z: (cd nsdt_fv/d1 && sha256sum -c CONFIG.sha256)
+== c1_config rc=0 secs=0
+== c2_pytest start 2026-12-30T08:23:29Z: $PY -m pytest -q nsdt_fv/tests/test_D1.py
+== c2_pytest rc=1 secs=0
+== c3_adapters start 2026-12-30T08:23:29Z: grep adapter_model nsdt_fv/runs/N3/pod_outputs.sha256 | sha256sum -c
+== c3_adapters rc=0 secs=19
+== c7_gtcheck start 2026-12-30T08:23:48Z: python3 nsdt_fv/n2/n2_check.py --jobs ~/n2/prep/gt_jobs.jsonl --out ~/d1/dry_gtcheck --workers 8
+== c7_gtcheck rc=0 secs=259
+== c6_step0gen start 2026-12-30T08:28:07Z: $S gen --root ~/d1/dry0 --stub --snapshots ~/c1/snap --answer-cap 6144 --obligations ~/c1/stream/obligations.jsonl
+== c6_step0gen rc=1 secs=325
+== c4_dry3 start 2026-12-30T08:33:32Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1/dry3 --snapshots ~/c1/snap --answer-cap 6144 --stub --limit 8 --stages 3 --lean repl
+== c4_dry3 rc=1 secs=41
+== c4_dry4 start 2026-12-30T08:34:13Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1/dry4 --snapshots ~/c1/snap --answer-cap 6144 --stub --limit 8 --stages 4 --lean repl
+== c4_dry4 rc=0 secs=370
+== c4_dry5 start 2026-12-30T08:40:23Z: /home/jovyan/c2/venv/bin/python nsdt_fv/d1/run_pilot.py --root ~/d1/dry5 --snapshots ~/c1/snap --answer-cap 6144 --stub --limit 8 --stages 5 --lean repl
+== c4_dry5 rc=0 secs=77
+ALLDONE

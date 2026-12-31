@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4827.40it/s]
+prompt canary lean-formal-reasoning-program@w1: embedded proofs planted in file and lookup parts refused
+stage 2: done, 0.000 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5212.82it/s]
+prompt canary iris-lean@w1: embedded proofs planted in file and lookup parts refused
+stage 3: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4998.09it/s]
+prompt canary clean@w1: embedded proofs planted in file and lookup parts refused
+stage 4: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4567.36it/s]
+prompt canary capless-lean@w2: embedded proofs planted in file and lookup parts refused
+stage 5: done, 0.001 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4514.10it/s]
+prompt canary lean-formal-reasoning-program@w2: embedded proofs planted in file and lookup parts refused
+stage 6: done, 0.002 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4239.99it/s]
+prompt canary clean@w2: embedded proofs planted in file and lookup parts refused
+stage 8: done, 0.002 GPU-hours so far

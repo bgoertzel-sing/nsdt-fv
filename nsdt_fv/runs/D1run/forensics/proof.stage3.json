@@ -1,0 +1,743 @@
+{
+ "stage": 3,
+ "attempts": 80,
+ "env_probe_before": {
+  "ok": true,
+  "errors": []
+ },
+ "env_probe_after": {
+  "ok": true,
+  "errors": []
+ },
+ "seconds": 1,
+ "kinds": {
+  "parse error": 17,
+  "cut off at the token limit; Lean: parse error": 1,
+  "unknown identifier or constant": 8,
+  "tactic failed": 46,
+  "other Lean error": 2,
+  "no proof text (sorry or axiom)": 1,
+  "failed to synthesize instance": 4,
+  "unsolved goals": 1
+ },
+ "per_key": {
+  "iris-lean@w1|s1|p0003|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.53 ?m.53 : Prop\nbut is expected to have type\n  bigOp f unit Ps = bigOp (fun x y => f y x) unit Ps : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s1|p0003|1|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+   "n_errors": 3,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "iris-lean@w1|s1|p0003|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.53 ?m.53 : Prop\nbut is expected to have type\n  bigOp f unit Ps = bigOp (fun x y => f y x) unit Ps : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s1|p0003|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 84,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+   "n_errors": 3,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s1|p0010|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'disjoint'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s1|p0010|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 42,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Prop\nwith\n  x || y\nα : Type u\ninst✝ : Disjoint α\nx y : α\n⊢ x || y",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0010|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'disjoint'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s1|p0010|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'disjoint'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s1|p0022|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Type ?u.9 → Type ?u.9\nwith\n  (α : Type u_1) → Disjoint α\n⊢ (α : Type u_1) → Disjoint α",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0022|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0022|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Type ?u.9 → Type ?u.9\nwith\n  (α : Type u_1) → Disjoint α\n⊢ (α : Type u_1) → Disjoint α",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0022|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 38,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Type ?u.9 → Type ?u.9\nwith\n  (α : Type u_1) → Disjoint α\n⊢ (α : Type u_1) → Disjoint α",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0028|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 80,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} invalid alternative name 'App'",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "iris-lean@w1|s1|p0028|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 68,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 12} simp made no progress",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0028|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 96,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} unknown identifier 'isOptionEq'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s1|p0028|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 12} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.48 ?m.48 : Prop\nbut is expected to have type\n  none = appM? e fName : Prop",
+   "n_errors": 2,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s1|p0034|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  IntoPersistently p P Q\nPROP : Type\np : Bool\ninst✝ : BI PROP\nP : PROP\nQ : outParam PROP\n⊢ IntoPersistently p P Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|2|1": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 46,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  },
+  "iris-lean@w1|s1|p0034|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 50,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  IntoPersistently p P Q\nPROP : Type\np : Bool\ninst✝ : BI PROP\nP : PROP\nQ : outParam PROP\n⊢ IntoPersistently p P Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 50,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  IntoPersistently p P Q\nPROP : Type\np : Bool\ninst✝ : BI PROP\nP : PROP\nQ : outParam PROP\n⊢ IntoPersistently p P Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 65,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  <pers>??m.55 ?m.57 ⊢ <pers> ?m.58\nPROP : Type\ninst✝¹ : BI PROP\np : Bool\nP : PROP\nQ : outParam PROP\ninst✝ : IntoPersistently p P Q\n⊢ □?p P ⊢ □?p Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  □?p P ⊢ □?p Q\nPROP : Type\ninst✝¹ : BI PROP\np : Bool\nP : PROP\nQ : outParam PROP\ninst✝ : IntoPersistently p P Q\n⊢ □?p P ⊢ □?p Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  □?p P ⊢ □?p Q\nPROP : Type\ninst✝¹ : BI PROP\np : Bool\nP : PROP\nQ : outParam PROP\ninst✝ : IntoPersistently p P Q\n⊢ □?p P ⊢ □?p Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s1|p0034|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  □?p P ⊢ □?p Q\nPROP : Type\ninst✝¹ : BI PROP\np : Bool\nP : PROP\nQ : outParam PROP\ninst✝ : IntoPersistently p P Q\n⊢ □?p P ⊢ □?p Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0002|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 46,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} failed to rewrite using equation theorems for 'Iris.ProofMode.Replaces'",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0002|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Prop\nwith\n  (B -∗ K) ⊢ A -∗ K\nPROP : Type\ninst✝ : BI PROP\nK A B : PROP\n⊢ (B -∗ K) ⊢ A -∗ K",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0002|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'unfold' failed to unfold 'Iris.ProofMode.Replaces' at\n  (B -∗ K) ⊢ A -∗ K",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0002|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Prop\nwith\n  (B -∗ K) ⊢ A -∗ K\nPROP : Type\ninst✝ : BI PROP\nK A B : PROP\n⊢ (B -∗ K) ⊢ A -∗ K",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0005|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 56,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.54 ?m.54 : Prop\nbut is expected to have type\n  P ⊢ Q1 ∨ Q2 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0005|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 59,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  ?m.54 ⊢ ?m.55 ∗ ?m.56\nPROP : Type\ninst✝¹ : BI PROP\nP : PROP\nQ1 Q2 : outParam PROP\ninst✝ : IntoSep P Q1 Q2\n⊢ P ⊢ Q1 ∨ Q2",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0005|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  ?P ⊢ ?Q1 ∗ ?Q2\nwith\n  P ⊢ Q1 ∨ Q2\nPROP : Type\ninst✝¹ : BI PROP\nP : PROP\nQ1 Q2 : outParam PROP\ninst✝ : IntoSep P Q1 Q2\n⊢ P ⊢ Q1 ∨ Q2",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0005|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} failed to synthesize\n  IntoOr P Q1 Q2",
+   "n_errors": 1,
+   "kind": "failed to synthesize instance"
+  },
+  "iris-lean@w1|s2|p0016|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0016|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0016|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0016|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0017|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  EStateM.Result Exception IO.RealWorld (MVarId × IrisGoal)\nwith\n  MVarId × IrisGoal\nmvar : MVarId\n⊢ MVarId × IrisGoal",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0017|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  EStateM.Result Exception IO.RealWorld (MVarId × IrisGoal)\nwith\n  MVarId × IrisGoal\nmvar : MVarId\n⊢ MVarId × IrisGoal",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0017|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  EStateM.Result Exception IO.RealWorld (MVarId × IrisGoal)\nwith\n  MVarId × IrisGoal\nmvar : MVarId\n⊢ MVarId × IrisGoal",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0017|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  EStateM.Result Exception IO.RealWorld (MVarId × IrisGoal)\nwith\n  MVarId × IrisGoal\nmvar : MVarId\n⊢ MVarId × IrisGoal",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 56,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  ?P ⊢ ?Q → ?R\nwith\n  P ⊢ Q\nPROP : Type\ninst✝ : BI PROP\nP Q : PROP\ninst : FromAssumption true P Q\nh : Q ⊢ P\n⊢ P ⊢ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 57,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  ?P ∧ (?P → ?Q) ⊢ ?Q\nwith\n  P ⊢ Q\nPROP : Type\ninst✝ : BI PROP\nP Q : PROP\ninst : FromAssumption true P Q\nh : Q ⊢ P\n⊢ P ⊢ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 57,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  (?P → ?Q) ∧ ?P ⊢ ?Q\nwith\n  P ⊢ Q\nPROP : Type\ninst✝ : BI PROP\nP Q : PROP\ninst : FromAssumption true P Q\nh : Q ⊢ P\n⊢ P ⊢ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  Q ⊢ P\nPROP : Type\ninst✝ : BI PROP\nP Q : PROP\ninst : FromAssumption true P Q\nh : Q ⊢ P\n⊢ P ⊢ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  ?m.78 ∨ ?m.79 ⊣⊢ ?m.78 ∨ ?m.80\nPROP : Type\ninst✝² : BI PROP\nP Q R S : PROP\ninst✝¹ : TCOr (Affine P) (Absorbing Q)\ninst✝ : TCOr (Affine R) (Absorbing S)\n⊢ P ∨ R ⊢ S ∨ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 100,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 7} unexpected token '$'; expected '`(tactic|' or no space before spliced term",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0029|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 80,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  ?m.78 ∨ ?m.79 ⊣⊢ ?m.78 ∨ ?m.80\nPROP : Type\ninst✝² : BI PROP\nP Q R S : PROP\ninst✝¹ : TCOr (Affine P) (Absorbing Q)\ninst✝ : TCOr (Affine R) (Absorbing S)\n⊢ P ∨ R ⊢ S ∨ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0029|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 92,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} tactic 'apply' failed, failed to unify\n  ?P ∨ ?Q ⊣⊢ ?P ∨ ?Q'\nwith\n  P ∨ R ⊢ S ∨ Q\nPROP : Type\ninst✝² : BI PROP\nP Q R S : PROP\ninst✝¹ : TCOr (Affine P) (Absorbing Q)\ninst✝ : TCOr (Affine R) (Absorbing S)\n⊢ P ∨ R ⊢ S ∨ Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0042|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 43,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'as_emp_valid'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s2|p0042|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 40,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.28 ?m.28 : Prop\nbut is expected to have type\n  AsEmpValid2 φ P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0042|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 47,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  ?φ ↔ ⊢ ?P\nwith\n  AsEmpValid2 φ P\nPROP : Type\ninst✝ : BI PROP\nφ : Prop\nP : outParam PROP\n⊢ AsEmpValid2 φ P",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0042|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 43,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'as_emp_valid'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s2|p0048|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 56,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} unknown identifier 'Dist_lt'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "iris-lean@w1|s2|p0048|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 108,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 7} unknown tactic",
+   "n_errors": 3,
+   "kind": "other Lean error"
+  },
+  "iris-lean@w1|s2|p0048|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0048|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  ∀ {m : Nat}, ?x ≡{?n}≡ ?y → m < ?n → ?x ≡{m}≡ ?y\nwith\n  m < n → DistLater m x y\nα : Type\ninst✝ : OFE α\nn : Nat\nx y : α\nm : Nat\n⊢ m < n → DistLater m x y",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0053|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 36,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0053|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 36,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0053|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 36,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0053|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 36,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0062|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  ?PROP\nwith\n  (if p = true then <pers> P else P) ⊢ if p = true then <pers> Q else Q\nPROP : Type\ninst✝ : BIBase PROP\np : Bool\nP Q : PROP\n⊢ (if p = true then <pers> P else P) ⊢ if p = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 51,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 100} unsolved goals\nPROP : Type\ninst✝ : BIBase PROP\np : Bool\nP Q : PROP\n⊢ (if p = true then <pers> P else P) ⊢ if p = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "iris-lean@w1|s2|p0062|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  ?PROP\nwith\n  <pers>?p P ⊢ <pers>?p Q\nPROP : Type\ninst✝ : BIBase PROP\np : Bool\nP Q : PROP\n⊢ <pers>?p P ⊢ <pers>?p Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 54,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 128,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} tactic 'unfold' failed to unfold 'Iris.BI.BIBase.BiEntails' at\n  (if p1 = true then <pers> P else P) ⊣⊢ if p2 = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 104,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  ?PROP\nwith\n  (if p1 = true then <pers> P else P) ⊢ if p2 = true then <pers> Q else Q\nPROP : Type\ninst✝ : BIBase PROP\np1 p2 : Bool\nP Q : PROP\n⊢ (if p1 = true then <pers> P else P) ⊢ if p2 = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  ?PROP\nwith\n  (if p1 = true then <pers> P else P) ⊢ if p2 = true then <pers> Q else Q\nPROP : Type\ninst✝ : BIBase PROP\np1 p2 : Bool\nP Q : PROP\n⊢ (if p1 = true then <pers> P else P) ⊢ if p2 = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0062|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} tactic 'apply' failed, failed to unify\n  ?P ⊢ ?Q\nwith\n  (if p1 = true then <pers> P else P) ⊣⊢ if p2 = true then <pers> Q else Q\ncase self\nPROP : Type\ninst✝ : BIBase PROP\np1 p2 : Bool\nP Q : PROP\n⊢ (if p1 = true then <pers> P else P) ⊣⊢ if p2 = true then <pers> Q else Q",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0096|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0096|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0096|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  h1\nhas type\n  P ⊢ Q : Prop\nbut is expected to have type\n  P ⊢ emp : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0096|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0116|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 70,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  AsEmpValid2 ?φ ?P\nwith\n  <affine>?a ⌜φ⌝ ⊢ P\nPROP : Type\ninst✝¹ : BI PROP\na : outParam Bool\nP : PROP\nφ : outParam Prop\ninst✝ : AsEmpValid1 φ P\n⊢ <affine>?a ⌜φ⌝ ⊢ P",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0116|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} failed to synthesize\n  FromPure a P φ",
+   "n_errors": 1,
+   "kind": "failed to synthesize instance"
+  },
+  "iris-lean@w1|s2|p0116|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 74,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0116|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} failed to synthesize\n  FromPure a P φ",
+   "n_errors": 1,
+   "kind": "failed to synthesize instance"
+  },
+  "iris-lean@w1|s2|p0116|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  <affine>??m.65 ⌜?m.67⌝ ⊢ ?m.66\nPROP : Type\ninst✝¹ : BI PROP\na : outParam Bool\nP : PROP\nφ : outParam Prop\ninst✝ : AsEmpValid1 φ P\n⊢ <affine>?a ⌜φ⌝ ⊢ P",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "iris-lean@w1|s2|p0116|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 66,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} failed to synthesize\n  FromPure a P φ",
+   "n_errors": 1,
+   "kind": "failed to synthesize instance"
+  },
+  "iris-lean@w1|s2|p0116|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.65 ?m.65 : Prop\nbut is expected to have type\n  <affine>?a ⌜φ⌝ ⊢ P : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "iris-lean@w1|s2|p0116|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 70,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} unknown constant 'Iris.ProofMode.AsEmpValid1.to1'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  }
+ }
+}

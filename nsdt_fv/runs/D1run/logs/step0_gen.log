@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5268.59it/s]
+prompt canary lean-formal-reasoning-program@w1: embedded proofs planted in file and lookup parts refused
+stage 2: done, 0.346 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4599.73it/s]
+prompt canary iris-lean@w1: embedded proofs planted in file and lookup parts refused
+stage 3: done, 0.983 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4543.52it/s]
+prompt canary clean@w1: embedded proofs planted in file and lookup parts refused
+stage 4: done, 1.704 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4221.93it/s]
+prompt canary capless-lean@w2: embedded proofs planted in file and lookup parts refused
+stage 5: done, 2.070 GPU-hours so far
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4718.38it/s]
+prompt canary lean-formal-reasoning-program@w2: embedded proofs planted in file and lookup parts refused
+STOPPED: step0.stage6.s1.P: GPU-hour limit reached, generation killed

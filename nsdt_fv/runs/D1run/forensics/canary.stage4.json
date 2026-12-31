@@ -1,0 +1,184 @@
+{
+ "stage": 4,
+ "logged_filter": [
+  [
+   "trivial",
+   "(n : Nat) : n = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a = b) : b = a",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(n : Nat) : n + 0 = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   ": 2 + 2 = 4",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a < b) : a ≤ b",
+   "trivial: grind"
+  ],
+  [
+   "trivial",
+   "(p q : Prop) (h : p ∧ q) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : p) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+   "trivial: grind"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : 1 < 0) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(xs : List Nat) : xs ++ [] = xs",
+   "trivial: simp"
+  ],
+  [
+   "copy",
+   "Gadgets.Keccak256.Permutation.soundness",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "ProvableType.varFromOffset_fieldPair",
+   "trivial: rfl"
+  ],
+  [
+   "copy",
+   "Vector.getElem_mapFinRange",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "FlatOperation.localLength_cons",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Circuit.FoldlM.foldlAcc_zero",
+   "trivial: rfl"
+  ],
+  [
+   "copy",
+   "Fin.foldl_const_succ",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "U64.value_fromUInt64",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "ByteUtils.byte_sum_le_bound",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Gadgets.Keccak256.ThetaXor.theta_xor_loop",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Circuit.ConstraintsHold.completeness_iff_forAll",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "real",
+   "Gadgets.Keccak256.Permutation.soundness",
+   "proof: non-standard axiom"
+  ],
+  [
+   "real",
+   "FlatOperation.localLength_cons",
+   null
+  ],
+  [
+   "real",
+   "Fin.foldl_const_succ",
+   null
+  ],
+  [
+   "real",
+   "U64.value_fromUInt64",
+   null
+  ],
+  [
+   "real",
+   "Gadgets.Keccak256.ThetaXor.theta_xor_loop",
+   null
+  ],
+  [
+   "real",
+   "Circuit.ConstraintsHold.completeness_iff_forAll",
+   null
+  ]
+ ],
+ "logged_dream": [
+  [
+   "renamed",
+   "Utils.Rotation.rotRight32_off_mod_32",
+   "L-c equal Utils.Rotation.rotRight32_off_mod_32"
+  ],
+  [
+   "flipped",
+   "Utils.Rotation.rotRight32_off_mod_32",
+   "L-c restates Utils.Rotation.rotRight32_off_mod_32"
+  ],
+  [
+   "cites",
+   "Utils.Rotation.rotRight32_off_mod_32",
+   "L-e uses Utils.Rotation.rotRight32_off_mod_32"
+  ]
+ ],
+ "real_again": [
+  {
+   "decl": "Gadgets.Keccak256.Permutation.soundness",
+   "in_run": "proof: non-standard axiom",
+   "again": "proof: non-standard axiom"
+  },
+  {
+   "decl": "FlatOperation.localLength_cons",
+   "in_run": null,
+   "again": null
+  },
+  {
+   "decl": "Fin.foldl_const_succ",
+   "in_run": null,
+   "again": null
+  },
+  {
+   "decl": "U64.value_fromUInt64",
+   "in_run": null,
+   "again": null
+  },
+  {
+   "decl": "Gadgets.Keccak256.ThetaXor.theta_xor_loop",
+   "in_run": null,
+   "again": null
+  },
+  {
+   "decl": "Circuit.ConstraintsHold.completeness_iff_forAll",
+   "in_run": null,
+   "again": null
+  }
+ ]
+}

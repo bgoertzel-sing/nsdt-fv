@@ -1,0 +1,55 @@
+{
+ "stub": false,
+ "complete": false,
+ "unchecked_candidates": 0,
+ "items": 234,
+ "solved_percent": {
+  "P": 1.9230769230769231,
+  "H": 1.2820512820512822,
+  "H_curated": 2.5641025641025643
+ },
+ "H-P all": {
+  "items": 234,
+  "modules": 46,
+  "difference": -0.6410256410256411,
+  "low": -3.0305123053741836,
+  "high": 0.977722094424361
+ },
+ "H-P without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": -0.3875968992248062,
+  "low": -3.2,
+  "high": 2.6315789473684212
+ },
+ "H_curated-P all": {
+  "items": 234,
+  "modules": 46,
+  "difference": 0.6410256410256411,
+  "low": -1.948051948051948,
+  "high": 2.4834694171362752
+ },
+ "H_curated-P without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": 1.1627906976744187,
+  "low": -1.9083969465648856,
+  "high": 4.687833867521363
+ },
+ "H_curated-H all": {
+  "items": 234,
+  "modules": 46,
+  "difference": 1.2820512820512822,
+  "low": 0.5153978324081417,
+  "high": 2.1236548098250214
+ },
+ "H_curated-H without iris-lean@w1": {
+  "items": 129,
+  "modules": 44,
+  "difference": 1.550387596899225,
+  "low": 0.36764705882352944,
+  "high": 3.017313700532283
+ },
+ "checker_canary_problems": [],
+ "verdict": "none: run not complete"
+}

@@ -1,0 +1,461 @@
+{
+ "stage": 5,
+ "env_probe_before": {
+  "ok": true,
+  "errors": []
+ },
+ "env_probe_after": {
+  "ok": true,
+  "errors": []
+ },
+ "seconds": 4,
+ "kinds_by_seed": {
+  "1": {
+   "parse error": 12,
+   "unknown identifier or constant": 20,
+   "other Lean error": 5,
+   "invalid field / dot notation": 3
+  },
+  "2": {
+   "unknown identifier or constant": 22,
+   "parse error": 17,
+   "other Lean error": 3,
+   "invalid field / dot notation": 1,
+   "failed to synthesize instance": 2
+  }
+ },
+ "kinds": {
+  "parse error": 29,
+  "unknown identifier or constant": 42,
+  "other Lean error": 8,
+  "invalid field / dot notation": 4,
+  "failed to synthesize instance": 2
+ },
+ "per_key": {
+  "capless-lean@w2|s1|p0012|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0012|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0012|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0013|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0013|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0018|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → SType n m k → SType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0029|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0029|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0029|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 19} invalid field notation, function 'CBound.upper' does not have argument with type (CBound ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0030|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.weaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0030|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0030|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.weaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0030|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0046|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0046|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0046|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 19} invalid field notation, function 'CBound.upper' does not have argument with type (CBound ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0063|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 90} type mismatch\n  g\nhas type\n  CaptureSet ?m.32 ?m.33 : Type\nbut is expected to have type\n  CaptureSet n k : Type",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0063|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0063|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0063|3": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 19} invalid field notation, function 'CBound.upper' does not have argument with type (CBound ...) that can be used, it must be explicit or implicit with a unique name",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0069|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → SType n m k → SType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0080|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0080|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0080|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0081|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0081|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0081|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0081|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 47} unknown identifier 'EType.copen'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0083|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → CType n m k → CType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0083|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → CType n m k → CType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0097|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0097|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0097|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0098|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 34} unknown constant 'Capless.CaptureSet.upper'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0114|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.6 ?m.7 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0114|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0114|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s1|p0115|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0115|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s1|p0120|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → SType n m k → SType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0001|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0001|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0001|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0012|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0012|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0012|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  C.weaken\nhas type\n  CaptureSet (?m.30 + 1) ?m.31 : Type\nbut is expected to have type\n  CBound (?m.30 + 1) ?m.31 : Type",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0012|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0018|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 23} Application type mismatch: In the application\n  upper.rename C\nthe argument\n  C\nhas type\n  CaptureSet n k : Type\nbut is expected to have type\n  FinFun ?m.26 ?m.25 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0018|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 17} Application type mismatch: In the application\n  CBound.rename f\nthe argument\n  f\nhas type\n  FinFun n n' : Type\nbut is expected to have type\n  CBound ?m.17 ?m.18 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0026|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → CType n m k → CType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0029|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0029|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0029|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0035|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 2, 'column': 2} invalid field 'crename', the environment does not contain 'Capless.FinFun.crename'\n  g\nhas type\n  FinFun n' n''",
+   "n_errors": 5
+  },
+  "capless-lean@w2|s2|p0040|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → CType n m k → CType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0046|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0046|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 31} failed to synthesize\n  HasSubset Type\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0046|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  C.weaken\nhas type\n  CaptureSet (?m.30 + 1) ?m.31 : Type\nbut is expected to have type\n  CBound (?m.30 + 1) ?m.31 : Type",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0046|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0052|2": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0055|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 21} unknown identifier 'weaken.ext'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0063|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0063|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 31} failed to synthesize\n  HasSubset Type\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0063|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0069|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0069|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.weaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0069|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 22} function expected at\n  EType\nterm has type\n  ?m.3",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0069|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.weaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0077|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 0} type of theorem 'Capless.d1_dream' is not a proposition\n  {n m k : ℕ} → Context n m k → CType n m k → CType n m k → Prop",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0080|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0080|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0080|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  C.weaken\nhas type\n  CaptureSet (?m.30 + 1) ?m.31 : Type\nbut is expected to have type\n  CBound (?m.30 + 1) ?m.31 : Type",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0080|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0097|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0097|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0097|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0103|0": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0103|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0103|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 19} unknown identifier 'EType.cweaken1'",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0114|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 47} Application type mismatch: In the application\n  CBound.upper n\nthe argument\n  n\nhas type\n  ℕ : Type\nbut is expected to have type\n  CaptureSet ?m.434 ?m.435 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0114|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0114|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  C.weaken\nhas type\n  CaptureSet (?m.30 + 1) ?m.31 : Type\nbut is expected to have type\n  CBound (?m.30 + 1) ?m.31 : Type",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0114|3": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+   "n_errors": 1
+  },
+  "capless-lean@w2|s2|p0120|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 23} Application type mismatch: In the application\n  upper.rename C\nthe argument\n  C\nhas type\n  CaptureSet n k : Type\nbut is expected to have type\n  FinFun ?m.26 ?m.25 : Type",
+   "n_errors": 2
+  },
+  "capless-lean@w2|s2|p0120|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 17} Application type mismatch: In the application\n  CBound.rename f\nthe argument\n  f\nhas type\n  FinFun n n' : Type\nbut is expected to have type\n  CBound ?m.17 ?m.18 : Type",
+   "n_errors": 2
+  }
+ }
+}

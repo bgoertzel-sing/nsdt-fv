@@ -1,0 +1,352 @@
+{
+ "unchecked_candidates": 0,
+ "items_complete": 234,
+ "pooled": {
+  "H-P all": {
+   "by_module": {
+    "items": 234,
+    "modules": 46,
+    "difference": -0.6410256410256411,
+    "low": -3.0305123053741836,
+    "high": 0.977722094424361
+   },
+   "by_theorem": {
+    "items": 234,
+    "modules": 234,
+    "difference": -0.6410256410256411,
+    "low": -2.5641025641025643,
+    "high": 1.0683760683760684
+   }
+  },
+  "H_curated-P all": {
+   "by_module": {
+    "items": 234,
+    "modules": 46,
+    "difference": 0.6410256410256411,
+    "low": -1.948051948051948,
+    "high": 2.4834694171362752
+   },
+   "by_theorem": {
+    "items": 234,
+    "modules": 234,
+    "difference": 0.6410256410256411,
+    "low": -1.4957264957264957,
+    "high": 2.7777777777777777
+   }
+  },
+  "H_curated-H all": {
+   "by_module": {
+    "items": 234,
+    "modules": 46,
+    "difference": 1.2820512820512822,
+    "low": 0.5153978324081417,
+    "high": 2.1236548098250214
+   },
+   "by_theorem": {
+    "items": 234,
+    "modules": 234,
+    "difference": 1.2820512820512822,
+    "low": 0.21367521367521367,
+    "high": 2.5641025641025643
+   }
+  },
+  "H-P without iris-lean@w1": {
+   "by_module": {
+    "items": 129,
+    "modules": 44,
+    "difference": -0.3875968992248062,
+    "low": -3.2,
+    "high": 2.6315789473684212
+   },
+   "by_theorem": {
+    "items": 129,
+    "modules": 129,
+    "difference": -0.3875968992248062,
+    "low": -3.10077519379845,
+    "high": 2.3255813953488373
+   }
+  },
+  "H_curated-P without iris-lean@w1": {
+   "by_module": {
+    "items": 129,
+    "modules": 44,
+    "difference": 1.1627906976744187,
+    "low": -1.9083969465648856,
+    "high": 4.687833867521363
+   },
+   "by_theorem": {
+    "items": 129,
+    "modules": 129,
+    "difference": 1.1627906976744187,
+    "low": -1.937984496124031,
+    "high": 4.263565891472868
+   }
+  },
+  "H_curated-H without iris-lean@w1": {
+   "by_module": {
+    "items": 129,
+    "modules": 44,
+    "difference": 1.550387596899225,
+    "low": 0.36764705882352944,
+    "high": 3.017313700532283
+   },
+   "by_theorem": {
+    "items": 129,
+    "modules": 129,
+    "difference": 1.550387596899225,
+    "low": 0.0,
+    "high": 3.488372093023256
+   }
+  }
+ },
+ "stages": {
+  "2": {
+   "snapshot": "lean-formal-reasoning-program@w1",
+   "items_planned": 15,
+   "items_complete": 15,
+   "samples": {
+    "P": 240,
+    "H": 240,
+    "H_curated": 240
+   },
+   "solved_percent": {
+    "P": 6.666666666666667,
+    "H": 0.0,
+    "H_curated": 0.0
+   },
+   "H-P": {
+    "items": 15,
+    "modules": 5,
+    "difference": -6.666666666666667,
+    "low": -28.571428571428573,
+    "high": 0.0
+   },
+   "H-P by theorem": {
+    "items": 15,
+    "modules": 15,
+    "difference": -6.666666666666667,
+    "low": -20.0,
+    "high": 0.0
+   },
+   "H_curated-P": {
+    "items": 15,
+    "modules": 5,
+    "difference": -6.666666666666667,
+    "low": -28.571428571428573,
+    "high": 0.0
+   },
+   "H_curated-P by theorem": {
+    "items": 15,
+    "modules": 15,
+    "difference": -6.666666666666667,
+    "low": -20.0,
+    "high": 0.0
+   },
+   "H_curated-H": {
+    "items": 15,
+    "modules": 5,
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "H_curated-H by theorem": {
+    "items": 15,
+    "modules": 15,
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  },
+  "3": {
+   "snapshot": "iris-lean@w1",
+   "items_planned": 105,
+   "items_complete": 105,
+   "samples": {
+    "P": 1680,
+    "H": 1680,
+    "H_curated": 1680
+   },
+   "solved_percent": {
+    "P": 1.9047619047619047,
+    "H": 0.9523809523809523,
+    "H_curated": 1.9047619047619047
+   },
+   "H-P": {
+    "items": 105,
+    "modules": 2,
+    "difference": -0.9523809523809523,
+    "low": -6.666666666666667,
+    "high": 0.0
+   },
+   "H-P by theorem": {
+    "items": 105,
+    "modules": 105,
+    "difference": -0.9523809523809523,
+    "low": -3.3333333333333335,
+    "high": 0.9523809523809523
+   },
+   "H_curated-P": {
+    "items": 105,
+    "modules": 2,
+    "difference": 0.0,
+    "low": -6.666666666666667,
+    "high": 1.1111111111111112
+   },
+   "H_curated-P by theorem": {
+    "items": 105,
+    "modules": 105,
+    "difference": 0.0,
+    "low": -2.857142857142857,
+    "high": 2.380952380952381
+   },
+   "H_curated-H": {
+    "items": 105,
+    "modules": 2,
+    "difference": 0.9523809523809523,
+    "low": 0.0,
+    "high": 1.1111111111111112
+   },
+   "H_curated-H by theorem": {
+    "items": 105,
+    "modules": 105,
+    "difference": 0.9523809523809523,
+    "low": 0.0,
+    "high": 2.380952380952381
+   }
+  },
+  "4": {
+   "snapshot": "clean@w1",
+   "items_planned": 75,
+   "items_complete": 75,
+   "samples": {
+    "P": 1200,
+    "H": 1200,
+    "H_curated": 1200
+   },
+   "solved_percent": {
+    "P": 2.0,
+    "H": 1.3333333333333333,
+    "H_curated": 2.0
+   },
+   "H-P": {
+    "items": 75,
+    "modules": 22,
+    "difference": -0.6666666666666666,
+    "low": -4.2684229726912655,
+    "high": 4.166666666666667
+   },
+   "H-P by theorem": {
+    "items": 75,
+    "modules": 75,
+    "difference": -0.6666666666666666,
+    "low": -4.0,
+    "high": 2.6666666666666665
+   },
+   "H_curated-P": {
+    "items": 75,
+    "modules": 22,
+    "difference": 0.0,
+    "low": -2.9411764705882355,
+    "high": 4.411764705882353
+   },
+   "H_curated-P by theorem": {
+    "items": 75,
+    "modules": 75,
+    "difference": 0.0,
+    "low": -2.6666666666666665,
+    "high": 3.3333333333333335
+   },
+   "H_curated-H": {
+    "items": 75,
+    "modules": 22,
+    "difference": 0.6666666666666666,
+    "low": 0.0,
+    "high": 1.829268292682927
+   },
+   "H_curated-H by theorem": {
+    "items": 75,
+    "modules": 75,
+    "difference": 0.6666666666666666,
+    "low": 0.0,
+    "high": 2.0
+   }
+  },
+  "5": {
+   "snapshot": "capless-lean@w2",
+   "items_planned": 39,
+   "items_complete": 39,
+   "samples": {
+    "P": 624,
+    "H": 624,
+    "H_curated": 624
+   },
+   "solved_percent": {
+    "P": 0.0,
+    "H": 2.5641025641025643,
+    "H_curated": 6.410256410256411
+   },
+   "H-P": {
+    "items": 39,
+    "modules": 17,
+    "difference": 2.5641025641025643,
+    "low": 0.0,
+    "high": 5.714285714285714
+   },
+   "H-P by theorem": {
+    "items": 39,
+    "modules": 39,
+    "difference": 2.5641025641025643,
+    "low": 0.0,
+    "high": 6.410256410256411
+   },
+   "H_curated-P": {
+    "items": 39,
+    "modules": 17,
+    "difference": 6.410256410256411,
+    "low": 0.0,
+    "high": 12.5
+   },
+   "H_curated-P by theorem": {
+    "items": 39,
+    "modules": 39,
+    "difference": 6.410256410256411,
+    "low": 1.2820512820512822,
+    "high": 14.102564102564102
+   },
+   "H_curated-H": {
+    "items": 39,
+    "modules": 17,
+    "difference": 3.8461538461538463,
+    "low": 0.0,
+    "high": 7.408392434988166
+   },
+   "H_curated-H by theorem": {
+    "items": 39,
+    "modules": 39,
+    "difference": 3.8461538461538463,
+    "low": -1.2820512820512822,
+    "high": 8.974358974358974
+   }
+  },
+  "6": {
+   "snapshot": "lean-formal-reasoning-program@w2",
+   "items_planned": 16,
+   "items_complete": 0,
+   "samples": {
+    "P": 0,
+    "H": 0,
+    "H_curated": 0
+   }
+  },
+  "8": {
+   "snapshot": "clean@w2",
+   "items_planned": 46,
+   "items_complete": 0,
+   "samples": {
+    "P": 0,
+    "H": 0,
+    "H_curated": 0
+   }
+  }
+ }
+}

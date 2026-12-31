@@ -1,0 +1,1171 @@
+{
+ "stage": 3,
+ "env_probe_before": {
+  "ok": true,
+  "errors": []
+ },
+ "env_probe_after": {
+  "ok": true,
+  "errors": []
+ },
+ "seconds": 11,
+ "kinds_by_seed": {
+  "1": {
+   "parse error": 61,
+   "failed to synthesize instance": 14,
+   "other Lean error": 24,
+   "unknown identifier or constant": 1,
+   "invalid field / dot notation": 2,
+   "cannot infer / stuck metavariables": 3
+  },
+  "2": {
+   "parse error": 68,
+   "failed to synthesize instance": 18,
+   "other Lean error": 29,
+   "invalid field / dot notation": 1,
+   "tactic failed": 1,
+   "cannot infer / stuck metavariables": 4
+  }
+ },
+ "kinds": {
+  "parse error": 129,
+  "failed to synthesize instance": 32,
+  "other Lean error": 53,
+  "unknown identifier or constant": 1,
+  "invalid field / dot notation": 3,
+  "cannot infer / stuck metavariables": 7,
+  "tactic failed": 1
+ },
+ "per_key": {
+  "iris-lean@w1|s1|p0003|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 72} unexpected token 'l'; expected '_' or identifier",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0005|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 5
+  },
+  "iris-lean@w1|s1|p0005|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0005|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0007|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 34} function expected at\n  SpecializeState prop bi\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0007|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 42} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s1|p0007|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 87} function expected at\n  R\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0008|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 79} elaboration function for 'term.pseudo.antiquot' has not been implemented\n  $P",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0008|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 52} unexpected token '=>'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0009|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} function expected at\n  Equiv\nterm has type\n  ?m.10",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0009|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  Dist\nterm has type\n  ?m.17",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0009|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 46} function expected at\n  Dist\nterm has type\n  ?m.17",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0009|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 61} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0014|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 103} failed to synthesize instance\n  BIBase Q(«$prop»)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0016|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or level",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0016|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} function expected at\n  Q\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0016|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0022|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  HasDisjoint\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0022|1": {
+   "kind": "unknown identifier or constant",
+   "first_error": "{'line': 2, 'column': 3} unknown constant 'Iris.Instances.Data.StateResult.disjoint'",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0022|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  has_disjoint\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0023|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0023|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0024|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 57} invalid field notation, type is not of the form (C ...) where C is a constant\n  try? x\nhas type\n  m (Option α)",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0024|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 57} function expected at\n  absorbing\nterm has type\n  ?m.53",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0030|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 85} unsupported implicit auto-bound: «$P» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0032|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0032|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0032|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0032|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0033|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 51} typeclass instance problem is stuck, it is often due to metavariables\n  Bind ?m.814",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0033|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 61} application type mismatch\n  mapAllM f x\nargument\n  x\nhas type\n  α : Type ?u.41\nbut is expected to have type\n  α × α : Type ?u.41",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0033|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0035|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 46} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0040|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  LawfulBigOp ?m.105 unit ?m.129\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0040|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  LawfulBigOp f unit ?m.50\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0041|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} application type mismatch\n  Preorder α\nargument\n  α\nhas type\n  Type : Type 1\nbut is expected to have type\n  Relation ?m.4 : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0041|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 38} application type mismatch\n  Preorder α\nargument\n  α\nhas type\n  Type : Type 1\nbut is expected to have type\n  Relation ?m.291 : Type",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0045|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 54} failed to synthesize instance\n  BIBase Prop",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0045|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 44} failed to synthesize instance\n  BIBase Prop",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0045|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 45} type expected, got\n  (P : PROP)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0050|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 56} function expected at\n  R\nterm has type\n  ?m.84",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0051|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0052|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 70} function expected at\n  R\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0053|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or level",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0053|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} function expected at\n  Q\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0053|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0057|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0057|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0057|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0057|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0060|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0060|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0061|1": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 57} invalid field notation, type is not of the form (C ...) where C is a constant\n  try? x\nhas type\n  m (Option α)",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0061|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 57} function expected at\n  absorbing\nterm has type\n  ?m.53",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0061|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 90} unexpected token ','; expected '↦', '=>'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0067|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 85} unsupported implicit auto-bound: «$P» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0069|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 50} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0069|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0069|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0069|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0070|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 51} typeclass instance problem is stuck, it is often due to metavariables\n  Bind ?m.814",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0070|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 61} application type mismatch\n  mapAllM f x\nargument\n  x\nhas type\n  α : Type ?u.41\nbut is expected to have type\n  α × α : Type ?u.41",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0070|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0070|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0076|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} application type mismatch\n  SplitResult Q\nargument\n  Q\nhas type\n  PROP : Type\nbut is expected to have type\n  Q(BI ?_pp_uniq.3) : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0079|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0079|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0079|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0079|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0081|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 42} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s1|p0088|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 34} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0088|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 4} overloaded, errors \n  elaboration function for 'Iris.BI.BIBase.«term_↔_»' has not been implemented\n    Replaces (K A B) (K A C) ↔ Replaces (K A C) (K A B)\n  \n  2:14 function expected at\n    K\n  term has type\n    PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0090|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or level",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0090|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} function expected at\n  Q\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0090|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0094|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0094|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0094|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0094|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0096|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 41} overloaded, errors \n  failed to synthesize instance\n    Disjoint (StateResult α)\n  \n  application type mismatch\n    or x\n  argument\n    x\n  has type\n    StateResult α : Type\n  but is expected to have type\n    Bool : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0096|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} overloaded, errors \n  failed to synthesize instance\n    Disjoint (StateResult α)\n  \n  application type mismatch\n    or s1\n  argument\n    s1\n  has type\n    StateResult α : Type\n  but is expected to have type\n    Bool : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0096|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  has_disjoint\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0097|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0097|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0098|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 57} function expected at\n  absorbing\nterm has type\n  ?m.53",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0098|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 90} unexpected token ','; expected '↦', '=>'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0104|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 85} unsupported implicit auto-bound: «$P» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0106|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 50} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0106|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0106|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0106|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s1|p0107|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 51} typeclass instance problem is stuck, it is often due to metavariables\n  Bind ?m.814",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0107|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 61} application type mismatch\n  mapAllM f x\nargument\n  x\nhas type\n  α : Type ?u.41\nbut is expected to have type\n  α × α : Type ?u.41",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0107|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0107|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0108|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BI PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0109|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s1|p0109|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 78} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 10
+  },
+  "iris-lean@w1|s1|p0109|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 7
+  },
+  "iris-lean@w1|s1|p0114|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  LawfulBigOp f unit ?m.50\nterm has type\n  Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0116|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 49} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s1|p0116|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 49} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0116|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 49} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s1|p0119|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 19} type expected, got\n  (Hyps.mkEmp bi e : Hyps bi e)",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s1|p0124|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 62} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0000|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 75} unexpected token 'by'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0001|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 32} failed to synthesize instance\n  BIBase Bool",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0002|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 54} failed to synthesize instance\n  BI PROP",
+   "n_errors": 18
+  },
+  "iris-lean@w1|s2|p0002|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 34} failed to synthesize instance\n  BI PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0003|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 29} failed to synthesize instance\n  Disjoint α",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0004|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} function expected at\n  M\nterm has type\n  ?m.10",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0004|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0004|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 71} application type mismatch\n  mapAllM ?m.85 (h ∘ ?m.120)\nargument\n  h ∘ ?m.120\nhas type\n  ?m.89 → ?m.50 : Sort (imax ?u.88 ?u.49)\nbut is expected to have type\n  ?m.59 × ?m.59 : Type ?u.54",
+   "n_errors": 5
+  },
+  "iris-lean@w1|s2|p0009|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} unexpected token 'at'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0009|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or level",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0010|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 25} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0010|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 35} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0017|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 64} elaboration function for 'term.pseudo.antiquot' has not been implemented\n  $prop",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0017|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} function expected at\n  IsStart\nterm has type\n  ?m.6",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0018|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  matchAlts'\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0019|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} overloaded, errors \n  failed to synthesize instance\n    Disjoint (StateResult α)\n  \n  application type mismatch\n    or s1\n  argument\n    s1\n  has type\n    StateResult α : Type\n  but is expected to have type\n    Bool : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0019|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 70} overloaded, errors \n  failed to synthesize instance\n    Disjoint (StateResult α)\n  \n  application type mismatch\n    or s\n  argument\n    s\n  has type\n    StateResult α : Type\n  but is expected to have type\n    Bool : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0019|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  has_disjoint\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0020|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 2, 'column': 31} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s2|p0020|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 7
+  },
+  "iris-lean@w1|s2|p0021|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 5, 'column': 13} unsupported implicit auto-bound: «$e'» is not a level name",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0022|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} application type mismatch\n  iprop(Q → P ⊢ □ Q)\nargument\n  P ⊢ □ Q\nhas type\n  Prop : Type\nbut is expected to have type\n  PROP : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0022|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or term",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0022|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 54} type expected, got\n  (P : PROP)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0024|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} function expected at\n  Some\nterm has type\n  ?m.90",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0024|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  pat\nhas type\n  TSyntax `icasesPat : Type\nbut is expected to have type\n  MacroM iCasesPat : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0027|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 18} unexpected token 'l'; expected '_' or identifier",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0029|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 70} type expected, got\n  (AssumptionFastPath bi Q : Q(«$bi») → Type)",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0030|0": {
+   "kind": "invalid field / dot notation",
+   "first_error": "{'line': 1, 'column': 69} invalid field notation, type is not of the form (C ...) where C is a constant\n  try? x\nhas type\n  m (Option α)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0031|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0033|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0033|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0033|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0033|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0034|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} application type mismatch\n  appM? fName\nargument\n  fName\nhas type\n  Name : Type\nbut is expected to have type\n  Expr : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0034|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  some\nhas type\n  ?m.1546 → Option ?m.1546 : Type ?u.1545\nbut is expected to have type\n  Option (Array Expr) : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0034|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} function expected at\n  appM? e fName = Some\nterm has type\n  Prop",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0035|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 26} elaboration function for 'term.pseudo.antiquot' has not been implemented\n  $prop",
+   "n_errors": 10
+  },
+  "iris-lean@w1|s2|p0035|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 43} invalid binder annotation, type is not a class instance\n  ?m.24\nuse the command `set_option checkBinderAnnotations false` to disable the check",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0035|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 26} elaboration function for 'term.pseudo.antiquot' has not been implemented\n  $prop",
+   "n_errors": 7
+  },
+  "iris-lean@w1|s2|p0035|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 25} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s2|p0038|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 21} unexpected token ':'; expected ']'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0039|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 118} failed to synthesize instance\n  BIBase Q(«$prop»)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0039|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 103} failed to synthesize instance\n  BIBase Q(«$prop»)",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0040|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 29} failed to synthesize instance\n  Disjoint α",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0041|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} function expected at\n  M\nterm has type\n  ?m.10",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0041|2": {
+   "kind": "tactic failed",
+   "first_error": "{'line': 1, 'column': 51} failed to infer binder type\nwhen the resulting type of a declaration is explicitly provided, all holes (e.g., `_`) in the header are resolved before the declaration body is processed",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0041|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 12} invalid `do` notation, expected type is not a monad application\n  Sort ?u.98\nYou can use the `do` notation in pure code by writing `Id.run do` instead of `do`, where `Id` is the identity monad.",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0042|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 83} function expected at\n  AsEmpValid2 φ ?m.25\nterm has type\n  Prop",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0046|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} unexpected token 'at'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0046|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} function expected at\n  Q\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0047|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 70} application type mismatch\n  SplitResult P\nargument\n  P\nhas type\n  PROP : Type\nbut is expected to have type\n  Q(BI ?_pp_uniq.3) : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0047|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 2, 'column': 15} elaboration function for 'term.pseudo.antiquot' has not been implemented\n  $e",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0050|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 72} function expected at\n  R\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0050|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 38} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s2|p0053|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 2} function expected at\n  eq\nterm has type\n  ?m.14",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0053|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 21} failed to synthesize instance\n  OFE PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0055|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  matchAlts'\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0058|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0058|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0059|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 48} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0064|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 18} unexpected token 'l'; expected '_' or identifier",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0067|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 57} function expected at\n  absorbing\nterm has type\n  ?m.53",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0068|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s2|p0068|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 35} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0070|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0070|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0070|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0070|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0072|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} application type mismatch\n  matchBool P\nargument\n  P\nhas type\n  PROP : Type\nbut is expected to have type\n  Q(Bool) : Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0072|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 66} application type mismatch\n  matchBool P\nargument\n  P\nhas type\n  PROP : Type\nbut is expected to have type\n  Q(Bool) : Type",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0075|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 4, 'column': 11} unexpected token ':'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0075|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 2, 'column': 9} failed to synthesize instance\n  BI PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0076|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0076|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0076|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0077|1": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 29} failed to synthesize instance\n  Disjoint α",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0078|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} function expected at\n  M\nterm has type\n  ?m.10",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0078|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0078|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 71} application type mismatch\n  mapAllM ?m.85 (h ∘ ?m.120)\nargument\n  h ∘ ?m.120\nhas type\n  ?m.89 → ?m.50 : Sort (imax ?u.88 ?u.49)\nbut is expected to have type\n  ?m.59 × ?m.59 : Type ?u.54",
+   "n_errors": 5
+  },
+  "iris-lean@w1|s2|p0083|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} unexpected token 'at'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0083|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 8} unexpected token '*'; expected ':', ']' or level",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0086|0": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 29} typeclass instance problem is stuck, it is often due to metavariables\n  BI ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0086|1": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 29} typeclass instance problem is stuck, it is often due to metavariables\n  BI ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0086|2": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 29} typeclass instance problem is stuck, it is often due to metavariables\n  BIBase ?m.23",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0086|3": {
+   "kind": "cannot infer / stuck metavariables",
+   "first_error": "{'line': 1, 'column': 29} typeclass instance problem is stuck, it is often due to metavariables\n  BI ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0091|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 36} unsupported implicit auto-bound: «$s» is not a level name",
+   "n_errors": 3
+  },
+  "iris-lean@w1|s2|p0091|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 35} unexpected token '<'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0093|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 54} overloaded, errors \n  failed to synthesize instance\n    Disjoint (StateResult α)\n  \n  application type mismatch\n    or s1\n  argument\n    s1\n  has type\n    StateResult α : Type\n  but is expected to have type\n    Bool : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0093|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  has_disjoint\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0095|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0095|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0095|2": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0095|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0096|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} application type mismatch\n  iprop(Q ∧ P)\nargument\n  P\nhas type\n  Prop : Type\nbut is expected to have type\n  PROP : Type",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s2|p0098|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 67} function expected at\n  Some\nterm has type\n  ?m.90",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0098|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  pat\nhas type\n  TSyntax `icasesPat : Type\nbut is expected to have type\n  MacroM iCasesPat : Type",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0099|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 37} elaboration function for 'Iris.BI.BIBase.«term_∗_»' has not been implemented\n  absorbingly P = True ∗ P",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0099|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 46} elaboration function for 'Iris.BI.BIBase.«term_∗_»' has not been implemented\n  absorbingly (absorbingly P) = True ∗ P",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0100|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 19} function expected at\n  injective\nterm has type\n  ?m.3",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0101|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 18} unexpected token 'l'; expected '_' or identifier",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0103|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0103|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 5, 'column': 0} unexpected end of input",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0105|0": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 33} failed to synthesize instance\n  BI.BIBase PROP",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0107|0": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0107|1": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0107|2": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0107|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 48} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0113|2": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 34} failed to synthesize instance\n  BI PROP",
+   "n_errors": 4
+  },
+  "iris-lean@w1|s2|p0114|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 36} overloaded, errors \n  1:37 overloaded, errors \n    failed to synthesize instance\n      Disjoint α\n    \n    application type mismatch\n      or a\n    argument\n      a\n    has type\n      α : Sort ?u.304\n    but is expected to have type\n      Bool : Type\n  \n  1:37 overloaded, e",
+   "n_errors": 6
+  },
+  "iris-lean@w1|s2|p0115|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 26} function expected at\n  M\nterm has type\n  ?m.10",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0115|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  M\nterm has type\n  ?m.12",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0115|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 3, 'column': 12} invalid `do` notation, expected type is not a monad application\n  Sort ?u.98\nYou can use the `do` notation in pure code by writing `Id.run do` instead of `do`, where `Id` is the identity monad.",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0120|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 2, 'column': 14} unexpected token 'at'; expected ':=', 'where' or '|'",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0120|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 42} function expected at\n  Q\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0121|3": {
+   "kind": "other Lean error",
+   "first_error": "{'line': 1, 'column': 35} unsupported implicit auto-bound: «$prop» is not a level name",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0122|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  Dist\nterm has type\n  ?m.17",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0122|1": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 28} function expected at\n  Dist\nterm has type\n  ?m.14",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0122|3": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 30} function expected at\n  Dist\nterm has type\n  ?m.17",
+   "n_errors": 2
+  },
+  "iris-lean@w1|s2|p0124|0": {
+   "kind": "parse error",
+   "first_error": "{'line': 1, 'column': 72} function expected at\n  R\nterm has type\n  PROP",
+   "n_errors": 1
+  },
+  "iris-lean@w1|s2|p0124|3": {
+   "kind": "failed to synthesize instance",
+   "first_error": "{'line': 1, 'column': 38} failed to synthesize instance\n  BIBase PROP",
+   "n_errors": 3
+  }
+ }
+}

@@ -1,0 +1,555 @@
+{
+ "stage3": {
+  "seed_proposals": 20261233,
+  "seed_attempts": 20261333,
+  "rejected_proposals": [
+   {
+    "key": "iris-lean@w1|s1|p0011|1",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "class instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 46,
+    "parsed_statement": null,
+    "model_output": "```lean4\nclass inductive TCOr (T U : Sort _)\n  | l [t : T] : TCOr T U\n  | r [u : U] : TCOr T U\n```"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0075|2",
+    "seed": 2,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 4, 'column': 11} unexpected token ':'; expected ':=', 'where' or '|'",
+    "finish": "stop",
+    "n_tokens": 119,
+    "parsed_statement": "theorem d1_dream {p : Bool} [BI PROP] {P Q : PROP} :\n    iprop(<pers> if p then P else Q) = iprop(if p then <pers> P else <pers> Q)\n\nFile so far:",
+    "model_output": "```lean4\ntheorem persistently_ite {p : Bool} [BI PROP] {P Q : PROP} :\n    iprop(<pers> if p then P else Q) = iprop(if p then <pers> P else <pers> Q)\n\nFile so far:\n```lean4\n-- ...\n  sorry\n\ntheorem persistently_ite {p : Bool} [BI PROP] {P Q : PROP} :\n    iprop(<pers> if p then P else Q) = iprop(if p then <pers> P else <pers> Q)\n\n```"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0004|0",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 39,
+    "parsed_statement": null,
+    "model_output": "```lean4\nprivate def getMonotonicityRules : TacticM <| Array Name := do\n  return monoRulesExt.getState (← getEnv) |>.toArray\n```"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0123|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "instance instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 37,
+    "parsed_statement": null,
+    "model_output": "```lean4\ninstance intuitionistically_intuitionistic [BI PROP] (P : PROP) : Intuitionistic iprop(□ P) := by\n  sorry\n```"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0054|1",
+    "seed": 2,
+    "reason": "no constant new in the stage",
+    "kind": null,
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 62,
+    "parsed_statement": "theorem d1_dream : TSyntax ``binderIdent → CoreM (Name × Syntax)",
+    "model_output": "```lean4\ntheorem getFreshName : TSyntax ``binderIdent → CoreM (Name × Syntax)\n  | `(binderIdent| $name:ident) => pure (name.getId, name)\n  | stx => return (← mkFreshUserName `x, stx)\n```"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0015|2",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "abbrev instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 20,
+    "parsed_statement": null,
+    "model_output": "```lean4\nabbrev HeapProp (Val : Type) := State Val → Prop\n```"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0115|1",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 88,
+    "parsed_statement": null,
+    "model_output": "```lean4\nprivate def parseRewriteRule' (rule : TSyntax ``rwRule') :\n    TacticM <| RewriteModifier × TSyntax ``rwRule := do\n  match rule with\n  | `(rwRule'| !$rule)       => pure (.all, rule)\n  | `(rwRule'| $rule:rwRule) => pure (.single, rule)\n  | _ => throwUnsupportedSyntax\n```"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0021|3",
+    "seed": 1,
+    "reason": "duplicate: one existing theorem closes it",
+    "kind": null,
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 49,
+    "parsed_statement": "theorem d1_dream [BI PROP] (Ψ : α → PROP) [∀ x, Persistent (Ψ x)] :\n    Persistent iprop(∃ x, Ψ x)",
+    "model_output": "```lean4\ntheorem exists_persistent [BI PROP] (Ψ : α → PROP) [∀ x, Persistent (Ψ x)] :\n    Persistent iprop(∃ x, Ψ x) := by\n  sorry\n```"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0007|2",
+    "seed": 2,
+    "reason": "no constant new in the stage",
+    "kind": null,
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 410,
+    "parsed_statement": "theorem d1_dream {prop : Q(Type)} (_bi : Q(BI $prop))\n    (P P' A Q : Q($prop)) (name : TSyntax ``binderIdent) (pf : Q($P ⊣⊢ $P' ∗ $A))\n    (k : (φ : Q(Prop)) → Q($φ) → MetaM (α × Q($P' ⊢ $Q))) : MetaM (α × Q($P ⊢ $Q))",
+    "model_output": "```lean4\ntheorem ipureCore {prop : Q(Type)} (_bi : Q(BI $prop))\n    (P P' A Q : Q($prop)) (name : TSyntax ``binderIdent) (pf : Q($P ⊣⊢ $P' ∗ $A))\n    (k : (φ : Q(Prop)) → Q($φ) → MetaM (α × Q($P' ⊢ $Q))) : MetaM (α × Q($P ⊢ $Q)) := do\n  let φ : Q(Prop) ← mkFreshExprMVarQ q(Prop)\n  let inst ← if A.isAppOfArity ``intuitionistically 3 then\n    have A' : Q($prop) := A.appArg!\n    synthInstance q(IntoPure $A' $φ)\n  else\n    synthInstance q(IntoPure $A $φ)\n\n  let (name, ref) ← getFreshName name\n  withLocalDeclDQ name φ fun p => do\n    addLocalVarInfo ref (← getLCtx) p φ\n    let (a, m) ← k φ p\n    let f : Q($φ → $P' ⊢ $Q) ← mkLambdaFVars #[p] m\n\n    if A.isAppOfArity ``intuitionistically 3 then\n      have A' : Q($prop) := A.appArg!\n      have : $A =Q iprop(□ $A') := ⟨⟩\n      have : Q(IntoPure $A' $φ) := inst\n      pure (a, q(pure_elim_intuitionistic $pf $f))\n    else\n      let _ ← synthInstanceQ q(TCOr (Affine $A) (Absorbing $Q))\n      have : Q(IntoPure $A $φ) := inst\n      pure (a, q(pure_elim_spatial $pf $f))\n```"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0076|2",
+    "seed": 1,
+    "reason": "duplicate: one existing theorem closes it",
+    "kind": null,
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 96,
+    "parsed_statement": "theorem d1_dream {prop : Q(Type)} (bi : Q(BI $prop)) (e : Q($prop)) (elhs erhs : Q($prop))\n    (lhs : Hyps bi elhs) (rhs : Hyps bi erhs) (pf : Q($e ⊣⊢ $elhs ∗ $erhs)) : SplitResult bi e",
+    "model_output": "```lean4\ntheorem split_result_split {prop : Q(Type)} (bi : Q(BI $prop)) (e : Q($prop)) (elhs erhs : Q($prop))\n    (lhs : Hyps bi elhs) (rhs : Hyps bi erhs) (pf : Q($e ⊣⊢ $elhs ∗ $erhs)) : SplitResult bi e :=\n  .split elhs erhs lhs rhs pf\n```"
+   }
+  ],
+  "failed_attempts": [
+   {
+    "key": "iris-lean@w1|s1|p0034|2|3",
+    "reason": "proof fails",
+    "kind": "tactic failed",
+    "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  IntoPersistently p P Q\nPROP : Type\np : Bool\ninst✝ : BI PROP\nP : PROP\nQ : outParam PROP\n⊢ IntoPersistently p P Q",
+    "finish": "stop",
+    "n_tokens": 50,
+    "statement": "theorem d1_dream {p : Bool} [BI PROP] (P : PROP) (Q : outParam PROP) :\n    IntoPersistently p P Q",
+    "model_proof": ":= by\n  apply into_persistently"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0048|3|2",
+    "reason": "proof fails",
+    "kind": "tactic failed",
+    "first_error": "{'line': 3, 'column': 2} simp made no progress",
+    "finish": "stop",
+    "n_tokens": 53,
+    "statement": "theorem d1_dream [OFE α] (n : Nat) (x y : α) : ∀ m, m < n → DistLater m x y",
+    "model_proof": ":= by\n  intro m\n  simp [*] at *"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0028|0|3",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 4, 'column': 12} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.48 ?m.48 : Prop\nbut is expected to have type\n  none = appM? e fName : Prop",
+    "finish": "stop",
+    "n_tokens": 75,
+    "statement": "theorem d1_dream : ∀ (e : Expr) (fName : Name) (m : Option <| Array Expr), m = appM? e fName",
+    "model_proof": ":= by\n  intro e fName m\n  induction m with\n  | none => rfl\n  | some x => rw [← appM? e fName] at *"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0034|2|2",
+    "reason": "proof fails",
+    "kind": "tactic failed",
+    "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  <pers>??p ?P ⊢ <pers> ?Q\nwith\n  IntoPersistently p P Q\nPROP : Type\np : Bool\ninst✝ : BI PROP\nP : PROP\nQ : outParam PROP\n⊢ IntoPersistently p P Q",
+    "finish": "stop",
+    "n_tokens": 50,
+    "statement": "theorem d1_dream {p : Bool} [BI PROP] (P : PROP) (Q : outParam PROP) :\n    IntoPersistently p P Q",
+    "model_proof": ":= by\n  apply into_persistently"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0016|0|1",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+    "finish": "stop",
+    "n_tokens": 63,
+    "statement": "theorem d1_dream (f : PROP → PROP → PROP) (unit : PROP) (P : PROP) (Ps : List PROP) :\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps)",
+    "model_proof": ":= by\n  rfl"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0016|0|3",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.51 ?m.51 : Prop\nbut is expected to have type\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps) : Prop",
+    "finish": "stop",
+    "n_tokens": 63,
+    "statement": "theorem d1_dream (f : PROP → PROP → PROP) (unit : PROP) (P : PROP) (Ps : List PROP) :\n  bigOp f unit (P :: Ps) = f P (bigOp f unit Ps)",
+    "model_proof": ":= by\n  rfl"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0116|2|0",
+    "reason": "proof fails",
+    "kind": "tactic failed",
+    "first_error": "{'line': 2, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  <affine>??m.65 ⌜?m.67⌝ ⊢ ?m.66\nPROP : Type\ninst✝¹ : BI PROP\na : outParam Bool\nP : PROP\nφ : outParam Prop\ninst✝ : AsEmpValid1 φ P\n⊢ <affine>?a ⌜φ⌝ ⊢ P",
+    "finish": "stop",
+    "n_tokens": 75,
+    "statement": "theorem d1_dream [BI PROP] (a : outParam Bool) (P : PROP) (φ : outParam Prop) [AsEmpValid1 φ P] : <affine>?a ⌜φ⌝ ⊢ P",
+    "model_proof": ":= by\n  rw [FromPure.from_pure, as_emp_valid_1]"
+   },
+   {
+    "key": "iris-lean@w1|s1|p0034|2|1",
+    "reason": "proof: sorry or axiom",
+    "kind": "no proof text (sorry or axiom)",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 46,
+    "statement": "theorem d1_dream {p : Bool} [BI PROP] (P : PROP) (Q : outParam PROP) :\n    IntoPersistently p P Q",
+    "model_proof": null
+   },
+   {
+    "key": "iris-lean@w1|s2|p0053|2|2",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+    "finish": "stop",
+    "n_tokens": 36,
+    "statement": "theorem d1_dream : ∀ P, bigOp f unit [P] = f unit P",
+    "model_proof": ":= by\n  intro P\n  rfl"
+   },
+   {
+    "key": "iris-lean@w1|s2|p0053|2|3",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 3, 'column': 2} type mismatch\n  HEq.rfl\nhas type\n  HEq ?m.69 ?m.69 : Prop\nbut is expected to have type\n  bigOp f unit [P] = f unit P : Prop",
+    "finish": "stop",
+    "n_tokens": 36,
+    "statement": "theorem d1_dream : ∀ P, bigOp f unit [P] = f unit P",
+    "model_proof": ":= by\n  intro P\n  rfl"
+   }
+  ]
+ },
+ "stage4": {
+  "seed_proposals": 20261234,
+  "seed_attempts": 20261334,
+  "rejected_proposals": [
+   {
+    "key": "clean@w1|s1|p0121|0",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 1, 'column': 30} application type mismatch\n  Byte F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+    "finish": "stop",
+    "n_tokens": 20,
+    "parsed_statement": "theorem d1_dream : (mk : Byte F) = mk",
+    "model_output": "```lean4\ntheorem fromByte_mk : (mk : Byte F) = mk\n```"
+   },
+   {
+    "key": "clean@w1|s2|p0032|1",
+    "seed": 2,
+    "reason": "duplicate: one existing theorem closes it",
+    "kind": null,
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 35,
+    "parsed_statement": "theorem d1_dream (offset : Fin 32) : Soundness (F p) (elaborated offset) assumptions (spec offset)",
+    "model_output": "```lean4\ntheorem soundness (offset : Fin 32) : Soundness (F p) (elaborated offset) assumptions (spec offset)\n```"
+   },
+   {
+    "key": "clean@w1|s2|p0091|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 26,
+    "parsed_statement": null,
+    "model_output": "```lean4\n@[reducible]\ndef fieldTriple : TypeMap := fun F => F × F × F\n```"
+   },
+   {
+    "key": "clean@w1|s2|p0055|3",
+    "seed": 2,
+    "reason": "does not elaborate",
+    "kind": "unknown identifier or constant",
+    "first_error": "{'line': 1, 'column': 30} unknown identifier 'two_exponent.val'",
+    "finish": "stop",
+    "n_tokens": 75,
+    "parsed_statement": "theorem d1_dream x (hx: x < 2^two_exponent.val) : contains x",
+    "model_output": "```lean4\ntheorem ByteLessThanTwoPower_contains x (hx: x < 2^two_exponent.val) : contains x :=\n  by cases hx\n  | ⟨ n, h_lt_n ⟩ => ⟨ Fin (n + 1) * 2, h_lt_n.trans <| Nat.add_lt_of_lt _ h_lt_n⟩\n```"
+   },
+   {
+    "key": "clean@w1|s1|p0001|3",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "other Lean error",
+    "first_error": "{'line': 1, 'column': 0} type of theorem 'Gadgets.Addition32.d1_dream' is not a proposition\n  {SubcircuitHasCarryIn : Sort u_1} → SubcircuitHasCarryIn",
+    "finish": "stop",
+    "n_tokens": 28,
+    "parsed_statement": "theorem d1_dream : SubcircuitHasCarryIn",
+    "model_output": "```lean4\ntheorem subcircuit_has_carry_in : SubcircuitHasCarryIn := fun _ => true\n```"
+   },
+   {
+    "key": "clean@w1|s1|p0029|3",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 2, 'column': 30} application type mismatch\n  proverEnvironment circuit\nargument\n  circuit\nhas type\n  LookupCircuit ?m.72 ?m.74 ?m.75 → FormalCircuit ?m.72 ?m.74 ?m.75 : Type\nbut is expected to have type\n  LookupCircuit (Expression F) ?m.48 ?m.49 : Type",
+    "finish": "stop",
+    "n_tokens": 39,
+    "parsed_statement": "theorem d1_dream (env : Environment F) (input : α F) :\n  eval env (proverEnvironment circuit input) = eval env input",
+    "model_output": "```lean4\ntheorem proverEnvironment_eval (env : Environment F) (input : α F) :\n  eval env (proverEnvironment circuit input) = eval env input\n```"
+   },
+   {
+    "key": "clean@w1|s2|p0011|3",
+    "seed": 2,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 1, 'column': 86} application type mismatch\n  @Subcircuit F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+    "finish": "stop",
+    "n_tokens": 242,
+    "parsed_statement": "theorem d1_dream (state : BLAKE3State (F p)) (b : Var BLAKE3State (F p)) : Subcircuit F (Fin 16)",
+    "model_output": "```lean4\ntheorem subcircuit (state : BLAKE3State (F p)) (b : Var BLAKE3State (F p)) : Subcircuit F (Fin 16) :=\n  { ops := Vector.ofFn (fun i => state[msgPermutation[i]]),\n    Soundness := subcircuit_soundness,\n    Completeness := subcircuit_completeness,\n    UsesLocalWitnesses := subcircuit_uses_local_witnesses,\n    localLength := 16\n  }\n  where\n    subcircuit_soundness :=\n      fun env => (eval env b) = permute (eval env state) →\n        circuit.assumptions b → circuit.spec b (permute (eval env state))\n\n    subcircuit_completeness :=\n      fun env => (eval env b) = permute (eval env state) →\n        circuit.assumptions b ∧ circuit.spec b (permute (eval env state))\n\n    subcircuit_uses_local_witnesses :=\n      fun env => (eval env b) = permute (eval env state) →\n        circuit.assumptions b\n```"
+   },
+   {
+    "key": "clean@w1|s2|p0044|1",
+    "seed": 2,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 1, 'column': 86} unexpected token ':='; expected ':'",
+    "finish": "stop",
+    "n_tokens": 57,
+    "parsed_statement": "theorem d1_dream (circuit: FormalAssertion F β) (b_var : Var β F) (env: Environment F)",
+    "model_output": "```lean4\ntheorem SubassertionSoundness (circuit: FormalAssertion F β) (b_var : Var β F) (env: Environment F) :=\n  let b := eval env b_var\n  circuit.assumptions b → circuit.spec b\n```"
+   },
+   {
+    "key": "clean@w1|s1|p0000|3",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "parse error",
+    "first_error": "{'line': 1, 'column': 44} application type mismatch\n  KeccakRow F\nargument\n  F\nhas type\n  ℕ → Type : Type 1\nbut is expected to have type\n  Type : Type 1",
+    "finish": "stop",
+    "n_tokens": 61,
+    "parsed_statement": "theorem d1_dream assert_eq (a b : KeccakRow F) : KeccakRow F",
+    "model_output": "```lean4\ntheorem HasAssertEq. assert_eq (a b : KeccakRow F) : KeccakRow F :=\n  (state.trans (d.trans (Xor64. assert_eq a b))).trans (d.trans (Xor64. assert_eq a b))\n```"
+   },
+   {
+    "key": "clean@w1|s1|p0066|0",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "failed to synthesize instance",
+    "first_error": "{'line': 1, 'column': 29} failed to synthesize\n  Membership (F p) Type\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+    "finish": "stop",
+    "n_tokens": 23,
+    "parsed_statement": "theorem d1_dream (a : F p) : a ∈ F p",
+    "model_output": "```lean4\ntheorem F_mem (a : F p) : a ∈ F p := rfl\n```"
+   }
+  ],
+  "failed_attempts": [
+   {
+    "key": "clean@w1|s2|p0105|3|3",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 3, 'column': 3} unexpected token '⟨'; expected '_' or identifier",
+    "finish": "stop",
+    "n_tokens": 81,
+    "statement": "theorem d1_dream (x : ℕ) (offset : ℕ) : rotRight64 x offset = rotRight8 x offset",
+    "model_proof": ":= by\n  cases offset with\n  | ⟨a, ha⟩ => cases a with\n    | 0 => exact ⟨0, ha⟩\n    | ⟨b, hb⟩ => exact ⟨b, hb⟩"
+   },
+   {
+    "key": "clean@w1|s2|p0102|3|3",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 4, 'column': 6} application type mismatch\n  Exists.intro 0 (Circuit.ConstraintsHold env (ElaboratedCircuit.main (const input)).operations)\nargument\n  Circuit.ConstraintsHold env (ElaboratedCircuit.main (const input)).operations\nhas type\n  Prop : Type\nbut is expected to have type\n  Circuit.C",
+    "finish": "stop",
+    "n_tokens": 106,
+    "statement": "theorem d1_dream (circuit : LookupCircuit F α β) (input : α F) (output : β F) (env : Environment F) :\n    ∃ n, Circuit.ConstraintsHold env (circuit.main (const input) |>.operations n)\n    ∧ output = eval env (circuit.output (const input) n)",
+    "model_proof": ":=\n  ⟨0, Circuit.ConstraintsHold env (circuit.main (const input) |>.operations 0)⟩"
+   },
+   {
+    "key": "clean@w1|s2|p0105|2|3",
+    "reason": "proof fails",
+    "kind": "unsolved goals",
+    "first_error": "{'line': 4, 'column': 9} unsolved goals\ncase zero\ninst✝ : Fact (0 < 64)\n⊢ rotRight64 0 0 < 256\n\ncase succ\nn✝ : ℕ\ninst✝ : Fact (n✝ + 1 < 64)\n⊢ rotRight64 0 (n✝ + 1) < 256",
+    "finish": "stop",
+    "n_tokens": 96,
+    "statement": "theorem d1_dream (x: ℕ) (offset : ℕ) [Fact (offset < 64)] :\n    rotRight64 x offset < 256",
+    "model_proof": ":= by\n  cases x\n  case _ => cases offset\n  case _ => rw [not64] at *\n  exact (Nat.mul_lt (Nat.cast_lt _) (Nat.cast_lt _)) <| Nat.cast_le _ <| Nat.cast_lt _"
+   },
+   {
+    "key": "clean@w1|s1|p0002|2|2",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+    "finish": "stop",
+    "n_tokens": 97,
+    "statement": "theorem d1_dream {F : Type} [Field F] (eval : Environment F) (l: List (FlatOperation F)) :\n  localLength l = l.length",
+    "model_proof": ":= by\n  induction l with\n  | [] => 0 = l.length\n  | witness m _ :: ops => m + localLength ops = l.length\n  | assert _ :: ops | lookup _ :: ops => localLength ops = l.length"
+   },
+   {
+    "key": "clean@w1|s2|p0101|3|3",
+    "reason": "proof fails",
+    "kind": "invalid field / dot notation",
+    "first_error": "{'line': 4, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  spec state out_state\nhas type\n  Prop",
+    "finish": "stop",
+    "n_tokens": 86,
+    "statement": "theorem d1_dream (state : KeccakState (F p)) (out_state : KeccakState (F p)) :\n  out_state.Normalized\n  ∧ out_state.value = Specs.Keccak256.chi state.value",
+    "model_proof": ":=\n  (spec state out_state).1 ▸\n  (spec state out_state).2 ▸\n  (by simp [spec])"
+   },
+   {
+    "key": "clean@w1|s1|p0002|2|3",
+    "reason": "proof fails",
+    "kind": "unsolved goals",
+    "first_error": "{'line': 2, 'column': 30} unsolved goals\ncase nil\nF : Type\ninst✝ : Field F\neval : Environment F\n⊢ localLength [] = [].length\n\ncase cons\nF : Type\ninst✝ : Field F\neval : Environment F\nhead✝ : FlatOperation F\ntail✝ : List (FlatOperation F)\n⊢ localLength (head✝ :: tail✝) = (head✝ :: tail✝).length",
+    "finish": "stop",
+    "n_tokens": 92,
+    "statement": "theorem d1_dream {F : Type} [Field F] (eval : Environment F) (l: List (FlatOperation F)) :\n  localLength l = l.length",
+    "model_proof": ":= by\n  cases l\n  | [] => rfl\n  | witness m _ :: ops => m + localLength ops = l.length\n  | assert _ :: ops | lookup _ :: ops => localLength ops = l.length"
+   },
+   {
+    "key": "clean@w1|s2|p0006|0|0",
+    "reason": "proof fails",
+    "kind": "parse error",
+    "first_error": "{'line': 4, 'column': 56} unexpected token ','; expected term",
+    "finish": "stop",
+    "n_tokens": 102,
+    "statement": "theorem d1_dream (state : KeccakState (F p)) (out: KeccakRow (F p)) :\n    out.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value",
+    "model_proof": ":=\n  let ⟨x, y, carry_in⟩ := state\n  ⟨(x.Normalized ∧ y.Normalized ∧ carry_in.Normalized) ▸\n   , (x.value ^^^ y.value ^^^ carry_in.value) ▸"
+   },
+   {
+    "key": "clean@w1|s1|p0042|2|2",
+    "reason": "proof fails",
+    "kind": "unknown identifier or constant",
+    "first_error": "{'line': 2, 'column': 2} unknown constant 'Nat.ord_lt'",
+    "finish": "stop",
+    "n_tokens": 58,
+    "statement": "theorem d1_dream (x : ℕ) : bits2bytes x < 256",
+    "model_proof": ":=\n  Nat.ord_lt <| Nat.add_le_of_le (Nat.ord_le (x + 7) / 8) 255"
+   },
+   {
+    "key": "clean@w1|s2|p0008|3|3",
+    "reason": "proof fails",
+    "kind": "unknown identifier or constant",
+    "first_error": "{'line': 2, 'column': 2} overloaded, errors \n  2:11 unknown constant 'Nat.foldr'\n  \n  2:11 unknown constant 'Nat.foldr'",
+    "finish": "stop",
+    "n_tokens": 88,
+    "statement": "theorem d1_dream (bits : Vector ℕ n) : fromBits bits = bits.toArray.foldl (fun acc i => acc + i * 2^i) 0",
+    "model_proof": ":=\n  trans <| Nat.foldr (fun acc i => acc + i * 2^i) 0 <| bits.toArray.foldl (fun acc i => acc + i * 2^i) 0"
+   },
+   {
+    "key": "clean@w1|s2|p0082|3|3",
+    "reason": "proof fails",
+    "kind": "other Lean error",
+    "first_error": "{'line': 2, 'column': 6} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Eq.refl' does not have explicit fields, but #2 provided",
+    "finish": "stop",
+    "n_tokens": 69,
+    "statement": "theorem d1_dream (state : KeccakState (F p)) : assumptions state",
+    "model_proof": ":=\n  let ⟨x, y, carry_in⟩ := state\n  x.val < 256 ∧ y.val < 256 ∧ (carry_in = 0 ∨ carry_in = 1)"
+   }
+  ]
+ },
+ "stage5": {
+  "seed_proposals": 20261235,
+  "seed_attempts": 20261335,
+  "rejected_proposals": [
+   {
+    "key": "capless-lean@w2|s2|p0024|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "inductive instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 152,
+    "parsed_statement": null,
+    "model_output": "```lean4\ninductive Context.LBound : Context n m k -> Fin n -> SType n m k -> Prop where\n| here : LBound (label Γ0 S) 0 S.weaken\n| there_var :\n  LBound Γ x S ->\n  LBound (var Γ E) x.succ S.weaken\n| there_tvar :\n  LBound Γ x S ->\n  LBound (tvar Γ b) x S.tweaken\n| there_cvar :\n  LBound Γ x S ->\n  LBound (cvar Γ b) x S.cweaken\n| there_label :\n  LBound Γ x S ->\n  LBound (label Γ S') x.succ S.weaken\n```"
+   },
+   {
+    "key": "capless-lean@w2|s2|p0102|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 92,
+    "parsed_statement": null,
+    "model_output": "```lean4\ndef Typed.cweaken_cext_ext {Γ : Context n m k}\n  (h : Typed ((Γ.cvar (CBinding.bound B)).var T) t E Ct) :\n  Typed (((Γ.cvar b).cvar (CBinding.bound B.cweaken)).var T.cweaken1) t.cweaken1 E.cweaken1 Ct.cweaken1 := by sorry\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0094|2",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 38,
+    "parsed_statement": null,
+    "model_output": "```lean4\ndef VarMap.lweaken {Γ : Context n m k} :\n  VarMap Γ FinFun.weaken (Γ.label S) := by sorry\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0068|1",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 91,
+    "parsed_statement": null,
+    "model_output": "```lean4\ndef Typed.cweaken_ext {Γ : Context n m k}\n  (h : Typed (Γ.var T) t E Ct) :\n  Typed ((Γ.cvar b).var T.cweaken) t.cweaken E.cweaken Ct.cweaken := by\n  rw [Term.cweaken, EType.cweaken, CType.cweaken, EType.cweaken_crename]\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0104|0",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "inductive instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 75,
+    "parsed_statement": null,
+    "model_output": "```lean4\ninductive Subbound : Context n m k -> CBound n k -> CBound n k -> Prop where\n| set :\n  (Γ ⊢ C1 <:c C2) ->\n  Subbound Γ (CBound.upper C1) (CBound.upper C2)\n| star :\n  Subbound Γ B CBound.star\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0116|3",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "inductive instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 152,
+    "parsed_statement": null,
+    "model_output": "```lean4\ninductive Context.LBound : Context n m k -> Fin n -> SType n m k -> Prop where\n| here : LBound (label Γ0 S) 0 S.weaken\n| there_var :\n  LBound Γ x S ->\n  LBound (var Γ E) x.succ S.weaken\n| there_tvar :\n  LBound Γ x S ->\n  LBound (tvar Γ b) x S.tweaken\n| there_cvar :\n  LBound Γ x S ->\n  LBound (cvar Γ b) x S.cweaken\n| there_label :\n  LBound Γ x S ->\n  LBound (label Γ S') x.succ S.weaken\n```"
+   },
+   {
+    "key": "capless-lean@w2|s2|p0085|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 100,
+    "parsed_statement": null,
+    "model_output": "```lean4\ndef Typed.cweaken_ext {Γ : Context n m k}\n  (h : Typed (Γ.var T) t E Ct) :\n  Typed ((Γ.cvar b).var T.cweaken) t.cweaken E.cweaken Ct.cweaken := by\n  apply VarMap.ext\n  funext x\n  · exact h.weaken_ext (x, h.elim x)\n  · exact h.cweaken_ext x\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0021|2",
+    "seed": 1,
+    "reason": "no single theorem statement",
+    "kind": "inductive instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 88,
+    "parsed_statement": null,
+    "model_output": "```lean4\n@[aesop unsafe [constructors 50%]]\ninductive Progress : State n m k -> Prop where\n| halt_var :\n  Progress ⟨σ, Cont.none, Term.var x⟩\n| halt_value {t : Term n m k} :\n  t.IsValue ->\n  Progress ⟨σ, Cont.none, t⟩\n| step :\n  Reduce state state' ->\n  Progress state\n```"
+   },
+   {
+    "key": "capless-lean@w2|s2|p0100|3",
+    "seed": 2,
+    "reason": "no single theorem statement",
+    "kind": "def instead of theorem, the seed declaration re-stated",
+    "first_error": null,
+    "finish": "stop",
+    "n_tokens": 62,
+    "parsed_statement": null,
+    "model_output": "```lean4\ndef CVarSubst.instantiate {Γ : Context n m k} :\n  CVarSubst\n    (Γ.cvar (CBinding.bound CBound.star))\n    FinFun.id\n    (Γ.cvar (CBinding.inst C)) := by rfl\n```"
+   },
+   {
+    "key": "capless-lean@w2|s1|p0012|3",
+    "seed": 1,
+    "reason": "does not elaborate",
+    "kind": "unknown identifier or constant",
+    "first_error": "{'line': 1, 'column': 28} unknown identifier 'k.star'",
+    "finish": "stop",
+    "n_tokens": 33,
+    "parsed_statement": "theorem d1_dream : CBound n k.star = CBound.star",
+    "model_output": "```lean4\ntheorem CBound.star : CBound n k.star = CBound.star\n  | upper h => upper ⟨ upper h ⟩\n```"
+   }
+  ],
+  "failed_attempts": []
+ }
+}

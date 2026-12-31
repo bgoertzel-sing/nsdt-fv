@@ -1,0 +1,47 @@
+{
+ "final_rows": 6601,
+ "final_results": {
+  "fail": 5961,
+  "pass": 26,
+  "repl_crash": 21,
+  "prefix_crash": 12,
+  "prefix_timeout": 581
+ },
+ "earlier": {
+  "step0_check_rows.partial_1550.jsonl.gz": {
+   "rows": 5463,
+   "in_common": 5463,
+   "differ": 137,
+   "transitions": {
+    "prefix_timeout -> fail": 111,
+    "fail -> prefix_timeout": 10,
+    "fail -> prefix_crash": 6,
+    "prefix_crash -> prefix_timeout": 4,
+    "prefix_timeout -> repl_crash": 2,
+    "prefix_crash -> fail": 1,
+    "prefix_timeout -> pass": 1,
+    "prefix_timeout -> prefix_crash": 1,
+    "repl_crash -> prefix_crash": 1
+   },
+   "pass_changed": [
+    {
+     "job": "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.CBound.crename_id|e9225edcf09947cf",
+     "before": "prefix_timeout",
+     "final": "pass"
+    }
+   ]
+  },
+  "step0_check_rows.partial_2309.jsonl.gz": {
+   "rows": 3857,
+   "in_common": 3857,
+   "differ": 197,
+   "transitions": {
+    "prefix_timeout -> fail": 182,
+    "fail -> prefix_timeout": 11,
+    "fail -> prefix_crash": 3,
+    "timeout -> fail": 1
+   },
+   "pass_changed": []
+  }
+ }
+}

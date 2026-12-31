@@ -1,0 +1,2069 @@
+{
+ "stage": 4,
+ "attempts": 228,
+ "env_probe_before": {
+  "ok": true,
+  "errors": []
+ },
+ "env_probe_after": {
+  "ok": true,
+  "errors": []
+ },
+ "seconds": 24,
+ "kinds": {
+  "tactic failed": 59,
+  "unsolved goals": 23,
+  "invalid field / dot notation": 9,
+  "parse error": 89,
+  "unknown identifier or constant": 19,
+  "cut off at the token limit; Lean: parse error": 8,
+  "other Lean error": 12,
+  "type mismatch": 1,
+  "cut off at the token limit; Lean: tactic failed": 1,
+  "cut off at the token limit; Lean: unknown identifier or constant": 1,
+  "no proof text (sorry or axiom)": 5,
+  "refused by the run: proof: banned word": 1
+ },
+ "per_key": {
+  "clean@w1|s1|p0001|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 70,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0001|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 71,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 81} unsolved goals\np : ℕ\ninst✝¹ : Fact (Nat.Prime p)\ninst✝ : Fact (p > 512)\ni0 : ℕ\ninput : Var Inputs (F p)\n⊢ (Addition32Full.Outputs.z <$>\n        subcircuit Addition32Full.circuit { x := input.x, y := input.y, carry_in := 0 }).output =\n    { x0 := var { index := i0 }, x1 := v",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0001|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 78,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 81} unsolved goals\ncase mk\np : ℕ\ninst✝¹ : Fact (Nat.Prime p)\ninst✝ : Fact (p > 512)\ni0 : ℕ\nx✝ y✝ : U32 (Expression (F p))\n⊢ (Addition32Full.Outputs.z <$> subcircuit Addition32Full.circuit { x := x✝, y := y✝, carry_in := 0 }).output =\n    { x0 := var { index := i0 }, x1 := var {",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0001|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 72,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} invalid field notation, type is not of the form (C ...) where C is a constant\n  main\nhas type\n  Var Inputs (F ?m.395) → Circuit (F ?m.395) (Var U32 (F ?m.395))",
+   "n_errors": 2,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s1|p0002|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 78,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0002|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 131,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0002|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 97,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token '['; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0002|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 92,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 30} unsolved goals\ncase nil\nF : Type\ninst✝ : Field F\neval : Environment F\n⊢ localLength [] = [].length\n\ncase cons\nF : Type\ninst✝ : Field F\neval : Environment F\nhead✝ : FlatOperation F\ntail✝ : List (FlatOperation F)\n⊢ localLength (head✝ :: tail✝) = (head✝ :: tail✝).length",
+   "n_errors": 2,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0027|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 77,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 30} unexpected token '('; expected '=>'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0027|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'normalized_iff'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0027|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 47,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0027|0|3": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 0} unexpected end of input; expected '=>'",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s1|p0034|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 137,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 8} invalid projection, structure has only 0 field(s)\n  h_eq\nhas type\n  x = low + high * 2 ^ ↑offset",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0034|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 116,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} tactic 'apply' failed, failed to unify\n  Prop\nwith\n  (ZMod.val low = ZMod.val x % 2 ^ ↑offset ∧ ZMod.val high = ZMod.val x / 2 ^ ↑offset) ∧\n    ZMod.val low < 2 ^ ↑offset ∧ ZMod.val high < 2 ^ (8 - ↑offset)\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 +",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0034|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 110,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0034|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 113,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 64} unsolved goals\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)\nlow high : F p\noffset : Fin 8\nx : F p\nx_lt : ZMod.val x < 2 ^ 8\nh_eq : x = low + high * 2 ^ ↑offset\n⊢ (ZMod.val low = ZMod.val (low + high * 2 ^ ↑offset) % 2 ^ ↑offset ∧\n      ZMod.va",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0040|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 36,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token '<;>'; expected '{' or tactic",
+   "n_errors": 3,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0040|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 51} type mismatch\n  d > deriveKeyContext\nhas type\n  Prop : Type\nbut is expected to have type\n  deriveKeyContext < d : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0040|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 35,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} simp made no progress",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0040|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 35,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} simp made no progress",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0042|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 87,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 49} unsolved goals\nx : ℕ\n⊢ (x + 7) / 8 < 8",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0042|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 41,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 49} unknown constant 'Nat.lt_of_add_lt'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0042|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 43,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  x + 7 < 256 * 8\nhas type\n  Prop : Type\nbut is expected to have type\n  bits2bytes x < 256 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 33,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0042|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} function expected at\n  Nat.succ_le\nterm has type\n  Nat.succ ?m.44 ≤ ?m.45 ↔ ?m.44 < ?m.45",
+   "n_errors": 2,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 43,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  x + 7 < 256 * 8\nhas type\n  Prop : Type\nbut is expected to have type\n  bits2bytes x < 256 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 80,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unknown tactic",
+   "n_errors": 3,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0042|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 5753,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token '<;>'; expected '{' or tactic",
+   "n_errors": 263,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} unknown constant 'Nat.ord_lt'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0042|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 3778,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 41,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  bits2bytes x = (x + 7) / 8\nhas type\n  Prop : Type\nbut is expected to have type\n  bits2bytes x ≤ 8 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0042|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 44,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 10} tactic 'introN' failed, insufficient number of binders\ncase zero\n⊢ bits2bytes 0 ≤ 8",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0042|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 49} unsolved goals\nx : ℕ\n⊢ (x + 7) / 8 ≤ 8",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0042|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 49} unsolved goals\nx : ℕ\n⊢ (x + 7) / 8 ≤ 8",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0044|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'And.intro' has #2 explicit fields, but only #1 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0044|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'And.intro' has #2 explicit fields, but only #1 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0044|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 62,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 56} unsolved goals\np : ℕ\ninst✝¹ : Fact (Nat.Prime p)\ninst✝ : Fact (p > 2 ^ 16 + 2 ^ 8)\nstate out_state : KeccakState (F p)\n⊢ out_state.Normalized ∧ out_state.value = Vector.foldl keccak_round state.value roundConstants",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0044|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 65,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} application type mismatch\n  And.intro (assumptions state)\nargument\n  assumptions state\nhas type\n  Prop : Type\nbut is expected to have type\n  out_state.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0044|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 42,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0044|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  KeccakState.normalized_value_ext ?m.1298 (keccak_permutation state.value)\nhas type\n  (∀ (i : Fin 25), ?m.1298[↑i].Normalized ∧ ?m.1298[↑i].value = (keccak_permutation state.value)[↑i]) →\n    KeccakState.Normalized ?m.1298 ∧ KeccakState.value ?m.1298 = keccak_",
+   "n_errors": 1,
+   "kind": "type mismatch"
+  },
+  "clean@w1|s1|p0044|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} application type mismatch\n  And.intro state\nargument\n  state\nhas type\n  KeccakState (F p) : Type\nbut is expected to have type\n  state.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0044|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 50,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 5} simp made no progress",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0046|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 66,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} function expected at\n  (f <$> circuit).operations n\nterm has type\n  Operations F",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0046|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'apply' failed, failed to unify\n  Prop\nwith\n  (f <$> circuit).forAll n prop\nF : Type\ninst✝ : Field F\nα β : Type\nf : α → β\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (f <$> circuit).forAll n prop",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0046|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} invalid argument, variable is not a proposition or let-declaration",
+   "n_errors": 2,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0046|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  (f <$> circuit).operations n\nhas type\n  Operations F : Type\nbut is expected to have type\n  (f <$> circuit).forAll n prop : Prop",
+   "n_errors": 2,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0046|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 136,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0046|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0046|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 92,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0046|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 90,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0049|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 51,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} failed to rewrite using equation theorems for 'p1009'.",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0049|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 56,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  2 ^ 31 - 1 < 1009\nhas type\n  Prop : Type\nbut is expected to have type\n  2 ^ 31 - 1 < 1009 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0049|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} invalid field 'lt_2_of_lt_31', the environment does not contain 'Nat.lt_2_of_lt_31'\n  2 ^ 31\nhas type\n  ℕ",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s1|p0049|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} invalid constructor ⟨...⟩, expected type must be an inductive type with only one constructor \n  pMersenne.succ.le p1009",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0049|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 72,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  ?m.642\n⊢ 2 ^ 31 - 1 ≤ 1009",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0049|3|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} tactic 'cases' failed, major premise type is not an inductive type\n  Prop\n\nExplanation: the 'cases' tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@[cases_eliminator]' theorem. The above type n",
+   "n_errors": 2,
+   "kind": "cut off at the token limit; Lean: tactic failed"
+  },
+  "clean@w1|s1|p0049|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} invalid field 'le_2', the environment does not contain 'Nat.le_2'\n  2 ^ 31\nhas type\n  ℕ",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s1|p0049|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} invalid constructor ⟨...⟩, expected type must be an inductive type with only one constructor \n  pMersenne.le p1009",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0053|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 48,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝¹ : Field F\nα β : Type\nconstant_output : Prop\ncircuit : α → Circuit F β\ninst✝ : Inhabited α\n⊢ Circuit.constant_output circuit = constant_output",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0053|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝¹ : Field F\nα β : Type\nconstant_output : Prop\ncircuit : α → Circuit F β\ninst✝ : Inhabited α\n⊢ Circuit.constant_output circuit = constant_output",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0053|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 62,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝¹ : Field F\nα β : Type\nconstant_output : Prop\ncircuit : α → Circuit F β\ninst✝ : Inhabited α\n⊢ Circuit.constant_output circuit = constant_output",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0053|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 47,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝¹ : Field F\nα β : Type\nconstant_output : Prop\ncircuit : α → Circuit F β\ninst✝ : Inhabited α\n⊢ Circuit.constant_output circuit = constant_output",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0055|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 202,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0055|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 46,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0055|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 53,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 91} unsolved goals\nx : Fin 256\noffset : Fin 8\n⊢ x % 2 ^ (8 - ↑offset) * 2 ^ ↑offset + x / 2 ^ (8 - ↑offset) = x % 2 ^ ↑offset * 2 ^ (8 - ↑offset) + x / 2 ^ ↑offset",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0055|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0059|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 135,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} tactic 'induction' failed, major premise type is not an inductive type\n  ∀ (env env' : Environment F),\n    Environment.AgreesBelow n env env' → (fun x => eval x input) env = (fun x => eval x input) env'\n\nExplanation: the 'induction' tactic is for constructor-based reasoning ",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0059|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 87,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0059|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 131,
+   "extract": "ok",
+   "first_error": "{'line': 7, 'column': 10} unexpected token '('; expected '=>'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0059|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 81,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 6} unknown identifier 'eval_fields'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0061|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0061|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0061|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0061|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 81,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0061|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 25,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 38} unknown identifier 'd1'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0061|1|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s1|p0061|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 25,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 38} unknown identifier 'd1'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0061|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 176,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0070|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 54,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} invalid argument, variable is not a proposition or let-declaration",
+   "n_errors": 3,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0070|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 105,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 41} unsolved goals\ncase mp\nF : Type\nx y : Inputs F\n⊢ x = y → x.x = y.x ∧ x.y = y.y\n\ncase mpr\nF : Type\nx y : Inputs F\n⊢ x.x = y.x ∧ x.y = y.y → x = y",
+   "n_errors": 2,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0070|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 50,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0070|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 79,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token '('; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0079|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  state.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value\nhas type\n  Prop : Type\nbut is expected to have type\n  state.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0079|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 86,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 47} unknown identifier 'state'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0079|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 89,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝¹ : Fact (Nat.Prime p)\ninst✝ : Fact (p > 512)\nstate : KeccakState (F p)\nout : KeccakRow (F p)\n⊢ state.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0079|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 61,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} application type mismatch\n  And.intro state\nargument\n  state\nhas type\n  KeccakState (F p) : Type\nbut is expected to have type\n  state.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0082|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 77,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 10} unexpected token '←'; expected ':=' or '|'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0082|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 2735,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 30} unexpected token; expected ')', ',' or ':'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0082|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 97,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 14} unknown tactic",
+   "n_errors": 2,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s1|p0082|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  (circuit n hn).ComputableWitnesses'\nhas type\n  Prop : Type\nbut is expected to have type\n  (circuit n hn).ComputableWitnesses : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0095|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0095|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 85,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0095|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} unexpected token '⟨'; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0095|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 41,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 71} unsolved goals\np : ℕ\ninst✝ : Fact (Nat.Prime p)\noffset : Fin 4\nx : U32 (F p)\n⊢ x.value = rotRight32 x.value (↑offset * 8) ∧ x.Normalized",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s1|p0102|2|0": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 16} unexpected token '←'; expected ':=' or '|'",
+   "n_errors": 3,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s1|p0102|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 413,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 16} unexpected token '←'; expected ':=' or '|'",
+   "n_errors": 3,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0102|2|2": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 9} unexpected token '←'; expected ':=' or '|'",
+   "n_errors": 3,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s1|p0102|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 80,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 18} unknown identifier 'input'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0108|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 40,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)\ninput : U32 (F p)\n⊢ input.Normalized",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0108|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 35,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 59} type mismatch\n  input.value < 2 ^ 32\nhas type\n  Prop : Type\nbut is expected to have type\n  input.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0108|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} unknown identifier 'Normalized'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0108|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 114,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 6} unexpected token '('; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0119|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 45,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} unknown identifier 'rotate'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0119|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 147,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 11} unexpected token '⟨'; expected '=>'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0119|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 48,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} unknown identifier 'rotate_rotate'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s1|p0119|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 64,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s1|p0122|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 136,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0122|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0122|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 92,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s1|p0122|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 90,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝ : Field F\nα α✝ : Type\ng : α → Circuit F α✝\ncircuit : Circuit F α\nn : ℕ\nprop : Condition F\n⊢ (circuit.bind g).forAll n prop ↔\n    circuit.forAll n prop ∧ (g (circuit.output n)).forAll (n + circuit.localLeng",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0006|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 102,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 56} unexpected token ','; expected term",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0006|0|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} unknown identifier 'begin'",
+   "n_errors": 2,
+   "kind": "cut off at the token limit; Lean: unknown identifier or constant"
+  },
+  "clean@w1|s2|p0006|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  (out.Normalized, out.value = Specs.Keccak256.theta_c state.value)\nhas type\n  Prop × Prop : Type\nbut is expected to have type\n  out.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0006|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  (state.Normalized, out.value = Specs.Keccak256.theta_c state.value)\nhas type\n  Prop × Prop : Type\nbut is expected to have type\n  out.Normalized ∧ out.value = Specs.Keccak256.theta_c state.value : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0008|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 54,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ Fin.foldl n (fun acc x => acc + bits[↑x] * 2 ^ ↑x) 0 =\n    Array.foldl (fun acc i => acc + i * 2 ^ (n - i)) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 52,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 115} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ fromBits bits = Array.foldl (fun acc i => acc + i * 2 ^ (n - i)) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 52,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 115} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ fromBits bits = Array.foldl (fun acc i => acc + i * 2 ^ (n - i)) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 52,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 115} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ fromBits bits = Array.foldl (fun acc i => acc + i * 2 ^ (n - i)) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 51,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ Fin.foldl n (fun acc x => acc + bits[↑x] * 2 ^ ↑x) 0 = Array.foldl (fun acc i => acc + i * 2 ^ i) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 108} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ fromBits bits = Array.foldl (fun acc i => acc + i * 2 ^ i) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 108} unsolved goals\nn : ℕ\nbits : Vector ℕ n\n⊢ fromBits bits = Array.foldl (fun acc i => acc + i * 2 ^ i) 0 bits.toArray 0 n",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0008|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} overloaded, errors \n  2:11 unknown constant 'Nat.foldr'\n  \n  2:11 unknown constant 'Nat.foldr'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0014|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 52,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} tactic 'introN' failed, insufficient number of binders\n⊢ fib32json = fib8json",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0014|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 26,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0014|2|2": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 47,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  },
+  "clean@w1|s2|p0014|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 96,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  Lean.Json\nwith\n  fib32json = fib8json\n⊢ fib32json = fib8json",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0015|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  size ?M > 0\nwith\n  size > 0\n⊢ size > 0",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0015|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  size ?M > 0\nwith\n  size > 0\n⊢ size > 0",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0015|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 25,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 31} type mismatch\n  NonEmptyProvableType.nonempty\nhas type\n  size ?m.230 > 0 : Prop\nbut is expected to have type\n  size > 0 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0015|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'apply' failed, failed to unify\n  size ?M > 0\nwith\n  size > 0\n⊢ size > 0",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0015|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  NonEmptyProvableType.nonempty\nhas type\n  size ?m.237 > 0 : Prop\nbut is expected to have type\n  size > 0 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0015|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  NonEmptyProvableType.nonempty\nhas type\n  size ?m.237 > 0 : Prop\nbut is expected to have type\n  size > 0 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0015|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  NonEmptyProvableType.nonempty\nhas type\n  size ?m.237 > 0 : Prop\nbut is expected to have type\n  size > 0 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0015|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 31,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 45} type mismatch\n  NonEmptyProvableType.nonempty\nhas type\n  size ?m.237 > 0 : Prop\nbut is expected to have type\n  size > 0 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0029|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 57,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} invalid alternative name 'val', expected 'zero' or 'succ'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0029|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 10} unknown constant 'Bitwise.rotLeft64.symm'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0029|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 68,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  add32 (rotRight64 value ↑left) (rotRight64 value (64 - ↑left))\nhas type\n  ℕ : Type\nbut is expected to have type\n  rotLeft64 value left = rotLeft64 value (64 - left) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0029|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} tactic 'introN' failed, insufficient number of binders\nvalue : ℕ\nleft : Fin 64\n⊢ rotLeft64 value left = rotLeft64 value (64 - left)",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0029|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0029|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 10} unknown constant 'Bitwise.rotLeft64.symm'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0029|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 47,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  rfl\nhas type\n  ?m.371 = ?m.371 : Prop\nbut is expected to have type\n  rotLeft64 value left = rotRight64 value (64 - ↑left) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0029|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 93,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 6} unexpected token '('; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0041|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 87,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  localLength_eq\nhas type\n  ∀ (input : Var β F) (offset : ℕ), (main input).localLength offset = localLength α input",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0041|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 106,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} tactic 'induction' failed, major premise type is not an inductive type\n  β (Expression F)\n\nExplanation: the 'induction' tactic is for constructor-based reasoning as well as for applying custom induction principles with a 'using' clause or a registered '@[induction_eliminator",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0041|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 116,
+   "extract": "ok",
+   "first_error": "{'line': 6, 'column': 24} unexpected token '('; expected '=>'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0041|3|3": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 14, 'column': 32} unexpected token 'let'; expected ':=' or '|'",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s2|p0059|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0059|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 35,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)\nx : F p\n⊢ ZMod.val x < 256",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0059|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 28,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 44} type mismatch\n  assumptions\nhas type\n  F ?m.1320 → Prop : Type\nbut is expected to have type\n  ZMod.val x < 256 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0059|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'cases' failed, major premise type is not an inductive type\n  match p with\n  | 0 => ℤ\n  | n.succ => Fin (n + 1)\n\nExplanation: the 'cases' tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0062|1|0": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 10, 'column': 19} unexpected token; expected ')', ',' or ':'",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s2|p0062|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 65,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 512)\ninput : Inputs (F p)\nz : U32 (F p)\n⊢ z.value = input.x.value ^^^ input.y.value ∧ z.Normalized",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0062|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 130,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'And.intro' has #2 explicit fields, but only #1 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s2|p0062|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 164,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 12} unknown constant 'Nat.ofZMod'",
+   "n_errors": 3,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0064|2|0": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 211,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  },
+  "clean@w1|s2|p0064|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 211,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 235} unsolved goals\n⊢ (round stateInitRound m).toArray =\n    #[1048429017, 869689525, 3373747814, 3881173978, 867318181, 93804160, 1095841330, 3806666906, 1528071400,\n      2951122214, 4271188711, 3509256835, 40453064, 3578515354, 1456976626, 243768026]",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0064|2|2": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 211,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  },
+  "clean@w1|s2|p0064|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 366,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0080|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)\noffset : Fin 64\nx y : U64 (F p)\n⊢ y.value = rotRight64 x.value ↑offset ∧ y.Normalized",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0080|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 65,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} type mismatch\n  spec offset x y\nhas type\n  Prop : Type\nbut is expected to have type\n  y.value = rotRight64 x.value ↑offset ∧ y.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0080|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\np : ℕ\ninst✝ : Fact (Nat.Prime p)\np_large_enough : Fact (p > 2 ^ 16 + 2 ^ 8)\noffset : Fin 64\nx y : U64 (F p)\n⊢ y.value = rotRight64 x.value ↑offset ∧ y.Normalized",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0080|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 70,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 16} application type mismatch\n  rot64 offset x\nargument\n  x\nhas type\n  U64 (F p) : Type\nbut is expected to have type\n  Var U64 (F ?m.1317) : Type",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0081|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 87,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 66} unsolved goals\ncase zero\n⊢ fib8 0 = (0 + 1) * 128 + (0 - 1) % 256\n\ncase succ\nn✝ : ℕ\n⊢ fib8 (n✝ + 1) = (n✝ + 1 + 1) * 128 + (n✝ + 1 - 1) % 256",
+   "n_errors": 2,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0081|0|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s2|p0081|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 68,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0081|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 127,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 13} unexpected token '|'; expected '[' or tactic",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  fun hx x x_1 x_2 x_3 x => hx\nhas type\n  ∀ (hx : state[0].Normalized) (x : state[1].Normalized) (x_1 : state[2].Normalized) (x_2 : state[3].Normalized)\n    (x_3 : ?m.903 hx x x_1 x_2) (x : ?m.904 hx x x_1 x_2 x_3), state[0].Normalized : Prop\nbut is expected to",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|1|1": {
+   "run_reason": "proof fails",
+   "finish": "length",
+   "n_tokens": 6144,
+   "extract": "ok",
+   "first_error": "{'line': 250, 'column': 0} unexpected end of input; expected ']'",
+   "n_errors": 1,
+   "kind": "cut off at the token limit; Lean: parse error"
+  },
+  "clean@w1|s2|p0082|1|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 188,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 26} unexpected token; expected '⟩'",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 130,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 42} type mismatch\n  fun h5 => ?m.945 ∧ ?m.1024 ∧ ?m.1142 ∧ ?m.1299 ∧ ?m.1495\nhas type\n  ?m.904 → Prop : Sort (max 1 ?u.903)\nbut is expected to have type\n  state[4].Normalized : Prop",
+   "n_errors": 6,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 69,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Eq.refl' does not have explicit fields, but #2 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s2|p0082|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 39,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} function expected at\n  Vector.map ?m.181 state\nterm has type\n  Vector ?m.104 25",
+   "n_errors": 2,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 29,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 68} type mismatch\n  state.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  assumptions state : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0082|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 69,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 6} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Eq.refl' does not have explicit fields, but #2 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s2|p0092|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} invalid field notation, type is not of the form (C ...) where C is a constant\n  not_bytewise_value_spec\nhas type\n  U64.Normalized ?m.125 →\n    (not64_bytewise_value ?m.125).value = not64 (U64.value ?m.125) ∧ (not64_bytewise_value ?m.125).Normalized",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0092|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 58,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0092|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 23} unknown identifier 'hx'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0092|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 60,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 8} invalid field notation, type is not of the form (C ...) where C is a constant\n  not_bytewise_value_spec\nhas type\n  U64.Normalized ?m.125 →\n    (not64_bytewise_value ?m.125).value = not64 (U64.value ?m.125) ∧ (not64_bytewise_value ?m.125).Normalized",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0094|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 65,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  fun x => rfl\nhas type\n  ∀ (x : ?m.66), ?m.72 x = ?m.72 x : Prop\nbut is expected to have type\n  computeValueFromOffset α offset env = eval env (varFromOffset α offset) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0094|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 62,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  rfl\nhas type\n  ?m.67 = ?m.67 : Prop\nbut is expected to have type\n  computeValueFromOffset α offset env = eval env (varFromOffset α offset) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0094|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 61,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 86} type mismatch\n  rfl\nhas type\n  ?m.67 = ?m.67 : Prop\nbut is expected to have type\n  computeValueFromOffset α offset env = eval env (varFromOffset α offset) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0094|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 61,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 86} type mismatch\n  rfl\nhas type\n  ?m.67 = ?m.67 : Prop\nbut is expected to have type\n  computeValueFromOffset α offset env = eval env (varFromOffset α offset) : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0094|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} tactic 'cases' failed, major premise type is not an inductive type\n  α (Expression F)\n\nExplanation: the 'cases' tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@[cases_eliminator]' theorem. The ",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0094|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 66,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0094|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 74,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 2} simp made no progress",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0094|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 91,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  computeValueFromOffset α offset env\nhas type\n  α F",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0096|0|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 34,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 23} type mismatch\n  input.state.Normalized ∧ input.block.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  assumptions input : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0096|0|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 46,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} type mismatch\n  state.Normalized ∧ block.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  assumptions { state := state, block := block } : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0096|0|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 38,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  input.state.Normalized ∧ input.block.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  assumptions input : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0096|0|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 73,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} tactic 'rewrite' failed, equality or iff proof expected\n  ?m.1363\np : ℕ\ninst✝¹ : Fact (Nat.Prime p)\ninst✝ : Fact (p > 2 ^ 16 + 2 ^ 8)\ninput : Input (F p)\nstate : KeccakState (F p)\nblock : KeccakBlock (F p)\n⊢ assumptions { state := state, block := block }",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0097|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 83,
+   "extract": "ok",
+   "first_error": "{'line': 5, 'column': 6} unexpected token '('; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0097|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} invalid field notation, type is not of the form (C ...) where C is a constant\n  add_assoc\nhas type\n  ∀ (a b c : ?m.857), a + b + c = a + (b + c)",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0097|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 66,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 2} type mismatch\n  ZMod.val (x + y + z) = 266\nhas type\n  Prop : Type\nbut is expected to have type\n  x + y + z = 246 + 20 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0097|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} unknown identifier 'add'",
+   "n_errors": 2,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0101|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 80,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} application type mismatch\n  And.intro state.Normalized\nargument\n  state.Normalized\nhas type\n  Prop : Type\nbut is expected to have type\n  out_state.Normalized : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0101|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 75,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 3} invalid dotted identifier notation, unknown identifier `Gadgets.Keccak256.KeccakState.Normalized.Normalized` from expected type\n  out_state.Normalized",
+   "n_errors": 3,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0101|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 66,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'And.intro' has #2 explicit fields, but only #1 provided",
+   "n_errors": 1,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s2|p0101|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 86,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} invalid field notation, type is not of the form (C ...) where C is a constant\n  spec state out_state\nhas type\n  Prop",
+   "n_errors": 1,
+   "kind": "invalid field / dot notation"
+  },
+  "clean@w1|s2|p0102|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 98,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} application type mismatch\n  And.intro (circuit.assumptions input)\nargument\n  circuit.assumptions input\nhas type\n  Prop : Type\nbut is expected to have type\n  Circuit.ConstraintsHold env (ElaboratedCircuit.main (const input)).operations : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0102|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 102,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 8} tactic 'introN' failed, insufficient number of binders\nF : Type\ninst✝² : Field F\nα β : TypeMap\ninst✝¹ : ProvableType α\ninst✝ : ProvableType β\ncircuit : LookupCircuit F α β\ninput : α F\noutput : β F\nenv : Environment F\n⊢ ∃ n,\n    Circuit.ConstraintsHold env ((ElaboratedCircuit",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0102|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 131,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} tactic 'cases' failed, major premise type is not an inductive type\n  α F\n\nExplanation: the 'cases' tactic is for constructor-based reasoning as well as for applying custom cases principles with a 'using' clause or a registered '@[cases_eliminator]' theorem. The above type ne",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0102|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 106,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 6} application type mismatch\n  Exists.intro 0 (Circuit.ConstraintsHold env (ElaboratedCircuit.main (const input)).operations)\nargument\n  Circuit.ConstraintsHold env (ElaboratedCircuit.main (const input)).operations\nhas type\n  Prop : Type\nbut is expected to have type\n  Circuit.C",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0105|1|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 88,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 2} type mismatch\n  x % 2 ^ offset * 2 ^ (64 - offset) + x / 2 ^ offset < 2 ^ 64\nhas type\n  Prop : Type\nbut is expected to have type\n  rotRight64 x offset✝ < 2 ^ 64 : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0105|1|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 129,
+   "extract": "ok",
+   "first_error": "{'line': 9, 'column': 3} unknown tactic",
+   "n_errors": 3,
+   "kind": "other Lean error"
+  },
+  "clean@w1|s2|p0105|1|2": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 70,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  },
+  "clean@w1|s2|p0105|1|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 86,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} tactic 'introN' failed, insufficient number of binders\nx offset : ℕ\nlt : offset < 64\n⊢ rotRight64 x offset < 2 ^ 64",
+   "n_errors": 2,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0105|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 115,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 57} unknown constant 'Nat.lt_of_not_not'",
+   "n_errors": 4,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0105|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 67,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 8} unknown constant 'Nat.lt.trans'",
+   "n_errors": 1,
+   "kind": "unknown identifier or constant"
+  },
+  "clean@w1|s2|p0105|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 139,
+   "extract": "ok",
+   "first_error": "{'line': 8, 'column': 8} unexpected token; expected '_' or identifier",
+   "n_errors": 3,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0105|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 96,
+   "extract": "ok",
+   "first_error": "{'line': 4, 'column': 9} unsolved goals\ncase zero\ninst✝ : Fact (0 < 64)\n⊢ rotRight64 0 0 < 256\n\ncase succ\nn✝ : ℕ\ninst✝ : Fact (n✝ + 1 < 64)\n⊢ rotRight64 0 (n✝ + 1) < 256",
+   "n_errors": 3,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0105|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 84} unsolved goals\nx offset : ℕ\n⊢ x % 2 ^ (offset % 64) * 2 ^ (64 - offset % 64) + x / 2 ^ (offset % 64) =\n    ↑(↑x % 2 ^ (offset % 8) * 2 ^ (8 - offset % 8) + ↑x / 2 ^ (offset % 8))",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0105|3|1": {
+   "run_reason": "proof: banned word",
+   "finish": "stop",
+   "n_tokens": 63,
+   "extract": "ok",
+   "kind": "refused by the run: proof: banned word"
+  },
+  "clean@w1|s2|p0105|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 55,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0105|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 81,
+   "extract": "ok",
+   "first_error": "{'line': 3, 'column': 3} unexpected token '⟨'; expected '_' or identifier",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0107|2|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 51,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 87} unsolved goals\nx y : Fin 256\n⊢ ↑↑x * 256 + ↑↑y = splitTwoBytes (↑↑x * 256 + ↑↑y)",
+   "n_errors": 1,
+   "kind": "unsolved goals"
+  },
+  "clean@w1|s2|p0107|2|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'rewrite' failed, did not find instance of the pattern in the target expression\n  ?m.4507 % ?m.4508\nx y : Fin 256\n⊢ ↑↑(concatTwoBytes x y) = splitTwoBytes (↑↑x * 256 + ↑↑y)",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0107|2|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'rewrite' failed, did not find instance of the pattern in the target expression\n  ?m.4507 % ?m.4508\nx y : Fin 256\n⊢ ↑↑(concatTwoBytes x y) = splitTwoBytes (↑↑x * 256 + ↑↑y)",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0107|2|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} tactic 'rewrite' failed, did not find instance of the pattern in the target expression\n  ?m.4507 % ?m.4508\nx y : Fin 256\n⊢ ↑↑(concatTwoBytes x y) = splitTwoBytes (↑↑x * 256 + ↑↑y)",
+   "n_errors": 1,
+   "kind": "tactic failed"
+  },
+  "clean@w1|s2|p0115|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 27,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 56} type mismatch\n  rfl\nhas type\n  ?m.19 = ?m.19 : Prop\nbut is expected to have type\n  RowType (F p_babybear) = init_row : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0115|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 27,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 56} type mismatch\n  rfl\nhas type\n  ?m.19 = ?m.19 : Prop\nbut is expected to have type\n  RowType (F p_babybear) = init_row : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0115|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 27,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 56} type mismatch\n  rfl\nhas type\n  ?m.19 = ?m.19 : Prop\nbut is expected to have type\n  RowType (F p_babybear) = init_row : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0115|3|3": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 27,
+   "extract": "ok",
+   "first_error": "{'line': 1, 'column': 56} type mismatch\n  rfl\nhas type\n  ?m.19 = ?m.19 : Prop\nbut is expected to have type\n  RowType (F p_babybear) = init_row : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0121|3|0": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  Operations.forAll n prop (circuit.operations n)\nhas type\n  Prop : Type\nbut is expected to have type\n  circuit.forAll n prop : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0121|3|1": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  Operations.forAll n prop (circuit.operations n)\nhas type\n  Prop : Type\nbut is expected to have type\n  circuit.forAll n prop : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0121|3|2": {
+   "run_reason": "proof fails",
+   "finish": "stop",
+   "n_tokens": 49,
+   "extract": "ok",
+   "first_error": "{'line': 2, 'column': 2} type mismatch\n  Operations.forAll n prop (circuit.operations n)\nhas type\n  Prop : Type\nbut is expected to have type\n  circuit.forAll n prop : Prop",
+   "n_errors": 1,
+   "kind": "parse error"
+  },
+  "clean@w1|s2|p0121|3|3": {
+   "run_reason": "proof: sorry or axiom",
+   "finish": "stop",
+   "n_tokens": 42,
+   "extract": "sorry or axiom",
+   "kind": "no proof text (sorry or axiom)"
+  }
+ }
+}

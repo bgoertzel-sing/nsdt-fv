@@ -1,0 +1,38 @@
+{
+ "snapshot": "clean@w1",
+ "view": {
+  "obligations": 419,
+  "held_removed": 84,
+  "wake_sorry": 333,
+  "other_sorry": 32,
+  "repeated_proofs": 0,
+  "embedded": {
+   "by": 177,
+   "body": 18,
+   "field": 3,
+   "comment": 0
+  },
+  "commented_proofs": 0,
+  "commented_by": 0,
+  "same_statement_removed": 1,
+  "citations_replaced": 4
+ },
+ "tactics": [
+  [
+   "rfl",
+   "simp",
+   "simp_all",
+   "grind",
+   "aesop",
+   "decide",
+   "omega"
+  ],
+  "exact?",
+  []
+ ],
+ "lc_named": 84,
+ "lc_tests": 84,
+ "lc_unnamed": [],
+ "self_closing": [],
+ "new_declarations": 960
+}

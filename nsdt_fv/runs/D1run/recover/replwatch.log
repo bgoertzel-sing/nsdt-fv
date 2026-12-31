@@ -1,0 +1,14 @@
+start 2026-12-30T23:32:28Z cap_kB=12582912 max=68719476736
+2026-12-30T23:33:20Z killed 7000 rss_kB=13570372 cwd= (over cap)
+2026-12-30T23:33:24Z killed 7284 rss_kB=12978436 cwd= (over cap)
+2026-12-30T23:33:38Z killed 6942 rss_kB=12791396 cwd= (over cap)
+2026-12-30T23:34:03Z killed 8560 rss_kB=13246416 cwd= (over cap)
+2026-12-30T23:34:43Z killed 9962 rss_kB=13502652 cwd= (over cap)
+2026-12-30T23:35:08Z killed 10632 rss_kB=13276232 cwd= (over cap)
+2026-12-30T23:35:20Z killed 11306 rss_kB=13193460 cwd= (over cap)
+2026-12-30T23:36:02Z killed 12835 rss_kB=13289096 cwd= (over cap)
+2026-12-30T23:36:04Z killed 12613 rss_kB=12815352 cwd= (over cap)
+2026-12-30T23:36:04Z killed 13049 rss_kB=12759960 cwd= (over cap)
+2026-12-30T23:37:05Z killed 15262 rss_kB=12743448 cwd= (over cap)
+2026-12-30T23:37:15Z killed 13160 rss_kB=13206364 cwd= (over cap)
+end 2026-12-30T23:37:52Z

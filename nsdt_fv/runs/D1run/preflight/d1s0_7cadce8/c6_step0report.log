@@ -1,0 +1,55 @@
+{
+ "stub": true,
+ "complete": true,
+ "unchecked_candidates": 0,
+ "items": 296,
+ "solved_percent": {
+  "P": 49.66216216216216,
+  "H": 49.66216216216216,
+  "H_curated": 49.66216216216216
+ },
+ "H-P all": {
+  "items": 296,
+  "modules": 66,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "H-P without iris-lean@w1": {
+  "items": 191,
+  "modules": 64,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "H_curated-P all": {
+  "items": 296,
+  "modules": 66,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "H_curated-P without iris-lean@w1": {
+  "items": 191,
+  "modules": 64,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "H_curated-H all": {
+  "items": 296,
+  "modules": 66,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "H_curated-H without iris-lean@w1": {
+  "items": 191,
+  "modules": 64,
+  "difference": 0.0,
+  "low": 0.0,
+  "high": 0.0
+ },
+ "checker_canary_problems": [],
+ "verdict": "none: stub run"
+}

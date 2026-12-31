@@ -1,0 +1,75 @@
+{
+ "stage2 H": {
+  "fail": 212,
+  "no candidate": 27,
+  "repl_crash": 1
+ },
+ "stage2 H_curated": {
+  "fail": 218,
+  "no candidate": 22
+ },
+ "stage2 P": {
+  "fail": 219,
+  "no candidate": 8,
+  "pass": 13
+ },
+ "stage3 H": {
+  "fail": 820,
+  "no candidate": 856,
+  "pass": 4
+ },
+ "stage3 H_curated": {
+  "fail": 981,
+  "no candidate": 690,
+  "pass": 9
+ },
+ "stage3 P": {
+  "fail": 704,
+  "no candidate": 965,
+  "pass": 11
+ },
+ "stage4 H": {
+  "fail": 911,
+  "no candidate": 249,
+  "pass": 2,
+  "prefix_timeout": 36,
+  "repl_crash": 2
+ },
+ "stage4 H_curated": {
+  "fail": 910,
+  "no candidate": 244,
+  "pass": 6,
+  "prefix_crash": 1,
+  "prefix_timeout": 39
+ },
+ "stage4 P": {
+  "fail": 886,
+  "no candidate": 273,
+  "pass": 3,
+  "prefix_crash": 1,
+  "prefix_timeout": 36,
+  "repl_crash": 1
+ },
+ "stage5 H": {
+  "fail": 438,
+  "no candidate": 11,
+  "pass": 2,
+  "prefix_crash": 2,
+  "prefix_timeout": 163,
+  "repl_crash": 8
+ },
+ "stage5 H_curated": {
+  "fail": 434,
+  "no candidate": 2,
+  "pass": 5,
+  "prefix_crash": 5,
+  "prefix_timeout": 169,
+  "repl_crash": 9
+ },
+ "stage5 P": {
+  "fail": 404,
+  "no candidate": 45,
+  "prefix_crash": 3,
+  "prefix_timeout": 172
+ }
+}

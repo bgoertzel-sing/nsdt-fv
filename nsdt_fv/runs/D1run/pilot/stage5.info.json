@@ -1,0 +1,40 @@
+{
+ "snapshot": "capless-lean@w2",
+ "view": {
+  "obligations": 285,
+  "held_removed": 105,
+  "wake_sorry": 180,
+  "other_sorry": 158,
+  "repeated_proofs": 2,
+  "embedded": {
+   "by": 57,
+   "body": 0,
+   "field": 1,
+   "comment": 1
+  },
+  "commented_proofs": 1,
+  "commented_by": 0,
+  "same_statement_removed": 0,
+  "citations_replaced": 37
+ },
+ "tactics": [
+  [
+   "rfl",
+   "simp",
+   "simp_all",
+   "grind",
+   "aesop",
+   "decide",
+   "omega"
+  ],
+  "exact?",
+  []
+ ],
+ "lc_named": 105,
+ "lc_tests": 105,
+ "lc_unnamed": [],
+ "self_closing": [
+  "Capless.SType.rename_label"
+ ],
+ "new_declarations": 234
+}

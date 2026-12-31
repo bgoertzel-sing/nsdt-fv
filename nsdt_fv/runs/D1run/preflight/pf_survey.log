@@ -1,0 +1,53 @@
+== snaps
+capless-lean@w1
+capless-lean@w2
+clean@w1
+clean@w2
+iris-lean@w1
+iris-lean@w2
+lean-formal-reasoning-program@w1
+lean-formal-reasoning-program@w2
+== repl bins
+/home/jovyan/c0/repl/capless-lean/.lake/build/bin/repl
+/home/jovyan/c0/repl/clean/.lake/build/bin/repl
+/home/jovyan/c0/repl/iris-lean/.lake/build/bin/repl
+/home/jovyan/c0/repl/lean-formal-reasoning-program/.lake/build/bin/repl
+/home/jovyan/c0/repl/lean-mlir/.lake/build/bin/repl
+/home/jovyan/c1/repl/v4.20.1/.lake/build/bin/repl
+/home/jovyan/c1/repl/v4.6.0-rc1/.lake/build/bin/repl
+/home/jovyan/c1/repl/v4.8.0-rc2/.lake/build/bin/repl
+== n3
+bin
+c3_b2_samples.jsonl.gz
+commit
+done
+ka_pod.stop
+logs
+memguard.stop
+n2_prep_files.sha256
+prep
+run
+sets.json
+tmp
+dict
+stages ['capless-lean@w1', 'lean-formal-reasoning-program@w1', 'iris-lean@w1', 'clean@w1', 'capless-lean@w2', 'lean-formal-reasoning-program@w2', 'iris-lean@w2', 'clean@w2']
+source runs/N1/sets.json (N1 sets) with N_PLAN section 2a amendment 2
+n1_sets_sha256 {'test_finer': 'bd39117653fd809b261cceb5c4ae63d2c8f7fbebc760f2a255b15b39308ed7c6', 'test_finer_trivial': '969c1c91f89c34057a8fab66f0f11e9b0948d22054760eb97218ff317427d808', 'test_whole': '8bb823bca14334dbec3f1f07b3ea9398ce77bf7d81223cd58cd65085cf4bf6cb', 'test_whole_trivial': 'c1f7001c3f24c3dd7de4f9
+excluded_train_finer {'rule': 'finer training item whose parent proof is not in train_whole (C3 pool after N1 guard drops)', 'n': 16, 'ids': ["capless-lean@39bdc2bce1a07c94648fd42f79c011ad6b03c9a1:Capless.Context.tinst_tbound_bound_inv'#branch15", "capless-lean@93ed9e194b57f084e3125ff64cbfdd27cbbd54ad:Capless.SType.deal
+guard_dropped_train {'rule': 'L1 guard (LeanHoldoutGuard) raised on the item in n2_prep.py run 1 (runs/N2/guard_drops.json)', 'n': 18, 'ids': ['clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Circuit.can_replace_soundness#step1', 'clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Addition8.Theorems.soundness_one_ca
+sets {'test_finer': {'n': 288, 'per_stage_n': {'capless-lean@w1': 56, 'lean-formal-reasoning-program@w1': 19, 'iris-lean@w1': 0, 'clean@w1': 109, 'capless-lean@w2': 26, 'lean-formal-reasoning-program@w2': 11, 'iris-lean@w2': 0, 'clean@w2': 67}, 'parents': 108, 'sha256': 'bd39117653fd809b261cceb5c4ae63d2c
+generation_order {'seed': 20261223, 'n': 884, 'sha256': '57e231f8735d56e777bd20ebfe766ad2275ab1fe7fbb8d916f9faf0a1c743d99', 'ids': ['clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:InductiveTable.equalityConstraint.soundness#step3', 'clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_
+== tlt
+bin
+data
+ka_pod.stop
+logs
+out
+out.sha256
+p1c
+== hf
+928K	/home/jovyan/.cache/huggingface/hub/models--BAAI--bge-small-en-v1.5
+4.3M	/home/jovyan/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B
+/home/jovyan/c2/venv/bin/python
+vllm 0.35.0 torch 2.14.0+cu130 tf 5.25.1 peft 0.22.0
+ModuleNotFoundError: No module named 'sentence_transformers'

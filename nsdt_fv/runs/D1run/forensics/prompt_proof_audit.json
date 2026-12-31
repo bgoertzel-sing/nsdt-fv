@@ -1,0 +1,714 @@
+{
+ "rule": "Offline, CPU only, reads the committed prompt files (step0/prompts, pilot/prompts); nothing is changed or regenerated.\nA hit is any Lean proof inside the user message other than 'by sorry': 'by' followed by code on the same or next line\n(tactic; English prose after 'by' is listed apart as prose_not_counted), or a getElem proof argument \"]'(...)\" / \"]'h\" (term). Each hit is recorded with the section it sits in:\ndecls = \"Relevant declarations (statements only)\" (the view meant these to be statements only), file = the module-file\nblock above the formal statement, target = the \"# Formal statement\" block. Comments, docstrings and string literals are\nremoved first. The rule is broad on purpose (it also counts proofs inside def bodies), so it over-counts rather than\nunder-counts.",
+ "files": {
+  "step0/step0.stage2.s1.H": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage2.s1.H_curated": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage2.s1.P": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage2.s2.H": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage2.s2.H_curated": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage2.s2.P": {
+   "records": 15,
+   "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s1.H": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s1.H_curated": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s1.P": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s2.H": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s2.H_curated": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage3.s2.P": {
+   "records": 105,
+   "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage4.s1.H": {
+   "records": 75,
+   "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
+   "by_section": {
+    "file": 13,
+    "decls": 103
+   }
+  },
+  "step0/step0.stage4.s1.H_curated": {
+   "records": 75,
+   "records_with_proof_text": 7,
+   "samples": 600,
+   "samples_with_proof_text": 56,
+   "by_section": {
+    "file": 13
+   }
+  },
+  "step0/step0.stage4.s1.P": {
+   "records": 75,
+   "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
+   "by_section": {
+    "file": 13,
+    "decls": 103
+   }
+  },
+  "step0/step0.stage4.s2.H": {
+   "records": 75,
+   "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
+   "by_section": {
+    "file": 13,
+    "decls": 103
+   }
+  },
+  "step0/step0.stage4.s2.H_curated": {
+   "records": 75,
+   "records_with_proof_text": 7,
+   "samples": 600,
+   "samples_with_proof_text": 56,
+   "by_section": {
+    "file": 13
+   }
+  },
+  "step0/step0.stage4.s2.P": {
+   "records": 75,
+   "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
+   "by_section": {
+    "file": 13,
+    "decls": 103
+   }
+  },
+  "step0/step0.stage5.s1.H": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage5.s1.H_curated": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage5.s1.P": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage5.s2.H": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage5.s2.H_curated": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage5.s2.P": {
+   "records": 39,
+   "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "step0/step0.stage6.s1.P": {
+   "records": 16,
+   "records_with_proof_text": 0,
+   "samples": 128,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage3.s1.conj": {
+   "records": 125,
+   "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage3.s1.proof": {
+   "records": 6,
+   "records_with_proof_text": 0,
+   "samples": 24,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage3.s2.conj": {
+   "records": 125,
+   "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage3.s2.proof": {
+   "records": 14,
+   "records_with_proof_text": 0,
+   "samples": 56,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage4.s1.conj": {
+   "records": 125,
+   "records_with_proof_text": 19,
+   "samples": 500,
+   "samples_with_proof_text": 76,
+   "by_section": {
+    "decls": 46,
+    "file": 10
+   }
+  },
+  "pilot/pilot.stage4.s1.proof": {
+   "records": 28,
+   "records_with_proof_text": 4,
+   "samples": 112,
+   "samples_with_proof_text": 16,
+   "by_section": {
+    "decls": 9
+   }
+  },
+  "pilot/pilot.stage4.s2.conj": {
+   "records": 125,
+   "records_with_proof_text": 20,
+   "samples": 500,
+   "samples_with_proof_text": 80,
+   "by_section": {
+    "decls": 53,
+    "file": 10
+   }
+  },
+  "pilot/pilot.stage4.s2.proof": {
+   "records": 29,
+   "records_with_proof_text": 6,
+   "samples": 116,
+   "samples_with_proof_text": 24,
+   "by_section": {
+    "decls": 16
+   }
+  },
+  "pilot/pilot.stage5.s1.conj": {
+   "records": 125,
+   "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  },
+  "pilot/pilot.stage5.s2.conj": {
+   "records": 125,
+   "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
+   "by_section": {}
+  }
+ },
+ "by_stage": {
+  "pilot.stage3": {
+   "records": 270,
+   "records_with_proof_text": 0,
+   "samples": 1080,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {}
+  },
+  "pilot.stage4": {
+   "records": 307,
+   "records_with_proof_text": 49,
+   "samples": 1228,
+   "samples_with_proof_text": 196,
+   "snippets": {
+    "decls | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 19,
+    "decls | tactic | by rw [v.size_toArray]; exact h) := by sorry": 19,
+    "decls | tactic | by norm_num) :": 19,
+    "decls | tactic | by infer_constant_circuits) : Circuit F (Vector β m) :=": 19,
+    "decls | term | ]'(Nat.mod_lt _ (Nat.pos_iff_ne_zero.mpr (Nat.ne_zero_of_lt hi": 14,
+    "decls | tactic | by simp [add_mul];": 11,
+    "decls | tactic | by simp_all [SubcircuitsConsistent, forAll]))": 6,
+    "decls | tactic | by infer_constant_circuits) : Circuit F Unit :=": 6,
+    "file | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 3,
+    "file | tactic | by rw [v.size_toArray]; exact h) := by sorry": 3,
+    "file | tactic | by norm_num) :": 3,
+    "decls | tactic | by infer_constant_circuits)": 2,
+    "decls | tactic | by simp only [circuit_norm]": 2,
+    "decls | tactic | by norm_num))": 2,
+    "file | term | ]'(NeZero.pos m))).forAll n prop ∧": 2,
+    "file | term | ]'(NeZero.pos m))).operations n ++": 2,
+    "file | tactic | by infer_constant_circuits) : Circuit F Unit :=": 2,
+    "decls | term | ]'(NeZero.pos m))).forAll n prop ∧": 2,
+    "file | tactic | by simp only [circuit_norm]": 1,
+    "file | tactic | by infer_constant_circuits)": 1,
+    "file | tactic | by infer_constant_circuits) : Circuit F (Vector β m) :=": 1,
+    "file | tactic | by simp_all [SubcircuitsConsistent, forAll]))": 1,
+    "decls | term | ]'(NeZero.pos m)) |>.operations n) ∧": 1,
+    "decls | term | ]'(NeZero.pos m))).operations n ++": 1,
+    "file | tactic | by norm_num))": 1,
+    "decls | term | ]'(NeZero.pos m)) |>.forAll n prop) ∧": 1
+   },
+   "prose_not_counted": {}
+  },
+  "pilot.stage5": {
+   "records": 250,
+   "records_with_proof_text": 0,
+   "samples": 1000,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {}
+  },
+  "step0.stage2": {
+   "records": 90,
+   "records_with_proof_text": 0,
+   "samples": 720,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {
+    "file | by substituting the assigned variable with the right-hand-side ": 12,
+    "file | by `y - x` in (4).": 12,
+    "file | by the first disjunct of (3).": 12,
+    "file | by the `hoare_while` rule, we copy (1) to (4).": 12,
+    "file | by doing a bit of high-school algebra.": 12,
+    "file | by the `hoare_if` rule, we copy the postcondition (8) to (4) an": 12,
+    "file | by assigning to a temporary variable).": 12,
+    "file | by the second disjunct of (6).": 12,
+    "file | by substituting `x` with `x - y` in (5), and we obtain (3) by s": 12,
+    "file | by `x - y` in (7).": 12,
+    "file | by implications).": 6
+   }
+  },
+  "step0.stage3": {
+   "records": 630,
+   "records_with_proof_text": 0,
+   "samples": 5040,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {}
+  },
+  "step0.stage4": {
+   "records": 450,
+   "records_with_proof_text": 158,
+   "samples": 3600,
+   "samples_with_proof_text": 1264,
+   "snippets": {
+    "decls | term | ]'(Nat.mod_lt _ (Nat.pos_iff_ne_zero.mpr (Nat.ne_zero_of_lt hi": 96,
+    "decls | tactic | by rw [v.size_toArray]; exact h) := by sorry": 88,
+    "decls | tactic | by norm_num) :": 88,
+    "decls | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 88,
+    "decls | tactic | by simp [add_mul];": 44,
+    "file | tactic | by norm_num))": 24,
+    "file | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 18,
+    "file | tactic | by rw [v.size_toArray]; exact h) := by sorry": 18,
+    "file | tactic | by norm_num) :": 18,
+    "decls | term | ]'(dynamicWitness_length (F:=F) ▸ hi)": 4,
+    "decls | term | ]'(NeZero.pos m)) |>.operations n) ∧": 4
+   },
+   "prose_not_counted": {}
+  },
+  "step0.stage5": {
+   "records": 234,
+   "records_with_proof_text": 0,
+   "samples": 1872,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {}
+  },
+  "step0.stage6": {
+   "records": 16,
+   "records_with_proof_text": 0,
+   "samples": 128,
+   "samples_with_proof_text": 0,
+   "snippets": {},
+   "prose_not_counted": {
+    "file | by two introduction rules.": 2
+   }
+  }
+ },
+ "affected_step0_items": {
+  "any": [
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.assignmentFromCircuit_offset"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.assignmentFromCircuit_vars"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Keccak256.RhoPi.rho_pi_loop"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:InductiveTable.equalityConstraint.soundness"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TraceOfLength.lastRow_of_forAllWithIndex"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TraceOfLength.lastRow_of_forAllWithPrevious"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U64.value_lt_of_normalized"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldFromBits_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldToBits_fieldFromBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldToBits_fieldFromBits_aux"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fromBits_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fromBits_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_fromBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_fromBits_aux"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_injective"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.mul_mod256_off"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_def"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_off_mod_32"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_ge"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_def"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_fin"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_off_mod_64"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_ge"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_cons_push"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_nil"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_push"
+   ]
+  ],
+  "decls": [
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Gadgets.Keccak256.RhoPi.rho_pi_loop"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:InductiveTable.equalityConstraint.soundness"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:U64.value_lt_of_normalized"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldFromBits_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldToBits_fieldFromBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fieldToBits_fieldFromBits_aux"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fromBits_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.fromBits_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_fromBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_fromBits_aux"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Bits.toBits_injective"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.mul_mod256_off"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_composition"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_def"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_off_mod_32"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_ge"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_testBit_of_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight32_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_composition"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_def"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_fin"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_off_mod_64"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_ge"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_testBit_of_lt"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Utils.Rotation.rotRight64_toBits"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_cons_push"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_nil"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_push"
+   ]
+  ],
+  "file": [
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.assignmentFromCircuit_offset"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:CellAssignment.assignmentFromCircuit_vars"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TraceOfLength.lastRow_of_forAllWithIndex"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:TraceOfLength.lastRow_of_forAllWithPrevious"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_cons_push"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_nil"
+   ],
+   [
+    4,
+    "clean@0bc7ed779a4d51e73eef07017f4a5b6cf385fe2f:Vector.inductPush_push"
+   ]
+  ]
+ },
+ "affected_step0_items_per_stage": {
+  "any": {
+   "4": 36
+  },
+  "decls": {
+   "4": 32
+  },
+  "file": {
+   "4": 7
+  }
+ }
+}

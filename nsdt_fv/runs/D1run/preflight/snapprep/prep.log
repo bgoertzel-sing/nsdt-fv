@@ -1,0 +1,122 @@
+start 2026-12-30T08:46:02Z
+admin@befdfb5e-8a13-11ef-90a4-e199e17641f7.cephfs_kuber=/volumes/csi/k8s-dd9558f5-224d-42bb-83ba-d024d54ba022/58ce79f6-0543-4e9b-ab52-07b2913b6774  200G  156G   45G  78% /home/jovyan
+total 4
+drwx--S---  3 jovyan users  8 Dec 30 08:46 .
+drwx--S--- 14 jovyan users 27 Dec 30 08:46 ..
+lrwxrwxrwx  1 jovyan users 36 Dec 30 08:46 capless-lean@w1 -> /home/jovyan/c1/snap/capless-lean@w1
+lrwxrwxrwx  1 jovyan users 36 Dec 30 08:46 capless-lean@w2 -> /home/jovyan/c1/snap/capless-lean@w2
+lrwxrwxrwx  1 jovyan users 29 Dec 30 08:46 clean@w1 -> /home/jovyan/c1/snap/clean@w1
+lrwxrwxrwx  1 jovyan users 29 Dec 30 08:46 clean@w2 -> /home/jovyan/c1/snap/clean@w2
+drwx--S---  6 jovyan users 13 Dec 19 03:14 iris-lean@w1
+lrwxrwxrwx  1 jovyan users 33 Dec 30 08:46 iris-lean@w2 -> /home/jovyan/c1/snap/iris-lean@w2
+lrwxrwxrwx  1 jovyan users 53 Dec 30 08:46 lean-formal-reasoning-program@w1 -> /home/jovyan/c1/snap/lean-formal-reasoning-program@w1
+lrwxrwxrwx  1 jovyan users 53 Dec 30 08:46 lean-formal-reasoning-program@w2 -> /home/jovyan/c1/snap/lean-formal-reasoning-program@w2
+copy==src (non-build files)
+leanprover/lean4-nightly:nightly-2025-01-26
+leanprover/lean4-nightly:nightly-2025-12-01
+leanprover/lean4:v4.20.1
+leanprover/lean4:v4.21.0
+leanprover/lean4:v4.24.0
+leanprover/lean4:v4.26.0
+leanprover/lean4:v4.28.0
+leanprover/lean4:v4.35.0
+leanprover/lean4:v4.36.0
+leanprover/lean4:v4.37.0
+leanprover/lean4:v4.37.0-rc1
+leanprover/lean4:v4.37.0-rc2
+leanprover/lean4:v4.37.1
+leanprover/lean4:v4.38.0-rc2
+leanprover/lean4:v4.6.0-rc1
+leanprover/lean4:v4.8.0-rc2
+leanprover/lean4:v4.9.0-rc2
+leanprover/lean4:v4.6.0-rc1
+[1/16] Building Std.Data.Ord
+[1/16] Building Std.Lean.Parser
+[3/17] Building Std.Data.Json
+[3/17] Building Std.Lean.Name
+[3/39] Building Std.Lean.Format
+[3/39] Building Std.Tactic.CoeExt
+[3/39] Building Std.Util.LibraryNote
+[3/39] Building Std.Lean.Syntax
+[13/46] Building Std.Classes.Dvd
+[16/55] Building Std.Tactic.LeftRight
+[17/55] Building Std.Data.List.Init.Basic
+[18/73] Building Std.Data.Option.Init.Lemmas
+[18/73] Building Std.Lean.Command
+[19/76] Building Std.Lean.Meta.Expr
+[19/78] Building Std.Tactic.Change
+[19/82] Building Std.Tactic.Replace
+[19/82] Building Std.Lean.PersistentHashMap
+[19/82] Building Std.Data.Fin.Init.Lemmas
+[19/82] Building Std.Lean.Expr
+[19/82] Building Std.Lean.Elab.Tactic
+[19/82] Building Std.Tactic.HaveI
+[19/82] Building Std.Tactic.FalseOrByContra
+[19/82] Building Std.Tactic.Omega.Config
+[19/82] Building Std.Lean.HashSet
+[20/93] Building Std.Data.Option.Basic
+[21/93] Building Std.Lean.CoreM
+[23/93] Building Std.Data.MLList.Basic
+[23/93] Building Std.Tactic.LabelAttr
+[24/93] Building Std.Lean.Except
+[25/93] Building Std.Tactic.Relation.Symm
+[26/93] Building Std.Util.Pickle
+[28/93] Building Std.Data.Int.Basic
+[29/93] Building Std.Data.Nat.Basic
+[32/93] Building Std.Tactic.Omega.Logic
+[33/93] Building Std.Data.Sum.Basic
+[34/93] Building Std.Classes.LawfulMonad
+[35/93] Building Std.Data.Nat.Init.Lemmas
+[36/93] Building Std.Data.Prod.Lex
+[48/93] Building Std.Tactic.TryThis
+[52/93] Building Std.Tactic.NormCast.Ext
+[52/93] Building Std.Classes.Cast
+[55/93] Building Std.Lean.Meta.LazyDiscrTree
+[55/93] Building Std.Data.List.Init.Lemmas
+[55/93] Building Std.Data.Nat.Lemmas
+[59/93] Building Std.Control.Nondet.Basic
+[61/93] Building Std.Tactic.NormCast.Lemmas
+[65/93] Building Std.Tactic.Simpa
+[66/93] Building Std.Data.Array.Init.Lemmas
+[68/93] Building Std.Classes.Order
+[70/93] Building Std.Data.Array.Merge
+[70/93] Building Std.Data.Nat.Gcd
+[70/93] Building Std.Data.Int.Init.Lemmas
+[72/93] Building Std.Data.List.Basic
+[73/93] Building Std.Data.Int.Init.Order
+[74/93] Building Std.Lean.Meta.DiscrTree
+[75/93] Building Std.Tactic.Omega.Int
+[75/93] Building Std.Data.Int.Init.DivMod
+[76/93] Building Std.Tactic.Ext.Attr
+[78/93] Building Std.Data.Option.Lemmas
+[80/93] Building Std.Tactic.Omega.MinNatAbs
+[80/93] Building Std.Tactic.Omega.IntList
+[83/93] Building Std.Tactic.Omega.Coeffs.IntList
+[83/93] Building Std.Tactic.SolveByElim.Backtrack
+[84/93] Building Std.Tactic.Omega.Constraint
+[84/93] Building Std.Tactic.Omega.LinearCombo
+[85/93] Building Std.Tactic.Omega.OmegaM
+[86/93] Building Std.Tactic.SolveByElim
+[88/93] Building Std.Tactic.Omega.Core
+[89/93] Building Std.Tactic.LibrarySearch
+[90/93] Building Std.Tactic.Omega.Frontend
+[92/93] Building Std.Tactic.Omega
+lake rc=0 secs=41
+/home/jovyan/d1/snapprep/copy_before.sha256 /home/jovyan/d1/snapprep/copy_after.sha256 differ: byte 2100, line 20
+shared snapshot unchanged
+   474 /home/jovyan/d1/snapprep/copy_after.sha256
+   474 /home/jovyan/d1/snapprep/copy_before.sha256
+   474 /home/jovyan/d1/snapprep/src_after.sha256
+   474 /home/jovyan/d1/snapprep/src_before.sha256
+  1896 total
+b7ba62f4eca5bf6545a93ddf0eebad38b827cc842114f43a544e7047df39103b  /home/jovyan/d1/snapprep/copy_after.sha256
+43a37443b7200cbedcf2130950257591f963e484c0b1925960964d14d84785b3  /home/jovyan/d1/snapprep/copy_before.sha256
+43a37443b7200cbedcf2130950257591f963e484c0b1925960964d14d84785b3  /home/jovyan/d1/snapprep/src_after.sha256
+43a37443b7200cbedcf2130950257591f963e484c0b1925960964d14d84785b3  /home/jovyan/d1/snapprep/src_before.sha256
+LibrarySearch.olean
+LibrarySearch.olean.hash
+Omega.olean
+Omega.olean.hash
+Simpa.olean
+Simpa.olean.hash
+PREPDONE

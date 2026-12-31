@@ -1,0 +1,158 @@
+{
+ "prompt": "planted proof and statement refused, clean prompts pass",
+ "prompt_embedded": "embedded proofs planted in file and lookup parts refused",
+ "dream": [
+  [
+   "renamed",
+   "Iris.BI.intuitionisticallyIf_flag_mono",
+   "L-c equal Iris.BI.intuitionisticallyIf_flag_mono"
+  ],
+  [
+   "cites",
+   "Iris.BI.intuitionisticallyIf_flag_mono",
+   "L-e uses Iris.BI.intuitionisticallyIf_flag_mono"
+  ],
+  [
+   "flipped",
+   "Iris.BI.affinely_sep_persistently",
+   "L-c restates Iris.BI.affinely_sep_persistently"
+  ]
+ ],
+ "filter": [
+  [
+   "trivial",
+   "(n : Nat) : n = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a = b) : b = a",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(n : Nat) : n + 0 = n",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   ": 2 + 2 = 4",
+   "trivial: rfl"
+  ],
+  [
+   "trivial",
+   "(a b : Nat) (h : a < b) : a ≤ b",
+   "trivial: omega"
+  ],
+  [
+   "trivial",
+   "(p q : Prop) (h : p ∧ q) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : p) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(a b c : Nat) (h : a < b) (k : b < c) : a < c",
+   "trivial: omega"
+  ],
+  [
+   "trivial",
+   "(p : Prop) (h : 1 < 0) : p",
+   "trivial: simp_all"
+  ],
+  [
+   "trivial",
+   "(xs : List Nat) : xs ++ [] = xs",
+   "trivial: simp"
+  ],
+  [
+   "copy",
+   "Iris.BI.imp_intro'",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.BI.and_symm",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.ProofMode.false_elim_spatial",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.Tests.exact.def_eq",
+   "trivial: simp"
+  ],
+  [
+   "copy",
+   "Iris.BI.or_eq_ite",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.BI.or_mono_r",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.Tests.cases.and_persistent_left",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.BI.absorbinglyIf_sep_lr",
+   "duplicate: one existing theorem closes it"
+  ],
+  [
+   "copy",
+   "Iris.ProofMode.imp_intro_intuitionistic",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "copy",
+   "Iris.BI.bigOp_and_nil",
+   "duplicate of a snapshot theorem"
+  ],
+  [
+   "real",
+   "Iris.BI.or_eq_ite",
+   null
+  ],
+  [
+   "real",
+   "Iris.ProofMode.imp_intro_intuitionistic",
+   null
+  ],
+  [
+   "real",
+   "Iris.BI.pure_sep",
+   null
+  ],
+  [
+   "real",
+   "Iris.BI.intuitionistically_elim",
+   "L-e uses Iris.BI.and_comm"
+  ],
+  [
+   "real",
+   "Iris.BI.persistently_and_intuitionistically_sep_l",
+   "L-e uses Iris.BI.and_comm"
+  ],
+  [
+   "real",
+   "Iris.BI.sep_elim_l",
+   null
+  ],
+  [
+   "real",
+   "Iris.Tests.cases.disjunction",
+   null
+  ]
+ ]
+}
