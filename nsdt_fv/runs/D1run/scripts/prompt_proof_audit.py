@@ -88,11 +88,12 @@ def main():
         for f in sorted((run / part / 'prompts').glob('*.jsonl.gz')):
             unit = f.name[:-len('.jsonl.gz')]
             stage = unit.split('.')[1]
-            n = nh = 0
+            n = nh = ns = nsh = 0
             sec_c = Counter()
             for line in gzip.open(f, 'rt', encoding='utf-8'):
                 r = json.loads(line)
                 n += 1
+                ns += r.get('n', 1)
                 user = '\n'.join(m['content'] for m in r['messages'] if m['role'] == 'user')
                 allh = set(hits(user))
                 for sec, kind, snip in allh:
@@ -102,6 +103,7 @@ def main():
                 if not h:
                     continue
                 nh += 1
+                nsh += r.get('n', 1)
                 for sec, kind, snip in h:
                     sec_c[sec] += 1
                     snippets[f'{part}.{stage}'][f'{sec} | {kind} | {snip}'] += 1
@@ -109,9 +111,13 @@ def main():
                     for sec, _, _ in h:
                         affected[sec].add((int(stage[5:]), r['id']))
                     affected['any'].add((int(stage[5:]), r['id']))
-            out['files'][f'{part}/{unit}'] = dict(records=n, records_with_proof_text=nh, by_section=dict(sec_c))
+            # answer 4: samples = records x n (proposals or proof attempts generated from these prompts)
+            out['files'][f'{part}/{unit}'] = dict(records=n, records_with_proof_text=nh, samples=ns,
+                                                  samples_with_proof_text=nsh, by_section=dict(sec_c))
             stage_rec[f'{part}.{stage}']['records'] += n
             stage_rec[f'{part}.{stage}']['records_with_proof_text'] += nh
+            stage_rec[f'{part}.{stage}']['samples'] += ns
+            stage_rec[f'{part}.{stage}']['samples_with_proof_text'] += nsh
     for k in sorted(stage_rec):
         out['by_stage'][k] = dict(stage_rec[k], snippets=dict(snippets[k].most_common()),
                                   prose_not_counted=dict(prose[k].most_common()))

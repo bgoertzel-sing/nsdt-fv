@@ -4,66 +4,92 @@
   "step0/step0.stage2.s1.H": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage2.s1.H_curated": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage2.s1.P": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage2.s2.H": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage2.s2.H_curated": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage2.s2.P": {
    "records": 15,
    "records_with_proof_text": 0,
+   "samples": 120,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s1.H": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s1.H_curated": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s1.P": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s2.H": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s2.H_curated": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage3.s2.P": {
    "records": 105,
    "records_with_proof_text": 0,
+   "samples": 840,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage4.s1.H": {
    "records": 75,
    "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
    "by_section": {
     "file": 13,
     "decls": 103
@@ -72,6 +98,8 @@
   "step0/step0.stage4.s1.H_curated": {
    "records": 75,
    "records_with_proof_text": 7,
+   "samples": 600,
+   "samples_with_proof_text": 56,
    "by_section": {
     "file": 13
    }
@@ -79,6 +107,8 @@
   "step0/step0.stage4.s1.P": {
    "records": 75,
    "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
    "by_section": {
     "file": 13,
     "decls": 103
@@ -87,6 +117,8 @@
   "step0/step0.stage4.s2.H": {
    "records": 75,
    "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
    "by_section": {
     "file": 13,
     "decls": 103
@@ -95,6 +127,8 @@
   "step0/step0.stage4.s2.H_curated": {
    "records": 75,
    "records_with_proof_text": 7,
+   "samples": 600,
+   "samples_with_proof_text": 56,
    "by_section": {
     "file": 13
    }
@@ -102,6 +136,8 @@
   "step0/step0.stage4.s2.P": {
    "records": 75,
    "records_with_proof_text": 36,
+   "samples": 600,
+   "samples_with_proof_text": 288,
    "by_section": {
     "file": 13,
     "decls": 103
@@ -110,61 +146,85 @@
   "step0/step0.stage5.s1.H": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage5.s1.H_curated": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage5.s1.P": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage5.s2.H": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage5.s2.H_curated": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage5.s2.P": {
    "records": 39,
    "records_with_proof_text": 0,
+   "samples": 312,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "step0/step0.stage6.s1.P": {
    "records": 16,
    "records_with_proof_text": 0,
+   "samples": 128,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage3.s1.conj": {
    "records": 125,
    "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage3.s1.proof": {
    "records": 6,
    "records_with_proof_text": 0,
+   "samples": 24,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage3.s2.conj": {
    "records": 125,
    "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage3.s2.proof": {
    "records": 14,
    "records_with_proof_text": 0,
+   "samples": 56,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage4.s1.conj": {
    "records": 125,
    "records_with_proof_text": 19,
+   "samples": 500,
+   "samples_with_proof_text": 76,
    "by_section": {
     "decls": 46,
     "file": 10
@@ -173,6 +233,8 @@
   "pilot/pilot.stage4.s1.proof": {
    "records": 28,
    "records_with_proof_text": 4,
+   "samples": 112,
+   "samples_with_proof_text": 16,
    "by_section": {
     "decls": 9
    }
@@ -180,6 +242,8 @@
   "pilot/pilot.stage4.s2.conj": {
    "records": 125,
    "records_with_proof_text": 20,
+   "samples": 500,
+   "samples_with_proof_text": 80,
    "by_section": {
     "decls": 53,
     "file": 10
@@ -188,6 +252,8 @@
   "pilot/pilot.stage4.s2.proof": {
    "records": 29,
    "records_with_proof_text": 6,
+   "samples": 116,
+   "samples_with_proof_text": 24,
    "by_section": {
     "decls": 16
    }
@@ -195,11 +261,15 @@
   "pilot/pilot.stage5.s1.conj": {
    "records": 125,
    "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
    "by_section": {}
   },
   "pilot/pilot.stage5.s2.conj": {
    "records": 125,
    "records_with_proof_text": 0,
+   "samples": 500,
+   "samples_with_proof_text": 0,
    "by_section": {}
   }
  },
@@ -207,16 +277,20 @@
   "pilot.stage3": {
    "records": 270,
    "records_with_proof_text": 0,
+   "samples": 1080,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {}
   },
   "pilot.stage4": {
    "records": 307,
    "records_with_proof_text": 49,
+   "samples": 1228,
+   "samples_with_proof_text": 196,
    "snippets": {
-    "decls | tactic | by norm_num) :": 19,
-    "decls | tactic | by rw [v.size_toArray]; exact h) := by sorry": 19,
     "decls | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 19,
+    "decls | tactic | by rw [v.size_toArray]; exact h) := by sorry": 19,
+    "decls | tactic | by norm_num) :": 19,
     "decls | tactic | by infer_constant_circuits) : Circuit F (Vector β m) :=": 19,
     "decls | term | ]'(Nat.mod_lt _ (Nat.pos_iff_ne_zero.mpr (Nat.ne_zero_of_lt hi": 14,
     "decls | tactic | by simp [add_mul];": 11,
@@ -225,16 +299,16 @@
     "file | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 3,
     "file | tactic | by rw [v.size_toArray]; exact h) := by sorry": 3,
     "file | tactic | by norm_num) :": 3,
-    "decls | tactic | by simp only [circuit_norm]": 2,
     "decls | tactic | by infer_constant_circuits)": 2,
+    "decls | tactic | by simp only [circuit_norm]": 2,
     "decls | tactic | by norm_num))": 2,
+    "file | term | ]'(NeZero.pos m))).forAll n prop ∧": 2,
     "file | term | ]'(NeZero.pos m))).operations n ++": 2,
     "file | tactic | by infer_constant_circuits) : Circuit F Unit :=": 2,
-    "file | term | ]'(NeZero.pos m))).forAll n prop ∧": 2,
     "decls | term | ]'(NeZero.pos m))).forAll n prop ∧": 2,
-    "file | tactic | by infer_constant_circuits) : Circuit F (Vector β m) :=": 1,
     "file | tactic | by simp only [circuit_norm]": 1,
     "file | tactic | by infer_constant_circuits)": 1,
+    "file | tactic | by infer_constant_circuits) : Circuit F (Vector β m) :=": 1,
     "file | tactic | by simp_all [SubcircuitsConsistent, forAll]))": 1,
     "decls | term | ]'(NeZero.pos m)) |>.operations n) ∧": 1,
     "decls | term | ]'(NeZero.pos m))).operations n ++": 1,
@@ -246,40 +320,48 @@
   "pilot.stage5": {
    "records": 250,
    "records_with_proof_text": 0,
+   "samples": 1000,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {}
   },
   "step0.stage2": {
    "records": 90,
    "records_with_proof_text": 0,
+   "samples": 720,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {
-    "file | by assigning to a temporary variable).": 12,
-    "file | by `y - x` in (4).": 12,
-    "file | by `x - y` in (7).": 12,
-    "file | by substituting `x` with `x - y` in (5), and we obtain (3) by s": 12,
     "file | by substituting the assigned variable with the right-hand-side ": 12,
+    "file | by `y - x` in (4).": 12,
+    "file | by the first disjunct of (3).": 12,
     "file | by the `hoare_while` rule, we copy (1) to (4).": 12,
-    "file | by the second disjunct of (6).": 12,
     "file | by doing a bit of high-school algebra.": 12,
     "file | by the `hoare_if` rule, we copy the postcondition (8) to (4) an": 12,
-    "file | by the first disjunct of (3).": 12,
+    "file | by assigning to a temporary variable).": 12,
+    "file | by the second disjunct of (6).": 12,
+    "file | by substituting `x` with `x - y` in (5), and we obtain (3) by s": 12,
+    "file | by `x - y` in (7).": 12,
     "file | by implications).": 6
    }
   },
   "step0.stage3": {
    "records": 630,
    "records_with_proof_text": 0,
+   "samples": 5040,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {}
   },
   "step0.stage4": {
    "records": 450,
    "records_with_proof_text": 158,
+   "samples": 3600,
+   "samples_with_proof_text": 1264,
    "snippets": {
     "decls | term | ]'(Nat.mod_lt _ (Nat.pos_iff_ne_zero.mpr (Nat.ne_zero_of_lt hi": 96,
-    "decls | tactic | by norm_num) :": 88,
     "decls | tactic | by rw [v.size_toArray]; exact h) := by sorry": 88,
+    "decls | tactic | by norm_num) :": 88,
     "decls | term | ]'(by rw [v.size_toArray]; exact h) := by sorry": 88,
     "decls | tactic | by simp [add_mul];": 44,
     "file | tactic | by norm_num))": 24,
@@ -294,12 +376,16 @@
   "step0.stage5": {
    "records": 234,
    "records_with_proof_text": 0,
+   "samples": 1872,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {}
   },
   "step0.stage6": {
    "records": 16,
    "records_with_proof_text": 0,
+   "samples": 128,
+   "samples_with_proof_text": 0,
    "snippets": {},
    "prose_not_counted": {
     "file | by two introduction rules.": 2

@@ -13,13 +13,98 @@ nsdt_fv/d1/run_step0.py:199-207); the commands are in scripts/pod/chain_s0.sh. O
 the committed file. Lean verdicts themselves (check rows, canary and forensics rechecks) are read from the saved files and
 their logs; recomputing them needs the snapshots and Lean.
 
+## Read this first (answer 4)
+
+The run is finished and cannot be repeated, so the order's U1 and U2 can no longer be met. Answer 4 replaced them with U1'
+and U2', which ask that the two problems below be reported here, near the top. **Pilot: STOP by the fixed rules** (with what
+that cannot tell us, below). **Step 0 gives no verdict and no evidence either way:** the run is incomplete (GPU limit, stages
+2-5 only), human proof text leaked into some stage 4 prompts, and the bound on the watchdog's effect is not small, so its
+effect cannot be called negligible. Every number marked *post hoc* was computed after the outputs had been seen.
+
+### Limits changed after outputs were seen (U1')
+
+The step 0 check (n2_check on the saved step 0 jobs) had to be rerun after the pod restarts, when the generation outputs and
+part of the check outputs already existed. The final check rows were written under settings that differ from the committed
+ones (README nsdt_fv/d1/README.md:64, `--workers 8`; n2_check.py's default C1_MEM_GUARD 0.6; no other memory limit):
+
+| what changed | committed | used | rows it touches |
+|---|---|---|---|
+| per-REPL watchdog (scripts/pod/replwatch.sh) | none | kill any Lean REPL over 12 GiB, or the largest one when the container is above 85 % of 64 GiB; 12 kills (recover/replwatch.log) | rows 3,989-6,601 (resumed at 23:32:28Z); n2_check writes a killed job as repl_crash/prefix_crash |
+| n2_check workers | 8 | 4 (scripts/pod/check3.sh, check4.sh) | all 6,601 final rows |
+| C1_MEM_GUARD (checker's own REPL restart threshold) | 0.6 | 0.35 | all 6,601 final rows |
+| Python interpreter for the reruns | pod's /opt/conda CPython 3.12 (gone after the restart) | conda-forge CPython 3.12.16 + overlay venv over ~/c2/venv's packages (scripts/pod/venv312.sh) | step 0 check, step 0 report and per-stage numbers, pilot forensics |
+
+**Bound (post hoc), the watchdog only.** It covers the 28 rows that the resumed check wrote under the watchdog as
+repl_crash (16) or prefix_crash (12). Counting all 28 as passes flips 25 item-seed-arm cells to solved, 20 of them in stage 5
+(step0/report_sensitivity.json, `watchdog_ub`). Over stages 2-5: P 2.78, H 3.21, H_curated 5.13 %, H-P +0.43
+[-1.94, +2.72], H_curated-P +2.35 [-0.30, +5.26] (by module); without iris-lean@w1: H-P +1.55 [-1.89, +5.86], H_curated-P
++4.26 [0.00, +9.60] by module and [+0.39, +8.53] by theorem. Against the measured H-P of -0.64, this bound is not small,
+so the watchdog's effect cannot be called negligible.
+
+**Not in the bound.** 581 of the 6,601 candidates were never checked, because their file prefix timed out (counted as
+unsolved; about 165 per arm out of 624 in stage 5). The bound does not include them, and the change of workers and
+C1_MEM_GUARD, which can change how many prefixes time out, has no bound. The only comparison is post hoc: on the 5,463 jobs
+that the 15:50Z run (8 workers, no watchdog) also checked, 137 results differ, one of them involving a pass
+(recover/check_rerun_diff.json).
+
+Also different from the committed settings, decided before the outputs concerned existed (answers 2 and 3): the pilot and step
+0 ran with C1=~/d1/c1env and their own snapshot copy ~/d1/snap, in which Std.Tactic.{Omega,LibrarySearch,Simpa} were built
+(answer 2, before any pilot output); pilot stage 3 ran on 49d55a3 and the rest on 7cadce8; step 0 was checked and reported on
+stages 2-5 only, after its generation stopped at the limit (answer 3). After outputs were seen I also corrected my own
+forensics tool's error classifier (section "Where the pilot's zero comes from"); it touches failure kinds, not verdicts.
+
+### Human proof text in prompts (U2')
+
+How it was found: reviewer.astra found it in review 1; scripts/prompt_proof_audit.py then checked every prompt sent in both
+runs (forensics/prompt_proof_audit.json; rule in the file: any Lean proof other than `by sorry` in the user message, after
+removing comments, docstrings and strings, including getElem proof arguments `]'(...)`).
+
+| run, stage | prompt records with proof text | items / samples affected |
+|---|---|---|
+| step 0, stage 2 lfrp@w1 | 0 of 90 | none |
+| step 0, stage 3 iris-lean@w1 | 0 of 630 | none |
+| step 0, stage 4 clean@w1 | **158 of 450** | **36 of 75 items** (any arm; 32 in the declaration list, 7 in the file part); 1,264 of 3,600 samples |
+| step 0, stage 5 capless-lean@w2 | 0 of 234 | none |
+| step 0, stage 6 (only s1.P generated) | 0 of 16 | none |
+| step 0, stage 8 | not generated | |
+| pilot, stage 3 iris-lean@w1 | 0 of 270 | none |
+| pilot, stage 4 clean@w1 | **49 of 307**: 39 of 250 proposal prompts, 10 of 57 proof prompts | 156 of 1,000 proposals, 40 of 228 proof attempts |
+| pilot, stage 5 capless-lean@w2 | 0 of 250 | none |
+
+The text is proof terms inside the statements of other declarations, e.g. `have h : n * m + m = (n + 1) * m := by simp
+[add_mul]`, `]'(by rw [v.size_toArray]; exact h)`, `by norm_num`. None is in an item's own formal statement. The
+reviewed view (7cadce8) removes proofs after `:=` but keeps proof terms that are part of a type; the prompt canary plants
+only whole embedded proofs, so it did not catch this. Not patched.
+
+Numbers without those items (post hoc, step0/report_sensitivity.json `no_leak`): step 0 over 198 items, P 2.27, H 1.01,
+H_curated 2.53 %, H-P -1.26 [-4.35, +0.25] by module ([-3.28, +0.51] by theorem); without iris-lean@w1 (93 items) P 2.69,
+H 1.08, H_curated 3.23 %, H-P -1.61 [-4.69, +1.45]. Pilot: what was seen is that stages 3 and 5 had no proof text and gave
+0 accepted, and stage 4 had it in 49 of 307 records and gave 0 accepted; without the affected stage 4 prompts it is still
+0 accepted.
+
+### What the pilot's STOP cannot tell us
+
+All 3,000 seed declarations were definitions (def, class, inductive, ...), not theorems, so the zero at the statement step
+is mostly our own setup. The STOP does not show that the model cannot invent usable theorems.
+
+### What a next run would need (not done here; Ben and andy decide)
+
+1. A view that also removes proof terms inside statements (`have ... := by`, getElem bound proofs `]'(...)`), or replaces
+   them with `sorry`.
+2. A prompt check before any GPU use that would have caught the leak: run scripts/prompt_proof_audit.py (or its rule) on the
+   stub prompts of every stage and refuse to start on any hit, and extend the prompt canary to plant proof terms inside
+   types, not only whole embedded proofs.
+3. Pilot seeds that are theorems (or a prompt that forbids re-stating the seed).
+4. A step 0 check whose memory limit and worker count are set before the run and kept, so that no setting changes after
+   outputs exist.
+
 ## Changes after review 1 (reviewer.astra, of 6aa5443)
 
-1. U2 does not hold: human proof text was in stage 4 (clean@w1) prompts. New section "Proof text in the prompts" below,
-   with an audit of every prompt sent (scripts/prompt_proof_audit.py) and step 0 numbers without the affected items.
+1. U2 does not hold: human proof text was in stage 4 (clean@w1) prompts. Reported in "Human proof text in prompts (U2')"
+   above, with an audit of every prompt sent (scripts/prompt_proof_audit.py) and the numbers without the affected items.
 2. U1 does not hold: the recovery check ran under a memory watchdog (12 GiB per REPL, 85 % of the container) that the order
-   did not provide for, plus 4 workers and C1_MEM_GUARD 0.35 instead of 8 workers. Now stated as a change of checking
-   conditions after outputs existed, with an upper bound on its effect (section "Step 0", watchdog bound).
+   did not provide for, plus 4 workers and C1_MEM_GUARD 0.35 instead of 8 workers and 0.6. Reported in "Limits changed after
+   outputs were seen (U1')" above, with the bound.
 3. The pooled P, H and H_curated rates without iris-lean@w1 are in the table (1.94, 1.55, 3.10 % over 129 items).
 4. recompute.sh now rebuilds the timing numbers from gens, configs, prompts, ledgers and generator logs
    (scripts/pace_recompute.py), and the "1,163 s of model loading" claim is corrected: 1,053.6 s outside generation calls in
@@ -63,10 +148,9 @@ Run again, CPU only (no GPU, no generation, no training):
   prefix_timeout -> prefix_crash 1, repl_crash -> prefix_crash 1. Only one involves a pass (Capless.CBound.crename_id,
   prefix_timeout before, pass now). On the 3,857 jobs of the 23:09Z run, 197 differ (182 prefix_timeout -> fail,
   11 fail -> prefix_timeout, 3 fail -> prefix_crash, 1 timeout -> fail), none involving a pass.
-- **This changed the checking conditions after outputs existed (U1 not met).** The order and the recovery go-ahead kept the
-  original check settings: 8 workers and no memory limit other than the container's. The final run used 4 workers,
-  C1_MEM_GUARD 0.35 (from run 3 on, rows 1 to 6,601) and, from row 3,989 on, the watchdog that killed 12 REPLs. Config
-  checksums do not show this, because these settings are outside config.json. Bound on the effect: see "Watchdog bound" below.
+- **This changed the checking conditions after outputs existed.** The final run used 4 workers, C1_MEM_GUARD 0.35 (rows 1
+  to 6,601) and, from row 3,989 on, the watchdog that killed 12 REPLs. Config checksums do not show this, because these
+  settings are outside config.json. What changed, the rows and the bound: "Limits changed after outputs were seen (U1')" above.
 - step 0 report (README command) and per-stage numbers (scripts/step0_per_stage.py, run_step0's own functions).
 - pilot forensics: parse 3/4/5, elab 4, canary 3/4/5, proof 3/4 and sample. These were lost at 15:50Z and rerun at
   23:11-23:29Z. pace.json and elab 3/5 had finished (atomic writes) before the outage and were kept.
@@ -80,7 +164,9 @@ Run again, CPU only (no GPU, no generation, no training):
 | 5 | 1000 | 0 | 0 | 0 | 0 | 0 |
 | pooled | 3000 | 77 | 308 | 0 | 0 | 0 |
 
-Verdict by the fixed rules (70 pooled, 35 per stage): **STOP** (stages 3, 4, 5 below). GPU: 0.880 h of 2.0 (0.410 h on
+Verdict by the fixed rules (70 pooled, 35 per stage): **STOP** (stages 3, 4, 5 below). What it cannot tell us: every seed
+was a definition, not a theorem, so the zero at the statement step is mostly our own setup, and it does not show that the
+model cannot invent usable theorems. GPU: 0.880 h of 2.0 (0.410 h on
 49d55a3, stage 3), 0 accepted per GPU-hour. The reader sheet (pilot/reader_sample.json) is empty, because nothing was accepted.
 
 Losses at each filter (pilot/report.json; by seed in forensics/summary.json):
@@ -151,23 +237,22 @@ Percent of items solved (mean over the 2 training seeds; an item counts as solve
 The intervals in the table are by module, using the design's module-clustered bootstrap.
 The same bootstrap by theorem (each item its own cluster) gives: H-P -0.64 [-2.56, 1.07] over stages 2-5 and
 -0.39 [-3.10, 2.33] without iris-lean@w1; H_curated-P +0.64 [-1.50, 2.78] and +1.16 [-1.94, 4.26]; H_curated-H
-+1.28 [0.21, 2.56] and +1.55 [0.00, 3.49]. The per-stage intervals by theorem are in step0/report_per_stage.json. H minus P is not above 0 with or without iris-lean@w1, so on
-these stages the design's go rule is not met. This is not a verdict, because the run is incomplete. Per-stage numbers are in
-step0/report_per_stage.json.
++1.28 [0.21, 2.56] and +1.55 [0.00, 3.49]. The per-stage intervals by theorem are in step0/report_per_stage.json. **Step 0 gives no verdict and no evidence either way:**
+the run is incomplete, stage 4 prompts leaked human proof text, and the watchdog bound is not small (see the top of this
+report). The table records what was measured; it is not evidence for or against H.
 Limits: 581 of the 6,601 candidates were not checked, because their file prefix timed out under load (counted unsolved; stage
 5 has about 165 per arm out of 624). In addition, 21 got repl_crash and 12 prefix_crash. Per arm and stage:
 step0/check_outcomes.json.
 
 Pooled rates are in step0/report_sensitivity.json ("rates"); the per-stage rates are in step0/report_per_stage.json.
 
-**Watchdog bound (U1).** Counting as passes all 28 rows that the resumed check wrote under the watchdog with repl_crash (16)
+**Watchdog bound (U1'; post hoc; the 28 crash rows only, not the 581 prefix timeouts).** Counting as passes all 28 rows that the resumed check wrote under the watchdog with repl_crash (16)
 or prefix_crash (12), the most the watchdog can have changed, flips 25 item-seed-arm cells to solved
 (step0/report_sensitivity.json, "watchdog_ub"; 20 of them in stage 5 capless-lean@w2). Then, over stages 2-5: P 2.78,
 H 3.21, H_curated 5.13 %, H-P +0.43 [-1.94, 2.72], H_curated-P +2.35 [-0.30, 5.26]; without iris-lean@w1: H-P
-+1.55 [-1.89, 5.86], H_curated-P +4.26 [0.00, 9.60] (by module). H-P stays inside an interval that includes 0, but the
-H_curated-P interval reaches 0, so the bound is not small. A crash is not a pass, so the bound is far above what is likely,
-but it cannot be narrowed without checking these 28 jobs again without the watchdog, which is what pinned the pod at
-its memory limit (open decision).
++1.55 [-1.89, 5.86], H_curated-P +4.26 [0.00, 9.60] (by module). The bound is not small, so the watchdog's effect cannot be
+called negligible. It is not narrowed: checking these 28 jobs again without the watchdog could take the shared pod down
+again and could not give step 0 a verdict, so per answer 4 there is no rerun.
 
 Why the limit was hit (forensics/pace.json and forensics/overhead.json, rebuilt by scripts/pace_recompute.py from the gens,
 unit configs, prompts, ledgers and generator logs): 0.673 s per sample against the planned 0.457. In the 24 completed units,
@@ -180,7 +265,7 @@ as long as its longest (6,144-token) sample, giving 1.6-2.2 s per sample in stag
 more cut-off samples (0.64-0.81 s). Stage 3 matched the plan (0.449-0.458). Prompt lengths (0.9k-3.2k tokens mean) do not
 explain it.
 
-## Proof text in the prompts (U2 not met)
+## Proof text in the prompts (details; summary in U2' above)
 
 Reviewer.astra found clean@w1 human proof terms inside the "statements only" declarations of stage 4 prompts. An audit of
 every prompt that was sent (scripts/prompt_proof_audit.py -> forensics/prompt_proof_audit.json) looks for any Lean proof
@@ -196,13 +281,14 @@ proof arguments `]'(...)`. English prose after "by" in lfrp's literate chapters 
   and 5 none.
 - The view removes proofs after `:=` but keeps proof terms that are part of a statement (a `have ... := by` inside a type,
   a getElem bound proof). The prompt canary plants only whole embedded proofs, so it did not catch this. This is a defect of
-  the reviewed view code (7cadce8), not something changed in this run, and I have not patched it.
+  the reviewed view code (7cadce8), and I have not patched it.
 
-Effect. Pilot: proof text in a prompt can only help the model, and the pilot accepted nothing, so the STOP stands.
+What was seen. Pilot: stages 3 and 5 had no proof text and gave 0 accepted; stage 4 had it in 49 of 307 records (156 of
+1,000 proposals, 40 of 228 attempts) and gave 0 accepted. The STOP is the fixed rules' verdict on these outputs.
 Step 0, post hoc, with the 36 affected stage 4 items removed (step0/report_sensitivity.json, "no_leak"): over 198 items,
 P 2.27, H 1.01, H_curated 2.53 %, H-P -1.26 [-4.35, 0.25]; without iris-lean@w1 (93 items) P 2.69, H 1.08,
-H_curated 3.23 %, H-P -1.61 [-4.69, 1.45], H_curated-P +0.54 [-3.12, 4.55] (by module). H-P is still not above 0. Because the
-exclusion was chosen after the outputs were seen, this is a check, not a replacement result.
+H_curated 3.23 %, H-P -1.61 [-4.69, 1.45], H_curated-P +0.54 [-3.12, 4.55] (by module). Because the exclusion was chosen after
+the outputs were seen, these numbers are post hoc and are not a replacement result.
 
 ## Files
 

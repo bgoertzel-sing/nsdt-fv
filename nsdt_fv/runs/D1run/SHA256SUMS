@@ -1,4 +1,4 @@
-9523b1c595fc2fbc4c60fcb7461d9f620a75c0f0532a22795e95f2a3f00cc223  ./REPORT.md
+80abcc90cdc3be9282df514dae5c99a15ff30942be92d9b8e1b4e38cc53da707  ./REPORT.md
 9375825e098a8e30092d0466e100a0cbbfa67a8af2275e2f3cb65f23fdf8d189  ./forensics/canary.stage3.json
 71fbc42cadb0c00211b3cd6ff785703ac1f7692394405d2efd1c52e91ed145a4  ./forensics/canary.stage4.json
 10f0b40822b27756fa1b6b3ac9a0e43c540d71c91ced169dfa2569fb74e33fbc  ./forensics/canary.stage5.json
@@ -43,7 +43,7 @@ c6177e7270bcac41c42dba850c802ae04f314bf609b49d50c60d4ee7782dad6f  ./forensics/pa
 654d89844bb30139e0bff577a6f2c37fd84db4f8d87635f90afd101928347735  ./forensics/parse.stage3.json
 248e1909b89060963e78ae2670fe8c5290acbebb0e973bd8331e0c51d5fe9311  ./forensics/parse.stage4.json
 9a983889c9fb8d0febf68660d518c4d6d12d3947f945c75ee2d1da7fe24cd72c  ./forensics/parse.stage5.json
-e3c80312d8f77eb4baf1e522f4b94f6a9c471643b2b9f6eec6b39957fc100d3d  ./forensics/prompt_proof_audit.json
+b64804a3de2689a90e7236ea0ef795817d0839fb5c96f97514c872bfed287696  ./forensics/prompt_proof_audit.json
 7bed3933d1ad1c78241183e045c2bc6ea080d206de2bfa7e939af356f76b2117  ./forensics/proof.stage3.json
 fd0ffe4ce08b78881483dc0c4bac3aa86d14e985120aa16490e3f578a7da785c  ./forensics/proof.stage4.json
 03935c498b0f7e3c18ad071612caaa1bd53abe5b3157a0c9f6d65d83fd60b61f  ./forensics/samples.json
@@ -233,7 +233,7 @@ dd06f760b22e82d2ba143e87a82cef9b63d76b16bfccff140a72c03a0adc7af3  ./scripts/pod/
 e87f2f272ce92357210ba8a5bef6fa08dda7259e0bcb21744825095e1669d0d4  ./scripts/pod/venv312.sh
 6174f51f150cad3a2d8b8dce3dbd48426e8f3d7f8ddb8367974a4580ccbf5ad4  ./scripts/popos/forensics_summary.py
 fa01ee6177492aabb27d9571c8d51df1f64933ce40ff3256b9790a0f48d08491  ./scripts/popos/pj.sh
-fd0ca79e920e010b01eb5b597b2d2d85cf9d38e32002a1caf352f81306b75686  ./scripts/prompt_proof_audit.py
+1fc855741866517713a6ceda41956c72d1d798d1aaa88502de897287cd78d123  ./scripts/prompt_proof_audit.py
 fa6663705cd4973aaf7a9f11172e559e202e3dd6a2aa71542bbb622e24337e74  ./scripts/step0_per_stage.py
 a759f4421f979239648a2157c04b8c1eadc117b0c2e310d81d984d9f8c38bcdc  ./scripts/step0_sensitivity.py
 1d10dc8c284a52ac1a738171ded7c1c1e2822cd3c6ef38dfbb08f0a4b325907f  ./step0/RUN_KIND
